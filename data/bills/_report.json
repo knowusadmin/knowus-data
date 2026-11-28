@@ -150,10 +150,10 @@
    "sessions_in_file": {
     "2025_26": 20
    },
-   "pages_fetched": 3,
+   "pages_fetched": 1,
    "max_page": 1702,
-   "requests_used": 3,
-   "generatedAt": "2026-11-27T22:17:12Z"
+   "requests_used": 1,
+   "generatedAt": "2026-11-28T15:08:02Z"
   },
   "HI": {
    "count": 78,
@@ -164,10 +164,10 @@
    "sessions_in_file": {
     "2026": 20
    },
-   "pages_fetched": 3,
+   "pages_fetched": 1,
    "max_page": 2658,
-   "requests_used": 3,
-   "generatedAt": "2026-11-27T22:17:19Z"
+   "requests_used": 1,
+   "generatedAt": "2026-11-28T15:08:09Z"
   },
   "ID": {
    "count": 46,
@@ -178,10 +178,10 @@
    "sessions_in_file": {
     "2026": 20
    },
-   "pages_fetched": 3,
+   "pages_fetched": 1,
    "max_page": 342,
-   "requests_used": 3,
-   "generatedAt": "2026-11-27T22:17:25Z"
+   "requests_used": 1,
+   "generatedAt": "2026-11-28T15:08:15Z"
   },
   "IN": {
    "count": 81,
@@ -190,12 +190,13 @@
    "passed": 80,
    "session": "2026 Regular Session",
    "sessions_in_file": {
-    "2026": 20
+    "2027": 1,
+    "2026": 19
    },
-   "pages_fetched": 3,
+   "pages_fetched": 1,
    "max_page": 626,
-   "requests_used": 3,
-   "generatedAt": "2026-11-27T22:17:31Z"
+   "requests_used": 1,
+   "generatedAt": "2026-11-28T15:08:21Z"
   },
   "IA": {
    "count": 82,
@@ -206,10 +207,10 @@
    "sessions_in_file": {
     "2025-2026": 20
    },
-   "pages_fetched": 3,
+   "pages_fetched": 1,
    "max_page": 922,
-   "requests_used": 3,
-   "generatedAt": "2026-11-27T22:17:38Z"
+   "requests_used": 1,
+   "generatedAt": "2026-11-28T15:08:28Z"
   },
   "KS": {
    "count": 87,
@@ -220,10 +221,10 @@
    "sessions_in_file": {
     "2025-2026": 20
    },
-   "pages_fetched": 3,
+   "pages_fetched": 1,
    "max_page": 371,
-   "requests_used": 3,
-   "generatedAt": "2026-11-27T22:17:44Z"
+   "requests_used": 1,
+   "generatedAt": "2026-11-28T15:08:34Z"
   },
   "KY": {
    "count": 67,
@@ -234,10 +235,10 @@
    "sessions_in_file": {
     "2026RS": 20
    },
-   "pages_fetched": 3,
+   "pages_fetched": 1,
    "max_page": 754,
-   "requests_used": 3,
-   "generatedAt": "2026-11-27T22:17:51Z"
+   "requests_used": 1,
+   "generatedAt": "2026-11-28T15:08:41Z"
   },
   "LA": {
    "count": 76,
@@ -248,10 +249,10 @@
    "sessions_in_file": {
     "2026": 20
    },
-   "pages_fetched": 3,
+   "pages_fetched": 1,
    "max_page": 951,
-   "requests_used": 3,
-   "generatedAt": "2026-11-27T22:17:57Z"
+   "requests_used": 1,
+   "generatedAt": "2026-11-28T15:08:47Z"
   },
   "ME": {
    "count": 46,
@@ -262,10 +263,10 @@
    "sessions_in_file": {
     "132": 20
    },
-   "pages_fetched": 3,
+   "pages_fetched": 1,
    "max_page": 587,
-   "requests_used": 3,
-   "generatedAt": "2026-11-27T22:18:04Z"
+   "requests_used": 1,
+   "generatedAt": "2026-11-28T15:08:54Z"
   },
   "MD": {
    "count": 85,
@@ -647,13 +648,13 @@
    "generatedAt": "2026-11-28T07:42:05Z"
   }
  },
- "generatedAt": "2026-11-28T13:26:35Z",
+ "generatedAt": "2026-11-28T15:08:54Z",
  "requests": {
-  "used_today": 85,
-  "this_run": 0,
+  "used_today": 94,
+  "this_run": 9,
   "daily_limit_assumed": 250,
   "limits_seen": {},
   "interval_s": 6.5
  },
- "stopped": "all tiers done"
+ "stopped": "per-run request cap reached"
 }
