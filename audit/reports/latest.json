@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-11-28T08:00:11.658Z",
+ "generatedAt": "2026-11-28T13:50:24.150Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46123163852",
- "pagesChecked": 864,
- "longestShardSeconds": 400,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46150955910",
+ "pagesChecked": 862,
+ "longestShardSeconds": 395,
  "shardsMissing": [],
  "counts": {
   "high": 1,
   "medium": 0,
-  "low": 29
+  "low": 27
  },
  "coverage": {
-  "contact-box links checked": 270,
-  "source links checked": 5912,
-  "pages with AI text checked": 568,
-  "taps tested": 820,
+  "contact-box links checked": 220,
+  "source links checked": 5892,
+  "pages with AI text checked": 572,
+  "taps tested": 824,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -29,7 +29,7 @@
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 36,
+  "local officials": 40,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -39,31 +39,31 @@
   "learn/role pages": 16,
   "bills": 24,
   "exec orders": 10,
-  "full profiles scanned": 151,
+  "full profiles scanned": 150,
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 437,
-  "last good hourly refresh (hours ago)": 0.2,
+  "officials data age (hours)": 443,
+  "last good hourly refresh (hours ago)": 0.3,
   "bills index age (hours)": 0,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28776,
-  "links the app already labels \"Website currently down\"": 709,
+  "outbound links known": 28688,
+  "links the app already labels \"Website currently down\"": 888,
   "outbound links checked": 213,
   "dead links on the running list": 13,
-  "outbound links OK": 168,
-  "outbound links refused bots (401/403/429, not counted as broken)": 27,
-  "cited sources checked": 218293,
+  "outbound links OK": 176,
+  "outbound links refused bots (401/403/429, not counted as broken)": 23,
+  "cited sources checked": 218294,
   "banned citations": 0
  },
- "appStatusLine": "Live data · checked 7:52 AM",
+ "appStatusLine": "Live data · checked 1:43 PM",
  "issues": [
   {
    "severity": "high",
    "type": "Stale data",
    "route": "#/",
    "element": "officials-meta.json checkedAt 2026-11-10T03:07:33.969Z",
-   "error": "The app's \"Updated\" time is 437 hours old (limit 48)",
+   "error": "The app's \"Updated\" time is 443 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
@@ -94,7 +94,18 @@
   {
    "severity": "low",
    "type": "Failed network request",
-   "route": "#/bills/eo/14406",
+   "route": "#/bills/eo/14432",
+   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
+   "error": "HTTP 429",
+   "viewports": [
+    360
+   ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Failed network request",
+   "route": "#/federalist/70",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
    "error": "HTTP 429",
    "viewports": [
@@ -106,12 +117,11 @@
   {
    "severity": "low",
    "type": "Failed network request",
-   "route": "#/federalist/29",
+   "route": "#/p/B001282",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
    "error": "HTTP 429",
    "viewports": [
-    360,
-    390
+    360
    ],
    "screenshot": null
   },
@@ -134,6 +144,7 @@
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
    "error": "HTTP 429",
    "viewports": [
+    360,
     390
    ],
    "screenshot": null
@@ -165,7 +176,40 @@
   {
    "severity": "low",
    "type": "Failed network request",
-   "route": "#/p/pr47/positions",
+   "route": "#/p/M000194",
+   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
+   "error": "HTTP 429",
+   "viewports": [
+    390
+   ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Failed network request",
+   "route": "#/p/Y000064",
+   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
+   "error": "HTTP 429",
+   "viewports": [
+    390
+   ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Failed network request",
+   "route": "#/s/CT/local/09011/p34180",
+   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
+   "error": "HTTP 429",
+   "viewports": [
+    390
+   ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Failed network request",
+   "route": "#/s/CT/local/09011/p34180/o/0",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
    "error": "HTTP 429",
    "viewports": [
@@ -175,69 +219,9 @@
   },
   {
    "severity": "low",
-   "type": "Failed network request",
-   "route": "#/p/S001218",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    360,
-    390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/s/NJ/local/34009/p80210/o/0",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    360,
-    390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/ME/local/23005/p60545",
-   "element": "https://www.portlandmaine.gov/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/MT/local/30085/p29500",
-   "element": "https://townoffroid.com/mayor",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/ND/local/38047",
-   "element": "https://logancountynd.com/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/TX/local/48129/p15112",
-   "element": "https://cityofclarendontx.com/council",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/TX/local/48379/p22276",
-   "element": "https://cityofeasttawakoni.com/council",
+   "route": "#/s/NC/local/37073",
+   "element": "http://www.gatescounty.govoffice2.com",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
