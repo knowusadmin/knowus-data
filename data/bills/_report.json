@@ -133,12 +133,13 @@
    "passed": 55,
    "session": "2026 Regular Session",
    "sessions_in_file": {
-    "2026": 20
+    "2026": 19,
+    "2026F": 1
    },
-   "pages_fetched": 2,
+   "pages_fetched": 3,
    "max_page": 1256,
-   "requests_used": 2,
-   "generatedAt": "2026-11-28T11:10:37Z"
+   "requests_used": 3,
+   "generatedAt": "2026-11-28T12:06:50Z"
   },
   "GA": {
    "count": 106,
@@ -646,13 +647,13 @@
    "generatedAt": "2026-11-28T07:42:05Z"
   }
  },
- "generatedAt": "2026-11-28T11:11:27Z",
+ "generatedAt": "2026-11-28T12:06:50Z",
  "requests": {
-  "used_today": 84,
-  "this_run": 9,
+  "used_today": 85,
+  "this_run": 1,
   "daily_limit_assumed": 250,
   "limits_seen": {},
   "interval_s": 6.5
  },
- "stopped": "per-run request cap reached"
+ "stopped": "all tiers done"
 }
