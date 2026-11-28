@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-28T13:44:19.838Z",
+ "updated": "2026-11-28T19:34:00.052Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 13,
+ "count": 14,
  "links": [
   {
    "url": "https://www.janjonesforgeorgia.com/",
@@ -36,6 +36,13 @@
    "status": 404,
    "route": "#/s/NJ/local/34003/p72420",
    "firstSeen": "2026-11-27",
+   "lastSeen": "2026-11-28"
+  },
+  {
+   "url": "https://stoneharbornj.org/departments/borough-council-standing-committees/",
+   "status": 503,
+   "route": "#/s/NJ/local/34009/p71010",
+   "firstSeen": "2026-11-28",
    "lastSeen": "2026-11-28"
   },
   {
