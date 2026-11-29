@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-11-28T19:39:53.141Z",
+ "generatedAt": "2026-11-29T02:01:35.310Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46181678823",
- "pagesChecked": 862,
- "longestShardSeconds": 401,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46213268544",
+ "pagesChecked": 856,
+ "longestShardSeconds": 399,
  "shardsMissing": [],
  "counts": {
   "high": 1,
-  "medium": 1,
-  "low": 29
+  "medium": 0,
+  "low": 30
  },
  "coverage": {
-  "contact-box links checked": 288,
-  "source links checked": 5916,
-  "pages with AI text checked": 570,
-  "taps tested": 816,
+  "contact-box links checked": 178,
+  "source links checked": 5910,
+  "pages with AI text checked": 562,
+  "taps tested": 804,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -29,7 +29,7 @@
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 38,
+  "local officials": 30,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -43,36 +43,27 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 448,
+  "officials data age (hours)": 455,
   "last good hourly refresh (hours ago)": 0.2,
-  "bills index age (hours)": 2,
+  "bills index age (hours)": 0,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28760,
-  "links the app already labels \"Website currently down\"": 676,
-  "outbound links checked": 213,
-  "dead links on the running list": 14,
-  "outbound links OK": 180,
-  "outbound links refused bots (401/403/429, not counted as broken)": 18,
-  "cited sources checked": 218294,
+  "outbound links known": 29076,
+  "links the app already labels \"Website currently down\"": 883,
+  "outbound links checked": 214,
+  "dead links on the running list": 13,
+  "outbound links OK": 171,
+  "outbound links refused bots (401/403/429, not counted as broken)": 29,
+  "cited sources checked": 218293,
   "banned citations": 0
  },
- "appStatusLine": "Live data · checked 7:32 PM",
+ "appStatusLine": "Live data · checked 1:54 AM",
  "issues": [
   {
    "severity": "high",
    "type": "Stale data",
    "route": "#/",
    "element": "officials-meta.json checkedAt 2026-11-10T03:07:33.969Z",
-   "error": "The app's \"Updated\" time is 448 hours old (limit 48)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Source link server error",
-   "route": "#/s/NJ/local/34009/p71010",
-   "element": "https://stoneharbornj.org/departments/borough-council-standing-committees/",
-   "error": "HTTP 503 (twice)",
+   "error": "The app's \"Updated\" time is 455 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
@@ -103,7 +94,7 @@
   {
    "severity": "low",
    "type": "Failed network request",
-   "route": "#/bills/eo/14412",
+   "route": "#/bill/US-119-HR11148",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
    "error": "HTTP 429",
    "viewports": [
@@ -114,18 +105,7 @@
   {
    "severity": "low",
    "type": "Failed network request",
-   "route": "#/bills/eo/14417",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/federalist/21",
+   "route": "#/federalist/36",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
    "error": "HTTP 429",
    "viewports": [
@@ -136,7 +116,7 @@
   {
    "severity": "low",
    "type": "Failed network request",
-   "route": "#/federalist/23",
+   "route": "#/federalist/56",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
    "error": "HTTP 429",
    "viewports": [
@@ -147,10 +127,22 @@
   {
    "severity": "low",
    "type": "Failed network request",
-   "route": "#/p/B001260",
+   "route": "#/federalist/60",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
    "error": "HTTP 429",
    "viewports": [
+    360
+   ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Failed network request",
+   "route": "#/p/B001292",
+   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
+   "error": "HTTP 429",
+   "viewports": [
+    360,
     390
    ],
    "screenshot": null
@@ -192,23 +184,22 @@
   {
    "severity": "low",
    "type": "Failed network request",
-   "route": "#/p/F000484",
+   "route": "#/p/G000386",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
    "error": "HTTP 429",
    "viewports": [
-    360,
-    390
+    360
    ],
    "screenshot": null
   },
   {
    "severity": "low",
    "type": "Failed network request",
-   "route": "#/p/G000386",
+   "route": "#/p/N000189",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
    "error": "HTTP 429",
    "viewports": [
-    360
+    390
    ],
    "screenshot": null
   },
@@ -226,7 +217,7 @@
   {
    "severity": "low",
    "type": "Failed network request",
-   "route": "#/p/W000822",
+   "route": "#/p/R000395",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
    "error": "HTTP 429",
    "viewports": [
@@ -237,22 +228,23 @@
   {
    "severity": "low",
    "type": "Failed network request",
-   "route": "#/s/KS/local/20133/p70300/o/0",
+   "route": "#/s/NC/local",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
    "error": "HTTP 429",
    "viewports": [
-    360,
     390
    ],
    "screenshot": null
   },
   {
    "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/AL/local/01095/p21328",
-   "element": "https://www.douglasal.com/town-government/town-council/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
+   "type": "Failed network request",
+   "route": "#/s/NC/local/37197",
+   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
+   "error": "HTTP 429",
+   "viewports": [
+    360
+   ],
    "screenshot": null
   },
   {
@@ -285,6 +277,15 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/FL/local/12086/p49450",
+   "element": "https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/ID/local/16087/p52750",
    "element": "https://midvaleidaho.org/",
    "error": "HTTP 404",
@@ -296,15 +297,6 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/NJ/local/34003/p72420",
    "element": "https://www.tenaflynj.gov/m/newsflash/home/detail/791",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/NY/local/36119/t11930367",
-   "element": "https://www.greenburghny.com/AlertCenter.aspx?AID=PUBLIC-NOTICE-Meeting-DateTime-changes-f-489",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -324,6 +316,15 @@
    "route": "#/s/OH/local/39107/p69540",
    "element": "http://www.vil.saint-henry.oh.us",
    "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/OH/local/39127/p72977",
+   "element": "http://www.somersetohio.gov",
+   "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
   },
@@ -379,98 +380,91 @@
    "status": 404,
    "route": "#/p/p117/positions",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "url": "https://www.jasperfl.gov/",
    "status": 404,
    "route": "#/s/FL/local/12047/p35375",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "url": "http://www.irshores.com",
    "status": 522,
    "route": "#/s/FL/local/12061/p33600",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
+  },
+  {
+   "url": "https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials",
+   "status": 404,
+   "route": "#/s/FL/local/12086/p49450",
+   "firstSeen": "2026-11-29",
+   "lastSeen": "2026-11-29"
   },
   {
    "url": "https://midvaleidaho.org/",
    "status": 404,
    "route": "#/s/ID/local/16087/p52750",
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "url": "https://www.tenaflynj.gov/m/newsflash/home/detail/791",
    "status": 404,
    "route": "#/s/NJ/local/34003/p72420",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-11-28"
-  },
-  {
-   "url": "https://stoneharbornj.org/departments/borough-council-standing-committees/",
-   "status": 503,
-   "route": "#/s/NJ/local/34009/p71010",
-   "firstSeen": "2026-11-28",
-   "lastSeen": "2026-11-28"
-  },
-  {
-   "url": "https://www.greenburghny.com/AlertCenter.aspx?AID=PUBLIC-NOTICE-Meeting-DateTime-changes-f-489",
-   "status": 404,
-   "route": "#/s/NY/local/36119/t11930367",
-   "firstSeen": "2026-11-27",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "url": "http://www.camdentwp.us/about-kipton-village",
    "status": 404,
    "route": "#/s/OH/local/39093/p40544",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "url": "http://www.vil.saint-henry.oh.us",
    "status": 404,
    "route": "#/s/OH/local/39107/p69540",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "url": "http://www.co.berks.pa.us/Muni/robeson/Pages/",
    "status": 404,
    "route": "#/s/PA/local/42011/t01165320",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "url": "http://www.middletownbucks.org",
    "status": 404,
    "route": "#/s/PA/local/42017/t01749120",
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "url": "http://townofburnstn.net/admin.html",
    "status": 404,
    "route": "#/s/TN/local/47043/p09880",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "url": "http://www.electratexas.org/",
    "status": 404,
    "route": "#/s/TX/local/48485/p22984",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   },
   {
    "url": "https://townofglendo.com/",
    "status": 500,
    "route": "#/s/WY/local/56031/p32290",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-11-29"
   }
  ]
 }
