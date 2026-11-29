@@ -388,10 +388,10 @@
    "sessions_in_file": {
     "2026": 20
    },
-   "pages_fetched": 2,
+   "pages_fetched": 3,
    "max_page": 546,
-   "requests_used": 2,
-   "generatedAt": "2026-11-29T15:07:11Z"
+   "requests_used": 3,
+   "generatedAt": "2026-11-29T19:22:11Z"
   },
   "NJ": {
    "count": 188,
@@ -471,12 +471,12 @@
    "passed": 18,
    "session": "136th Legislature (2025-2026)",
    "sessions_in_file": {
-    "136": 20
+    "136": 40
    },
-   "pages_fetched": 3,
+   "pages_fetched": 2,
    "max_page": 590,
-   "requests_used": 3,
-   "generatedAt": "2026-11-28T23:04:43Z"
+   "requests_used": 2,
+   "generatedAt": "2026-11-29T19:21:45Z"
   },
   "OK": {
    "count": 96,
@@ -485,12 +485,13 @@
    "passed": 60,
    "session": "2026 Regular Session",
    "sessions_in_file": {
-    "2026": 20
+    "2027": 10,
+    "2026": 30
    },
-   "pages_fetched": 3,
+   "pages_fetched": 2,
    "max_page": 2015,
-   "requests_used": 3,
-   "generatedAt": "2026-11-28T23:04:47Z"
+   "requests_used": 2,
+   "generatedAt": "2026-11-29T19:21:52Z"
   },
   "OR": {
    "count": 80,
@@ -499,12 +500,12 @@
    "passed": 79,
    "session": "2026 Regular Session",
    "sessions_in_file": {
-    "2026R1": 20
+    "2026R1": 40
    },
-   "pages_fetched": 3,
+   "pages_fetched": 2,
    "max_page": 802,
-   "requests_used": 3,
-   "generatedAt": "2026-11-28T23:05:02Z"
+   "requests_used": 2,
+   "generatedAt": "2026-11-29T19:21:58Z"
   },
   "PA": {
    "count": 118,
@@ -513,12 +514,12 @@
    "passed": 31,
    "session": "2025-2026 Regular Session",
    "sessions_in_file": {
-    "2025-2026": 20
+    "2025-2026": 40
    },
-   "pages_fetched": 3,
+   "pages_fetched": 2,
    "max_page": 1308,
-   "requests_used": 3,
-   "generatedAt": "2026-11-28T23:05:07Z"
+   "requests_used": 2,
+   "generatedAt": "2026-11-29T19:22:05Z"
   },
   "RI": {
    "count": 70,
@@ -648,9 +649,9 @@
    "generatedAt": "2026-11-29T09:14:43Z"
   }
  },
- "generatedAt": "2026-11-29T18:05:51Z",
+ "generatedAt": "2026-11-29T19:22:11Z",
  "requests": {
-  "used_today": 117,
+  "used_today": 126,
   "this_run": 9,
   "daily_limit_assumed": 250,
   "limits_seen": {},
