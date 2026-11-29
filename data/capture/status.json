@@ -1,5 +1,5 @@
 {
- "last": "2026-11-28T12:33:33Z",
+ "last": "2026-11-29T12:36:13Z",
  "runs": [
   {
    "at": "2026-11-11T01:49:35Z",
@@ -732,127 +732,191 @@
    "state": "TX",
    "upload": "nothing new",
    "walled": []
+  },
+  {
+   "at": "2026-11-29T12:34:58Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T2",
+   "election": "2026-12-01",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [
+    "Pulaski: County clerk elections page",
+    "Washington: Election commission Nov 3 2026 general election page"
+   ],
+   "needsPage": [
+    "Arkansas VoterView (state voter system): sample ballot images by key: the registered page is for another election",
+    "Benton: Sample ballot page + general election sample PDF: the registered page is for another election"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 4,
+   "state": "AR",
+   "upload": "nothing new",
+   "walled": []
+  },
+  {
+   "at": "2026-11-29T12:34:58Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T2",
+   "election": "2026-12-01",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [
+    "Florida voter lookup (state)"
+   ],
+   "needsPage": [
+    "Miami-Dade: Countywide sample ballot + master ballot + municipal sample ballots (elections library): its template is for general elections only"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 3,
+   "state": "FL",
+   "upload": "nothing new",
+   "walled": [
+    "Miami-Dade: sample ballots (per-election pages)"
+   ]
+  },
+  {
+   "at": "2026-11-29T12:34:58Z",
+   "bytesNew": 0,
+   "captured": [
+    "Enhanced Voting sample ballots (every county, every ballot style): 94 files (0 new)"
+   ],
+   "checkpoint": "T2",
+   "election": "2026-12-01",
+   "errors": [],
+   "files": 94,
+   "lookupOnly": [],
+   "new": 0,
+   "notPosted": [],
+   "sources": 1,
+   "state": "GA",
+   "upload": "nothing new",
+   "walled": []
   }
  ],
- "today": "2026-11-28",
+ "today": "2026-11-29",
  "upcoming": [
   {
    "date": "2026-12-01",
-   "daysLeft": 3,
+   "daysLeft": 2,
    "name": "General Runoff Election (and nonpartisan runoffs)",
    "state": "AR"
   },
   {
    "date": "2026-12-05",
-   "daysLeft": 7,
+   "daysLeft": 6,
    "name": "Dagsboro Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-02",
-   "daysLeft": 35,
+   "daysLeft": 34,
    "name": "Ellendale Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-11",
-   "daysLeft": 44,
+   "daysLeft": 43,
    "name": "Magnolia Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-16",
-   "daysLeft": 49,
+   "daysLeft": 48,
    "name": "Greenwood Municipal Election",
    "state": "DE"
   },
   {
    "date": "2026-12-01",
-   "daysLeft": 3,
+   "daysLeft": 2,
    "name": "Cutler Bay Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
    "date": "2026-12-01",
-   "daysLeft": 3,
+   "daysLeft": 2,
    "name": "Medley Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
    "date": "2026-12-01",
-   "daysLeft": 3,
+   "daysLeft": 2,
    "name": "North Miami Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
    "date": "2026-12-01",
-   "daysLeft": 3,
+   "daysLeft": 2,
    "name": "North Miami Beach Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
    "date": "2026-12-01",
-   "daysLeft": 3,
+   "daysLeft": 2,
    "name": "Palmetto Bay Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
    "date": "2026-12-01",
-   "daysLeft": 3,
+   "daysLeft": 2,
    "name": "South Miami Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
    "date": "2026-12-01",
-   "daysLeft": 3,
+   "daysLeft": 2,
    "name": "Sunny Isles Beach Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
    "date": "2026-12-08",
-   "daysLeft": 10,
+   "daysLeft": 9,
    "name": "City of Lawtey Municipal election (Bradford County)",
    "state": "FL"
   },
   {
    "date": "2026-12-08",
-   "daysLeft": 10,
+   "daysLeft": 9,
    "name": "Doral Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
    "date": "2026-12-08",
-   "daysLeft": 10,
+   "daysLeft": 9,
    "name": "Opa-Locka Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
    "date": "2026-12-01",
-   "daysLeft": 3,
+   "daysLeft": 2,
    "name": "General Election Runoff",
    "state": "GA"
   },
   {
    "date": "2026-12-12",
-   "daysLeft": 14,
+   "daysLeft": 13,
    "name": "Open U.S. Representative General / Open General / Special Primary (SD 14)",
    "state": "LA"
   },
   {
    "date": "2027-01-09",
-   "daysLeft": 42,
+   "daysLeft": 41,
    "name": "Special General — State Senate District 14",
    "state": "LA"
   },
   {
    "date": "2027-01-26",
-   "daysLeft": 59,
+   "daysLeft": 58,
    "name": "Special School Election (January)",
    "state": "NJ"
   },
   {
    "date": "2026-12-12",
-   "daysLeft": 14,
+   "daysLeft": 13,
    "name": "Runoff Elections from the Nov 3, 2026 uniform election (local political subdivisions)",
    "state": "TX"
   }
