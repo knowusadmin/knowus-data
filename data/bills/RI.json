@@ -2,10 +2,42 @@
  "jurisdiction": "RI",
  "name": "Rhode Island",
  "session": "2026 Regular Session",
- "generatedAt": "2026-11-13T03:07:56Z",
+ "generatedAt": "2026-11-29T01:40:34Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ri/bills/",
  "bills": [
+  {
+   "id": "RI-2026-SB2260",
+   "number": "SB 2260",
+   "title": "AN ACT RELATING TO HEALTH AND SAFETY -- BUILDING BENCHMARKING AND REPORTING ACT OF 2026",
+   "status": "11/27/2026 Placed on Senate Calendar (12/01/2026)",
+   "date": "2026-11-27",
+   "introduced": "2026-01-23",
+   "sponsor": "Kallman",
+   "sponsorPid": "2cd8c21d-f576-4060-a311-0459e01ffef6",
+   "url": "https://status.rilegislature.gov/",
+   "chamber": "Senate",
+   "classification": [
+    "reading-3"
+   ],
+   "passed": false
+  },
+  {
+   "id": "RI-2026-HB7183",
+   "number": "HB 7183",
+   "title": "AN ACT RELATING TO HEALTH AND SAFETY -- BUILDING BENCHMARKING AND REPORTING ACT OF 2026",
+   "status": "11/27/2026 Placed on House Calendar (12/01/2026)",
+   "date": "2026-11-27",
+   "introduced": "2026-01-21",
+   "sponsor": "Kislak",
+   "sponsorPid": "dd5636ac-e9a1-4d98-8f21-6376b8977706",
+   "url": "https://status.rilegislature.gov/",
+   "chamber": "House",
+   "classification": [
+    "reading-3"
+   ],
+   "passed": false
+  },
   {
    "id": "RI-2026-SR3353",
    "number": "SR 3353",
@@ -615,22 +647,6 @@
    "urlGeneric": true
   },
   {
-   "id": "RI-2026-SB2260",
-   "number": "SB 2260",
-   "title": "AN ACT RELATING TO HEALTH AND SAFETY -- BUILDING BENCHMARKING AND REPORTING ACT OF 2026",
-   "status": "06/24/2026 Vetoed by Governor",
-   "date": "2026-06-24",
-   "introduced": "2026-01-23",
-   "sponsor": "Kallman",
-   "url": "https://status.rilegislature.gov/",
-   "chamber": "Senate",
-   "classification": [
-    "executive-veto"
-   ],
-   "passed": false,
-   "urlGeneric": true
-  },
-  {
    "id": "RI-2026-SB2073",
    "number": "SB 2073",
    "title": "AN ACT RELATING TO TAXATION -- PROPERTY SUBJECT TO TAXATION",
@@ -836,22 +852,6 @@
     "became-law"
    ],
    "passed": true,
-   "urlGeneric": true
-  },
-  {
-   "id": "RI-2026-HB7183",
-   "number": "HB 7183",
-   "title": "AN ACT RELATING TO HEALTH AND SAFETY -- BUILDING BENCHMARKING AND REPORTING ACT OF 2026",
-   "status": "06/24/2026 Vetoed by Governor",
-   "date": "2026-06-24",
-   "introduced": "2026-01-21",
-   "sponsor": "Kislak",
-   "url": "https://status.rilegislature.gov/",
-   "chamber": "House",
-   "classification": [
-    "executive-veto"
-   ],
-   "passed": false,
    "urlGeneric": true
   },
   {
