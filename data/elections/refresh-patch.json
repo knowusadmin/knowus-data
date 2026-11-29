@@ -1,54 +1,21 @@
 {
- "builtAt": "2026-11-28T02:14:25Z",
+ "builtAt": "2026-11-29T16:40:51Z",
  "site": "https://knowus.sites.tab.bot",
- "senate": {
-  "OR": {
+ "senate": {},
+ "gov": {
+  "MD": {
    "votes": {
-    "Jeff Merkley": 1150832,
-    "David Brock Smith": 761775,
-    "Chris Henry": 44838,
-    "Gary Lyndon Dye": 20306
+    "Wes Moore": 1477864,
+    "Dan Cox": 684053,
+    "Andy Ellis": 48826,
+    "Cathy White": 43863
    },
    "src": {
-    "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-    "fetchedAt": "2026-11-28T02:14:25Z"
+    "url": "https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_1.html",
+    "fetchedAt": "2026-11-29T16:40:51Z"
    }
   }
  },
- "gov": {},
- "house": {
-  "OR": {
-   "1": {
-    "votes": {
-     "Barbara J Kahl": 93471,
-     "Suzanne Bonamici": 233966
-    },
-    "src": {
-     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-     "fetchedAt": "2026-11-28T02:14:25Z"
-    }
-   },
-   "2": {
-    "votes": {
-     "Chris Beck": 119578,
-     "Cliff Bentz": 190625
-    },
-    "src": {
-     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-     "fetchedAt": "2026-11-28T02:14:25Z"
-    }
-   },
-   "6": {
-    "votes": {
-     "Andrea Salinas": 179835,
-     "David Russ": 127502
-    },
-    "src": {
-     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-     "fetchedAt": "2026-11-28T02:14:25Z"
-    }
-   }
-  }
- },
+ "house": {},
  "note": "only races where every candidate with 100+ votes was read exactly once on the official page"
 }
