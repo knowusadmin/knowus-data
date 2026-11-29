@@ -2,7 +2,7 @@
  "jurisdiction": "VT",
  "name": "Vermont",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-11-28T06:24:30Z",
+ "generatedAt": "2026-11-29T21:10:45Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/vt/bills/",
  "bills": [
@@ -327,6 +327,20 @@
    "passed": true
   },
   {
+   "id": "VT-2025-H942",
+   "number": "H 942",
+   "title": "An act relating to miscellaneous agricultural subjects",
+   "status": "House message: Governor approved bill on June 18, 2026",
+   "date": "2026-05-29",
+   "introduced": "2026-03-17",
+   "sponsor": "House Committee on Agriculture, Food Resiliency, and Forestry",
+   "sponsorPid": null,
+   "url": "http://legislature.vermont.gov/bill/loadBillsIntroduced/2026/",
+   "chamber": "House",
+   "classification": [],
+   "passed": true
+  },
+  {
    "id": "VT-2025-H938",
    "number": "H 938",
    "title": "An act relating to establishing the Vermont Homelessness Response Continuum",
@@ -348,6 +362,7 @@
    "date": "2026-05-29",
    "introduced": "2026-03-17",
    "sponsor": "House Committee on Judiciary",
+   "sponsorPid": null,
    "url": "http://legislature.vermont.gov/bill/loadBillsIntroduced/2026/",
    "chamber": "House",
    "classification": [],
