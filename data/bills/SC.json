@@ -2,7 +2,7 @@
  "jurisdiction": "SC",
  "name": "South Carolina",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-11-29T03:12:51Z",
+ "generatedAt": "2026-11-29T10:14:45Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/sc/bills/",
  "bills": [
@@ -983,7 +983,8 @@
    "status": "Introduced and adopted",
    "date": "2026-08-11",
    "introduced": "2026-08-11",
-   "sponsor": "Clyburn",
+   "sponsor": "Edgerton",
+   "sponsorPid": "60078bba-44b1-4606-9943-470d3b3ffbb2",
    "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5789&session=126&summary=B",
    "chamber": "House",
    "classification": [
@@ -1051,6 +1052,23 @@
    "sponsor": "Henderson-Myers",
    "sponsorPid": "6a6c75f2-f3be-4764-9b7d-04b13c28b4aa",
    "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5784&session=126&summary=B",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2025-H5783",
+   "number": "H 5783",
+   "title": "Dr. Louisa Madiako Mojela",
+   "status": "Introduced and adopted",
+   "date": "2026-08-11",
+   "introduced": "2026-08-11",
+   "sponsor": "Henderson-Myers",
+   "sponsorPid": "6a6c75f2-f3be-4764-9b7d-04b13c28b4aa",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5783&session=126&summary=B",
    "chamber": "House",
    "classification": [
     "introduction",
@@ -1267,6 +1285,7 @@
    "date": "2026-08-11",
    "introduced": "2026-08-11",
    "sponsor": "Govan",
+   "sponsorPid": "56f713aa-3887-4e45-996d-ca60006edd99",
    "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5764&session=126&summary=B",
    "chamber": "House",
    "classification": [
