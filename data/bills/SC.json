@@ -2,7 +2,7 @@
  "jurisdiction": "SC",
  "name": "South Carolina",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-11-27T16:27:11Z",
+ "generatedAt": "2026-11-29T03:12:51Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/sc/bills/",
  "bills": [
@@ -241,6 +241,23 @@
    "sponsor": "Williams",
    "sponsorPid": "0fdf2e22-badf-4b5c-be34-969781dc40a3",
    "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1232&session=126&summary=B",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2025-S1231",
+   "number": "S 1231",
+   "title": "Sheriff Carter Weaver Concurrent",
+   "status": "Introduced, adopted, returned with concurrence",
+   "date": "2026-08-25",
+   "introduced": "2026-08-25",
+   "sponsor": "Goldfinch",
+   "sponsorPid": "9837e1c5-5014-4306-9f78-1550b1a9a2c2",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1231&session=126&summary=B",
    "chamber": "Senate",
    "classification": [
     "introduction",
