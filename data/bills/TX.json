@@ -2,10 +2,90 @@
  "jurisdiction": "TX",
  "name": "Texas",
  "session": "90th Legislature (2027)",
- "generatedAt": "2026-11-27T16:27:23Z",
+ "generatedAt": "2026-11-30T19:31:18Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/tx/bills/",
  "bills": [
+  {
+   "id": "TX-2027-HJR80",
+   "number": "HJR 80",
+   "title": "Proposing a constitutional amendment to allow a member of the legislature to be employed as a teacher or first responder by a governmental entity while holding legislative office.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Davis, Aicha",
+   "sponsorPid": "c55d85ff-7172-42d4-9c8f-da2f258dc19b",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR80",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1293",
+   "number": "HB 1293",
+   "title": "Relating to the date of Free College Application Week.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Davis, Aicha",
+   "sponsorPid": "c55d85ff-7172-42d4-9c8f-da2f258dc19b",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1293",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1292",
+   "number": "HB 1292",
+   "title": "Relating to the sale of fireworks for the Fourth of July holiday.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Pierson",
+   "sponsorPid": "1205faf4-7ced-4d21-aa8c-aad9239e3157",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1292",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1291",
+   "number": "HB 1291",
+   "title": "Relating to the use of preferential voting in certain elections.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Bhojani",
+   "sponsorPid": "4fb2e1fd-fbb3-4a55-8417-761da2f6048e",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1291",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1290",
+   "number": "HB 1290",
+   "title": "Relating to definitions for county game room regulation and gambling criminal offense purposes.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Tepper",
+   "sponsorPid": "8f7f161e-6ef4-4c12-8eea-de88a313b36c",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1290",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "TX-2027-HB1289",
    "number": "HB 1289",
@@ -4703,79 +4783,6 @@
    "introduced": "2025-08-15",
    "sponsor": "Hughes",
    "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=SB12",
-   "chamber": "Senate",
-   "classification": [
-    "became-law"
-   ],
-   "passed": true
-  },
-  {
-   "id": "TX-2025892-SB5",
-   "number": "SB 5",
-   "title": "Relating to making supplemental appropriations for disaster relief and preparedness and giving direction and adjustment authority regarding those appropriations.",
-   "status": "Effective immediately",
-   "date": "2025-09-18",
-   "introduced": "2025-08-15",
-   "sponsor": "Huffman",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=SB5",
-   "chamber": "Senate",
-   "classification": [
-    "became-law"
-   ],
-   "passed": true
-  },
-  {
-   "id": "TX-2025892-SB54",
-   "number": "SB 54",
-   "title": "Relating to election procedures regarding accepting a voter with a residence address that is not current and the immediate effect of a voter's registration after the registrar's receipt of certain change of address notices.",
-   "status": "Effective on . . . . . . . . . . . . . . .",
-   "date": "2025-09-17",
-   "introduced": "2025-08-26",
-   "sponsor": "Hughes",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=SB54",
-   "chamber": "Senate",
-   "classification": [
-    "became-law"
-   ],
-   "passed": true
-  },
-  {
-   "id": "TX-2025892-SB18",
-   "number": "SB 18",
-   "title": "Relating to an exemption from the requirement to obtain a permit from the Texas Commission on Environmental Quality for certain dams or reservoirs operated and maintained for the purposes of erosion, floodwater, and sediment control.",
-   "status": "Vetoed by the Governor",
-   "date": "2025-09-17",
-   "introduced": "2025-08-15",
-   "sponsor": "Zaffirini",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=SB18",
-   "chamber": "Senate",
-   "classification": [
-    "executive-veto"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2025892-SB16",
-   "number": "SB 16",
-   "title": "Relating to real property theft and real property fraud; establishing recording requirements for certain documents concerning real property; creating the criminal offenses of real property theft and real property fraud and establishing a statute of limitations, restitution, and certain procedures w…",
-   "status": "See remarks for effective date",
-   "date": "2025-09-17",
-   "introduced": "2025-08-15",
-   "sponsor": "West",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=SB16",
-   "chamber": "Senate",
-   "classification": [],
-   "passed": true
-  },
-  {
-   "id": "TX-2025892-SB14",
-   "number": "SB 14",
-   "title": "Relating to the provision by a political subdivision of credits against impact fees to builders and developers for certain water conservation and reuse projects.",
-   "status": "Effective on 1/1/26",
-   "date": "2025-09-17",
-   "introduced": "2025-08-15",
-   "sponsor": "Perry",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=SB14",
    "chamber": "Senate",
    "classification": [
     "became-law"
