@@ -47,23 +47,27 @@ jobs:
           test -f public/sw.js
           echo "Unpacked files: $(find public -type f | wc -l)"
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-
-      - name: Deploy to Firebase Hosting (knowus-6b767)
+      - name: Verify service account JSON shape (no secret output)
         env:
           FIREBASE_SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KNOWUS_6B767 }}
         run: |
-          set -euo pipefail
-          if [ -z "$FIREBASE_SA" ]; then
-            echo "ERROR: Secret FIREBASE_SERVICE_ACCOUNT_KNOWUS_6B767 is empty or missing" >&2
-            exit 1
-          fi
-          SA_FILE="$RUNNER_TEMP/firebase-sa.json"
-          trap 'rm -f "$SA_FILE"' EXIT
-          printf '%s' "$FIREBASE_SA" > "$SA_FILE"
-          chmod 600 "$SA_FILE"
-          export GOOGLE_APPLICATION_CREDENTIALS="$SA_FILE"
-          npx --yes firebase-tools@13 deploy --only hosting --project knowus-6b767 --non-interactive
+          node -e '
+            const raw = process.env.FIREBASE_SA || "";
+            const trimmed = raw.trim();
+            console.log("len:", raw.length, "starts_brace:", trimmed.startsWith("{"), "ends_brace:", trimmed.endsWith("}"));
+            let obj = null;
+            try { obj = JSON.parse(trimmed); console.log("json_parse: ok"); }
+            catch (e) { console.log("json_parse: fail", e.message); process.exit(1); }
+            console.log("type:", obj.type);
+            console.log("project_id_match:", obj.project_id === "knowus-6b767");
+            console.log("has_client_email:", typeof obj.client_email === "string" && obj.client_email.endsWith(".gserviceaccount.com"));
+            console.log("has_private_key:", typeof obj.private_key === "string" && obj.private_key.includes("BEGIN PRIVATE KEY") && obj.private_key.includes("END PRIVATE KEY"));
+          '
+
+      - name: Deploy to Firebase Hosting (knowus-6b767)
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KNOWUS_6B767 }}
+          channelId: live
+          projectId: knowus-6b767
