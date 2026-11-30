@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:19:31.678Z",
+ "updated": "2026-11-30T13:59:50.924Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
  "count": 15,
  "links": [
@@ -32,17 +32,17 @@
    "lastSeen": "2026-11-30"
   },
   {
-   "url": "https://www.cityofwaukon.com/",
-   "status": 503,
-   "route": "#/s/IA/local/19005/p82740",
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30"
-  },
-  {
    "url": "https://midvaleidaho.org/",
    "status": 404,
    "route": "#/s/ID/local/16087/p52750",
    "firstSeen": "2026-11-22",
+   "lastSeen": "2026-11-30"
+  },
+  {
+   "url": "https://lansingtwpmi.gov/supervisor/",
+   "status": 508,
+   "route": "#/s/MI/local/26065/t06546020",
+   "firstSeen": "2026-11-30",
    "lastSeen": "2026-11-30"
   },
   {
