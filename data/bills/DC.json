@@ -2,7 +2,7 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-11-25T21:20:07Z",
+ "generatedAt": "2026-11-30T22:28:14Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
@@ -221,6 +221,62 @@
    "passed": false
   },
   {
+   "id": "DC-2025-CER260275",
+   "number": "CER 26-0275",
+   "title": "Dr. Perry Klein Recognition Resolution of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-30",
+   "sponsor": "Allen, Charles",
+   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+   "url": "https://lims.dccouncil.gov/Legislation/CER26-0275",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-CER260274",
+   "number": "CER 26-0274",
+   "title": "Mary Farran Recognition Resolution of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-30",
+   "sponsor": "Allen, Charles",
+   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+   "url": "https://lims.dccouncil.gov/Legislation/CER26-0274",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-CER260272",
+   "number": "CER 26-0272",
+   "title": "Organization for Training Others in Need (OFTON) and Carole Mumin Ceremonial Resolution of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-30",
+   "sponsor": "Pinto, Brooke",
+   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
+   "url": "https://lims.dccouncil.gov/Legislation/CER26-0272",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-CER260270",
+   "number": "CER 26-0270",
+   "title": "Linda S. Green Recognition Resolution of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-27",
+   "sponsor": "Felder, Wendell",
+   "sponsorPid": null,
+   "url": "https://lims.dccouncil.gov/Legislation/CER26-0270",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "DC-2025-CER260268",
    "number": "CER 26-0268",
    "title": "Parisa Norouzi Recognition Resolution of 2026",
@@ -277,6 +333,48 @@
    "passed": false
   },
   {
+   "id": "DC-2025-B260891",
+   "number": "B 26-0891",
+   "title": "Guiding Renewable Interconnection and Distribution (GRID) Temporary Amendment Act of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-30",
+   "sponsor": "Allen, Charles",
+   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0891",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260886",
+   "number": "B 26-0886",
+   "title": "Automated Curbside Management Enforcement System Emergency Amendment Act of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-30",
+   "sponsor": "Allen, Charles",
+   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0886",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260885",
+   "number": "B 26-0885",
+   "title": "Salary Adjustment Temporary Amendment Act of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-30",
+   "sponsor": "Bonds, Anita",
+   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0885",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "DC-2025-B260883",
    "number": "B 26-0883",
    "title": "Banking Code Modernization Amendment Act of 2026",
@@ -290,6 +388,34 @@
    "classification": [
     "referral-committee"
    ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260771",
+   "number": "B 26-0771",
+   "title": "Tax Sale Equity Amendment Act of 2026",
+   "status": "Committee Mark-up of B26-0771 by the Committee of the Whole",
+   "date": "2026-12-01",
+   "introduced": "2026-07-13",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0771",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260495",
+   "number": "B 26-0495",
+   "title": "Condominium Insurance Amendment Act of 2025",
+   "status": "Committee Mark-up of B26-0495 by the Committee of the Whole",
+   "date": "2026-12-01",
+   "introduced": "2025-11-20",
+   "sponsor": "Bonds, Anita",
+   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0495",
+   "chamber": null,
+   "classification": [],
    "passed": false
   },
   {
@@ -1532,20 +1658,6 @@
    "classification": [
     "reading-1"
    ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260495",
-   "number": "B 26-0495",
-   "title": "Condominium Insurance Amendment Act of 2025",
-   "status": "Not considered at COW",
-   "date": "2026-11-17",
-   "introduced": "2025-11-20",
-   "sponsor": "Bonds, Anita",
-   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0495",
-   "chamber": null,
-   "classification": [],
    "passed": false
   },
   {
