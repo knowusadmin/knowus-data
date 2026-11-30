@@ -9,10 +9,10 @@
    "sessions_in_file": {
     "2026rs": 20
    },
-   "pages_fetched": 2,
+   "pages_fetched": 3,
    "max_page": 670,
-   "requests_used": 2,
-   "generatedAt": "2026-11-29T23:09:30Z"
+   "requests_used": 3,
+   "generatedAt": "2026-11-30T00:06:20Z"
   },
   "AK": {
    "count": 106,
@@ -528,10 +528,10 @@
    "sessions_in_file": {
     "2026": 20
    },
-   "pages_fetched": 2,
+   "pages_fetched": 3,
    "max_page": 1256,
-   "requests_used": 2,
-   "generatedAt": "2026-11-29T23:09:37Z"
+   "requests_used": 3,
+   "generatedAt": "2026-11-30T00:06:26Z"
   },
   "SC": {
    "count": 93,
@@ -542,26 +542,25 @@
    "sessions_in_file": {
     "2025-2026": 20
    },
-   "pages_fetched": 2,
+   "pages_fetched": 3,
    "max_page": 980,
-   "requests_used": 2,
-   "generatedAt": "2026-11-29T23:10:59Z"
+   "requests_used": 3,
+   "generatedAt": "2026-11-30T00:06:33Z"
   },
   "TN": {
    "count": 91,
    "newest": "2026-11-24",
    "oldest": "2026-05-27",
    "passed": 24,
-   "session": "115th Regular Session (2027-2028)",
+   "session": "114th Regular Session (2025-2026)",
    "sessions_in_file": {
-    "115": 11,
-    "114S2": 5,
-    "114": 4
+    "114": 19,
+    "114S2": 1
    },
-   "pages_fetched": 2,
+   "pages_fetched": 3,
    "max_page": 2348,
-   "requests_used": 2,
-   "generatedAt": "2026-11-29T23:11:06Z"
+   "requests_used": 3,
+   "generatedAt": "2026-11-30T00:06:41Z"
   },
   "TX": {
    "count": 300,
@@ -586,10 +585,10 @@
    "sessions_in_file": {
     "2026": 20
    },
-   "pages_fetched": 1,
+   "pages_fetched": 2,
    "max_page": 446,
-   "requests_used": 1,
-   "generatedAt": "2026-11-29T22:11:32Z"
+   "requests_used": 2,
+   "generatedAt": "2026-11-30T00:05:48Z"
   },
   "VT": {
    "count": 69,
@@ -600,10 +599,10 @@
    "sessions_in_file": {
     "2025-2026": 20
    },
-   "pages_fetched": 1,
+   "pages_fetched": 2,
    "max_page": 415,
-   "requests_used": 1,
-   "generatedAt": "2026-11-29T22:11:38Z"
+   "requests_used": 2,
+   "generatedAt": "2026-11-30T00:05:54Z"
   },
   "WV": {
    "count": 68,
@@ -612,13 +611,12 @@
    "passed": 68,
    "session": "2026",
    "sessions_in_file": {
-    "2024": 1,
-    "2026": 19
+    "2026": 20
    },
-   "pages_fetched": 1,
+   "pages_fetched": 2,
    "max_page": 1197,
-   "requests_used": 1,
-   "generatedAt": "2026-11-29T22:11:45Z"
+   "requests_used": 2,
+   "generatedAt": "2026-11-30T00:06:00Z"
   },
   "WI": {
    "count": 88,
@@ -627,13 +625,12 @@
    "passed": 13,
    "session": "2025",
    "sessions_in_file": {
-    "2025": 18,
-    "2026S1": 2
+    "2025": 20
    },
-   "pages_fetched": 1,
+   "pages_fetched": 2,
    "max_page": 608,
-   "requests_used": 1,
-   "generatedAt": "2026-11-29T22:11:51Z"
+   "requests_used": 2,
+   "generatedAt": "2026-11-30T00:06:08Z"
   },
   "WY": {
    "count": 100,
@@ -644,19 +641,19 @@
    "sessions_in_file": {
     "2026": 20
    },
-   "pages_fetched": 1,
+   "pages_fetched": 2,
    "max_page": 220,
-   "requests_used": 1,
-   "generatedAt": "2026-11-29T23:09:24Z"
+   "requests_used": 2,
+   "generatedAt": "2026-11-30T00:06:14Z"
   }
  },
- "generatedAt": "2026-11-29T23:12:02Z",
+ "generatedAt": "2026-11-30T00:06:41Z",
  "requests": {
-  "used_today": 157,
+  "used_today": 9,
   "this_run": 9,
   "daily_limit_assumed": 250,
   "limits_seen": {},
   "interval_s": 6.5
  },
- "stopped": "time limit reached"
+ "stopped": "per-run request cap reached"
 }
