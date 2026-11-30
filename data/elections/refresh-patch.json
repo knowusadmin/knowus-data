@@ -1,42 +1,73 @@
 {
- "builtAt": "2026-11-30T20:02:18Z",
+ "builtAt": "2026-11-30T23:02:35Z",
  "site": "https://knowus.sites.tab.bot",
  "senate": {
   "OR": {
    "votes": {
-    "Jeff Merkley": 1150978,
-    "David Brock Smith": 762039,
-    "Chris Henry": 44856,
-    "Gary Lyndon Dye": 20309
+    "Jeff Merkley": 1151286,
+    "David Brock Smith": 762168,
+    "Chris Henry": 44875,
+    "Gary Lyndon Dye": 20312
    },
    "src": {
     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-    "fetchedAt": "2026-11-30T20:02:18Z"
+    "fetchedAt": "2026-11-30T23:02:35Z"
    }
   }
  },
  "gov": {},
  "house": {
   "OR": {
-   "2": {
+   "1": {
     "votes": {
-     "Chris Beck": 119599,
-     "Cliff Bentz": 190694
+     "Barbara J Kahl": 93472,
+     "Suzanne Bonamici": 233967
     },
     "src": {
      "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-     "fetchedAt": "2026-11-30T20:02:18Z"
+     "fetchedAt": "2026-11-30T23:02:35Z"
+    }
+   },
+   "2": {
+    "votes": {
+     "Chris Beck": 119615,
+     "Cliff Bentz": 190716
+    },
+    "src": {
+     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
+     "fetchedAt": "2026-11-30T23:02:35Z"
+    }
+   },
+   "3": {
+    "votes": {
+     "Maxine E Dexter": 239103,
+     "Loran Ayles": 68955
+    },
+    "src": {
+     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
+     "fetchedAt": "2026-11-30T23:02:35Z"
     }
    },
    "4": {
     "votes": {
      "Monique DeSpain": 147068,
-     "Val Hoyle": 184488,
+     "Val Hoyle": 184489,
      "Justin Filip": 12086
     },
     "src": {
      "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-     "fetchedAt": "2026-11-30T20:02:18Z"
+     "fetchedAt": "2026-11-30T23:02:35Z"
+    }
+   },
+   "5": {
+    "votes": {
+     "Janelle S Bynum": 196989,
+     "Andrea Townsend": 8167,
+     "Patti Adair": 159838
+    },
+    "src": {
+     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
+     "fetchedAt": "2026-11-30T23:02:35Z"
     }
    }
   }
