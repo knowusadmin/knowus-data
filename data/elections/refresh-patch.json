@@ -1,21 +1,45 @@
 {
- "builtAt": "2026-11-29T22:40:33Z",
+ "builtAt": "2026-11-30T20:02:18Z",
  "site": "https://knowus.sites.tab.bot",
- "senate": {},
- "gov": {
-  "MD": {
+ "senate": {
+  "OR": {
    "votes": {
-    "Wes Moore": 1477881,
-    "Dan Cox": 684056,
-    "Andy Ellis": 48826,
-    "Cathy White": 43863
+    "Jeff Merkley": 1150978,
+    "David Brock Smith": 762039,
+    "Chris Henry": 44856,
+    "Gary Lyndon Dye": 20309
    },
    "src": {
-    "url": "https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_1.html",
-    "fetchedAt": "2026-11-29T22:40:33Z"
+    "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
+    "fetchedAt": "2026-11-30T20:02:18Z"
    }
   }
  },
- "house": {},
+ "gov": {},
+ "house": {
+  "OR": {
+   "2": {
+    "votes": {
+     "Chris Beck": 119599,
+     "Cliff Bentz": 190694
+    },
+    "src": {
+     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
+     "fetchedAt": "2026-11-30T20:02:18Z"
+    }
+   },
+   "4": {
+    "votes": {
+     "Monique DeSpain": 147068,
+     "Val Hoyle": 184488,
+     "Justin Filip": 12086
+    },
+    "src": {
+     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
+     "fetchedAt": "2026-11-30T20:02:18Z"
+    }
+   }
+  }
+ },
  "note": "only races where every candidate with 100+ votes was read exactly once on the official page"
 }
