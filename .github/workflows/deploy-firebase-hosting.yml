@@ -1,0 +1,69 @@
+name: Deploy KnowUS to Firebase Hosting
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: 'GitHub Release tag containing knowus-site-live.zip'
+        required: true
+        default: 'site-v91'
+      expected_sha256:
+        description: 'Optional expected SHA-256 of knowus-site-live.zip'
+        required: false
+        default: '5a14036acfbe587e2c94a46bb392049203a8f8bdb877b029d21347d06d8fcc1e'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: firebase-hosting-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download verified site bundle from Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.release_tag || 'site-v91' }}
+          EXPECTED_SHA: ${{ inputs.expected_sha256 }}
+        run: |
+          set -euo pipefail
+          rm -rf public "$RUNNER_TEMP/site.zip"
+          mkdir -p public
+          gh release download "$TAG" --pattern 'knowus-site-live.zip' --output "$RUNNER_TEMP/site.zip"
+          ACTUAL_SHA=$(sha256sum "$RUNNER_TEMP/site.zip" | awk '{print $1}')
+          echo "Downloaded SHA-256: $ACTUAL_SHA"
+          if [ -n "$EXPECTED_SHA" ] && [ "$ACTUAL_SHA" != "$EXPECTED_SHA" ]; then
+            echo "ERROR: SHA-256 mismatch! Expected $EXPECTED_SHA got $ACTUAL_SHA" >&2
+            exit 1
+          fi
+          unzip -q "$RUNNER_TEMP/site.zip" -d public
+          test -f public/index.html
+          test -f public/sw.js
+          echo "Unpacked files: $(find public -type f | wc -l)"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Deploy to Firebase Hosting (knowus-6b767)
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KNOWUS_6B767 }}
+        run: |
+          set -euo pipefail
+          if [ -z "$FIREBASE_SA" ]; then
+            echo "ERROR: Secret FIREBASE_SERVICE_ACCOUNT_KNOWUS_6B767 is empty or missing" >&2
+            exit 1
+          fi
+          SA_FILE="$RUNNER_TEMP/firebase-sa.json"
+          trap 'rm -f "$SA_FILE"' EXIT
+          printf '%s' "$FIREBASE_SA" > "$SA_FILE"
+          chmod 600 "$SA_FILE"
+          export GOOGLE_APPLICATION_CREDENTIALS="$SA_FILE"
+          npx --yes firebase-tools@13 deploy --only hosting --project knowus-6b767 --non-interactive
