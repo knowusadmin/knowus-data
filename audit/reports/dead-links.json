@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:03:43.923Z",
+ "updated": "2026-11-30T08:19:31.678Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
  "count": 15,
  "links": [
@@ -29,6 +29,13 @@
    "status": 404,
    "route": "#/s/FL/local/12086/p49450",
    "firstSeen": "2026-11-29",
+   "lastSeen": "2026-11-30"
+  },
+  {
+   "url": "https://www.cityofwaukon.com/",
+   "status": 503,
+   "route": "#/s/IA/local/19005/p82740",
+   "firstSeen": "2026-11-30",
    "lastSeen": "2026-11-30"
   },
   {
@@ -78,13 +85,6 @@
    "status": 404,
    "route": "#/s/PA/local/42017/t01749120",
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-11-30"
-  },
-  {
-   "url": "http://www.derrytownship.org",
-   "status": 500,
-   "route": "#/s/PA/local/42043/t04318936",
-   "firstSeen": "2026-11-30",
    "lastSeen": "2026-11-30"
   },
   {

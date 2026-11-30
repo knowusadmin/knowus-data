@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-11-30T02:09:08.059Z",
+ "generatedAt": "2026-11-30T08:25:10.277Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46338184873",
- "pagesChecked": 852,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46380464909",
+ "pagesChecked": 854,
  "longestShardSeconds": 395,
  "shardsMissing": [],
  "counts": {
   "high": 2,
   "medium": 1,
-  "low": 31
+  "low": 30
  },
  "coverage": {
-  "contact-box links checked": 234,
-  "source links checked": 5706,
+  "contact-box links checked": 248,
+  "source links checked": 5854,
   "pages with AI text checked": 562,
-  "taps tested": 802,
+  "taps tested": 800,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -29,9 +29,9 @@
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 30,
+  "local officials": 32,
   "cities": 14,
-  "state legislators (from city pages)": 28,
+  "state legislators (from city pages)": 26,
   "sign-in screen checked": 2,
   "constitution pages": 70,
   "declaration": 2,
@@ -39,23 +39,24 @@
   "learn/role pages": 16,
   "bills": 24,
   "exec orders": 10,
-  "full profiles scanned": 151,
+  "full profiles scanned": 150,
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 479,
-  "bills index age (hours)": 0,
+  "officials data age (hours)": 485,
+  "last good hourly refresh (hours ago)": 0.2,
+  "bills index age (hours)": 5,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28728,
-  "links the app already labels \"Website currently down\"": 1460,
-  "outbound links checked": 214,
+  "outbound links known": 28842,
+  "links the app already labels \"Website currently down\"": 678,
+  "outbound links checked": 215,
   "dead links on the running list": 15,
-  "outbound links OK": 171,
-  "outbound links refused bots (401/403/429, not counted as broken)": 24,
+  "outbound links OK": 175,
+  "outbound links refused bots (401/403/429, not counted as broken)": 22,
   "cited sources checked": 218294,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 2:02 AM",
+ "appStatusLine": "Live data · checked 8:18 AM",
  "issues": [
   {
    "severity": "high",
@@ -71,16 +72,16 @@
    "type": "Stale data",
    "route": "#/",
    "element": "officials-meta.json checkedAt 2026-11-10T03:07:33.969Z",
-   "error": "The app's \"Updated\" time is 479 hours old (limit 48)",
+   "error": "The app's \"Updated\" time is 485 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
   {
    "severity": "medium",
    "type": "Source link server error",
-   "route": "#/s/PA/local/42043/t04318936",
-   "element": "http://www.derrytownship.org",
-   "error": "HTTP 500 (twice)",
+   "route": "#/s/IA/local/19005/p82740",
+   "element": "https://www.cityofwaukon.com/",
+   "error": "HTTP 503 (twice)",
    "viewports": [],
    "screenshot": null
   },
@@ -103,6 +104,29 @@
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
    "error": "HTTP 429",
    "viewports": [
+    390,
+    360
+   ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Failed network request",
+   "route": "#/",
+   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
+   "error": "HTTP 429",
+   "viewports": [
+    360
+   ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Failed network request",
+   "route": "#/federalist/16",
+   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
+   "error": "HTTP 429",
+   "viewports": [
     360,
     390
    ],
@@ -111,33 +135,34 @@
   {
    "severity": "low",
    "type": "Failed network request",
-   "route": "#/bill/US-119-HR7730",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/federalist/24",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/federalist/43",
+   "route": "#/federalist/52",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
    "error": "HTTP 429",
    "viewports": [
     390
+   ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Failed network request",
+   "route": "#/p/A000372",
+   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
+   "error": "HTTP 429",
+   "viewports": [
+    360,
+    390
+   ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Failed network request",
+   "route": "#/p/B001298",
+   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
+   "error": "HTTP 429",
+   "viewports": [
+    360
    ],
    "screenshot": null
   },
@@ -180,7 +205,29 @@
   {
    "severity": "low",
    "type": "Failed network request",
-   "route": "#/p/I000058",
+   "route": "#/p/M001160",
+   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
+   "error": "HTTP 429",
+   "viewports": [
+    390
+   ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Failed network request",
+   "route": "#/s/NM/local/35007",
+   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
+   "error": "HTTP 429",
+   "viewports": [
+    390
+   ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Failed network request",
+   "route": "#/s/NM/local/35007/p22020/o/1",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
    "error": "HTTP 429",
    "viewports": [
@@ -190,55 +237,9 @@
   },
   {
    "severity": "low",
-   "type": "Failed network request",
-   "route": "#/p/J000304",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    360,
-    390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/p/O000175",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/p/V000129",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/s/OH/local/39035/p78932/leg/U/21/0",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    360,
-    390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/KY/local/21007/p42292",
-   "element": "https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=221",
+   "route": "#/s/SD/local/46051/p42260",
+   "element": "http://www.milbanksd.com/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -246,17 +247,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/KY/local/21029/p35545",
-   "element": "https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=186",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/KY/local/21103/p61788",
-   "element": "https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=335",
+   "route": "#/s/VA/local/51185/p66928",
+   "element": "http://town.richlands.va.us/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -327,15 +319,6 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/OH/local/39061/p21266",
-   "element": "http://www.deerprk-oh.gov",
-   "error": "No answer within 20 s",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/OH/local/39093/p40544",
    "element": "http://www.camdentwp.us/about-kipton-village",
    "error": "HTTP 404",
@@ -366,6 +349,15 @@
    "route": "#/s/PA/local/42017/t01749120",
    "element": "http://www.middletownbucks.org",
    "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/PA/local/42091/t09173088",
+   "element": "http://www.springfieldmontco.org",
+   "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
   },
@@ -427,6 +419,13 @@
    "lastSeen": "2026-11-30"
   },
   {
+   "url": "https://www.cityofwaukon.com/",
+   "status": 503,
+   "route": "#/s/IA/local/19005/p82740",
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-11-30"
+  },
+  {
    "url": "https://midvaleidaho.org/",
    "status": 404,
    "route": "#/s/ID/local/16087/p52750",
@@ -473,13 +472,6 @@
    "status": 404,
    "route": "#/s/PA/local/42017/t01749120",
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-11-30"
-  },
-  {
-   "url": "http://www.derrytownship.org",
-   "status": 500,
-   "route": "#/s/PA/local/42043/t04318936",
-   "firstSeen": "2026-11-30",
    "lastSeen": "2026-11-30"
   },
   {
