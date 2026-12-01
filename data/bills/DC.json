@@ -2,7 +2,7 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-12-01T00:11:41Z",
+ "generatedAt": "2026-12-01T20:32:00Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
@@ -158,6 +158,22 @@
    "url": "https://lims.dccouncil.gov/Legislation/PR26-0707",
    "chamber": null,
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-PR260848",
+   "number": "PR 26-0848",
+   "title": "Public Charter School Board Shukurat Adamoh-Faniyan Confirmation Resolution of 2026",
+   "status": "Referred to Committee of the Whole",
+   "date": "2026-12-01",
+   "introduced": "2026-11-24",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/PR26-0848",
+   "chamber": null,
+   "classification": [
+    "referral-committee"
+   ],
    "passed": false
   },
   {
@@ -554,6 +570,20 @@
    "sponsor": "Parker, Zachary",
    "sponsorPid": "30cb555a-f684-418e-8b63-8101e7a34552",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0403",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260332",
+   "number": "B 26-0332",
+   "title": "Vending Modernization Amendment Act of 2025",
+   "status": "Committee Mark-up of B26-0332 by the Committee of the Whole",
+   "date": "2026-12-01",
+   "introduced": "2025-07-14",
+   "sponsor": "Nadeau, Brianne K.",
+   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0332",
    "chamber": null,
    "classification": [],
    "passed": false
@@ -1646,20 +1676,6 @@
    "sponsor": "Nadeau, Brianne K.",
    "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0368",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260332",
-   "number": "B 26-0332",
-   "title": "Vending Modernization Amendment Act of 2025",
-   "status": "Committee Mark-up of B26-0332 by the Public Works and Operations Committee",
-   "date": "2026-11-19",
-   "introduced": "2025-07-14",
-   "sponsor": "Nadeau, Brianne K.",
-   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0332",
    "chamber": null,
    "classification": [],
    "passed": false

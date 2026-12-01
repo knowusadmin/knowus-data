@@ -2,10 +2,340 @@
  "jurisdiction": "CA",
  "name": "California",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-11-25T21:19:41Z",
+ "generatedAt": "2026-12-01T20:31:35Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ca/bills/",
  "bills": [
+  {
+   "id": "CA-2025-SB879",
+   "number": "SB 879",
+   "title": "Budget Act of 2026.",
+   "status": "From committee without further action.",
+   "date": "2026-11-30",
+   "introduced": "2026-01-09",
+   "sponsor": "Laird",
+   "sponsorPid": "7476789f-49a4-491a-b294-9d1486f24193",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB879",
+   "chamber": "Senate",
+   "classification": [
+    "committee-passage",
+    "committee-passage-unfavorable",
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AJR32",
+   "number": "AJR 32",
+   "title": "Relative to the 9/11 Remembrance Flag.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-05-28",
+   "sponsor": "Blanca Rubio",
+   "sponsorPid": "82cbb6e9-8486-44ec-8450-86d1e700f828",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AJR32",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AJR28",
+   "number": "AJR 28",
+   "title": "Relative to the United States Department of Homeland Security.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-03-04",
+   "sponsor": "Sanchez",
+   "sponsorPid": "76378b56-7ad9-463c-a4fd-47c665b26ee8",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AJR28",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AJR26",
+   "number": "AJR 26",
+   "title": "Relative to Secretary of the United States Department of Homeland Security Kristi Noem.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-13",
+   "sponsor": "Addis",
+   "sponsorPid": "eddfcfb5-2d07-4e5b-81a0-88e5703dc0bb",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AJR26",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2736",
+   "number": "AB 2736",
+   "title": "California Environmental Quality Act.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Johnson",
+   "sponsorPid": "0c47a1ba-99a2-44a9-8c65-fcad12aeee97",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2736",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2709",
+   "number": "AB 2709",
+   "title": "Health facilities: limited liability companies.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Johnson",
+   "sponsorPid": "0c47a1ba-99a2-44a9-8c65-fcad12aeee97",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2709",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2680",
+   "number": "AB 2680",
+   "title": "Deaf and Disabled Telecommunications Program: certification.",
+   "status": "From committee without further action.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Arambula",
+   "sponsorPid": "e2da0f08-1bd8-4ac2-95f1-002870238527",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2680",
+   "chamber": "House",
+   "classification": [
+    "committee-passage",
+    "committee-passage-unfavorable",
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2678",
+   "number": "AB 2678",
+   "title": "Preschool programs: QRIS block grant.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Muratsuchi",
+   "sponsorPid": "78610d0e-c790-4fc9-ab8e-0887adbbe063",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2678",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2657",
+   "number": "AB 2657",
+   "title": "Prescriptions.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Flora",
+   "sponsorPid": "c830a90c-8964-4c0f-b31b-729cab1144fd",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2657",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2642",
+   "number": "AB 2642",
+   "title": "Prisons: employment of inmates.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Elhawary",
+   "sponsorPid": "6d83a613-6815-48c9-bb31-94adb1ee92ea",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2642",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2602",
+   "number": "AB 2602",
+   "title": "Housing.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Caloza",
+   "sponsorPid": "81d9225e-7584-43c9-9e9b-f12b7e7dbd4e",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2602",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2558",
+   "number": "AB 2558",
+   "title": "Financial institutions: loans: interest rates.",
+   "status": "From committee without further action.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Berman",
+   "sponsorPid": "24facf9e-7fb1-4475-9120-05cd0145c7c1",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2558",
+   "chamber": "House",
+   "classification": [
+    "committee-passage",
+    "committee-passage-unfavorable",
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2432",
+   "number": "AB 2432",
+   "title": "State Air Resources Board: regulations: analysis of financial impact on drivers.",
+   "status": "From committee without further action.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Ellis",
+   "sponsorPid": "01fddc24-a5ac-40b7-a9e1-80e918fee609",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2432",
+   "chamber": "House",
+   "classification": [
+    "committee-passage",
+    "committee-passage-unfavorable",
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2416",
+   "number": "AB 2416",
+   "title": "Privacy: use of a person's name, voice, signature, photograph, or likeness.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Zbur",
+   "sponsorPid": "6b7e3458-361f-4fce-8a8c-069282db2af7",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2416",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2359",
+   "number": "AB 2359",
+   "title": "Medi-Cal.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-19",
+   "sponsor": "Ta",
+   "sponsorPid": "75229920-399d-4216-9b76-c27ea398665a",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2359",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2358",
+   "number": "AB 2358",
+   "title": "The Parent's Accountability and Child Protection Act.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-19",
+   "sponsor": "Lackey",
+   "sponsorPid": "a8879d70-713c-4d0c-b723-77d0e96c18df",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2358",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2293",
+   "number": "AB 2293",
+   "title": "Community colleges: classified employees.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-19",
+   "sponsor": "Elhawary",
+   "sponsorPid": "6d83a613-6815-48c9-bb31-94adb1ee92ea",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2293",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2265",
+   "number": "AB 2265",
+   "title": "Emergency services: law enforcement and intelligence: state threat assessment center.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-19",
+   "sponsor": "Garcia",
+   "sponsorPid": "8b2f37bc-65b7-40ed-af14-5d93cb765a5d",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2265",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2239",
+   "number": "AB 2239",
+   "title": "Infrastructure-constrained energization areas: energization timelines: environmental review.",
+   "status": "From committee without further action.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-19",
+   "sponsor": "Carrillo",
+   "sponsorPid": "092bda0e-23a9-4d25-92a9-5808e996702b",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2239",
+   "chamber": "House",
+   "classification": [
+    "committee-passage",
+    "committee-passage-unfavorable",
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2159",
+   "number": "AB 2159",
+   "title": "Pupil discipline: cyberbullying: parent accountability.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-18",
+   "sponsor": "Garcia",
+   "sponsorPid": "8b2f37bc-65b7-40ed-af14-5d93cb765a5d",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2159",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
   {
    "id": "CA-2025-SB996",
    "number": "SB 996",

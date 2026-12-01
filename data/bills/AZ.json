@@ -1,11 +1,107 @@
 {
  "jurisdiction": "AZ",
  "name": "Arizona",
- "session": "57th Legislature - Second Regular Session",
- "generatedAt": "2026-12-01T00:11:04Z",
+ "session": "58th Legislature - First Regular Session",
+ "generatedAt": "2026-12-01T20:31:21Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/az/bills/",
  "bills": [
+  {
+   "id": "AZ-2027-SB1010",
+   "number": "SB 1010",
+   "title": "HOA voting; elections; ballot measures",
+   "status": "Prefiled.",
+   "date": "2026-12-01",
+   "introduced": "2026-12-01",
+   "sponsor": "John Kavanagh",
+   "sponsorPid": "b6144266-5383-491f-8c87-df8fd11805ea",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85784?SessionId=131",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-SB1009",
+   "number": "SB 1009",
+   "title": "HOAs; condominiums; enforcement; due process",
+   "status": "Prefiled.",
+   "date": "2026-12-01",
+   "introduced": "2026-12-01",
+   "sponsor": "John Kavanagh",
+   "sponsorPid": "b6144266-5383-491f-8c87-df8fd11805ea",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85783?SessionId=131",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-SB1008",
+   "number": "SB 1008",
+   "title": "veterinarian malpractice actions; damages",
+   "status": "Prefiled.",
+   "date": "2026-12-01",
+   "introduced": "2026-12-01",
+   "sponsor": "John Kavanagh",
+   "sponsorPid": "b6144266-5383-491f-8c87-df8fd11805ea",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85782?SessionId=131",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-SB1007",
+   "number": "SB 1007",
+   "title": "petting zoos; handwashing; supervision",
+   "status": "Prefiled.",
+   "date": "2026-12-01",
+   "introduced": "2026-12-01",
+   "sponsor": "John Kavanagh",
+   "sponsorPid": "b6144266-5383-491f-8c87-df8fd11805ea",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85781?SessionId=131",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-SB1006",
+   "number": "SB 1006",
+   "title": "cosmetics sales; animal testing; prohibitions",
+   "status": "Prefiled.",
+   "date": "2026-12-01",
+   "introduced": "2026-12-01",
+   "sponsor": "John Kavanagh",
+   "sponsorPid": "b6144266-5383-491f-8c87-df8fd11805ea",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85780?SessionId=131",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2001",
+   "number": "HB 2001",
+   "title": "derestricted speed zones; enforcement",
+   "status": "Prefiled.",
+   "date": "2026-12-01",
+   "introduced": "2026-12-01",
+   "sponsor": "Nick Kupper",
+   "sponsorPid": "8595d83f-1e95-4c0d-8c24-100a4a763a8f",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85779?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "AZ-2027-SB1005",
    "number": "SB 1005",
