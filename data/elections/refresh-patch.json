@@ -1,74 +1,33 @@
 {
- "builtAt": "2026-12-01T03:07:42Z",
+ "builtAt": "2026-12-01T23:36:38Z",
  "site": "https://knowus.sites.tab.bot",
- "senate": {
-  "OR": {
+ "senate": {},
+ "gov": {
+  "CT": {
    "votes": {
-    "Jeff Merkley": 1151954,
-    "David Brock Smith": 762717,
-    "Chris Henry": 44946,
-    "Gary Lyndon Dye": 20351
+    "Ned Lamont": 772250,
+    "Ryan Fazio": 524233,
+    "Zenobia Adgers": 28,
+    "L. Lee Whitnum": 19,
+    "Christian Noe": 18
    },
    "src": {
-    "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-    "fetchedAt": "2026-12-01T03:07:42Z"
+    "url": "https://ctemspublic.tgstg.net/",
+    "fetchedAt": "2026-12-01T23:36:38Z"
    }
   }
  },
- "gov": {},
  "house": {
-  "OR": {
-   "1": {
-    "votes": {
-     "Barbara J Kahl": 93501,
-     "Suzanne Bonamici": 233995
-    },
-    "src": {
-     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-     "fetchedAt": "2026-12-01T03:07:42Z"
-    }
-   },
-   "2": {
-    "votes": {
-     "Chris Beck": 119649,
-     "Cliff Bentz": 190772
-    },
-    "src": {
-     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-     "fetchedAt": "2026-12-01T03:07:42Z"
-    }
-   },
+  "CT": {
    "5": {
     "votes": {
-     "Janelle S Bynum": 197053,
-     "Andrea Townsend": 8174,
-     "Patti Adair": 159953
+     "Jahana Hayes": 146370,
+     "Chris Shea": 106670,
+     "Jonathan DeBarros": 62
     },
     "src": {
-     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-     "fetchedAt": "2026-12-01T03:07:42Z"
-    }
-   },
-   "6": {
-    "votes": {
-     "Andrea Salinas": 180376,
-     "David Russ": 127884
-    },
-    "src": {
-     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-     "fetchedAt": "2026-12-01T03:07:42Z"
-    }
-   }
-  },
-  "WA": {
-   "5": {
-    "votes": {
-     "Michael Baumgartner": 173037,
-     "Carmela Conroy": 157741
-    },
-    "src": {
-     "url": "https://results.votewa.gov/results/public/washington/20261103",
-     "fetchedAt": "2026-12-01T03:07:42Z"
+     "url": "https://ctemspublic.tgstg.net/",
+     "fetchedAt": "2026-12-01T23:36:38Z"
     }
    }
   }
