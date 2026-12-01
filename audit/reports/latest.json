@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-01T09:17:25.232Z",
+ "generatedAt": "2026-12-01T14:53:49.506Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46613700535",
- "pagesChecked": 854,
- "longestShardSeconds": 395,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46670903991",
+ "pagesChecked": 856,
+ "longestShardSeconds": 401,
  "shardsMissing": [],
  "counts": {
   "high": 1,
-  "medium": 1,
-  "low": 21
+  "medium": 3,
+  "low": 19
  },
  "coverage": {
-  "contact-box links checked": 204,
-  "source links checked": 5906,
-  "pages with AI text checked": 564,
-  "taps tested": 802,
+  "contact-box links checked": 242,
+  "source links checked": 5822,
+  "pages with AI text checked": 566,
+  "taps tested": 812,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -23,13 +23,13 @@
   "election views": 8,
   "election sheets": 16,
   "candidate rows": 22,
-  "candidate profiles": 44,
+  "candidate profiles": 42,
   "in-app links spot-checked": 240,
   "house members": 120,
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 32,
+  "local officials": 34,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -43,20 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 7,
-  "last good hourly refresh (hours ago)": 1.5,
+  "officials data age (hours)": 12,
+  "last good hourly refresh (hours ago)": 1.3,
   "bills index age (hours)": 1,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28864,
-  "links the app already labels \"Website currently down\"": 1267,
-  "outbound links checked": 216,
+  "outbound links known": 28818,
+  "links the app already labels \"Website currently down\"": 600,
+  "outbound links checked": 217,
   "dead links on the running list": 17,
-  "outbound links OK": 175,
-  "outbound links refused bots (401/403/429, not counted as broken)": 22,
+  "outbound links OK": 179,
+  "outbound links refused bots (401/403/429, not counted as broken)": 18,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 9:10 AM",
+ "appStatusLine": "Live data · checked 2:45 PM",
  "issues": [
   {
    "severity": "high",
@@ -64,6 +64,24 @@
    "route": "data/candidates/photos.json",
    "element": "jktforak.com",
    "error": "1 citation(s) of jktforak.com, which data/sources-policy.json does not allow",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "medium",
+   "type": "Broken source link",
+   "route": "#/s/MD/local/24031",
+   "element": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "medium",
+   "type": "Broken source link",
+   "route": "#/s/NY/local/36019/t01905485",
+   "element": "https://townofbeekmantownny.gov/town-hall-holiday-closure/",
+   "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
   },
@@ -106,17 +124,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/MN/local/27105/p00262",
-   "element": "http://www.adrian.govoffice2.com/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/MS/local/28119",
-   "element": "http://quitmancountyms.org/",
+   "route": "#/s/FL/local/12071/p21150",
+   "element": "https://estero-fl.gov/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -178,15 +187,6 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/NY/local/36019/t01905485",
-   "element": "https://townofbeekmantownny.gov/town-hall-holiday-closure/",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/NY/local/36103/p02044",
    "element": "https://www.amityville.gov/m/newsflash/home/detail/323",
    "error": "HTTP 404",
@@ -241,6 +241,15 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/PA/local/42053/t05332704",
+   "element": "http://www.harmony-township.org",
+   "error": "No answer within 20 s",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/TN/local/47043/p09880",
    "element": "http://townofburnstn.net/admin.html",
    "error": "HTTP 404",
@@ -262,15 +271,6 @@
    "route": "#/s/TX/local/48485/p22984",
    "element": "http://www.electratexas.org/",
    "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/WY/local/56031/p32290",
-   "element": "https://townofglendo.com/",
-   "error": "HTTP 500",
    "viewports": [],
    "screenshot": null
   }
@@ -308,6 +308,13 @@
    "url": "https://www.lansingks.org/m/newsflash/home/detail/100",
    "status": 404,
    "route": "#/s/KS/local/20103/p38650",
+   "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-01"
+  },
+  {
+   "url": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397",
+   "status": 404,
+   "route": "#/s/MD/local/24031",
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-01"
   },
@@ -386,13 +393,6 @@
    "status": 404,
    "route": "#/s/TX/local/48485/p22984",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-01"
-  },
-  {
-   "url": "https://townofglendo.com/",
-   "status": 500,
-   "route": "#/s/WY/local/56031/p32290",
-   "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-01"
   }
  ]

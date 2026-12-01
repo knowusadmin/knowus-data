@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:11:25.892Z",
+ "updated": "2026-12-01T14:46:32.798Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
  "count": 17,
  "links": [
@@ -35,6 +35,13 @@
    "url": "https://www.lansingks.org/m/newsflash/home/detail/100",
    "status": 404,
    "route": "#/s/KS/local/20103/p38650",
+   "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-01"
+  },
+  {
+   "url": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397",
+   "status": 404,
+   "route": "#/s/MD/local/24031",
    "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-01"
   },
@@ -113,13 +120,6 @@
    "status": 404,
    "route": "#/s/TX/local/48485/p22984",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-01"
-  },
-  {
-   "url": "https://townofglendo.com/",
-   "status": 500,
-   "route": "#/s/WY/local/56031/p32290",
-   "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-01"
   }
  ]
