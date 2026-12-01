@@ -1,17 +1,17 @@
 {
- "builtAt": "2026-11-30T23:02:35Z",
+ "builtAt": "2026-12-01T03:07:42Z",
  "site": "https://knowus.sites.tab.bot",
  "senate": {
   "OR": {
    "votes": {
-    "Jeff Merkley": 1151286,
-    "David Brock Smith": 762168,
-    "Chris Henry": 44875,
-    "Gary Lyndon Dye": 20312
+    "Jeff Merkley": 1151954,
+    "David Brock Smith": 762717,
+    "Chris Henry": 44946,
+    "Gary Lyndon Dye": 20351
    },
    "src": {
     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-    "fetchedAt": "2026-11-30T23:02:35Z"
+    "fetchedAt": "2026-12-01T03:07:42Z"
    }
   }
  },
@@ -20,54 +20,55 @@
   "OR": {
    "1": {
     "votes": {
-     "Barbara J Kahl": 93472,
-     "Suzanne Bonamici": 233967
+     "Barbara J Kahl": 93501,
+     "Suzanne Bonamici": 233995
     },
     "src": {
      "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-     "fetchedAt": "2026-11-30T23:02:35Z"
+     "fetchedAt": "2026-12-01T03:07:42Z"
     }
    },
    "2": {
     "votes": {
-     "Chris Beck": 119615,
-     "Cliff Bentz": 190716
+     "Chris Beck": 119649,
+     "Cliff Bentz": 190772
     },
     "src": {
      "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-     "fetchedAt": "2026-11-30T23:02:35Z"
-    }
-   },
-   "3": {
-    "votes": {
-     "Maxine E Dexter": 239103,
-     "Loran Ayles": 68955
-    },
-    "src": {
-     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-     "fetchedAt": "2026-11-30T23:02:35Z"
-    }
-   },
-   "4": {
-    "votes": {
-     "Monique DeSpain": 147068,
-     "Val Hoyle": 184489,
-     "Justin Filip": 12086
-    },
-    "src": {
-     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-     "fetchedAt": "2026-11-30T23:02:35Z"
+     "fetchedAt": "2026-12-01T03:07:42Z"
     }
    },
    "5": {
     "votes": {
-     "Janelle S Bynum": 196989,
-     "Andrea Townsend": 8167,
-     "Patti Adair": 159838
+     "Janelle S Bynum": 197053,
+     "Andrea Townsend": 8174,
+     "Patti Adair": 159953
     },
     "src": {
      "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
-     "fetchedAt": "2026-11-30T23:02:35Z"
+     "fetchedAt": "2026-12-01T03:07:42Z"
+    }
+   },
+   "6": {
+    "votes": {
+     "Andrea Salinas": 180376,
+     "David Russ": 127884
+    },
+    "src": {
+     "url": "https://results.oregonvotes.gov/resultsSW.aspx?type=FED&map=CTY",
+     "fetchedAt": "2026-12-01T03:07:42Z"
+    }
+   }
+  },
+  "WA": {
+   "5": {
+    "votes": {
+     "Michael Baumgartner": 173037,
+     "Carmela Conroy": 157741
+    },
+    "src": {
+     "url": "https://results.votewa.gov/results/public/washington/20261103",
+     "fetchedAt": "2026-12-01T03:07:42Z"
     }
    }
   }
