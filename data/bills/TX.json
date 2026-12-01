@@ -2,7 +2,7 @@
  "jurisdiction": "TX",
  "name": "Texas",
  "session": "90th Legislature (2027)",
- "generatedAt": "2026-11-30T19:31:18Z",
+ "generatedAt": "2026-12-01T16:24:51Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/tx/bills/",
  "bills": [
@@ -16,6 +16,246 @@
    "sponsor": "Davis, Aicha",
    "sponsorPid": "c55d85ff-7172-42d4-9c8f-da2f258dc19b",
    "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR80",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1308",
+   "number": "HB 1308",
+   "title": "Relating to a reduction in the rate of the state sales and use tax.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Dutton",
+   "sponsorPid": "85d064ed-6f3d-4a81-93ee-1baf49c7f2c3",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1308",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1307",
+   "number": "HB 1307",
+   "title": "Relating to the disclosure of citizenship of a candidate for public office.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Pierson",
+   "sponsorPid": "1205faf4-7ced-4d21-aa8c-aad9239e3157",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1307",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1306",
+   "number": "HB 1306",
+   "title": "Relating to the admissibility in a criminal proceeding of certain recorded forensic interviews of a child or a person with a disability.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Metcalf",
+   "sponsorPid": "e7a379ec-9de2-48a2-918b-5ba58e1fd3f3",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1306",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1305",
+   "number": "HB 1305",
+   "title": "Relating to designating March as Endometriosis Awareness Month.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Plesa",
+   "sponsorPid": null,
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1305",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1304",
+   "number": "HB 1304",
+   "title": "Relating to voter approval of certain contracts by a school district with a private entity.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Leo Wilson",
+   "sponsorPid": "cee6cb7a-8d88-4c34-be27-dd10d1f31768",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1304",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1303",
+   "number": "HB 1303",
+   "title": "Relating to the assistance or cooperation of campus police departments, certain local governmental entities, and personnel of places of worship with federal immigration officers at a place of worship.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Ward Johnson",
+   "sponsorPid": "e6ccd3a9-8f52-46d4-af8d-d0301a8e3a05",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1303",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1302",
+   "number": "HB 1302",
+   "title": "Relating to emergency response management training for certain administrators and security personnel at public schools.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Ward Johnson",
+   "sponsorPid": "e6ccd3a9-8f52-46d4-af8d-d0301a8e3a05",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1302",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1301",
+   "number": "HB 1301",
+   "title": "Relating to mental health first aid training for certain school district volunteers.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Ward Johnson",
+   "sponsorPid": "e6ccd3a9-8f52-46d4-af8d-d0301a8e3a05",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1301",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1300",
+   "number": "HB 1300",
+   "title": "Relating to the adjustment of the average daily attendance of a school district due to unsafe conditions.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Ward Johnson",
+   "sponsorPid": "e6ccd3a9-8f52-46d4-af8d-d0301a8e3a05",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1300",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1299",
+   "number": "HB 1299",
+   "title": "Relating to training and credentialing requirements for certain emergency management coordinators and officers of this state or a political subdivision of this state who have emergency management responsibilities.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Gervin-Hawkins",
+   "sponsorPid": "9c37e80d-af10-4433-a78a-408b2b798fb6",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1299",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1298",
+   "number": "HB 1298",
+   "title": "Relating to first responder broadband network services used by first responders during natural disasters and other emergencies.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Gervin-Hawkins",
+   "sponsorPid": "9c37e80d-af10-4433-a78a-408b2b798fb6",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1298",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1297",
+   "number": "HB 1297",
+   "title": "Relating to a school security volunteer program for public schools in certain counties.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Slawson",
+   "sponsorPid": "ddebb940-33f9-4b5c-a8fa-e22c63a594e9",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1297",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1296",
+   "number": "HB 1296",
+   "title": "Relating to the authority of certain municipalities to use municipal hotel occupancy tax revenue and other tax revenue for qualified projects.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Craddick",
+   "sponsorPid": "d4d5c127-1ef6-445d-a89b-d9f02c812365",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1296",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1295",
+   "number": "HB 1295",
+   "title": "Relating to the development of a statewide real-time emergency communications platform.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Gervin-Hawkins",
+   "sponsorPid": "9c37e80d-af10-4433-a78a-408b2b798fb6",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1295",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1294",
+   "number": "HB 1294",
+   "title": "Relating to mandating the consideration of conservation easements when approving the routes of certain programs or projects.",
+   "status": "Filed",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "González, Mary",
+   "sponsorPid": "93379bbe-5fb3-400f-853a-d0b3553e7772",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1294",
    "chamber": "House",
    "classification": [
     "filing"
@@ -4559,235 +4799,6 @@
     "filing"
    ],
    "passed": false
-  },
-  {
-   "id": "TX-2027-HB1033",
-   "number": "HB 1033",
-   "title": "Relating to the definition of private place for gambling criminal offense purposes.",
-   "status": "Filed",
-   "date": "2026-11-10",
-   "introduced": "2026-11-10",
-   "sponsor": "Shaheen",
-   "sponsorPid": "71555c46-28b0-4887-98a1-997dc7482e75",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1033",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1030",
-   "number": "HB 1030",
-   "title": "Relating to the punishment for rigging a publicly exhibited contest; increasing a criminal penalty.",
-   "status": "Filed",
-   "date": "2026-11-10",
-   "introduced": "2026-11-10",
-   "sponsor": "Shaheen",
-   "sponsorPid": "71555c46-28b0-4887-98a1-997dc7482e75",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1030",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1029",
-   "number": "HB 1029",
-   "title": "Relating to increasing the criminal penalty for certain conduct constituting the offense of solicitation of prostitution.",
-   "status": "Filed",
-   "date": "2026-11-10",
-   "introduced": "2026-11-10",
-   "sponsor": "Shaheen",
-   "sponsorPid": "71555c46-28b0-4887-98a1-997dc7482e75",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1029",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1027",
-   "number": "HB 1027",
-   "title": "Relating to telemedicine medical services and telehealth services covered by certain health benefit plans or provided by a pharmacist.",
-   "status": "Filed",
-   "date": "2026-11-10",
-   "introduced": "2026-11-10",
-   "sponsor": "Shaheen",
-   "sponsorPid": "71555c46-28b0-4887-98a1-997dc7482e75",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1027",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1026",
-   "number": "HB 1026",
-   "title": "Relating to the provision of telehealth and telemedicine medical services by certain health professionals located outside of this state; requiring registration to engage in an occupation; authorizing fees.",
-   "status": "Filed",
-   "date": "2026-11-10",
-   "introduced": "2026-11-10",
-   "sponsor": "Shaheen",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1026",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1025",
-   "number": "HB 1025",
-   "title": "Relating to the qualifications of a trustee authorized or appointed to exercise the power of sale of real property under a security instrument.",
-   "status": "Filed",
-   "date": "2026-11-10",
-   "introduced": "2026-11-10",
-   "sponsor": "Shaheen",
-   "sponsorPid": "71555c46-28b0-4887-98a1-997dc7482e75",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1025",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1024",
-   "number": "HB 1024",
-   "title": "Relating to a defense to prosecution for the offense of aggravated assault.",
-   "status": "Filed",
-   "date": "2026-11-10",
-   "introduced": "2026-11-10",
-   "sponsor": "Virdell",
-   "sponsorPid": "436ab2a5-12ca-4a9c-b8ec-73b1bae4ee68",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1024",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1021",
-   "number": "HB 1021",
-   "title": "Relating to prohibiting public schools from contracting with and accepting things of value from foreign sources; providing an administrative penalty.",
-   "status": "Filed",
-   "date": "2026-11-10",
-   "introduced": "2026-11-10",
-   "sponsor": "Shofner",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1021",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1020",
-   "number": "HB 1020",
-   "title": "Relating to criminal offenses involving motor fuel metering devices and fuel theft and to the Financial Crimes Intelligence Center; creating criminal offenses.",
-   "status": "Filed",
-   "date": "2026-11-10",
-   "introduced": "2026-11-10",
-   "sponsor": "Perez, Mary Ann",
-   "sponsorPid": "26244d6a-f0d5-4dbe-b9ed-a38df74a7bac",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1020",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1018",
-   "number": "HB 1018",
-   "title": "Relating to available resources of certain state agencies to support and sustain peer-recovery organizations in this state.",
-   "status": "Filed",
-   "date": "2026-11-10",
-   "introduced": "2026-11-10",
-   "sponsor": "Rose",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1018",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1011",
-   "number": "HB 1011",
-   "title": "Relating to county and hospital district disease control pilot programs to reduce the risk of certain infectious and communicable diseases; authorizing fees.",
-   "status": "Filed",
-   "date": "2026-11-10",
-   "introduced": "2026-11-10",
-   "sponsor": "Rose",
-   "sponsorPid": "0acfbb85-b501-45ce-9a9b-90537090a455",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1011",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2025892-HB23",
-   "number": "HB 23",
-   "title": "Relating to the exemption from ad valorem taxation of property owned by certain nonprofit corporations, located in a populous county, and used to promote agriculture, support youth, and provide educational support in the community.",
-   "status": "Statement(s) of vote recorded in Journal",
-   "date": "2026-04-15",
-   "introduced": "2025-08-15",
-   "sponsor": "Harless",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB23",
-   "chamber": "House",
-   "classification": [],
-   "passed": true
-  },
-  {
-   "id": "TX-2025892-HB22",
-   "number": "HB 22",
-   "title": "Relating to the authority of the comptroller to provide funding for the deployment and operation of certain emergency communication equipment.",
-   "status": "Statement(s) of vote recorded in Journal",
-   "date": "2026-04-15",
-   "introduced": "2025-08-15",
-   "sponsor": "Bonnen",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=HB22",
-   "chamber": "House",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "TX-2025892-SB8",
-   "number": "SB 8",
-   "title": "Relating to the designation and use of certain spaces and facilities according to sex; authorizing a civil penalty and a private civil right of action.",
-   "status": "Effective on . . . . . . . . . . . . . . .",
-   "date": "2025-09-22",
-   "introduced": "2025-08-15",
-   "sponsor": "Middleton",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=SB8",
-   "chamber": "Senate",
-   "classification": [
-    "became-law"
-   ],
-   "passed": true
-  },
-  {
-   "id": "TX-2025892-SB12",
-   "number": "SB 12",
-   "title": "Relating to the duty of the attorney general to prosecute criminal offenses prescribed by the election laws of this state.",
-   "status": "Effective on . . . . . . . . . . . . . . .",
-   "date": "2025-09-19",
-   "introduced": "2025-08-15",
-   "sponsor": "Hughes",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=892&Bill=SB12",
-   "chamber": "Senate",
-   "classification": [
-    "became-law"
-   ],
-   "passed": true
   }
  ]
 }
