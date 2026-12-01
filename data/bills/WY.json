@@ -1,11 +1,267 @@
 {
  "jurisdiction": "WY",
  "name": "Wyoming",
- "session": "2026",
- "generatedAt": "2026-11-13T04:19:05Z",
+ "session": "2027",
+ "generatedAt": "2026-12-01T18:21:27Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/wy/bills/",
  "bills": [
+  {
+   "id": "WY-2027-SF9",
+   "number": "SF 9",
+   "title": "Modification of charter school resources.",
+   "status": "Bill Number Assigned",
+   "date": "2026-12-01",
+   "introduced": "2026-12-01",
+   "sponsor": "Education",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/SF0009",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-SF8",
+   "number": "SF 8",
+   "title": "K-12 public school student discipline.",
+   "status": "Bill Number Assigned",
+   "date": "2026-12-01",
+   "introduced": "2026-12-01",
+   "sponsor": "Education",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/SF0008",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-SF7",
+   "number": "SF 7",
+   "title": "Modification of charter school resources-1.",
+   "status": "Bill Number Assigned",
+   "date": "2026-12-01",
+   "introduced": "2026-12-01",
+   "sponsor": "Education",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/SF0007",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-SF6",
+   "number": "SF 6",
+   "title": "K-12 physical education requirements.",
+   "status": "Bill Number Assigned",
+   "date": "2026-12-01",
+   "introduced": "2026-12-01",
+   "sponsor": "Education",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/SF0006",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-SF5",
+   "number": "SF 5",
+   "title": "Wyoming business council-program amendments and repeal.",
+   "status": "Bill Number Assigned",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Minerals, Business and Economic Development",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/SF0005",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-SF4",
+   "number": "SF 4",
+   "title": "Industrial siting-upfront impact assistance payments.",
+   "status": "Bill Number Assigned",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Minerals, Business and Economic Development",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/SF0004",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-SF3",
+   "number": "SF 3",
+   "title": "Industrial siting-mineral processing facility exemption.",
+   "status": "Bill Number Assigned",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Minerals, Business and Economic Development",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/SF0003",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-SF2",
+   "number": "SF 2",
+   "title": "Firefighter survivor pension benefits-amendments.",
+   "status": "Bill Number Assigned",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Transportation, Highways and Military Affairs",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/SF0002",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-HB9",
+   "number": "HB 9",
+   "title": "Homeowners associations-political campaign signs.",
+   "status": "Bill Number Assigned",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Hill",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/HB0009",
+   "chamber": "House",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-HB8",
+   "number": "HB 8",
+   "title": "Highway revenue bonds.",
+   "status": "Bill Number Assigned",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Transportation, Highways and Military Affairs",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/HB0008",
+   "chamber": "House",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-HB7",
+   "number": "HB 7",
+   "title": "Geographic information systems governance structure.",
+   "status": "Bill Number Assigned",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Transportation, Highways and Military Affairs",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/HB0007",
+   "chamber": "House",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-HB6",
+   "number": "HB 6",
+   "title": "Enhanced oil recovery severance tax exemption-reporting.",
+   "status": "Bill Number Assigned",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Minerals, Business and Economic Development",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/HB0006",
+   "chamber": "House",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-HB5",
+   "number": "HB 5",
+   "title": "Consensus block grant local funding program.",
+   "status": "Bill Number Assigned",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Minerals, Business and Economic Development",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/HB0005",
+   "chamber": "House",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-HB4",
+   "number": "HB 4",
+   "title": "Wyoming Underground Facilities Notification Act-amendments.",
+   "status": "Bill Number Assigned",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Transportation, Highways and Military Affairs",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/HB0004",
+   "chamber": "House",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-HB3",
+   "number": "HB 3",
+   "title": "Worker's compensation experience rating.",
+   "status": "Bill Number Assigned",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Transportation, Highways and Military Affairs",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/HB0003",
+   "chamber": "House",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-HB2",
+   "number": "HB 2",
+   "title": "Regulation of produced water for oil and gas purposes.",
+   "status": "Bill Number Assigned",
+   "date": "2026-11-30",
+   "introduced": "2026-11-30",
+   "sponsor": "Minerals, Business and Economic Development",
+   "sponsorPid": null,
+   "url": "https://wyoleg.gov/Legislation/2027/HB0002",
+   "chamber": "House",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
   {
    "id": "WY-2026-SF101",
    "number": "SF 101",
