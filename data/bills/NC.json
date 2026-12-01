@@ -2,7 +2,7 @@
  "jurisdiction": "NC",
  "name": "North Carolina",
  "session": "2025-2026 Session",
- "generatedAt": "2026-11-19T07:43:58Z",
+ "generatedAt": "2026-12-01T10:56:48Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nc/bills/",
  "bills": [
@@ -10,17 +10,15 @@
    "id": "NC-2025-SB177",
    "number": "SB 177",
    "title": "Various Budget Corrections and Revisions.",
-   "status": "Pres. To Gov. 11/19/2026",
-   "date": "2026-11-19",
+   "status": "Became Law Without Signature",
+   "date": "2026-11-30",
    "introduced": "2025-02-26",
    "sponsor": "Hise",
    "sponsorPid": "25828c07-8295-45af-bd01-b044b59d530a",
    "url": "https://www.ncleg.gov/BillLookUp/2025/S177",
    "chamber": "Senate",
-   "classification": [
-    "executive-receipt"
-   ],
-   "passed": false
+   "classification": [],
+   "passed": true
   },
   {
    "id": "NC-2025-HJR1248",
