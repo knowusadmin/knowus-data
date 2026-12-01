@@ -44,11 +44,11 @@
   "MA": {
    "chunks": 16,
    "count": 300,
-   "withSummary": 0,
+   "withSummary": 1,
    "withActions": 293,
    "withCosponsors": 155,
    "source": "Massachusetts Legislature open API (malegislature.gov/api Documents + DocumentHistoryActions)",
-   "generatedAt": "2026-11-05T04:30:21Z",
+   "generatedAt": "2026-12-01T02:24:26Z",
    "notes": "1 records partially filled (source errors), e.g. RuntimeError('GET failed https://malegislature.gov/api/GeneralCourts/194/Documents/H5658: HTTP 500')",
    "withDescription": 216,
    "withAiSummary": 300
@@ -699,7 +699,7 @@
    "chunks": 8,
    "count": 87,
    "withDetails": 80,
-   "withSummary": 63,
+   "withSummary": 65,
    "withActions": 39,
    "withCosponsors": 44,
    "withSponsor": 87,
@@ -711,9 +711,10 @@
     "toTrue": 0
    },
    "source": "Open States bulk data (monthly public database export, 2026-11-01), from the Ohio legislature's official records",
-   "generatedAt": "2026-11-05T05:54:04Z",
+   "generatedAt": "2026-12-01T02:24:26Z",
    "notes": "7 bills newer than the 2026-11-01 export: list info only (title, sponsor, latest action)",
-   "withAiSummary": 87
+   "withAiSummary": 87,
+   "withDescription": 0
   },
   "OK": {
    "chunks": 7,
@@ -945,6 +946,6 @@
    "withAiSummary": 100
   }
  },
- "generatedAt": "2026-11-20T16:18:47Z",
- "summariesCheckedAt": "2026-11-20T16:18:47Z"
+ "generatedAt": "2026-12-01T02:24:26Z",
+ "summariesCheckedAt": "2026-12-01T02:24:26Z"
 }

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-10T03:07:33.969Z",
+ "checkedAt": "2026-12-01T02:22:06.427Z",
  "sources": {
   "congress": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
   "everyoneElse": "baked data.js (official government sites; no live source)"
@@ -8,7 +8,23 @@
  "parts": {
   "congress": "live"
  },
- "changes": [],
+ "changes": [
+  {
+   "k": "new",
+   "who": "Kevin Hern",
+   "role": "U.S. Representative, Oklahoma's 1st district"
+  },
+  {
+   "k": "left",
+   "who": "Alan Armstrong",
+   "role": "Junior U.S. Senator from Oklahoma"
+  },
+  {
+   "k": "left",
+   "who": "Kevin Hern",
+   "role": "U.S. Representative, Oklahoma's 1st district"
+  }
+ ],
  "base": {
   "dataJs": "https://knowus.sites.tab.bot/data.js",
   "liveJs": "https://knowus.sites.tab.bot/live.js"
@@ -21,8 +37,8 @@
   "cabinet": 22,
   "president": 1,
   "vp": 1,
-  "people": 1221,
-  "liveOverrides": 0
+  "people": 1222,
+  "liveOverrides": 2
  },
  "fed": {
   "president": "Donald Trump",
