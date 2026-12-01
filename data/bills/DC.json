@@ -2,7 +2,7 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-11-30T22:28:14Z",
+ "generatedAt": "2026-12-01T00:11:41Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
@@ -161,6 +161,34 @@
    "passed": false
   },
   {
+   "id": "DC-2025-PR260846",
+   "number": "PR 26-0846",
+   "title": "Income Tax Decoupling Emergency Declaration Resolution of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-30",
+   "sponsor": "Nadeau, Brianne K.",
+   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
+   "url": "https://lims.dccouncil.gov/Legislation/PR26-0846",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-PR260844",
+   "number": "PR 26-0844",
+   "title": "Salary Adjustment Emergency Declaration Resolution of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-30",
+   "sponsor": "Bonds, Anita",
+   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
+   "url": "https://lims.dccouncil.gov/Legislation/PR26-0844",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "DC-2025-PR260843",
    "number": "PR 26-0843",
    "title": "Fiscal Year 2028 Budget Submission Requirements Resolution of 2026",
@@ -263,6 +291,20 @@
    "passed": false
   },
   {
+   "id": "DC-2025-CER260271",
+   "number": "CER 26-0271",
+   "title": "Logan Circle First Responder and Community Heroes Recognition Resolution of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-30",
+   "sponsor": "Pinto, Brooke",
+   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
+   "url": "https://lims.dccouncil.gov/Legislation/CER26-0271",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "DC-2025-CER260270",
    "number": "CER 26-0270",
    "title": "Linda S. Green Recognition Resolution of 2026",
@@ -272,6 +314,20 @@
    "sponsor": "Felder, Wendell",
    "sponsorPid": null,
    "url": "https://lims.dccouncil.gov/Legislation/CER26-0270",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-CER260269",
+   "number": "CER 26-0269",
+   "title": "Barbara D. Morgan Recognition Resolution of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-27",
+   "sponsor": "Felder, Wendell",
+   "sponsorPid": null,
+   "url": "https://lims.dccouncil.gov/Legislation/CER26-0269",
    "chamber": null,
    "classification": [],
    "passed": false
@@ -347,6 +403,34 @@
    "passed": false
   },
   {
+   "id": "DC-2025-B260888",
+   "number": "B 26-0888",
+   "title": "Income Tax Decoupling Emergency Amendment Act of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-30",
+   "sponsor": "Nadeau, Brianne K.",
+   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0888",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260887",
+   "number": "B 26-0887",
+   "title": "Automated Curbside Management Enforcement System Temporary Amendment Act of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-30",
+   "sponsor": "Allen, Charles",
+   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0887",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "DC-2025-B260886",
    "number": "B 26-0886",
    "title": "Automated Curbside Management Enforcement System Emergency Amendment Act of 2026",
@@ -391,6 +475,34 @@
    "passed": false
   },
   {
+   "id": "DC-2025-B260844",
+   "number": "B 26-0844",
+   "title": "Nationals Park Financing Act of 2026",
+   "status": "Committee Mark-up of B26-0844 by the Committee of the Whole",
+   "date": "2026-12-01",
+   "introduced": "2026-10-01",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0844",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260820",
+   "number": "B 26-0820",
+   "title": "Affordable Housing Tax Assessment Alignment Act of 2026",
+   "status": "Committee Mark-up of B26-0820 by the Committee of the Whole",
+   "date": "2026-12-01",
+   "introduced": "2026-09-28",
+   "sponsor": "White, Robert C. Jr.",
+   "sponsorPid": "07b9c384-a232-40d5-b445-61db9e4bb65b",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0820",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "DC-2025-B260771",
    "number": "B 26-0771",
    "title": "Tax Sale Equity Amendment Act of 2026",
@@ -414,6 +526,48 @@
    "sponsor": "Bonds, Anita",
    "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0495",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260484",
+   "number": "B 26-0484",
+   "title": "Fairness and Accuracy in Real Property Tax Assessments Amendment Act of 2025",
+   "status": "Committee Mark-up of B26-0484 by the Committee of the Whole",
+   "date": "2026-12-01",
+   "introduced": "2025-11-17",
+   "sponsor": "Pinto, Brooke",
+   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0484",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260403",
+   "number": "B 26-0403",
+   "title": "Education Continuity for Students in the Care of D.C. Amendment Act of 2025",
+   "status": "Committee Mark-up of B26-0403 by the Committee of the Whole",
+   "date": "2026-12-01",
+   "introduced": "2025-10-06",
+   "sponsor": "Parker, Zachary",
+   "sponsorPid": "30cb555a-f684-418e-8b63-8101e7a34552",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0403",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260324",
+   "number": "B 26-0324",
+   "title": "Pass-Through Entities Income Tax and Tax Credit on Certain S Corporations and Partnerships Amendment Act of 2025 (now known as \"Pass-Through Entity Election and Tax Credit Amendment Act of 2026\")",
+   "status": "Committee Mark-up of B26-0324 by the Committee of the Whole",
+   "date": "2026-12-01",
+   "introduced": "2025-07-11",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0324",
    "chamber": null,
    "classification": [],
    "passed": false
@@ -1615,20 +1769,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260820",
-   "number": "B 26-0820",
-   "title": "Affordable Housing Tax Assessment Alignment Act of 2026",
-   "status": "Not Considered at COW",
-   "date": "2026-11-17",
-   "introduced": "2026-09-28",
-   "sponsor": "White, Robert C. Jr.",
-   "sponsorPid": "07b9c384-a232-40d5-b445-61db9e4bb65b",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0820",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260770",
    "number": "B 26-0770",
    "title": "Restoration of Covenanted Roads and Alleys by the District Government Clarification Amendment Act of 2026",
@@ -1674,20 +1814,6 @@
    "classification": [
     "reading-3"
    ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260403",
-   "number": "B 26-0403",
-   "title": "Education Continuity for Students in the Care of D.C. Amendment Act of 2025",
-   "status": "Not Considered at COW",
-   "date": "2026-11-17",
-   "introduced": "2025-10-06",
-   "sponsor": "Parker, Zachary",
-   "sponsorPid": "30cb555a-f684-418e-8b63-8101e7a34552",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0403",
-   "chamber": null,
-   "classification": [],
    "passed": false
   },
   {
@@ -2078,20 +2204,6 @@
    "sponsor": "Henderson, Christina",
    "sponsorPid": "43dcb6c4-0eb1-48c7-965b-4979eb747b5b",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0880",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260844",
-   "number": "B 26-0844",
-   "title": "Nationals Park Financing Act of 2026",
-   "status": "Public Hearing on B26-0844",
-   "date": "2026-11-13",
-   "introduced": "2026-10-01",
-   "sponsor": "Mendelson, Phil",
-   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0844",
    "chamber": null,
    "classification": [],
    "passed": false
