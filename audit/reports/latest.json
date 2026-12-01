@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-01T02:53:02.077Z",
+ "generatedAt": "2026-12-01T09:17:25.232Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46563445859",
- "pagesChecked": 856,
- "longestShardSeconds": 394,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46613700535",
+ "pagesChecked": 854,
+ "longestShardSeconds": 395,
  "shardsMissing": [],
  "counts": {
   "high": 1,
   "medium": 1,
-  "low": 31
+  "low": 21
  },
  "coverage": {
-  "contact-box links checked": 200,
-  "source links checked": 5810,
-  "pages with AI text checked": 562,
-  "taps tested": 808,
+  "contact-box links checked": 204,
+  "source links checked": 5906,
+  "pages with AI text checked": 564,
+  "taps tested": 802,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -43,20 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 0,
-  "last good hourly refresh (hours ago)": 0.4,
-  "bills index age (hours)": 0,
+  "officials data age (hours)": 7,
+  "last good hourly refresh (hours ago)": 1.5,
+  "bills index age (hours)": 1,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28744,
-  "links the app already labels \"Website currently down\"": 1074,
-  "outbound links checked": 213,
-  "dead links on the running list": 16,
-  "outbound links OK": 180,
-  "outbound links refused bots (401/403/429, not counted as broken)": 16,
+  "outbound links known": 28864,
+  "links the app already labels \"Website currently down\"": 1267,
+  "outbound links checked": 216,
+  "dead links on the running list": 17,
+  "outbound links OK": 175,
+  "outbound links refused bots (401/403/429, not counted as broken)": 22,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Updated 2:24 AM · hourly check of official sources",
+ "appStatusLine": "Live data · checked 9:10 AM",
  "issues": [
   {
    "severity": "high",
@@ -96,146 +96,9 @@
    "type": "Failed network request",
    "route": "(start)",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
+   "error": "HTTP 403",
    "viewports": [
     360,
-    390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/federalist/10",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    360,
-    390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/p/B000490",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    360,
-    390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/p/cab0/positions",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    360,
-    390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/p/cab16",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    360,
-    390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/p/D000626",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/p/G000386",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    360,
-    390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/p/K000401",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/p/M001236",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/p/P000597",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/p/R000610",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/s/FL/local/12113/p28000/o/0",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Failed network request",
-   "route": "#/s/FL/local/12113/p28000/o/2",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 429",
-   "viewports": [
     390
    ],
    "screenshot": null
@@ -243,8 +106,17 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/ID/local/16009/p63910",
-   "element": "http://www.plummerid.govoffice3.com/",
+   "route": "#/s/MN/local/27105/p00262",
+   "element": "http://www.adrian.govoffice2.com/",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/MS/local/28119",
+   "element": "http://quitmancountyms.org/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -281,6 +153,15 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/FL/local/12086/p49450",
    "element": "https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/KS/local/20103/p38650",
+   "element": "https://www.lansingks.org/m/newsflash/home/detail/100",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -421,6 +302,13 @@
    "status": 404,
    "route": "#/s/FL/local/12086/p49450",
    "firstSeen": "2026-11-29",
+   "lastSeen": "2026-12-01"
+  },
+  {
+   "url": "https://www.lansingks.org/m/newsflash/home/detail/100",
+   "status": 404,
+   "route": "#/s/KS/local/20103/p38650",
+   "firstSeen": "2026-12-01",
    "lastSeen": "2026-12-01"
   },
   {
