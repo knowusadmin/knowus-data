@@ -2,7 +2,7 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-12-01T20:32:00Z",
+ "generatedAt": "2026-12-01T23:01:10Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
@@ -158,6 +158,22 @@
    "url": "https://lims.dccouncil.gov/Legislation/PR26-0707",
    "chamber": null,
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-PR260849",
+   "number": "PR 26-0849",
+   "title": "Public Charter School Board Michelle Yan Confirmation Resolution of 2026",
+   "status": "Referred to Committee of the Whole",
+   "date": "2026-12-01",
+   "introduced": "2026-11-24",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/PR26-0849",
+   "chamber": null,
+   "classification": [
+    "referral-committee"
+   ],
    "passed": false
   },
   {
@@ -419,6 +435,34 @@
    "passed": false
   },
   {
+   "id": "DC-2025-B260890",
+   "number": "B 26-0890",
+   "title": "Guiding Renewable Interconnection and Distribution (GRID) Emergency Amendment Act of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-30",
+   "sponsor": "Allen, Charles",
+   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0890",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260889",
+   "number": "B 26-0889",
+   "title": "Income Tax Decoupling Temporary Amendment Act of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-30",
+   "sponsor": "Nadeau, Brianne K.",
+   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0889",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "DC-2025-B260888",
    "number": "B 26-0888",
    "title": "Income Tax Decoupling Emergency Amendment Act of 2026",
@@ -475,6 +519,20 @@
    "passed": false
   },
   {
+   "id": "DC-2025-B260884",
+   "number": "B 26-0884",
+   "title": "Salary Adjustment Emergency Amendment Act of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-01",
+   "introduced": "2026-11-30",
+   "sponsor": "Bonds, Anita",
+   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0884",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "DC-2025-B260883",
    "number": "B 26-0883",
    "title": "Banking Code Modernization Amendment Act of 2026",
@@ -514,6 +572,20 @@
    "sponsor": "White, Robert C. Jr.",
    "sponsorPid": "07b9c384-a232-40d5-b445-61db9e4bb65b",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0820",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260814",
+   "number": "B 26-0814",
+   "title": "Dolores Tucker Way Designation Act of 2026",
+   "status": "Committee Mark-up of B26-0814 by the Committee of the Whole",
+   "date": "2026-12-01",
+   "introduced": "2026-09-22",
+   "sponsor": "Nadeau, Brianne K.",
+   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0814",
    "chamber": null,
    "classification": [],
    "passed": false
@@ -1505,20 +1577,6 @@
    "sponsor": "Allen, Charles",
    "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0817",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260814",
-   "number": "B 26-0814",
-   "title": "Dolores Tucker Way Designation Act of 2026",
-   "status": "Public Hearing on B26-0814",
-   "date": "2026-11-19",
-   "introduced": "2026-09-22",
-   "sponsor": "Nadeau, Brianne K.",
-   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0814",
    "chamber": null,
    "classification": [],
    "passed": false

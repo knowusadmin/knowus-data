@@ -2,7 +2,7 @@
  "jurisdiction": "CA",
  "name": "California",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-12-01T20:31:35Z",
+ "generatedAt": "2026-12-01T23:00:45Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ca/bills/",
  "bills": [
@@ -73,6 +73,54 @@
    "passed": false
   },
   {
+   "id": "CA-2025-ACR25",
+   "number": "ACR 25",
+   "title": "Teen Dating Violence Awareness and Prevention Month.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2025-02-03",
+   "sponsor": "Stefani",
+   "sponsorPid": "3864202e-3b40-430e-a218-cfe56d83cee5",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260ACR25",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-ACA24",
+   "number": "ACA 24",
+   "title": "A resolution to propose to the people of the State of California an amendment to the Constitution of the State, by amending Section 2 of Article II thereof, relating to elections.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-08-24",
+   "sponsor": "Nguyen",
+   "sponsorPid": "62102f53-b531-4290-9699-05a0d7687cae",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260ACA24",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2755",
+   "number": "AB 2755",
+   "title": "Unlawful detainer defined.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Elhawary",
+   "sponsorPid": "6d83a613-6815-48c9-bb31-94adb1ee92ea",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2755",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
    "id": "CA-2025-AB2736",
    "number": "AB 2736",
    "title": "California Environmental Quality Act.",
@@ -98,6 +146,22 @@
    "sponsor": "Johnson",
    "sponsorPid": "0c47a1ba-99a2-44a9-8c65-fcad12aeee97",
    "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2709",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2699",
+   "number": "AB 2699",
+   "title": "Public utilities.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Zbur",
+   "sponsorPid": "6b7e3458-361f-4fce-8a8c-069282db2af7",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2699",
    "chamber": "House",
    "classification": [
     "failure"
@@ -180,6 +244,22 @@
    "sponsor": "Caloza",
    "sponsorPid": "81d9225e-7584-43c9-9e9b-f12b7e7dbd4e",
    "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2602",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2587",
+   "number": "AB 2587",
+   "title": "Food and agriculture: pesticide residue monitoring program.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Tangipa",
+   "sponsorPid": "748ce69c-a2bc-41a7-95e2-b09fba6e5ecd",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2587",
    "chamber": "House",
    "classification": [
     "failure"
@@ -332,6 +412,42 @@
    "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2159",
    "chamber": "House",
    "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB1840",
+   "number": "AB 1840",
+   "title": "Political Reform Act of 1974: prediction market contracts.",
+   "status": "From committee without further action.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-11",
+   "sponsor": "Sanchez",
+   "sponsorPid": "76378b56-7ad9-463c-a4fd-47c665b26ee8",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1840",
+   "chamber": "House",
+   "classification": [
+    "committee-passage",
+    "committee-passage-unfavorable",
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB1543",
+   "number": "AB 1543",
+   "title": "Mobilehome parks: rent caps.",
+   "status": "From committee without further action.",
+   "date": "2026-11-30",
+   "introduced": "2026-01-05",
+   "sponsor": "Quirk-Silva",
+   "sponsorPid": "840aa009-3ae4-4484-b9f0-5c5f5060e7db",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1543",
+   "chamber": "House",
+   "classification": [
+    "committee-passage",
+    "committee-passage-unfavorable",
     "failure"
    ],
    "passed": false
