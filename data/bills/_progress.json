@@ -1,58 +1,4 @@
 {
- "MD": {
-  "started": "2026-11-30T09:48:45Z",
-  "pages": 2,
-  "max_page": 1322,
-  "requests": 2
- },
- "MI": {
-  "started": "2026-11-30T09:48:46Z",
-  "pages": 2,
-  "max_page": 1088,
-  "requests": 2
- },
- "MN": {
-  "started": "2026-11-30T09:48:52Z",
-  "pages": 2,
-  "max_page": 2890,
-  "requests": 2
- },
- "MS": {
-  "started": "2026-11-30T09:48:59Z",
-  "pages": 2,
-  "max_page": 1600,
-  "requests": 2
- },
- "MO": {
-  "started": "2026-11-30T09:49:05Z",
-  "pages": 2,
-  "max_page": 1116,
-  "requests": 2
- },
- "MT": {
-  "started": "2026-11-30T09:49:11Z",
-  "pages": 2,
-  "max_page": 1098,
-  "requests": 2
- },
- "NE": {
-  "started": "2026-11-30T09:49:18Z",
-  "pages": 2,
-  "max_page": 464,
-  "requests": 2
- },
- "NV": {
-  "started": "2026-11-30T09:49:24Z",
-  "pages": 2,
-  "max_page": 334,
-  "requests": 2
- },
- "NH": {
-  "started": "2026-11-30T09:49:31Z",
-  "pages": 2,
-  "max_page": 546,
-  "requests": 2
- },
  "NJ": {
   "started": "2026-11-30T13:47:21Z",
   "pages": 2,
@@ -5329,5 +5275,59 @@
   "pages": 1,
   "max_page": 587,
   "requests": 1
+ },
+ "MD": {
+  "started": "2026-12-01T07:40:45Z",
+  "pages": 1,
+  "max_page": 1322,
+  "requests": 1
+ },
+ "MI": {
+  "started": "2026-12-01T07:40:47Z",
+  "pages": 1,
+  "max_page": 1088,
+  "requests": 1
+ },
+ "MN": {
+  "started": "2026-12-01T07:40:55Z",
+  "pages": 1,
+  "max_page": 2890,
+  "requests": 1
+ },
+ "MS": {
+  "started": "2026-12-01T07:41:00Z",
+  "pages": 1,
+  "max_page": 1600,
+  "requests": 1
+ },
+ "MO": {
+  "started": "2026-12-01T07:41:06Z",
+  "pages": 1,
+  "max_page": 1116,
+  "requests": 1
+ },
+ "MT": {
+  "started": "2026-12-01T07:41:28Z",
+  "pages": 1,
+  "max_page": 1099,
+  "requests": 1
+ },
+ "NE": {
+  "started": "2026-12-01T07:41:34Z",
+  "pages": 1,
+  "max_page": 464,
+  "requests": 1
+ },
+ "NV": {
+  "started": "2026-12-01T07:41:41Z",
+  "pages": 1,
+  "max_page": 337,
+  "requests": 1
+ },
+ "NH": {
+  "started": "2026-12-01T07:41:48Z",
+  "pages": 0,
+  "max_page": null,
+  "requests": 0
  }
 }
