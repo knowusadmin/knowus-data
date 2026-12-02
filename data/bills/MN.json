@@ -2,7 +2,7 @@
  "jurisdiction": "MN",
  "name": "Minnesota",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-11-13T00:00:51Z",
+ "generatedAt": "2026-12-02T15:36:31Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/mn/bills/",
  "bills": [
@@ -189,6 +189,20 @@
    "passed": true
   },
   {
+   "id": "MN-2025-HF4075",
+   "number": "HF 4075",
+   "title": "Uniform procedure established for imposition, implementation, and oversight of firearm restrictions resulting from certain criminal convictions and judicial orders.",
+   "status": "Effective date 08/01/2026",
+   "date": "2026-08-01",
+   "introduced": "2026-03-09",
+   "sponsor": "Scott",
+   "sponsorPid": "75f1b339-bd9f-4f7c-820b-75812553bde0",
+   "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4075?body=House",
+   "chamber": "House",
+   "classification": [],
+   "passed": true
+  },
+  {
    "id": "MN-2025-HF4063",
    "number": "HF 4063",
    "title": "First aid kit requirements on school buses modified, USDOT numbers required for all school buses, and school buses authorized on public roads for training purposes.",
@@ -212,6 +226,20 @@
    "sponsor": "Kresha",
    "sponsorPid": "3059daef-810c-4917-b6fa-c059312f97bf",
    "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4052?body=House",
+   "chamber": "House",
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "MN-2025-HF3782",
+   "number": "HF 3782",
+   "title": "Chemical irritant used in buildings disclosure required, and commissioner of public safety required to develop a standard form.",
+   "status": "Effective date 08/01/2026",
+   "date": "2026-08-01",
+   "introduced": "2026-02-26",
+   "sponsor": "Moller",
+   "sponsorPid": "3eb5eb9d-cd17-4a48-ac4c-4f7a7b8e133e",
+   "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3782?body=House",
    "chamber": "House",
    "classification": [],
    "passed": true
@@ -367,6 +395,20 @@
    "sponsorPid": "72c6929c-a329-4613-99a0-5e339f5a045f",
    "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1410?body=House",
    "chamber": "House",
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "MN-2025-SF3637",
+   "number": "SF 3637",
+   "title": "Optometrists prescribing of certain window glaze materials authorization clarification provision",
+   "status": "Effective date 07/01/2026",
+   "date": "2026-07-01",
+   "introduced": "2026-02-19",
+   "sponsor": "Howe",
+   "sponsorPid": "971dbd16-363f-4151-a75c-306746aec18e",
+   "url": "https://www.revisor.mn.gov/bills/94/2026/0/SF/3637?body=Senate",
+   "chamber": "Senate",
    "classification": [],
    "passed": true
   },
