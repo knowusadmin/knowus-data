@@ -1,58 +1,4 @@
 {
- "GA": {
-  "started": "2026-12-02T01:00:14Z",
-  "pages": 2,
-  "max_page": 1702,
-  "requests": 2
- },
- "HI": {
-  "started": "2026-12-02T01:00:41Z",
-  "pages": 2,
-  "max_page": 2658,
-  "requests": 2
- },
- "ID": {
-  "started": "2026-12-02T01:00:43Z",
-  "pages": 2,
-  "max_page": 342,
-  "requests": 2
- },
- "IN": {
-  "started": "2026-12-02T01:00:48Z",
-  "pages": 2,
-  "max_page": 626,
-  "requests": 2
- },
- "IA": {
-  "started": "2026-12-02T01:00:55Z",
-  "pages": 2,
-  "max_page": 922,
-  "requests": 2
- },
- "KS": {
-  "started": "2026-12-02T01:01:01Z",
-  "pages": 2,
-  "max_page": 371,
-  "requests": 2
- },
- "KY": {
-  "started": "2026-12-02T01:01:16Z",
-  "pages": 2,
-  "max_page": 754,
-  "requests": 2
- },
- "LA": {
-  "started": "2026-12-02T01:01:19Z",
-  "pages": 2,
-  "max_page": 951,
-  "requests": 2
- },
- "ME": {
-  "started": "2026-12-02T01:01:23Z",
-  "pages": 2,
-  "max_page": 587,
-  "requests": 2
- },
  "MD": {
   "started": "2026-12-02T06:29:37Z",
   "pages": 2,
@@ -5334,5 +5280,59 @@
   "pages": 1,
   "max_page": 1256,
   "requests": 1
+ },
+ "GA": {
+  "started": "2026-12-02T23:09:20Z",
+  "pages": 1,
+  "max_page": 1702,
+  "requests": 1
+ },
+ "HI": {
+  "started": "2026-12-02T23:09:51Z",
+  "pages": 1,
+  "max_page": 2658,
+  "requests": 1
+ },
+ "ID": {
+  "started": "2026-12-02T23:10:03Z",
+  "pages": 1,
+  "max_page": 342,
+  "requests": 1
+ },
+ "IN": {
+  "started": "2026-12-02T23:10:10Z",
+  "pages": 1,
+  "max_page": 626,
+  "requests": 1
+ },
+ "IA": {
+  "started": "2026-12-02T23:10:43Z",
+  "pages": 1,
+  "max_page": 923,
+  "requests": 1
+ },
+ "KS": {
+  "started": "2026-12-02T23:10:45Z",
+  "pages": 1,
+  "max_page": 371,
+  "requests": 1
+ },
+ "KY": {
+  "started": "2026-12-02T23:10:50Z",
+  "pages": 1,
+  "max_page": 754,
+  "requests": 1
+ },
+ "LA": {
+  "started": "2026-12-02T23:11:44Z",
+  "pages": 1,
+  "max_page": 951,
+  "requests": 1
+ },
+ "ME": {
+  "started": "2026-12-02T23:12:01Z",
+  "pages": 0,
+  "max_page": null,
+  "requests": 0
  }
 }
