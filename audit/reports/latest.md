@@ -1,6 +1,6 @@
-# KnowUS site audit — 2026-12-01 20:56 UTC
+# KnowUS site audit — 2026-12-02 03:10 UTC
 
-**1 high · 2 medium · 20 low** — 848 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/46741027945) (screenshots are in the run's artifacts)
+**1 high · 3 medium · 26 low** — 852 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/46799087915) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
@@ -12,13 +12,14 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `data/candidates/photos.json` | jktforak.com | 1 citation(s) of jktforak.com, which data/sources-policy.json does not allow | — |  |
 
-## Medium (2)
+## Medium (3)
 
-### Broken source link — 1
+### Broken source link — 2
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `#/s/MD/local/24031` | https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 | HTTP 404 | — |  |
+| `#/s/TN/local/47185/p70180` | https://www.spartatn.gov/board-mayor-aldermen | HTTP 404 | — |  |
 
 ### Duplicate in list — 1
 
@@ -26,7 +27,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `#/s/OK/leg` | Kevin Hern | Same person listed twice in this state's Congress delegation | 360/390 |  |
 
-## Low (20)
+## Low (26)
 
 ### Console error — 1
 
@@ -40,14 +41,21 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
 
-### Source link unreachable — 2
+### Source link unreachable — 9
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/AL/local/01069` | http://www.houstoncounty.org | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/MN/local/27021/p17630` | http://www.eastgulllake.govoffice.com/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/AR/local/05035/p70430` | https://cityofturrell.com/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/FL/local/12075/p78925` | http://www.yankeetownfl.govoffice2.com | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/GA/local/13153/p60340` | https://perry-ga.gov/government/city-manager | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/NC/local/37101/p24520` | http://www.FourOaks-nc.com | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/NE/local/31081/p18825` | https://giltnerne.com/council | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/OH/local/39035` | https://cuyahogacounty.gov/executive/news/press-releases-archive/2012-press-releases/2019/02/21/county-based-business-preference-program-cre | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/OH/local/39155/p18812` | http://www.cityofcortland.org | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/TX/local/48343/p50316` | https://cityofnaplestx.com/city-staff | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/TX/local/48349/p08788` | https://ci.blooming-grove.tx.us/ | No answer within 20 s (may block automated checks) | — |  |
 
-### Website down (app shows "Website currently down") — 16
+### Website down (app shows "Website currently down") — 15
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
@@ -57,7 +65,6 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/FL/local/12086/p49450` | https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials | HTTP 404 | — |  |
 | `#/s/KS/local/20103/p38650` | https://www.lansingks.org/m/newsflash/home/detail/100 | HTTP 404 | — |  |
 | `#/s/NJ/local/34003/p72420` | https://www.tenaflynj.gov/m/newsflash/home/detail/791 | HTTP 404 | — |  |
-| `#/s/NY/local/36019/t01905485` | https://townofbeekmantownny.gov/town-hall-holiday-closure/ | HTTP 404 | — |  |
 | `#/s/NY/local/36103/p02044` | https://www.amityville.gov/m/newsflash/home/detail/323 | HTTP 404 | — |  |
 | `#/s/OH/local/39093/p40544` | http://www.camdentwp.us/about-kipton-village | HTTP 404 | — |  |
 | `#/s/OH/local/39107/p69540` | http://www.vil.saint-henry.oh.us | HTTP 404 | — |  |
@@ -79,7 +86,6 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/KS/local/20103/p38650` → https://www.lansingks.org/m/newsflash/home/detail/100 (HTTP 404, since 2026-12-01)
 - `#/s/MD/local/24031` → https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 (HTTP 404, since 2026-12-01)
 - `#/s/NJ/local/34003/p72420` → https://www.tenaflynj.gov/m/newsflash/home/detail/791 (HTTP 404, since 2026-11-27)
-- `#/s/NY/local/36019/t01905485` → https://townofbeekmantownny.gov/town-hall-holiday-closure/ (HTTP 404, since 2026-12-01)
 - `#/s/NY/local/36103/p02044` → https://www.amityville.gov/m/newsflash/home/detail/323 (HTTP 404, since 2026-11-29)
 - `#/s/OH/local/39093/p40544` → http://www.camdentwp.us/about-kipton-village (HTTP 404, since 2026-11-23)
 - `#/s/OH/local/39107/p69540` → http://www.vil.saint-henry.oh.us (HTTP 404, since 2026-11-21)
@@ -87,15 +93,16 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/PA/local/42017/t01749120` → http://www.middletownbucks.org (HTTP 404, since 2026-11-11)
 - `#/s/PA/local/42029/t02921480` → http://www.eastmarlborough.org (HTTP 511, since 2026-12-01)
 - `#/s/TN/local/47043/p09880` → http://townofburnstn.net/admin.html (HTTP 404, since 2026-11-21)
+- `#/s/TN/local/47185/p70180` → https://www.spartatn.gov/board-mayor-aldermen (HTTP 404, since 2026-12-02)
 - `#/s/TX/local/48209/p49600` → https://www.mountaincitytx.gov/contact_0 (HTTP 404, since 2026-12-01)
 - `#/s/TX/local/48485/p22984` → http://www.electratexas.org/ (HTTP 404, since 2026-11-16)
 
 ## What was covered
 
-- contact-box links checked: 216
-- source links checked: 5816
-- pages with AI text checked: 556
-- taps tested: 788
+- contact-box links checked: 224
+- source links checked: 5830
+- pages with AI text checked: 562
+- taps tested: 798
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -103,14 +110,14 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - state pages: 18
 - election views: 8
 - election sheets: 16
-- candidate rows: 20
-- candidate profiles: 38
+- candidate rows: 22
+- candidate profiles: 44
 - in-app links spot-checked: 240
 - house members: 120
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 24
+- local officials: 30
 - cities: 14
 - state legislators (from city pages): 28
 - sign-in screen checked: 2
@@ -124,18 +131,18 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 328
-- officials data age (hours): 18
-- last good hourly refresh (hours ago): 0.2
-- bills index age (hours): 0
+- officials data age (hours): 25
+- last good hourly refresh (hours ago): 2
+- bills index age (hours): 2
 - dead links dropped (no longer in the app): 0
-- outbound links known: 28692
-- links the app already labels "Website currently down": 666
+- outbound links known: 29404
+- links the app already labels "Website currently down": 871
 - outbound links checked: 217
 - dead links on the running list: 17
-- outbound links OK: 177
-- outbound links refused bots (401/403/429, not counted as broken): 21
+- outbound links OK: 176
+- outbound links refused bots (401/403/429, not counted as broken): 15
 - cited sources checked: 218301
 - banned citations: 1
-- app status line: "Live data · checked 8:45 PM"
+- app status line: "Live data · checked 3:03 AM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_
