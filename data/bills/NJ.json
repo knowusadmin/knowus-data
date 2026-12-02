@@ -2,7 +2,7 @@
  "jurisdiction": "NJ",
  "name": "New Jersey",
  "session": "2026-2027 Regular Session",
- "generatedAt": "2026-12-01T10:56:28Z",
+ "generatedAt": "2026-12-02T09:54:30Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nj/bills/",
  "bills": [
@@ -241,6 +241,22 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S4703",
+   "number": "S 4703",
+   "title": "Establishes State Seal of Civic Readiness Pilot Program.*",
+   "status": "Reported from Senate Committee as a Substitute, 2nd Reading",
+   "date": "2026-11-30",
+   "introduced": "2026-10-01",
+   "sponsor": "Mukherji, Raj",
+   "sponsorPid": "fe8bf5e4-85ed-423b-b2d8-301f29d3faea",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4703",
+   "chamber": "Senate",
+   "classification": [
+    "reading-2"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S4694",
    "number": "S 4694",
    "title": "\"Michael Kidd-Gilchrist Driver Communication and Disability Protection Act\"; revises and establishes process for designating certain disorders through MVC.",
@@ -257,15 +273,95 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S4640",
+   "number": "S 4640",
+   "title": "Concerns licensing and license renewal of certain aeronautical facilities.*",
+   "status": "Referred to Senate Budget and Appropriations Committee",
+   "date": "2026-11-30",
+   "introduced": "2026-09-28",
+   "sponsor": "Mukherji, Raj",
+   "sponsorPid": "fe8bf5e4-85ed-423b-b2d8-301f29d3faea",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4640",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S4497",
    "number": "S 4497",
-   "title": "Requires safety inspection for certain motor vehicles.",
+   "title": "Requires safety inspection for certain motor vehicles and notification of open recalls at time of inspection.*",
    "status": "Referred to Senate Budget and Appropriations Committee",
    "date": "2026-11-30",
    "introduced": "2026-06-22",
    "sponsor": "Diegnan, Patrick J., Jr.",
    "sponsorPid": null,
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S4497",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S4491",
+   "number": "S 4491",
+   "title": "Requires inspection for pest infestation prior to certain demolitions.",
+   "status": "Reported from Senate Committee as a Substitute, 2nd Reading",
+   "date": "2026-11-30",
+   "introduced": "2026-06-22",
+   "sponsor": "Cruz-Perez, Nilsa I.",
+   "sponsorPid": "b656905a-de58-4d36-b433-276788233b1f",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4491",
+   "chamber": "Senate",
+   "classification": [
+    "reading-2"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S391",
+   "number": "S 391",
+   "title": "Revises \"Homelessness Prevention Program\"; requires new charge for filing of eviction action.",
+   "status": "Referred to Senate Budget and Appropriations Committee",
+   "date": "2026-11-30",
+   "introduced": "2026-01-13",
+   "sponsor": "Stack, Brian P.",
+   "sponsorPid": "6f616307-dafe-44ca-a6b3-5f9516d21f89",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S391",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S3655",
+   "number": "S 3655",
+   "title": "Concerns construction permit requirements for certain work involving asbestos abatement.*",
+   "status": "Reported from Senate Committee with Amendments, 2nd Reading",
+   "date": "2026-11-30",
+   "introduced": "2026-02-24",
+   "sponsor": "Scutari, Nicholas P.",
+   "sponsorPid": "4d47b297-b5f4-4d83-94e6-bb95eb91ecd7",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S3655",
+   "chamber": "Senate",
+   "classification": [
+    "reading-2"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S308",
+   "number": "S 308",
+   "title": "Requires creation of license plates that allow disabled veterans to park in parking spots reserved for persons with disabilities.",
+   "status": "Referred to Senate Military and Veterans' Affairs Committee",
+   "date": "2026-11-30",
+   "introduced": "2026-01-13",
+   "sponsor": "Cruz-Perez, Nilsa I.",
+   "sponsorPid": "b656905a-de58-4d36-b433-276788233b1f",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S308",
    "chamber": "Senate",
    "classification": [
     "referral-committee"
@@ -305,6 +401,38 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S1793",
+   "number": "S 1793",
+   "title": "Establishes Sports Equipment Equity Pilot Program.",
+   "status": "Referred to Senate Budget and Appropriations Committee",
+   "date": "2026-11-30",
+   "introduced": "2026-01-13",
+   "sponsor": "Singleton, Troy",
+   "sponsorPid": "a1c9ec59-4127-4973-b100-f35c30bb817c",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S1793",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S1674",
+   "number": "S 1674",
+   "title": "Prohibits contracts for procurement and licensing of electronic literary materials from including certain provisions.",
+   "status": "Referred to Senate Budget and Appropriations Committee",
+   "date": "2026-11-30",
+   "introduced": "2026-01-13",
+   "sponsor": "Zwicker, Andrew",
+   "sponsorPid": "7782ffcd-73df-41b5-9857-fd7b10953bf3",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S1674",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S159",
    "number": "S 159",
    "title": "Requires NJT to expand or modify routes and hours of certain transportation services and to solicit input from individuals diagnosed with autism.",
@@ -315,6 +443,102 @@
    "sponsorPid": null,
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S159",
    "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S154",
+   "number": "S 154",
+   "title": "Concerns expenses to municipalities for tree purchase, planting, and removal.",
+   "status": "Reported from Senate Committee, 2nd Reading",
+   "date": "2026-11-30",
+   "introduced": "2026-01-13",
+   "sponsor": "Diegnan, Patrick J., Jr.",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S154",
+   "chamber": "Senate",
+   "classification": [
+    "reading-2"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5207",
+   "number": "A 5207",
+   "title": "Expands duties of executive county business official; establishes processes for fiscal review of school districts by executive county superintendent and Commissioner of Education.",
+   "status": "Referred to Senate Budget and Appropriations Committee",
+   "date": "2026-11-30",
+   "introduced": "2026-06-04",
+   "sponsor": "Bagolie, Rosaura",
+   "sponsorPid": "f152f2d6-e4ff-4958-996d-532c310ddef1",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5207",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5206",
+   "number": "A 5206",
+   "title": "Establishes additional procedures for financial oversight and reporting to ensure fiscal stability of school districts.",
+   "status": "Referred to Senate Budget and Appropriations Committee",
+   "date": "2026-11-30",
+   "introduced": "2026-06-04",
+   "sponsor": "Bagolie, Rosaura",
+   "sponsorPid": "f152f2d6-e4ff-4958-996d-532c310ddef1",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5206",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A462",
+   "number": "A 462",
+   "title": "Requires inspection for pest infestation prior to certain demolitions.*",
+   "status": "Reported from Senate Committee, 2nd Reading",
+   "date": "2026-11-30",
+   "introduced": "2026-01-13",
+   "sponsor": "McCoy, Tennille R.",
+   "sponsorPid": "c05a0080-95df-4576-a81c-d509fb4a5063",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A462",
+   "chamber": "House",
+   "classification": [
+    "reading-2"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A4103",
+   "number": "A 4103",
+   "title": "Concerns construction permit requirements for certain work involving asbestos abatement.*",
+   "status": "Reported from Senate Committee with Amendments, 2nd Reading",
+   "date": "2026-11-30",
+   "introduced": "2026-02-19",
+   "sponsor": "Carter, Linda S.",
+   "sponsorPid": "199dd5c8-3ef1-4a2c-9585-9de5def27e98",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4103",
+   "chamber": "House",
+   "classification": [
+    "reading-2"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A3481",
+   "number": "A 3481",
+   "title": "Revises \"Homelessness Prevention Program\"; requires new charge for filing of eviction action.",
+   "status": "Referred to Senate Budget and Appropriations Committee",
+   "date": "2026-11-30",
+   "introduced": "2026-01-13",
+   "sponsor": "Lopez, Yvonne",
+   "sponsorPid": "a0d9e9ac-6ede-4e36-8c9e-f7bd83cc704a",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3481",
+   "chamber": "House",
    "classification": [
     "referral-committee"
    ],
