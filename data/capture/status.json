@@ -1,5 +1,5 @@
 {
- "last": "2026-12-01T13:39:19Z",
+ "last": "2026-12-02T13:36:37Z",
  "runs": [
   {
    "at": "2026-11-11T01:49:35Z",
@@ -815,127 +815,92 @@
    "state": "DE",
    "upload": "nothing new",
    "walled": []
-  }
- ],
- "today": "2026-12-01",
- "upcoming": [
-  {
-   "date": "2026-12-01",
-   "daysLeft": 0,
-   "name": "General Runoff Election (and nonpartisan runoffs)",
-   "state": "AR"
   },
   {
+   "at": "2026-12-02T13:36:37Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T45",
+   "election": "2027-01-16",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [],
+   "needsPage": [
+    "DE Dept of Elections: sample ballot per election district (RD-ED) HTML pages: its template is for general elections only"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 1,
+   "state": "DE",
+   "upload": "nothing new",
+   "walled": []
+  }
+ ],
+ "today": "2026-12-02",
+ "upcoming": [
+  {
    "date": "2026-12-05",
-   "daysLeft": 4,
+   "daysLeft": 3,
    "name": "Dagsboro Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-02",
-   "daysLeft": 32,
+   "daysLeft": 31,
    "name": "Ellendale Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-11",
-   "daysLeft": 41,
+   "daysLeft": 40,
    "name": "Magnolia Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-16",
-   "daysLeft": 46,
+   "daysLeft": 45,
    "name": "Greenwood Municipal Election",
    "state": "DE"
   },
   {
-   "date": "2026-12-01",
-   "daysLeft": 0,
-   "name": "Cutler Bay Runoff election (Miami-Dade County)",
-   "state": "FL"
-  },
-  {
-   "date": "2026-12-01",
-   "daysLeft": 0,
-   "name": "Medley Runoff election (Miami-Dade County)",
-   "state": "FL"
-  },
-  {
-   "date": "2026-12-01",
-   "daysLeft": 0,
-   "name": "North Miami Runoff election (Miami-Dade County)",
-   "state": "FL"
-  },
-  {
-   "date": "2026-12-01",
-   "daysLeft": 0,
-   "name": "North Miami Beach Runoff election (Miami-Dade County)",
-   "state": "FL"
-  },
-  {
-   "date": "2026-12-01",
-   "daysLeft": 0,
-   "name": "Palmetto Bay Runoff election (Miami-Dade County)",
-   "state": "FL"
-  },
-  {
-   "date": "2026-12-01",
-   "daysLeft": 0,
-   "name": "South Miami Runoff election (Miami-Dade County)",
-   "state": "FL"
-  },
-  {
-   "date": "2026-12-01",
-   "daysLeft": 0,
-   "name": "Sunny Isles Beach Runoff election (Miami-Dade County)",
-   "state": "FL"
-  },
-  {
    "date": "2026-12-08",
-   "daysLeft": 7,
+   "daysLeft": 6,
    "name": "City of Lawtey Municipal election (Bradford County)",
    "state": "FL"
   },
   {
    "date": "2026-12-08",
-   "daysLeft": 7,
+   "daysLeft": 6,
    "name": "Doral Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
    "date": "2026-12-08",
-   "daysLeft": 7,
+   "daysLeft": 6,
    "name": "Opa-Locka Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
-   "date": "2026-12-01",
-   "daysLeft": 0,
-   "name": "General Election Runoff",
-   "state": "GA"
-  },
-  {
    "date": "2026-12-12",
-   "daysLeft": 11,
+   "daysLeft": 10,
    "name": "Open U.S. Representative General / Open General / Special Primary (SD 14)",
    "state": "LA"
   },
   {
    "date": "2027-01-09",
-   "daysLeft": 39,
+   "daysLeft": 38,
    "name": "Special General — State Senate District 14",
    "state": "LA"
   },
   {
    "date": "2027-01-26",
-   "daysLeft": 56,
+   "daysLeft": 55,
    "name": "Special School Election (January)",
    "state": "NJ"
   },
   {
    "date": "2026-12-12",
-   "daysLeft": 11,
+   "daysLeft": 10,
    "name": "Runoff Elections from the Nov 3, 2026 uniform election (local political subdivisions)",
    "state": "TX"
   }
