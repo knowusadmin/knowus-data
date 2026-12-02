@@ -1,6 +1,6 @@
-# KnowUS site audit — 2026-12-02 03:10 UTC
+# KnowUS site audit — 2026-12-02 09:16 UTC
 
-**1 high · 3 medium · 26 low** — 852 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/46799087915) (screenshots are in the run's artifacts)
+**1 high · 5 medium · 18 low** — 862 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/46847982650) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
@@ -12,14 +12,15 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `data/candidates/photos.json` | jktforak.com | 1 citation(s) of jktforak.com, which data/sources-policy.json does not allow | — |  |
 
-## Medium (3)
+## Medium (5)
 
-### Broken source link — 2
+### Broken source link — 3
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `#/s/MD/local/24031` | https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 | HTTP 404 | — |  |
 | `#/s/TN/local/47185/p70180` | https://www.spartatn.gov/board-mayor-aldermen | HTTP 404 | — |  |
+| `#/s/UT/local/49011/p74480` | https://sunsetut.gov/mayor-and-city-council/ | HTTP 404 | — |  |
 
 ### Duplicate in list — 1
 
@@ -27,7 +28,13 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `#/s/OK/leg` | Kevin Hern | Same person listed twice in this state's Congress delegation | 360/390 |  |
 
-## Low (26)
+### Source link server error — 1
+
+| Route | Element | Problem | Width | Screenshot |
+|---|---|---|---|---|
+| `#/s/PA/local/42029/t02921480` | http://www.eastmarlborough.org | HTTP 511 (twice) | — |  |
+
+## Low (18)
 
 ### Console error — 1
 
@@ -41,19 +48,11 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
 
-### Source link unreachable — 9
+### Source link unreachable — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/AR/local/05035/p70430` | https://cityofturrell.com/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/FL/local/12075/p78925` | http://www.yankeetownfl.govoffice2.com | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/GA/local/13153/p60340` | https://perry-ga.gov/government/city-manager | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/NC/local/37101/p24520` | http://www.FourOaks-nc.com | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/NE/local/31081/p18825` | https://giltnerne.com/council | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/OH/local/39035` | https://cuyahogacounty.gov/executive/news/press-releases-archive/2012-press-releases/2019/02/21/county-based-business-preference-program-cre | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/OH/local/39155/p18812` | http://www.cityofcortland.org | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/TX/local/48343/p50316` | https://cityofnaplestx.com/city-staff | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/TX/local/48349/p08788` | https://ci.blooming-grove.tx.us/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/GA/local/13081` | http://www.crispcounty.com | No answer within 20 s (may block automated checks) | — |  |
 
 ### Website down (app shows "Website currently down") — 15
 
@@ -70,12 +69,12 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/OH/local/39107/p69540` | http://www.vil.saint-henry.oh.us | HTTP 404 | — |  |
 | `#/s/PA/local/42011/t01165320` | http://www.co.berks.pa.us/Muni/robeson/Pages/ | HTTP 404 | — |  |
 | `#/s/PA/local/42017/t01749120` | http://www.middletownbucks.org | HTTP 404 | — |  |
-| `#/s/PA/local/42029/t02921480` | http://www.eastmarlborough.org | HTTP 511 | — |  |
 | `#/s/TN/local/47043/p09880` | http://townofburnstn.net/admin.html | HTTP 404 | — |  |
 | `#/s/TX/local/48209/p49600` | https://www.mountaincitytx.gov/contact_0 | HTTP 404 | — |  |
 | `#/s/TX/local/48485/p22984` | http://www.electratexas.org/ | HTTP 404 | — |  |
+| `#/s/WA/local/53033/p45005` | https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit | HTTP 404 | — |  |
 
-## Dead source links on the running list (17)
+## Dead source links on the running list (19)
 
 Every link here answered 404/410 or a server error; each run re-checks them and drops the ones that work again. Full list: `audit/reports/dead-links.json`.
 
@@ -96,13 +95,15 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/TN/local/47185/p70180` → https://www.spartatn.gov/board-mayor-aldermen (HTTP 404, since 2026-12-02)
 - `#/s/TX/local/48209/p49600` → https://www.mountaincitytx.gov/contact_0 (HTTP 404, since 2026-12-01)
 - `#/s/TX/local/48485/p22984` → http://www.electratexas.org/ (HTTP 404, since 2026-11-16)
+- `#/s/UT/local/49011/p74480` → https://sunsetut.gov/mayor-and-city-council/ (HTTP 404, since 2026-12-02)
+- `#/s/WA/local/53033/p45005` → https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit (HTTP 404, since 2026-12-02)
 
 ## What was covered
 
-- contact-box links checked: 224
-- source links checked: 5830
-- pages with AI text checked: 562
-- taps tested: 798
+- contact-box links checked: 232
+- source links checked: 5810
+- pages with AI text checked: 566
+- taps tested: 814
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -117,7 +118,7 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 30
+- local officials: 34
 - cities: 14
 - state legislators (from city pages): 28
 - sign-in screen checked: 2
@@ -131,18 +132,17 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 328
-- officials data age (hours): 25
-- last good hourly refresh (hours ago): 2
-- bills index age (hours): 2
+- officials data age (hours): 31
+- bills index age (hours): 3
 - dead links dropped (no longer in the app): 0
-- outbound links known: 29404
-- links the app already labels "Website currently down": 871
+- outbound links known: 29376
+- links the app already labels "Website currently down": 567
 - outbound links checked: 217
-- dead links on the running list: 17
-- outbound links OK: 176
-- outbound links refused bots (401/403/429, not counted as broken): 15
+- dead links on the running list: 19
+- outbound links OK: 174
+- outbound links refused bots (401/403/429, not counted as broken): 23
 - cited sources checked: 218301
 - banned citations: 1
-- app status line: "Live data · checked 3:03 AM"
+- app status line: "Live data · checked 9:09 AM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_

@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-02T03:10:23.295Z",
+ "generatedAt": "2026-12-02T09:16:16.811Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46799087915",
- "pagesChecked": 852,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46847982650",
+ "pagesChecked": 862,
  "longestShardSeconds": 400,
  "shardsMissing": [],
  "counts": {
   "high": 1,
-  "medium": 3,
-  "low": 26
+  "medium": 5,
+  "low": 18
  },
  "coverage": {
-  "contact-box links checked": 224,
-  "source links checked": 5830,
-  "pages with AI text checked": 562,
-  "taps tested": 798,
+  "contact-box links checked": 232,
+  "source links checked": 5810,
+  "pages with AI text checked": 566,
+  "taps tested": 814,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -29,7 +29,7 @@
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 30,
+  "local officials": 34,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -43,20 +43,19 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 25,
-  "last good hourly refresh (hours ago)": 2,
-  "bills index age (hours)": 2,
+  "officials data age (hours)": 31,
+  "bills index age (hours)": 3,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 29404,
-  "links the app already labels \"Website currently down\"": 871,
+  "outbound links known": 29376,
+  "links the app already labels \"Website currently down\"": 567,
   "outbound links checked": 217,
-  "dead links on the running list": 17,
-  "outbound links OK": 176,
-  "outbound links refused bots (401/403/429, not counted as broken)": 15,
+  "dead links on the running list": 19,
+  "outbound links OK": 174,
+  "outbound links refused bots (401/403/429, not counted as broken)": 23,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 3:03 AM",
+ "appStatusLine": "Live data · checked 9:09 AM",
  "issues": [
   {
    "severity": "high",
@@ -87,6 +86,15 @@
   },
   {
    "severity": "medium",
+   "type": "Broken source link",
+   "route": "#/s/UT/local/49011/p74480",
+   "element": "https://sunsetut.gov/mayor-and-city-council/",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "medium",
    "type": "Duplicate in list",
    "route": "#/s/OK/leg",
    "element": "Kevin Hern",
@@ -95,6 +103,15 @@
     360,
     390
    ],
+   "screenshot": null
+  },
+  {
+   "severity": "medium",
+   "type": "Source link server error",
+   "route": "#/s/PA/local/42029/t02921480",
+   "element": "http://www.eastmarlborough.org",
+   "error": "HTTP 511 (twice)",
+   "viewports": [],
    "screenshot": null
   },
   {
@@ -124,80 +141,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/AR/local/05035/p70430",
-   "element": "https://cityofturrell.com/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/FL/local/12075/p78925",
-   "element": "http://www.yankeetownfl.govoffice2.com",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/GA/local/13153/p60340",
-   "element": "https://perry-ga.gov/government/city-manager",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/NC/local/37101/p24520",
-   "element": "http://www.FourOaks-nc.com",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/NE/local/31081/p18825",
-   "element": "https://giltnerne.com/council",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/OH/local/39035",
-   "element": "https://cuyahogacounty.gov/executive/news/press-releases-archive/2012-press-releases/2019/02/21/county-based-business-preference-program-created",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/OH/local/39155/p18812",
-   "element": "http://www.cityofcortland.org",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/TX/local/48343/p50316",
-   "element": "https://cityofnaplestx.com/city-staff",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/TX/local/48349/p08788",
-   "element": "https://ci.blooming-grove.tx.us/",
+   "route": "#/s/GA/local/13081",
+   "element": "http://www.crispcounty.com",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -304,15 +249,6 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/PA/local/42029/t02921480",
-   "element": "http://www.eastmarlborough.org",
-   "error": "HTTP 511",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/TN/local/47043/p09880",
    "element": "http://townofburnstn.net/admin.html",
    "error": "HTTP 404",
@@ -333,6 +269,15 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/TX/local/48485/p22984",
    "element": "http://www.electratexas.org/",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/WA/local/53033/p45005",
+   "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -456,6 +401,20 @@
    "status": 404,
    "route": "#/s/TX/local/48485/p22984",
    "firstSeen": "2026-11-16",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "url": "https://sunsetut.gov/mayor-and-city-council/",
+   "status": 404,
+   "route": "#/s/UT/local/49011/p74480",
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02"
   }
  ]

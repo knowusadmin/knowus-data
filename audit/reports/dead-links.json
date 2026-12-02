@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T03:00:21.341Z",
+ "updated": "2026-12-02T09:10:10.393Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 17,
+ "count": 19,
  "links": [
   {
    "url": "https://www.janjonesforgeorgia.com/",
@@ -120,6 +120,20 @@
    "status": 404,
    "route": "#/s/TX/local/48485/p22984",
    "firstSeen": "2026-11-16",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "url": "https://sunsetut.gov/mayor-and-city-council/",
+   "status": 404,
+   "route": "#/s/UT/local/49011/p74480",
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02"
   }
  ]
