@@ -1,13 +1,20 @@
 {
- "updated": "2026-12-02T09:10:10.393Z",
+ "updated": "2026-12-02T14:58:43.892Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 19,
+ "count": 20,
  "links": [
   {
    "url": "https://www.janjonesforgeorgia.com/",
    "status": 404,
    "route": "#/p/p117/positions",
    "firstSeen": "2026-11-21",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "url": "https://www.englewoodco.gov/government/city-council",
+   "status": 404,
+   "route": "#/s/CO/local/08005/p24785",
+   "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02"
   },
   {

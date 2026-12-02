@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-02T09:16:16.811Z",
+ "generatedAt": "2026-12-02T15:06:34.758Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46847982650",
- "pagesChecked": 862,
- "longestShardSeconds": 400,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46908586790",
+ "pagesChecked": 868,
+ "longestShardSeconds": 407,
  "shardsMissing": [],
  "counts": {
   "high": 1,
-  "medium": 5,
-  "low": 18
+  "medium": 4,
+  "low": 20
  },
  "coverage": {
-  "contact-box links checked": 232,
-  "source links checked": 5810,
-  "pages with AI text checked": 566,
-  "taps tested": 814,
+  "contact-box links checked": 274,
+  "source links checked": 5978,
+  "pages with AI text checked": 574,
+  "taps tested": 832,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -22,14 +22,14 @@
   "state pages": 18,
   "election views": 8,
   "election sheets": 16,
-  "candidate rows": 22,
-  "candidate profiles": 44,
+  "candidate rows": 20,
+  "candidate profiles": 40,
   "in-app links spot-checked": 240,
   "house members": 120,
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 34,
+  "local officials": 42,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -39,23 +39,24 @@
   "learn/role pages": 16,
   "bills": 24,
   "exec orders": 10,
-  "full profiles scanned": 151,
+  "full profiles scanned": 150,
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 31,
-  "bills index age (hours)": 3,
+  "officials data age (hours)": 37,
+  "last good hourly refresh (hours ago)": 5,
+  "bills index age (hours)": 2,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 29376,
-  "links the app already labels \"Website currently down\"": 567,
-  "outbound links checked": 217,
-  "dead links on the running list": 19,
-  "outbound links OK": 174,
-  "outbound links refused bots (401/403/429, not counted as broken)": 23,
+  "outbound links known": 28713,
+  "links the app already labels \"Website currently down\"": 577,
+  "outbound links checked": 219,
+  "dead links on the running list": 20,
+  "outbound links OK": 179,
+  "outbound links refused bots (401/403/429, not counted as broken)": 19,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 9:09 AM",
+ "appStatusLine": "Live data · checked 2:57 PM",
  "issues": [
   {
    "severity": "high",
@@ -71,15 +72,6 @@
    "type": "Broken source link",
    "route": "#/s/MD/local/24031",
    "element": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/TN/local/47185/p70180",
-   "element": "https://www.spartatn.gov/board-mayor-aldermen",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -141,8 +133,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/GA/local/13081",
-   "element": "http://www.crispcounty.com",
+   "route": "#/s/OH/local/39035",
+   "element": "https://cuyahogacounty.gov/executive/news/press-releases-archive/2025-press-releases/2025/11/19/cuyahoga-county-expands-taxpayer-assistance-program",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -152,6 +144,15 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/p/p117/positions",
    "element": "https://www.janjonesforgeorgia.com/",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/CO/local/08005/p24785",
+   "element": "https://www.englewoodco.gov/government/city-council",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -258,6 +259,15 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/TN/local/47185/p70180",
+   "element": "https://www.spartatn.gov/board-mayor-aldermen",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/TX/local/48209/p49600",
    "element": "https://www.mountaincitytx.gov/contact_0",
    "error": "HTTP 404",
@@ -289,6 +299,13 @@
    "status": 404,
    "route": "#/p/p117/positions",
    "firstSeen": "2026-11-21",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "url": "https://www.englewoodco.gov/government/city-council",
+   "status": 404,
+   "route": "#/s/CO/local/08005/p24785",
+   "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02"
   },
   {
