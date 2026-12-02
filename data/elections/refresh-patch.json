@@ -1,33 +1,18 @@
 {
- "builtAt": "2026-12-01T23:36:38Z",
+ "builtAt": "2026-12-02T06:04:57Z",
  "site": "https://knowus.sites.tab.bot",
  "senate": {},
- "gov": {
-  "CT": {
-   "votes": {
-    "Ned Lamont": 772250,
-    "Ryan Fazio": 524233,
-    "Zenobia Adgers": 28,
-    "L. Lee Whitnum": 19,
-    "Christian Noe": 18
-   },
-   "src": {
-    "url": "https://ctemspublic.tgstg.net/",
-    "fetchedAt": "2026-12-01T23:36:38Z"
-   }
-  }
- },
+ "gov": {},
  "house": {
-  "CT": {
+  "WA": {
    "5": {
     "votes": {
-     "Jahana Hayes": 146370,
-     "Chris Shea": 106670,
-     "Jonathan DeBarros": 62
+     "Michael Baumgartner": 173037,
+     "Carmela Conroy": 157742
     },
     "src": {
-     "url": "https://ctemspublic.tgstg.net/",
-     "fetchedAt": "2026-12-01T23:36:38Z"
+     "url": "https://results.votewa.gov/results/public/washington/20261103",
+     "fetchedAt": "2026-12-02T06:04:57Z"
     }
    }
   }
