@@ -2,7 +2,7 @@
  "jurisdiction": "RI",
  "name": "Rhode Island",
  "session": "2026 Regular Session",
- "generatedAt": "2026-12-01T16:24:32Z",
+ "generatedAt": "2026-12-02T12:34:18Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ri/bills/",
  "bills": [
@@ -10,15 +10,15 @@
    "id": "RI-2026-SR3373",
    "number": "SR 3373",
    "title": "SENATE RESOLUTION EXPRESSING DEEPEST CONDOLENCES ON THE PASSING OF ROSALIE M. RAYMOND",
-   "status": "11/30/2026 Placed on the Senate Consent Calendar (12/01/2026)",
-   "date": "2026-11-30",
+   "status": "12/01/2026 Senate read and passed",
+   "date": "2026-12-01",
    "introduced": "2026-11-30",
    "sponsor": "Sosnowski",
    "sponsorPid": "c5757781-d437-4b9b-b7a1-9bb96c9b74ab",
    "url": "https://status.rilegislature.gov/",
    "chamber": "Senate",
    "classification": [
-    "reading-3"
+    "passage"
    ],
    "passed": false
   },
@@ -26,15 +26,61 @@
    "id": "RI-2026-SB2260",
    "number": "SB 2260",
    "title": "AN ACT RELATING TO HEALTH AND SAFETY -- BUILDING BENCHMARKING AND REPORTING ACT OF 2026",
-   "status": "11/27/2026 Placed on Senate Calendar (12/01/2026)",
-   "date": "2026-11-27",
+   "status": "12/01/2026 Effective Notwithstanding Governor's veto",
+   "date": "2026-12-01",
    "introduced": "2026-01-23",
    "sponsor": "Kallman",
    "sponsorPid": "2cd8c21d-f576-4060-a311-0459e01ffef6",
    "url": "https://status.rilegislature.gov/",
    "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "RI-2026-HR8641",
+   "number": "HR 8641",
+   "title": "HOUSE RESOLUTION EXPRESSING CONDOLENCES ON THE PASSING OF PAUL A. MACDONALD",
+   "status": "12/01/2026 House read and passed",
+   "date": "2026-12-01",
+   "introduced": "2026-12-01",
+   "sponsor": "Newberry",
+   "sponsorPid": "397f8729-c37c-4882-af7e-d7235e9f06f2",
+   "url": "https://status.rilegislature.gov/",
+   "chamber": "House",
    "classification": [
-    "reading-3"
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "RI-2026-HR8640",
+   "number": "HR 8640",
+   "title": "HOUSE RESOLUTION EXPRESSING SYMPATHY ON THE PASSING OF MILAN T. AZAR",
+   "status": "12/01/2026 House read and passed",
+   "date": "2026-12-01",
+   "introduced": "2026-12-01",
+   "sponsor": "Solomon",
+   "sponsorPid": "0b700db6-fe30-4fb4-a988-05ae0d618720",
+   "url": "https://status.rilegislature.gov/",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "RI-2026-HR8639",
+   "number": "HR 8639",
+   "title": "HOUSE RESOLUTION RECOGNIZING NICOLE F. MCCARTY, ESQ., FOR HER MANY YEARS OF SERVICE TO THE GENERAL ASSEMBLY AND CONGRATULATING NICOLE ON THE OCCASION OF HER APPOINTMENT AS MAGISTRATE OF THE RHODE ISLAND TRAFFIC TRIBUNAL",
+   "status": "12/01/2026 House read and passed",
+   "date": "2026-12-01",
+   "introduced": "2026-12-01",
+   "sponsor": "Solomon",
+   "sponsorPid": "0b700db6-fe30-4fb4-a988-05ae0d618720",
+   "url": "https://status.rilegislature.gov/",
+   "chamber": "House",
+   "classification": [
+    "passage"
    ],
    "passed": false
   },
@@ -42,16 +88,14 @@
    "id": "RI-2026-HB7183",
    "number": "HB 7183",
    "title": "AN ACT RELATING TO HEALTH AND SAFETY -- BUILDING BENCHMARKING AND REPORTING ACT OF 2026",
-   "status": "11/27/2026 Placed on House Calendar (12/01/2026)",
-   "date": "2026-11-27",
+   "status": "12/01/2026 Effective Notwithstanding Governor's veto",
+   "date": "2026-12-01",
    "introduced": "2026-01-21",
    "sponsor": "Kislak",
    "sponsorPid": "dd5636ac-e9a1-4d98-8f21-6376b8977706",
    "url": "https://status.rilegislature.gov/",
    "chamber": "House",
-   "classification": [
-    "reading-3"
-   ],
+   "classification": [],
    "passed": false
   },
   {
