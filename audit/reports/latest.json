@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-02T15:06:34.758Z",
+ "generatedAt": "2026-12-02T20:48:08.226Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46908586790",
- "pagesChecked": 868,
- "longestShardSeconds": 407,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/46965995506",
+ "pagesChecked": 862,
+ "longestShardSeconds": 395,
  "shardsMissing": [],
  "counts": {
   "high": 1,
-  "medium": 4,
-  "low": 20
+  "medium": 2,
+  "low": 22
  },
  "coverage": {
-  "contact-box links checked": 274,
-  "source links checked": 5978,
-  "pages with AI text checked": 574,
-  "taps tested": 832,
+  "contact-box links checked": 224,
+  "source links checked": 5952,
+  "pages with AI text checked": 568,
+  "taps tested": 818,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -22,14 +22,14 @@
   "state pages": 18,
   "election views": 8,
   "election sheets": 16,
-  "candidate rows": 20,
-  "candidate profiles": 40,
+  "candidate rows": 22,
+  "candidate profiles": 44,
   "in-app links spot-checked": 240,
   "house members": 120,
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 42,
+  "local officials": 36,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -39,24 +39,24 @@
   "learn/role pages": 16,
   "bills": 24,
   "exec orders": 10,
-  "full profiles scanned": 150,
+  "full profiles scanned": 151,
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 37,
-  "last good hourly refresh (hours ago)": 5,
-  "bills index age (hours)": 2,
+  "officials data age (hours)": 0,
+  "last good hourly refresh (hours ago)": 0.2,
+  "bills index age (hours)": 0,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28713,
-  "links the app already labels \"Website currently down\"": 577,
-  "outbound links checked": 219,
-  "dead links on the running list": 20,
-  "outbound links OK": 179,
-  "outbound links refused bots (401/403/429, not counted as broken)": 19,
+  "outbound links known": 28779,
+  "links the app already labels \"Website currently down\"": 582,
+  "outbound links checked": 220,
+  "dead links on the running list": 21,
+  "outbound links OK": 176,
+  "outbound links refused bots (401/403/429, not counted as broken)": 22,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 2:57 PM",
+ "appStatusLine": "Updated 8:26 PM · hourly check of official sources",
  "issues": [
   {
    "severity": "high",
@@ -74,27 +74,6 @@
    "element": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397",
    "error": "HTTP 404",
    "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/UT/local/49011/p74480",
-   "element": "https://sunsetut.gov/mayor-and-city-council/",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Duplicate in list",
-   "route": "#/s/OK/leg",
-   "element": "Kevin Hern",
-   "error": "Same person listed twice in this state's Congress delegation",
-   "viewports": [
-    360,
-    390
-   ],
    "screenshot": null
   },
   {
@@ -133,8 +112,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/OH/local/39035",
-   "element": "https://cuyahogacounty.gov/executive/news/press-releases-archive/2025-press-releases/2025/11/19/cuyahoga-county-expands-taxpayer-assistance-program",
+   "route": "#/s/AL/local/01095/p21328",
+   "element": "https://www.douglasal.com/town-government/town-council/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -144,6 +123,15 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/p/p117/positions",
    "element": "https://www.janjonesforgeorgia.com/",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/p/p120/positions",
+   "element": "https://www.gasupreme.us/02-27-2025-nels-peterson-to-become-new-chief-justice/",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -286,6 +274,15 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/UT/local/49011/p74480",
+   "element": "https://sunsetut.gov/mayor-and-city-council/",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/WA/local/53033/p45005",
    "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "error": "HTTP 404",
@@ -299,6 +296,13 @@
    "status": 404,
    "route": "#/p/p117/positions",
    "firstSeen": "2026-11-21",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "url": "https://www.gasupreme.us/02-27-2025-nels-peterson-to-become-new-chief-justice/",
+   "status": 404,
+   "route": "#/p/p120/positions",
+   "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02"
   },
   {

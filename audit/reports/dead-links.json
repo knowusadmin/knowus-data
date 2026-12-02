@@ -1,13 +1,20 @@
 {
- "updated": "2026-12-02T14:58:43.892Z",
+ "updated": "2026-12-02T20:42:45.505Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 20,
+ "count": 21,
  "links": [
   {
    "url": "https://www.janjonesforgeorgia.com/",
    "status": 404,
    "route": "#/p/p117/positions",
    "firstSeen": "2026-11-21",
+   "lastSeen": "2026-12-02"
+  },
+  {
+   "url": "https://www.gasupreme.us/02-27-2025-nels-peterson-to-become-new-chief-justice/",
+   "status": 404,
+   "route": "#/p/p120/positions",
+   "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02"
   },
   {
