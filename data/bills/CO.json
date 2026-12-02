@@ -2,7 +2,7 @@
  "jurisdiction": "CO",
  "name": "Colorado",
  "session": "2026 Regular Session",
- "generatedAt": "2026-11-26T19:27:08Z",
+ "generatedAt": "2026-12-02T20:26:27Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/co/bills/",
  "bills": [
@@ -47,6 +47,22 @@
    "introduced": "2026-05-05",
    "sponsor": "J. Bacon",
    "url": "https://leg.colorado.gov/bills/HB26-1431",
+   "chamber": "House",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "CO-2026A-HB1430",
+   "number": "HB 1430",
+   "title": "Transportation Funding Adjustments",
+   "status": "Governor Signed",
+   "date": "2026-06-04",
+   "introduced": "2026-05-01",
+   "sponsor": "A. Boesenecker",
+   "sponsorPid": "278f042b-4fe3-4325-ad59-bc240e4fda0c",
+   "url": "https://leg.colorado.gov/bills/HB26-1430",
    "chamber": "House",
    "classification": [
     "executive-signature"
@@ -191,6 +207,22 @@
    "sponsor": "K. Brown",
    "sponsorPid": "f376a75e-e0b0-4bf7-95b1-0931ade3bdb8",
    "url": "https://leg.colorado.gov/bills/HB26-1409",
+   "chamber": "House",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "CO-2026A-HB1405",
+   "number": "HB 1405",
+   "title": "Cash Fund Transfers to General Fund",
+   "status": "Governor Signed",
+   "date": "2026-06-04",
+   "introduced": "2026-04-02",
+   "sponsor": "K. Brown",
+   "sponsorPid": "f376a75e-e0b0-4bf7-95b1-0931ade3bdb8",
+   "url": "https://leg.colorado.gov/bills/HB26-1405",
    "chamber": "House",
    "classification": [
     "executive-signature"
