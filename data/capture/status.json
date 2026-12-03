@@ -1,5 +1,5 @@
 {
- "last": "2026-12-02T13:36:37Z",
+ "last": "2026-12-03T13:41:06Z",
  "runs": [
   {
    "at": "2026-11-11T01:49:35Z",
@@ -834,73 +834,134 @@
    "state": "DE",
    "upload": "nothing new",
    "walled": []
+  },
+  {
+   "at": "2026-12-03T13:41:06Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T2",
+   "election": "2026-12-05",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [],
+   "needsPage": [
+    "DE Dept of Elections: sample ballot per election district (RD-ED) HTML pages: its template is for general elections only"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 1,
+   "state": "DE",
+   "upload": "nothing new",
+   "walled": []
+  },
+  {
+   "at": "2026-12-03T13:41:06Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T5",
+   "election": "2026-12-08",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [
+    "Florida voter lookup (state)"
+   ],
+   "needsPage": [
+    "Miami-Dade: Countywide sample ballot + master ballot + municipal sample ballots (elections library): its template is for general elections only"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 3,
+   "state": "FL",
+   "upload": "nothing new",
+   "walled": [
+    "Miami-Dade: sample ballots (per-election pages)"
+   ]
+  },
+  {
+   "at": "2026-12-03T13:41:06Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T30",
+   "election": "2027-01-02",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [],
+   "needsPage": [
+    "DE Dept of Elections: sample ballot per election district (RD-ED) HTML pages: its template is for general elections only"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 1,
+   "state": "DE",
+   "upload": "nothing new",
+   "walled": []
   }
  ],
- "today": "2026-12-02",
+ "today": "2026-12-03",
  "upcoming": [
   {
    "date": "2026-12-05",
-   "daysLeft": 3,
+   "daysLeft": 2,
    "name": "Dagsboro Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-02",
-   "daysLeft": 31,
+   "daysLeft": 30,
    "name": "Ellendale Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-11",
-   "daysLeft": 40,
+   "daysLeft": 39,
    "name": "Magnolia Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-16",
-   "daysLeft": 45,
+   "daysLeft": 44,
    "name": "Greenwood Municipal Election",
    "state": "DE"
   },
   {
    "date": "2026-12-08",
-   "daysLeft": 6,
+   "daysLeft": 5,
    "name": "City of Lawtey Municipal election (Bradford County)",
    "state": "FL"
   },
   {
    "date": "2026-12-08",
-   "daysLeft": 6,
+   "daysLeft": 5,
    "name": "Doral Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
    "date": "2026-12-08",
-   "daysLeft": 6,
+   "daysLeft": 5,
    "name": "Opa-Locka Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
    "date": "2026-12-12",
-   "daysLeft": 10,
+   "daysLeft": 9,
    "name": "Open U.S. Representative General / Open General / Special Primary (SD 14)",
    "state": "LA"
   },
   {
    "date": "2027-01-09",
-   "daysLeft": 38,
+   "daysLeft": 37,
    "name": "Special General — State Senate District 14",
    "state": "LA"
   },
   {
    "date": "2027-01-26",
-   "daysLeft": 55,
+   "daysLeft": 54,
    "name": "Special School Election (January)",
    "state": "NJ"
   },
   {
    "date": "2026-12-12",
-   "daysLeft": 10,
+   "daysLeft": 9,
    "name": "Runoff Elections from the Nov 3, 2026 uniform election (local political subdivisions)",
    "state": "TX"
   }
