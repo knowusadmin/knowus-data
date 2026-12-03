@@ -2,7 +2,7 @@
  "jurisdiction": "MI",
  "name": "Michigan",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-12-03T03:54:32Z",
+ "generatedAt": "2026-12-03T12:41:14Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/mi/bills/",
  "bills": [
@@ -121,6 +121,70 @@
    "passed": false
   },
   {
+   "id": "MI-2025-HR393",
+   "number": "HR 393",
+   "title": "A resolution of tribute for the Honorable Thomas E. Kuhn.",
+   "status": "adopted",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Matt Hall",
+   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0393",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HR392",
+   "number": "HR 392",
+   "title": "A resolution of tribute for the Honorable Steve Frisbie.",
+   "status": "adopted",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Matt Hall",
+   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0392",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HR387",
+   "number": "HR 387",
+   "title": "A resolution of tribute for the Honorable Donavan McKinney.",
+   "status": "adopted",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Matt Hall",
+   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0387",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HR384",
+   "number": "HR 384",
+   "title": "A resolution to urge the federal government to report on the abduction of Ukrainian children by the Russian Federation and assist in their return.",
+   "status": "referred to Committee on Families and Veterans",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Gregory Markkanen",
+   "sponsorPid": "a3b57cdd-ae52-49af-9456-bc1f212fe970",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0384",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "MI-2025-HB6456",
    "number": "HB 6456",
    "title": "Individual income tax: other; sunset and maximum account limit for first-time home buyer accounts; modify and increase. Amends secs. 5 & 11 of 2022 PA 6 (MCL 565.1005 & 565.1011).",
@@ -158,6 +222,20 @@
    "sponsor": "Tom Kunse",
    "sponsorPid": "462dc80a-8642-40d7-9c22-f6234da5451e",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6176",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB6175",
+   "number": "HB 6175",
+   "title": "Education: other; alternative academic performance rating and report card system; provide for. Amends 1976 PA 451 (MCL 380.1 - 380.1852) by adding sec. 1280h.",
+   "status": "referred to second reading",
+   "date": "2026-12-02",
+   "introduced": "2026-07-03",
+   "sponsor": "Tom Kunse",
+   "sponsorPid": "462dc80a-8642-40d7-9c22-f6234da5451e",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6175",
    "chamber": "House",
    "classification": [],
    "passed": false
@@ -289,6 +367,20 @@
    "passed": false
   },
   {
+   "id": "MI-2025-HB5100",
+   "number": "HB 5100",
+   "title": "Economic development: other; regional convention facility authority board requirements; modify. Amends sec. 11 of 2008 PA 554 (MCL 141.1361).",
+   "status": "transmitted",
+   "date": "2026-12-02",
+   "introduced": "2025-10-21",
+   "sponsor": "Joseph Aragona",
+   "sponsorPid": "f66dcbe7-c834-4c23-83ca-38eb5d1a1ba9",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5100",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "MI-2025-SB236",
    "number": "SB 236",
    "title": "Corporate income tax: other; sustainable aviation fuel incentive program; create. Creates new act.",
@@ -354,6 +446,20 @@
    "sponsor": "Mary Cavanagh",
    "sponsorPid": "a9e6b2e4-016d-481e-9f34-1f1b33d857ca",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1027",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB1026",
+   "number": "SB 1026",
+   "title": "Financial institutions: credit unions; requirements for use of assumed names by credit unions; modify. Amends sec. 304 of 2003 PA 215 (MCL 490.304).",
+   "status": "referred to second reading",
+   "date": "2026-12-01",
+   "introduced": "2026-06-10",
+   "sponsor": "Veronica Klinefelt",
+   "sponsorPid": "3cef42f4-ef0b-43c2-b0b8-01f7f399af2f",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1026",
    "chamber": "Senate",
    "classification": [],
    "passed": false
@@ -525,7 +631,7 @@
   {
    "id": "MI-2025-HB4678",
    "number": "HB 4678",
-   "title": "Agriculture: weights and measures; certain definitions; provide for. Amends 1964 PA 283 (MCL 290.601 - 290.635) by adding sec. 28g. TIE BAR WITH: HB 4679'25",
+   "title": "Agriculture: weights and measures; sale of motor fuel by certain qualified equipment renters under certain circumstances; provide for. Amends 1964 PA 283 (MCL 290.601 - 290.635) by adding sec. 28g. TIE BAR WITH: HB 4679'25",
    "status": "bill ordered enrolled",
    "date": "2026-12-01",
    "introduced": "2025-06-25",
@@ -1512,22 +1618,6 @@
    "sponsor": "Stephanie Chang",
    "sponsorPid": "1d297b7e-2e51-4e1a-a208-2f5505e9f1f7",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1214",
-   "chamber": "Senate",
-   "classification": [
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SB1026",
-   "number": "SB 1026",
-   "title": "Financial institutions: credit unions; requirements for use of assumed names by credit unions; modify. Amends sec. 304 of 2003 PA 215 (MCL 490.304).",
-   "status": "referred to Committee on Finance",
-   "date": "2026-11-05",
-   "introduced": "2026-06-10",
-   "sponsor": "Veronica Klinefelt",
-   "sponsorPid": "3cef42f4-ef0b-43c2-b0b8-01f7f399af2f",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1026",
    "chamber": "Senate",
    "classification": [
     "referral-committee"
