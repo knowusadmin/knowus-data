@@ -1,6 +1,6 @@
-# KnowUS site audit — 2026-12-03 09:25 UTC
+# KnowUS site audit — 2026-12-03 15:08 UTC
 
-**1 high · 3 medium · 23 low** — 850 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/47074645534) (screenshots are in the run's artifacts)
+**1 high · 2 medium · 24 low** — 858 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/47133330187) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
@@ -12,7 +12,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `data/candidates/photos.json` | jktforak.com | 1 citation(s) of jktforak.com, which data/sources-policy.json does not allow | — |  |
 
-## Medium (3)
+## Medium (2)
 
 ### Broken source link — 1
 
@@ -20,19 +20,13 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `#/s/MD/local/24031` | https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 | HTTP 404 | — |  |
 
-### Page never finished loading — 1
-
-| Route | Element | Problem | Width | Screenshot |
-|---|---|---|---|---|
-| `#/p/p394` |  | Still showing "Loading…" or changing after 8 s | 360 |  |
-
 ### Source link server error — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `#/s/PA/local/42029/t02921480` | http://www.eastmarlborough.org | HTTP 511 (twice) | — |  |
 
-## Low (23)
+## Low (24)
 
 ### Console error — 1
 
@@ -46,13 +40,15 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
 
-### Source link unreachable — 1
+### Source link unreachable — 3
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/ND/local/38079` | http://www.rolettecounty.com | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/MN/local/27061/p32570` | http://www.keewatin.govoffice.com/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/TX/local/48257/p17504` | https://www.crandalltexas.com/166/City-Council | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/WA/local/53047/p14310` | https://townofconconully.com/towncouncil.htm | No answer within 20 s (may block automated checks) | — |  |
 
-### Website down (app shows "Website currently down") — 20
+### Website down (app shows "Website currently down") — 19
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
@@ -63,7 +59,6 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/FL/local/12061/p33600` | http://www.irshores.com | HTTP 522 | — |  |
 | `#/s/FL/local/12086/p49450` | https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials | HTTP 404 | — |  |
 | `#/s/KS/local/20103/p38650` | https://www.lansingks.org/m/newsflash/home/detail/100 | HTTP 404 | — |  |
-| `#/s/NE/local/31067` | http://www.gagecountynebraska.us/ | No answer within 20 s | — |  |
 | `#/s/NJ/local/34003/p72420` | https://www.tenaflynj.gov/m/newsflash/home/detail/791 | HTTP 404 | — |  |
 | `#/s/NY/local/36103/p02044` | https://www.amityville.gov/m/newsflash/home/detail/323 | HTTP 404 | — |  |
 | `#/s/OH/local/39093/p40544` | http://www.camdentwp.us/about-kipton-village | HTTP 404 | — |  |
@@ -105,10 +100,10 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 
 ## What was covered
 
-- contact-box links checked: 232
-- source links checked: 5673
-- pages with AI text checked: 563
-- taps tested: 804
+- contact-box links checked: 246
+- source links checked: 5836
+- pages with AI text checked: 568
+- taps tested: 812
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -116,14 +111,14 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - state pages: 18
 - election views: 8
 - election sheets: 16
-- candidate rows: 22
-- candidate profiles: 44
+- candidate rows: 20
+- candidate profiles: 40
 - in-app links spot-checked: 240
 - house members: 120
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 32
+- local officials: 36
 - cities: 14
 - state legislators (from city pages): 28
 - sign-in screen checked: 2
@@ -137,18 +132,18 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 328
-- officials data age (hours): 13
-- last good hourly refresh (hours ago): 2.5
+- officials data age (hours): 19
+- last good hourly refresh (hours ago): 2.3
 - bills index age (hours): 2
 - dead links dropped (no longer in the app): 0
-- outbound links known: 28963
-- links the app already labels "Website currently down": 585
+- outbound links known: 28881
+- links the app already labels "Website currently down": 596
 - outbound links checked: 221
 - dead links on the running list: 21
-- outbound links OK: 181
-- outbound links refused bots (401/403/429, not counted as broken): 17
+- outbound links OK: 177
+- outbound links refused bots (401/403/429, not counted as broken): 20
 - cited sources checked: 218301
 - banned citations: 1
-- app status line: "Live data · checked 9:18 AM"
+- app status line: "Live data · checked 3:01 PM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_

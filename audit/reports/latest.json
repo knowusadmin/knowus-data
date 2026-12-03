@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-03T09:25:56.960Z",
+ "generatedAt": "2026-12-03T15:08:42.267Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47074645534",
- "pagesChecked": 850,
- "longestShardSeconds": 396,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47133330187",
+ "pagesChecked": 858,
+ "longestShardSeconds": 393,
  "shardsMissing": [],
  "counts": {
   "high": 1,
-  "medium": 3,
-  "low": 23
+  "medium": 2,
+  "low": 24
  },
  "coverage": {
-  "contact-box links checked": 232,
-  "source links checked": 5673,
-  "pages with AI text checked": 563,
-  "taps tested": 804,
+  "contact-box links checked": 246,
+  "source links checked": 5836,
+  "pages with AI text checked": 568,
+  "taps tested": 812,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -22,14 +22,14 @@
   "state pages": 18,
   "election views": 8,
   "election sheets": 16,
-  "candidate rows": 22,
-  "candidate profiles": 44,
+  "candidate rows": 20,
+  "candidate profiles": 40,
   "in-app links spot-checked": 240,
   "house members": 120,
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 32,
+  "local officials": 36,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -43,20 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 13,
-  "last good hourly refresh (hours ago)": 2.5,
+  "officials data age (hours)": 19,
+  "last good hourly refresh (hours ago)": 2.3,
   "bills index age (hours)": 2,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28963,
-  "links the app already labels \"Website currently down\"": 585,
+  "outbound links known": 28881,
+  "links the app already labels \"Website currently down\"": 596,
   "outbound links checked": 221,
   "dead links on the running list": 21,
-  "outbound links OK": 181,
-  "outbound links refused bots (401/403/429, not counted as broken)": 17,
+  "outbound links OK": 177,
+  "outbound links refused bots (401/403/429, not counted as broken)": 20,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 9:18 AM",
+ "appStatusLine": "Live data · checked 3:01 PM",
  "issues": [
   {
    "severity": "high",
@@ -74,17 +74,6 @@
    "element": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397",
    "error": "HTTP 404",
    "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Page never finished loading",
-   "route": "#/p/p394",
-   "element": "",
-   "error": "Still showing \"Loading…\" or changing after 8 s",
-   "viewports": [
-    360
-   ],
    "screenshot": null
   },
   {
@@ -123,8 +112,26 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/ND/local/38079",
-   "element": "http://www.rolettecounty.com",
+   "route": "#/s/MN/local/27061/p32570",
+   "element": "http://www.keewatin.govoffice.com/",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/TX/local/48257/p17504",
+   "element": "https://www.crandalltexas.com/166/City-Council",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/WA/local/53047/p14310",
+   "element": "https://townofconconully.com/towncouncil.htm",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -189,15 +196,6 @@
    "route": "#/s/KS/local/20103/p38650",
    "element": "https://www.lansingks.org/m/newsflash/home/detail/100",
    "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/NE/local/31067",
-   "element": "http://www.gagecountynebraska.us/",
-   "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
   },
