@@ -1,58 +1,4 @@
 {
- "NJ": {
-  "started": "2026-12-02T09:54:30Z",
-  "pages": 1,
-  "max_page": 3375,
-  "requests": 1
- },
- "NM": {
-  "started": "2026-12-02T09:54:30Z",
-  "pages": 1,
-  "max_page": 476,
-  "requests": 1
- },
- "NY": {
-  "started": "2026-12-02T09:54:37Z",
-  "pages": 1,
-  "max_page": 6171,
-  "requests": 1
- },
- "NC": {
-  "started": "2026-12-02T09:54:44Z",
-  "pages": 1,
-  "max_page": 3316,
-  "requests": 1
- },
- "ND": {
-  "started": "2026-12-02T09:54:50Z",
-  "pages": 1,
-  "max_page": 245,
-  "requests": 1
- },
- "OH": {
-  "started": "2026-12-02T09:54:56Z",
-  "pages": 1,
-  "max_page": 590,
-  "requests": 1
- },
- "OK": {
-  "started": "2026-12-02T09:55:02Z",
-  "pages": 1,
-  "max_page": 2016,
-  "requests": 1
- },
- "OR": {
-  "started": "2026-12-02T09:55:09Z",
-  "pages": 1,
-  "max_page": 802,
-  "requests": 1
- },
- "PA": {
-  "started": "2026-12-02T09:55:15Z",
-  "pages": 1,
-  "max_page": 1308,
-  "requests": 1
- },
  "AL": {
   "started": "2026-12-02T12:34:11Z",
   "pages": 2,
@@ -5334,5 +5280,59 @@
   "pages": 1,
   "max_page": 546,
   "requests": 1
+ },
+ "NJ": {
+  "started": "2026-12-03T06:47:59Z",
+  "pages": 1,
+  "max_page": 3375,
+  "requests": 1
+ },
+ "NM": {
+  "started": "2026-12-03T06:48:00Z",
+  "pages": 1,
+  "max_page": 476,
+  "requests": 1
+ },
+ "NY": {
+  "started": "2026-12-03T06:48:06Z",
+  "pages": 1,
+  "max_page": 6171,
+  "requests": 1
+ },
+ "NC": {
+  "started": "2026-12-03T06:48:30Z",
+  "pages": 1,
+  "max_page": 3316,
+  "requests": 1
+ },
+ "ND": {
+  "started": "2026-12-03T06:48:36Z",
+  "pages": 1,
+  "max_page": 245,
+  "requests": 1
+ },
+ "OH": {
+  "started": "2026-12-03T06:48:41Z",
+  "pages": 1,
+  "max_page": 590,
+  "requests": 1
+ },
+ "OK": {
+  "started": "2026-12-03T06:48:48Z",
+  "pages": 1,
+  "max_page": 2016,
+  "requests": 1
+ },
+ "OR": {
+  "started": "2026-12-03T06:48:54Z",
+  "pages": 1,
+  "max_page": 802,
+  "requests": 1
+ },
+ "PA": {
+  "started": "2026-12-03T06:49:26Z",
+  "pages": 0,
+  "max_page": null,
+  "requests": 0
  }
 }
