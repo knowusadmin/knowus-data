@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-03T03:19:15.224Z",
+ "generatedAt": "2026-12-03T09:25:56.960Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47025721036",
- "pagesChecked": 860,
- "longestShardSeconds": 408,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47074645534",
+ "pagesChecked": 850,
+ "longestShardSeconds": 396,
  "shardsMissing": [],
  "counts": {
-  "high": 2,
-  "medium": 2,
-  "low": 24
+  "high": 1,
+  "medium": 3,
+  "low": 23
  },
  "coverage": {
-  "contact-box links checked": 242,
-  "source links checked": 5922,
-  "pages with AI text checked": 566,
-  "taps tested": 814,
+  "contact-box links checked": 232,
+  "source links checked": 5673,
+  "pages with AI text checked": 563,
+  "taps tested": 804,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -29,7 +29,7 @@
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 34,
+  "local officials": 32,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -43,19 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 7,
+  "officials data age (hours)": 13,
+  "last good hourly refresh (hours ago)": 2.5,
   "bills index age (hours)": 2,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28743,
-  "links the app already labels \"Website currently down\"": 591,
+  "outbound links known": 28963,
+  "links the app already labels \"Website currently down\"": 585,
   "outbound links checked": 221,
   "dead links on the running list": 21,
-  "outbound links OK": 179,
-  "outbound links refused bots (401/403/429, not counted as broken)": 19,
+  "outbound links OK": 181,
+  "outbound links refused bots (401/403/429, not counted as broken)": 17,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 3:12 AM",
+ "appStatusLine": "Live data · checked 9:18 AM",
  "issues": [
   {
    "severity": "high",
@@ -67,23 +68,23 @@
    "screenshot": null
   },
   {
-   "severity": "high",
-   "type": "Dead tap",
-   "route": "#/candidate/gov_az_teri-hourihan",
-   "element": "a \"Source ↗\"",
-   "error": "Link is covered by another element: p.small \"Vote count: Arizona Secretary of State (official results portal on app.enhancedvoting.com)\"",
-   "viewports": [
-    360
-   ],
-   "screenshot": "screenshots/A-360-001-covered.jpg"
-  },
-  {
    "severity": "medium",
    "type": "Broken source link",
    "route": "#/s/MD/local/24031",
    "element": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397",
    "error": "HTTP 404",
    "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "medium",
+   "type": "Page never finished loading",
+   "route": "#/p/p394",
+   "element": "",
+   "error": "Still showing \"Loading…\" or changing after 8 s",
+   "viewports": [
+    360
+   ],
    "screenshot": null
   },
   {
@@ -121,29 +122,9 @@
   },
   {
    "severity": "low",
-   "type": "Failed network request",
-   "route": "(start)",
-   "element": "https://csp.withgoogle.com/csp/script-inclusions/38fac9d5b82543fc4729580d18ff2d3d",
-   "error": "net::ERR_BLOCKED_BY_ORB",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/p/H001082",
-   "element": "https://hern.house.gov",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/ID/local/16037",
-   "element": "http://www.co.custer.id.us/",
+   "route": "#/s/ND/local/38079",
+   "element": "http://www.rolettecounty.com",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -208,6 +189,15 @@
    "route": "#/s/KS/local/20103/p38650",
    "element": "https://www.lansingks.org/m/newsflash/home/detail/100",
    "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/NE/local/31067",
+   "element": "http://www.gagecountynebraska.us/",
+   "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
   },
