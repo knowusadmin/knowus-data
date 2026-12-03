@@ -1,11 +1,27 @@
 {
  "jurisdiction": "AR",
  "name": "Arkansas",
- "session": "2026 Fiscal Session",
- "generatedAt": "2026-12-02T20:26:14Z",
+ "session": "2027 Regular Session",
+ "generatedAt": "2026-12-03T15:52:08Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ar/bills/",
  "bills": [
+  {
+   "id": "AR-2027-SB11",
+   "number": "SB 11",
+   "title": "TO CREATE THE DATA CENTERS PAY THEIR WAY ACT; TO REQUIRE COMPUTATIONAL LOAD OWNERS AND OPERATORS TO PAY THE COST OF PROVIDING SERVICE TO A DATA CENTER FACILITY; AND TO PROHIBIT A UTILITY FROM PASSING ON THE COSTS OF A DATA CENTER.",
+   "status": "Filed",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "J. Petty",
+   "sponsorPid": "6b90e69a-b1af-402f-a219-daacb99f3926",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=SB11&ddBienniumSession=2027%2F2027R",
+   "chamber": "Senate",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
   {
    "id": "AR-2027-SB10",
    "number": "SB 10",

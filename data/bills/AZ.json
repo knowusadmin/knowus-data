@@ -1,11 +1,59 @@
 {
  "jurisdiction": "AZ",
  "name": "Arizona",
- "session": "57th Legislature - Second Regular Session",
- "generatedAt": "2026-12-02T20:26:08Z",
+ "session": "58th Legislature - First Regular Session",
+ "generatedAt": "2026-12-03T15:52:01Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/az/bills/",
  "bills": [
+  {
+   "id": "AZ-2027-SB1011",
+   "number": "SB 1011",
+   "title": "photo enforcement systems; speed limit",
+   "status": "Prefiled.",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "John Kavanagh",
+   "sponsorPid": "b6144266-5383-491f-8c87-df8fd11805ea",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85787?SessionId=131",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2003",
+   "number": "HB 2003",
+   "title": "animal abuse; animal neglect; classification",
+   "status": "Prefiled.",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Nick Kupper",
+   "sponsorPid": "8595d83f-1e95-4c0d-8c24-100a4a763a8f",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85786?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2002",
+   "number": "HB 2002",
+   "title": "vehicle registration; fees; alternative fuel",
+   "status": "Prefiled.",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Nick Kupper",
+   "sponsorPid": "8595d83f-1e95-4c0d-8c24-100a4a763a8f",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85785?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "AZ-2027-SB1010",
    "number": "SB 1010",
