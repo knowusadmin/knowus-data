@@ -2,10 +2,58 @@
  "jurisdiction": "TN",
  "name": "Tennessee",
  "session": "115th Regular Session (2027-2028)",
- "generatedAt": "2026-12-02T12:34:31Z",
+ "generatedAt": "2026-12-03T10:04:36Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/tn/bills/",
  "bills": [
+  {
+   "id": "TN-2027-SB9",
+   "number": "SB 9",
+   "title": "Motor Vehicles - As introduced, extends the authorization to sell or purchase certain antique vehicles or unique motor vehicles through an auction being held at a venue with a permanent seating capacity of at least 20,000 located in Wilson County without obtaining a motor vehicle dealer license fro…",
+   "status": "Filed for introduction",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Pody",
+   "sponsorPid": "47dee87e-231d-4c39-b0a2-6905a85ddbf8",
+   "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0009&ga=115",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TN-2027-HJR4",
+   "number": "HJR 4",
+   "title": "Memorials, Recognition - Mark Byrnes -",
+   "status": "Filed for introduction",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Baum",
+   "sponsorPid": "7c874269-afdd-4d41-a9da-b0ddb903bb6f",
+   "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HJR0004&ga=115",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TN-2027-HB10",
+   "number": "HB 10",
+   "title": "Taxes - As introduced, enacts the \"Ending the Grocery Tax by Closing Corporate Loopholes Act.\" - Amends TCA Title 57 and Title 67.",
+   "status": "Sponsor(s) Added.",
+   "date": "2026-12-02",
+   "introduced": "2026-11-17",
+   "sponsor": "Behn",
+   "sponsorPid": "6dc4d8e8-aa2c-423b-8f5c-8ed4666a27db",
+   "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0010&ga=115",
+   "chamber": "House",
+   "classification": [
+    "sponsorship"
+   ],
+   "passed": false
+  },
   {
    "id": "TN-2027-HB27",
    "number": "HB 27",
@@ -368,22 +416,6 @@
    "sponsor": "Behn",
    "sponsorPid": "6dc4d8e8-aa2c-423b-8f5c-8ed4666a27db",
    "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0011&ga=115",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TN-2027-HB10",
-   "number": "HB 10",
-   "title": "Taxes - As introduced, enacts the \"Ending the Grocery Tax by Closing Corporate Loopholes Act.\" - Amends TCA Title 57 and Title 67.",
-   "status": "Filed for introduction",
-   "date": "2026-11-17",
-   "introduced": "2026-11-17",
-   "sponsor": "Behn",
-   "sponsorPid": "6dc4d8e8-aa2c-423b-8f5c-8ed4666a27db",
-   "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0010&ga=115",
    "chamber": "House",
    "classification": [
     "filing"

@@ -2,10 +2,26 @@
  "jurisdiction": "RI",
  "name": "Rhode Island",
  "session": "2026 Regular Session",
- "generatedAt": "2026-12-02T12:34:18Z",
+ "generatedAt": "2026-12-03T10:04:23Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ri/bills/",
  "bills": [
+  {
+   "id": "RI-2026-SR3374",
+   "number": "SR 3374",
+   "title": "SENATE RESOLUTION EXPRESSING CONDOLENCES ON THE PASSING OF PAUL A. MACDONALD",
+   "status": "12/02/2026 Senate read and passed",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Lawson",
+   "sponsorPid": "bfb76f36-00b6-47da-89da-e1db5421ff55",
+   "url": "https://status.rilegislature.gov/",
+   "chamber": "Senate",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
   {
    "id": "RI-2026-SR3373",
    "number": "SR 3373",
