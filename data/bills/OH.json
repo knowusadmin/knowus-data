@@ -2,10 +2,168 @@
  "jurisdiction": "OH",
  "name": "Ohio",
  "session": "136th Legislature (2025-2026)",
- "generatedAt": "2026-12-03T06:48:48Z",
+ "generatedAt": "2026-12-04T03:52:07Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/oh/bills/",
  "bills": [
+  {
+   "id": "OH-2025-SB214",
+   "number": "SB 214",
+   "title": "Remove firearm mufflers, suppressors as dangerous ordnance",
+   "status": "Effective 2/23/27",
+   "date": "2027-02-23",
+   "introduced": "2025-06-03",
+   "sponsor": "Kyle Koehler",
+   "sponsorPid": "f2e79c7c-7e3a-496d-8f87-d43b62eb54a5",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb214",
+   "chamber": "Senate",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OH-2025-HB397",
+   "number": "HB 397",
+   "title": "Expand allowable uses of profits from jail commissary funds",
+   "status": "Effective 2/23/27",
+   "date": "2027-02-23",
+   "introduced": "2025-07-21",
+   "sponsor": "Kellie Deeter",
+   "sponsorPid": "97821235-4116-44d1-b58b-acf822bbdc58",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb397",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OH-2025-HB13",
+   "number": "HB 13",
+   "title": "Designate Roy Rogers Day",
+   "status": "Effective 2/23/27",
+   "date": "2027-02-23",
+   "introduced": "2025-01-23",
+   "sponsor": "Justin Pizzulli",
+   "sponsorPid": "9892fcd7-9432-425f-85a6-7599fbe3177d",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb13",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OH-2025-SB61",
+   "number": "SB 61",
+   "title": "Regards courts and court procedures",
+   "status": "Sent To The Governor",
+   "date": "2026-12-03",
+   "introduced": "2025-01-28",
+   "sponsor": "Theresa Gavarone",
+   "sponsorPid": "0fe32749-fe89-4f96-87d3-3d831bea2459",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb61",
+   "chamber": "Senate",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-SB181",
+   "number": "SB 181",
+   "title": "Regards limestone, dolomite mining; increase severance taxes",
+   "status": "Sent To The Governor",
+   "date": "2026-12-03",
+   "introduced": "2025-04-23",
+   "sponsor": "Shane Wilkin",
+   "sponsorPid": "bb1ae016-cdfe-48aa-8bc5-9e3636e430f3",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb181",
+   "chamber": "Senate",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-SB151",
+   "number": "SB 151",
+   "title": "Allow certain natural gas suppliers to offer carbon offsets",
+   "status": "Sent To The Governor",
+   "date": "2026-12-03",
+   "introduced": "2025-03-18",
+   "sponsor": "Shane Wilkin",
+   "sponsorPid": "bb1ae016-cdfe-48aa-8bc5-9e3636e430f3",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb151",
+   "chamber": "Senate",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB852",
+   "number": "HB 852",
+   "title": "Require appointed police chief to complete officer basic training",
+   "status": "Sent To The Governor",
+   "date": "2026-12-03",
+   "introduced": "2026-05-12",
+   "sponsor": "Kevin D. Miller",
+   "sponsorPid": "cefb7a31-f46c-4145-9f38-901be3b70e60",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb852",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB486",
+   "number": "HB 486",
+   "title": "Enact the Charlie Kirk American Heritage Act",
+   "status": "Sent To The Governor",
+   "date": "2026-12-03",
+   "introduced": "2025-09-29",
+   "sponsor": "Gary Click",
+   "sponsorPid": "04e3c98a-4ede-4501-b914-4fa13fbad194",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb486",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB485",
+   "number": "HB 485",
+   "title": "Enact the Baby Olivia Act",
+   "status": "Sent To The Governor",
+   "date": "2026-12-03",
+   "introduced": "2025-09-29",
+   "sponsor": "Melanie Miller",
+   "sponsorPid": "fb957ddc-f41c-400d-ae32-47f7e729555b",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb485",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB260",
+   "number": "HB 260",
+   "title": "Regards courts and court procedures",
+   "status": "Informally passed",
+   "date": "2026-12-03",
+   "introduced": "2025-05-13",
+   "sponsor": "Mike Odioso",
+   "sponsorPid": "72bb7360-10c1-42d9-8781-32ddf8fef5fd",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb260",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
   {
    "id": "OH-2025-SR482",
    "number": "SR 482",
@@ -35,22 +193,6 @@
    "chamber": "Senate",
    "classification": [
     "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-SB61",
-   "number": "SB 61",
-   "title": "Regards courts and court procedures",
-   "status": "Concurred in House amendments",
-   "date": "2026-12-02",
-   "introduced": "2025-01-28",
-   "sponsor": "Theresa Gavarone",
-   "sponsorPid": "0fe32749-fe89-4f96-87d3-3d831bea2459",
-   "url": "https://www.legislature.ohio.gov/legislation/136/sb61",
-   "chamber": "Senate",
-   "classification": [
-    "amendment-passage"
    ],
    "passed": false
   },
@@ -88,16 +230,14 @@
    "id": "OH-2025-SB328",
    "number": "SB 328",
    "title": "Regards Education and Workforce Return on Investment Initiative",
-   "status": "Concurred in House amendments",
+   "status": "Reported - Substitute",
    "date": "2026-12-02",
    "introduced": "2025-11-18",
    "sponsor": "Kyle Koehler",
    "sponsorPid": "f2e79c7c-7e3a-496d-8f87-d43b62eb54a5",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb328",
    "chamber": "Senate",
-   "classification": [
-    "amendment-passage"
-   ],
+   "classification": [],
    "passed": false
   },
   {
@@ -117,47 +257,127 @@
    "passed": false
   },
   {
-   "id": "OH-2025-SB181",
-   "number": "SB 181",
-   "title": "Regards limestone, dolomite mining; increase severance taxes",
-   "status": "Concurred in House amendments",
+   "id": "OH-2025-HR597",
+   "number": "HR 597",
+   "title": "Honoring the McNicholas High School girls volleyball team as the 2026 Division III State Champion.",
+   "status": "Adopted",
    "date": "2026-12-02",
-   "introduced": "2025-04-23",
-   "sponsor": "Shane Wilkin",
-   "sponsorPid": "bb1ae016-cdfe-48aa-8bc5-9e3636e430f3",
-   "url": "https://www.legislature.ohio.gov/legislation/136/sb181",
-   "chamber": "Senate",
+   "introduced": "2026-12-02",
+   "sponsor": "Cindy Abrams",
+   "sponsorPid": "9ae0194c-0f5b-44c6-b84f-a0ec4d3f3a61",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr597",
+   "chamber": "House",
    "classification": [
-    "amendment-passage"
+    "passage"
    ],
    "passed": false
   },
   {
-   "id": "OH-2025-SB151",
-   "number": "SB 151",
-   "title": "Allow certain natural gas suppliers to offer carbon offsets",
-   "status": "Concurred in House amendments",
+   "id": "OH-2025-HR596",
+   "number": "HR 596",
+   "title": "Honoring the Seton High School girls volleyball team as the 2026 Division I State Champion.",
+   "status": "Adopted",
    "date": "2026-12-02",
-   "introduced": "2025-03-18",
-   "sponsor": "Shane Wilkin",
-   "sponsorPid": "bb1ae016-cdfe-48aa-8bc5-9e3636e430f3",
-   "url": "https://www.legislature.ohio.gov/legislation/136/sb151",
-   "chamber": "Senate",
+   "introduced": "2026-12-02",
+   "sponsor": "Cindy Abrams",
+   "sponsorPid": "9ae0194c-0f5b-44c6-b84f-a0ec4d3f3a61",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr596",
+   "chamber": "House",
    "classification": [
-    "amendment-passage"
+    "passage"
    ],
    "passed": false
   },
   {
-   "id": "OH-2025-HB852",
-   "number": "HB 852",
-   "title": "Require appointed police chief to complete officer basic training",
-   "status": "Passed",
+   "id": "OH-2025-HR594",
+   "number": "HR 594",
+   "title": "Honoring the Kettering Fairmont High School boys soccer team as the 2026 Division I State Champion.",
+   "status": "Adopted",
    "date": "2026-12-02",
-   "introduced": "2026-05-12",
-   "sponsor": "Kevin D. Miller",
-   "sponsorPid": "cefb7a31-f46c-4145-9f38-901be3b70e60",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb852",
+   "introduced": "2026-12-02",
+   "sponsor": "Andrea White",
+   "sponsorPid": "07c054e9-9a51-41b2-994a-8f63b0148d07",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr594",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HR592",
+   "number": "HR 592",
+   "title": "Honoring The University of Toledo men’s cross country team as the 2026 Mid-American Conference and Great Lakes Regional champion.",
+   "status": "Adopted",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Michele Grim",
+   "sponsorPid": "100ae6b0-0c5d-4b97-9ac5-8ccb42b9168b",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr592",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HR590",
+   "number": "HR 590",
+   "title": "Honoring Reese Galinger as the 2026 Division I State Cross Country Champion.",
+   "status": "Adopted",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Brian Stewart",
+   "sponsorPid": "f4e6c51a-89bd-4841-848b-b1097fd3fc9d",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr590",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HR587",
+   "number": "HR 587",
+   "title": "Honoring the Avon High School boys soccer team as the 2026 Division II State Champion.",
+   "status": "Adopted",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Gayle Manning",
+   "sponsorPid": "b29aadca-f2da-4f09-8a1d-7aa328768507",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr587",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HR586",
+   "number": "HR 586",
+   "title": "Honoring the Ottawa Hills High School girls soccer team on winning the 2026 Division V State Championship.",
+   "status": "Adopted",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Michele Grim",
+   "sponsorPid": "100ae6b0-0c5d-4b97-9ac5-8ccb42b9168b",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr586",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HR566",
+   "number": "HR 566",
+   "title": "In memory of I. Ray Miller, Jr.",
+   "status": "Adopted",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Matt Huffman",
+   "sponsorPid": "23d51717-c6eb-4a2c-bd55-038c72593a61",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr566",
    "chamber": "House",
    "classification": [
     "passage"
@@ -229,38 +449,6 @@
    "passed": false
   },
   {
-   "id": "OH-2025-HB486",
-   "number": "HB 486",
-   "title": "Enact the Charlie Kirk American Heritage Act",
-   "status": "Passed",
-   "date": "2026-12-02",
-   "introduced": "2025-09-29",
-   "sponsor": "Gary Click",
-   "sponsorPid": "04e3c98a-4ede-4501-b914-4fa13fbad194",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb486",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-HB485",
-   "number": "HB 485",
-   "title": "Enact the Baby Olivia Act",
-   "status": "Passed",
-   "date": "2026-12-02",
-   "introduced": "2025-09-29",
-   "sponsor": "Melanie Miller",
-   "sponsorPid": "fb957ddc-f41c-400d-ae32-47f7e729555b",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb485",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
    "id": "OH-2025-HB463",
    "number": "HB 463",
    "title": "Revise driver education requirements",
@@ -318,6 +506,22 @@
    "sponsor": "Cindy Abrams",
    "sponsorPid": "9ae0194c-0f5b-44c6-b84f-a0ec4d3f3a61",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb372",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB117",
+   "number": "HB 117",
+   "title": "Enact The Pledge of Allegiance Act",
+   "status": "Passed",
+   "date": "2026-12-02",
+   "introduced": "2025-02-24",
+   "sponsor": "Tracy M. Richardson",
+   "sponsorPid": "7bcb4dfa-e4d3-46cd-b158-057b1b4b9a0a",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb117",
    "chamber": "House",
    "classification": [
     "passage"
@@ -747,22 +951,6 @@
    "passed": false
   },
   {
-   "id": "OH-2025-SB214",
-   "number": "SB 214",
-   "title": "Remove firearm mufflers, suppressors as dangerous ordnance",
-   "status": "Signed By The Governor",
-   "date": "2026-11-24",
-   "introduced": "2025-06-03",
-   "sponsor": "Kyle Koehler",
-   "sponsorPid": "f2e79c7c-7e3a-496d-8f87-d43b62eb54a5",
-   "url": "https://www.legislature.ohio.gov/legislation/136/sb214",
-   "chamber": "Senate",
-   "classification": [
-    "became-law"
-   ],
-   "passed": true
-  },
-  {
    "id": "OH-2025-SB120",
    "number": "SB 120",
    "title": "Establish the Urban Farmer Youth Initiative Pilot Program",
@@ -855,38 +1043,6 @@
     "introduction"
    ],
    "passed": false
-  },
-  {
-   "id": "OH-2025-HB397",
-   "number": "HB 397",
-   "title": "Expand allowable uses of profits from jail commissary funds",
-   "status": "Signed By The Governor",
-   "date": "2026-11-24",
-   "introduced": "2025-07-21",
-   "sponsor": "Kellie Deeter",
-   "sponsorPid": "97821235-4116-44d1-b58b-acf822bbdc58",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb397",
-   "chamber": "House",
-   "classification": [
-    "became-law"
-   ],
-   "passed": true
-  },
-  {
-   "id": "OH-2025-HB13",
-   "number": "HB 13",
-   "title": "Designate Roy Rogers Day",
-   "status": "Signed By The Governor",
-   "date": "2026-11-24",
-   "introduced": "2025-01-23",
-   "sponsor": "Justin Pizzulli",
-   "sponsorPid": "9892fcd7-9432-425f-85a6-7599fbe3177d",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb13",
-   "chamber": "House",
-   "classification": [
-    "became-law"
-   ],
-   "passed": true
   },
   {
    "id": "OH-2025-SR471",

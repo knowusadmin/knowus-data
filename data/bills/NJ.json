@@ -2,10 +2,342 @@
  "jurisdiction": "NJ",
  "name": "New Jersey",
  "session": "2026-2027 Regular Session",
- "generatedAt": "2026-12-02T09:54:30Z",
+ "generatedAt": "2026-12-04T03:51:35Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nj/bills/",
  "bills": [
+  {
+   "id": "NJ-2026-SJR14",
+   "number": "SJR 14",
+   "title": "Designates October of each year as \"Spina Bifida Awareness Month\" in New Jersey.",
+   "status": "Reported from Senate Committee, 2nd Reading",
+   "date": "2026-12-03",
+   "introduced": "2026-01-13",
+   "sponsor": "Cruz-Perez, Nilsa I.",
+   "sponsorPid": "b656905a-de58-4d36-b433-276788233b1f",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/SJR14",
+   "chamber": "Senate",
+   "classification": [
+    "reading-2"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5054",
+   "number": "S 5054",
+   "title": "Authorizes licensed third-party permit professionals to issue certain permits at discretion of DOT.",
+   "status": "Introduced in the Senate, Referred to Senate Transportation Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Scutari, Nicholas P.",
+   "sponsorPid": "4d47b297-b5f4-4d83-94e6-bb95eb91ecd7",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5054",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5053",
+   "number": "S 5053",
+   "title": "Requires State agencies to file notice of intent for proposed rules with certain economic impacts.",
+   "status": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Scutari, Nicholas P.",
+   "sponsorPid": "4d47b297-b5f4-4d83-94e6-bb95eb91ecd7",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5053",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5049",
+   "number": "S 5049",
+   "title": "Establishes High-Risk Domestic Violence Response Program and requires certain training for law enforcement officers; appropriates $2 million.",
+   "status": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "McKnight, Angela V.",
+   "sponsorPid": "d8c826c4-95c7-465b-8448-1f05495bfc45",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5049",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5047",
+   "number": "S 5047",
+   "title": "Increases penalty for domestic violence offense; increases domestic violence-related unpaid employment leave.",
+   "status": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "McKnight, Angela V.",
+   "sponsorPid": "d8c826c4-95c7-465b-8448-1f05495bfc45",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5047",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5046",
+   "number": "S 5046",
+   "title": "Requires AOC to provide law enforcement agencies immediate access to domestic violence central registry.",
+   "status": "Introduced in the Senate, Referred to Senate Judiciary Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "McKnight, Angela V.",
+   "sponsorPid": "d8c826c4-95c7-465b-8448-1f05495bfc45",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5046",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5044",
+   "number": "S 5044",
+   "title": "Establishes venous thromboembolism State registry; establishes healthcare facility requirements to prevent venous thromboembolism.",
+   "status": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Turner, Shirley K.",
+   "sponsorPid": "26eb8b3c-59a5-49ca-841c-13a569444994",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5044",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5036",
+   "number": "S 5036",
+   "title": "Establishes Urban Agriculture Development Committee.",
+   "status": "Introduced in the Senate, Referred to Senate Economic Growth Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Turner, Shirley K.",
+   "sponsorPid": "26eb8b3c-59a5-49ca-841c-13a569444994",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5036",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5035",
+   "number": "S 5035",
+   "title": "Requires Chief Administrator of MVC to establish centralized fleet vehicle registration system.",
+   "status": "Introduced in the Senate, Referred to Senate Transportation Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Diegnan, Patrick J., Jr.",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5035",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5031",
+   "number": "S 5031",
+   "title": "Establishes requirements for performance-based value payment system for remote methadone administration for Medicaid enrollees.",
+   "status": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Gopal, Vin",
+   "sponsorPid": "76afbcca-bed8-4e2e-bc3a-0fd6d53158a5",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5031",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5024",
+   "number": "S 5024",
+   "title": "Provides drivers in transportation network industry right to form transportation network driver organizations and negotiate with companies in industry on labor terms and conditions; provides app-based workers representation and collective bargaining rights.",
+   "status": "Introduced in the Senate, Referred to Senate Labor Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Diegnan, Patrick J., Jr.",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5024",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5018",
+   "number": "S 5018",
+   "title": "Authorizes EDA to use Global Warming Solutions Fund moneys for agroforestry and sustainable farming grants.",
+   "status": "Introduced in the Senate, Referred to Senate Economic Growth Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Zwicker, Andrew",
+   "sponsorPid": "7782ffcd-73df-41b5-9857-fd7b10953bf3",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5018",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5015",
+   "number": "S 5015",
+   "title": "Establishes Electric Bicycle Enforcement Task Force.",
+   "status": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Bramnick, Jon M.",
+   "sponsorPid": "08a758f9-92fb-4e59-ac8f-edc75aaf3390",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5015",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S4893",
+   "number": "S 4893",
+   "title": "Provides gross income tax credit for taxpayers who donate blood.",
+   "status": "Referred to Senate Budget and Appropriations Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-11-23",
+   "sponsor": "Henry, Owen",
+   "sponsorPid": "fee23b32-9f92-4951-889e-6d09749a78b9",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4893",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S4820",
+   "number": "S 4820",
+   "title": "Permits licensed hospitals to establish micro-hospitals under certain conditions.",
+   "status": "Reported from Senate Committee with Amendments, 2nd Reading",
+   "date": "2026-12-03",
+   "introduced": "2026-10-15",
+   "sponsor": "Burzichelli, John J.",
+   "sponsorPid": "1b726d76-851a-487b-a6e6-42ee4fa5c050",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4820",
+   "chamber": "Senate",
+   "classification": [
+    "reading-2"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S4729",
+   "number": "S 4729",
+   "title": "Modifies geographic restrictions for solar energy projects participating in community solar program.",
+   "status": "Reported and Referred to Assembly Appropriations Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-10-05",
+   "sponsor": "Scutari, Nicholas P.",
+   "sponsorPid": "4d47b297-b5f4-4d83-94e6-bb95eb91ecd7",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4729",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S4682",
+   "number": "S 4682",
+   "title": "Requires DOH to establish database to record provision of newborn vitamin K injection.",
+   "status": "Referred to Senate Budget and Appropriations Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-10-01",
+   "sponsor": "Vitale, Joseph F.",
+   "sponsorPid": "97fba3ff-adc8-4323-bf77-37acfe18b735",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4682",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S4395",
+   "number": "S 4395",
+   "title": "Revises regulation of certain health care facilities.",
+   "status": "Referred to Senate Budget and Appropriations Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-06-01",
+   "sponsor": "Mukherji, Raj",
+   "sponsorPid": "fe8bf5e4-85ed-423b-b2d8-301f29d3faea",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4395",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S2866",
+   "number": "S 2866",
+   "title": "Requires appointment of State Dementia Services Coordinator; appropriates $150,000.",
+   "status": "Referred to Senate Budget and Appropriations Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-01-13",
+   "sponsor": "McKnight, Angela V.",
+   "sponsorPid": "d8c826c4-95c7-465b-8448-1f05495bfc45",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S2866",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S1576",
+   "number": "S 1576",
+   "title": "Increases personal needs allowance to $140 for low-income persons residing in certain facilities.",
+   "status": "Reported from Senate Committee, 2nd Reading",
+   "date": "2026-12-03",
+   "introduced": "2026-01-13",
+   "sponsor": "Amato, Carmen F., Jr.",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S1576",
+   "chamber": "Senate",
+   "classification": [
+    "reading-2"
+   ],
+   "passed": false
+  },
   {
    "id": "NJ-2026-S5014",
    "number": "S 5014",
@@ -1164,23 +1496,6 @@
    "sponsor": "Corrado, Kristin M.",
    "sponsorPid": "0880a4b0-8e91-484b-aa12-6e0444838c44",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S4896",
-   "chamber": "Senate",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-S4893",
-   "number": "S 4893",
-   "title": "Provides gross income tax credit for taxpayers who donate blood.",
-   "status": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee",
-   "date": "2026-11-23",
-   "introduced": "2026-11-23",
-   "sponsor": "Henry, Owen",
-   "sponsorPid": "fee23b32-9f92-4951-889e-6d09749a78b9",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4893",
    "chamber": "Senate",
    "classification": [
     "introduction",
