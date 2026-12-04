@@ -1,10 +1,4 @@
 {
- "FL": {
-  "started": "2026-12-03T18:20:19Z",
-  "pages": 2,
-  "max_page": 1256,
-  "requests": 2
- },
  "GA": {
   "started": "2026-12-03T20:24:30Z",
   "pages": 2,
@@ -5309,50 +5303,56 @@
  },
  "AK": {
   "started": "2026-12-04T12:26:47Z",
-  "pages": 1,
+  "pages": 2,
   "max_page": 192,
-  "requests": 1
+  "requests": 2
  },
  "AZ": {
   "started": "2026-12-04T12:26:54Z",
-  "pages": 1,
+  "pages": 2,
   "max_page": 843,
-  "requests": 1
+  "requests": 2
  },
  "AR": {
   "started": "2026-12-04T12:27:00Z",
-  "pages": 1,
+  "pages": 2,
   "max_page": 447,
-  "requests": 1
+  "requests": 2
  },
  "CA": {
   "started": "2026-12-04T12:27:07Z",
-  "pages": 1,
+  "pages": 2,
   "max_page": 4220,
-  "requests": 1
+  "requests": 2
  },
  "CO": {
   "started": "2026-12-04T12:27:13Z",
-  "pages": 1,
+  "pages": 2,
   "max_page": 368,
-  "requests": 1
+  "requests": 2
  },
  "CT": {
   "started": "2026-12-04T12:27:20Z",
-  "pages": 1,
+  "pages": 2,
   "max_page": 1259,
-  "requests": 1
+  "requests": 2
  },
  "DE": {
   "started": "2026-12-04T12:27:26Z",
-  "pages": 1,
+  "pages": 2,
   "max_page": 274,
-  "requests": 1
+  "requests": 2
  },
  "DC": {
   "started": "2026-12-04T12:27:32Z",
-  "pages": 1,
+  "pages": 2,
   "max_page": 745,
+  "requests": 2
+ },
+ "FL": {
+  "started": "2026-12-04T14:38:42Z",
+  "pages": 1,
+  "max_page": 1256,
   "requests": 1
  }
 }
