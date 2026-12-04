@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-04T03:01:07.056Z",
+ "generatedAt": "2026-12-04T08:11:42.164Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47255005999",
- "pagesChecked": 848,
- "longestShardSeconds": 396,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47294264416",
+ "pagesChecked": 856,
+ "longestShardSeconds": 408,
  "shardsMissing": [],
  "counts": {
   "high": 1,
   "medium": 2,
-  "low": 26
+  "low": 29
  },
  "coverage": {
-  "contact-box links checked": 206,
-  "source links checked": 5860,
-  "pages with AI text checked": 560,
-  "taps tested": 794,
+  "contact-box links checked": 252,
+  "source links checked": 5846,
+  "pages with AI text checked": 564,
+  "taps tested": 808,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -29,7 +29,7 @@
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 28,
+  "local officials": 32,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -43,20 +43,19 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 30,
-  "last good hourly refresh (hours ago)": 1.4,
-  "bills index age (hours)": 1,
+  "officials data age (hours)": 36,
+  "bills index age (hours)": 0,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28840,
-  "links the app already labels \"Website currently down\"": 996,
-  "outbound links checked": 221,
+  "outbound links known": 29014,
+  "links the app already labels \"Website currently down\"": 1195,
+  "outbound links checked": 222,
   "dead links on the running list": 22,
-  "outbound links OK": 170,
-  "outbound links refused bots (401/403/429, not counted as broken)": 25,
+  "outbound links OK": 166,
+  "outbound links refused bots (401/403/429, not counted as broken)": 27,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 2:54 AM",
+ "appStatusLine": "Live data · checked 8:04 AM",
  "issues": [
   {
    "severity": "high",
@@ -112,8 +111,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/AL/local/01095/p21328",
-   "element": "https://www.douglasal.com/town-government/douglas-town-clerk/",
+   "route": "#/s/AL/local/01045/p21184",
+   "element": "https://www.dothan.org/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -121,8 +120,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/MD/local/24043/p08625",
-   "element": "http://www.boonsboromd.govoffice2.com",
+   "route": "#/s/GA/local/13073",
+   "element": "http://www.columbiacountyga.gov",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -130,8 +129,35 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/TX/local/48141/p75668",
-   "element": "http://www.vintontx.govoffice2.com",
+   "route": "#/s/GA/local/13153/p60340",
+   "element": "https://perry-ga.gov/government/city-manager",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/MA/local/25017/t01709840",
+   "element": "http://www.burlington.org/",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/NH/local/33015/t01543220",
+   "element": "http://www.londonderrynh.org/",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/TX/local/48157/p70808",
+   "element": "https://www.sugarlandtx.gov/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -265,8 +291,8 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/SD/local/46109/p56340",
-   "element": "http://www.rosholtsd.com/",
+   "route": "#/s/PA/local/42077/p02000",
+   "element": "https://www.allentownpa.gov",
    "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
