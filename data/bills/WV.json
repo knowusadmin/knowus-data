@@ -2,7 +2,7 @@
  "jurisdiction": "WV",
  "name": "West Virginia",
  "session": "2026",
- "generatedAt": "2026-11-13T03:08:36Z",
+ "generatedAt": "2026-12-04T19:32:22Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/wv/bills/",
  "bills": [
@@ -64,6 +64,22 @@
    "sponsor": "Criss",
    "sponsorPid": "381e0784-9202-4308-a138-399c84740804",
    "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5692&year=2026&sessiontype=RS&btype=bill",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "WV-2026-HB5691",
+   "number": "HB 5691",
+   "title": "Supplemental appropriation, Department of Health",
+   "status": "Chapter 48, Acts, Regular Session, 2026",
+   "date": "2026-08-13",
+   "introduced": "2026-03-09",
+   "sponsor": "Criss",
+   "sponsorPid": "381e0784-9202-4308-a138-399c84740804",
+   "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5691&year=2026&sessiontype=RS&btype=bill",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -601,6 +617,7 @@
    "date": "2026-06-29",
    "introduced": "2026-02-09",
    "sponsor": "Hanshaw",
+   "sponsorPid": "a5fb80fa-41db-4bb7-8d0c-9f643b029b86",
    "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5364&year=2026&sessiontype=RS&btype=bill",
    "chamber": "House",
    "classification": [
@@ -1038,6 +1055,7 @@
    "date": "2026-06-29",
    "introduced": "2026-01-14",
    "sponsor": "Riley",
+   "sponsorPid": "cf728c9e-40e8-4f73-a5fa-0d46844aa38e",
    "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4028&year=2026&sessiontype=RS&btype=bill",
    "chamber": "House",
    "classification": [

@@ -2,7 +2,7 @@
  "jurisdiction": "AL",
  "name": "Alabama",
  "session": "2026 Regular Session",
- "generatedAt": "2026-12-04T09:37:13Z",
+ "generatedAt": "2026-12-04T19:32:42Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/al/bills/",
  "bills": [
@@ -223,15 +223,31 @@
    "passed": true
   },
   {
+   "id": "AL-2026-SB337",
+   "number": "SB 337",
+   "title": "School lands; Department of Conservation and Natural Resources required to issue certain deeds upon request;",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2026-03-03",
+   "sponsor": "Larry Stutts",
+   "sponsorPid": "abc69c3a-3f86-4880-a1ea-a2a52677b877",
+   "url": "https://alaleg.gov/legislation?session=current",
+   "chamber": "Senate",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
    "id": "AL-2026-SB325",
    "number": "SB 325",
    "title": "Department of Commerce; Alabama Industrial Development Training Institute; references to applicable comprehensive statewide economic development strategic plan, revised; exemptions from state procurement law and contract review, provided",
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2026-02-25",
-   "sponsor": "Singleton",
+   "sponsor": "Bobby D. Singleton",
    "sponsorPid": "6e6d5e12-363b-42dc-b0d1-191c82aa6493",
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "url": "https://alaleg.gov/legislation?session=current",
    "chamber": "Senate",
    "classification": [
     "became-law"
@@ -277,9 +293,9 @@
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2026-02-10",
-   "sponsor": "Orr",
+   "sponsor": "Arthur Orr",
    "sponsorPid": "b38546ec-f8fb-4e99-8e0c-46715b2e8578",
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "url": "https://alaleg.gov/legislation?session=current",
    "chamber": "Senate",
    "classification": [
     "became-law"
@@ -375,6 +391,22 @@
    "introduced": "2026-01-21",
    "sponsor": "J.T. 'Jabo' Waggoner",
    "sponsorPid": "bdfa9580-2ce0-4828-8f9e-52e6f066fbce",
+   "url": "https://alaleg.gov/legislation?session=current",
+   "chamber": "Senate",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "AL-2026-SB179",
+   "number": "SB 179",
+   "title": "Alabama Uniform Trust Code; amended to conform with Alabama Qualified Dispositions in Trust Act, limit property subject to creditors' claims",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2026-01-20",
+   "sponsor": "Will Barfoot",
+   "sponsorPid": "8cca1495-936e-4ac5-920a-cc4aa22e495e",
    "url": "https://alaleg.gov/legislation?session=current",
    "chamber": "Senate",
    "classification": [
@@ -485,9 +517,9 @@
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2026-04-02",
-   "sponsor": "Robbins",
+   "sponsor": "Ben Robbins",
    "sponsorPid": "7da5c799-bd67-458a-b3b1-a0cdda8f474e",
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "url": "https://alaleg.gov/legislation?session=current",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -519,6 +551,22 @@
    "introduced": "2025-12-02",
    "sponsor": "Chad Robertson",
    "sponsorPid": "60ec1e11-da78-43be-90e5-5d850bf3edc7",
+   "url": "https://alaleg.gov/legislation?session=current",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "AL-2026-HB633",
+   "number": "HB 633",
+   "title": "Etowah County, membership of personnel board",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2026-03-17",
+   "sponsor": "Mack Butler",
+   "sponsorPid": "5071243c-3e2d-4acb-ac8d-0d3a8af3eb8a",
    "url": "https://alaleg.gov/legislation?session=current",
    "chamber": "House",
    "classification": [
@@ -655,6 +703,22 @@
    "passed": true
   },
   {
+   "id": "AL-2026-HB487",
+   "number": "HB 487",
+   "title": "Appropriations, supplemental appropriations from the Opioid Treatment and Abatement Fund for the fiscal year ending September 30, 2026",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2026-02-19",
+   "sponsor": "Rex Reynolds",
+   "sponsorPid": "e95b6e20-1207-4cdc-9875-15d14bfd72d2",
+   "url": "https://alaleg.gov/legislation?session=current",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
    "id": "AL-2026-HB420",
    "number": "HB 420",
    "title": "Crimes and offenses; discharging a firearm into an occupied school bus or building, penalty increased",
@@ -703,15 +767,63 @@
    "passed": true
   },
   {
+   "id": "AL-2026-HB399",
+   "number": "HB 399",
+   "title": "Tax abatements for data processing centers, exemption period limited, collection of certain taxes on purchases required, sunset date extended",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2026-02-05",
+   "sponsor": "Leigh Hulsey",
+   "sponsorPid": "f2489dbf-ac57-427f-8200-4cf6e6610980",
+   "url": "https://alaleg.gov/legislation?session=current",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
    "id": "AL-2026-HB393",
    "number": "HB 393",
    "title": "Tax abatement and tax incentive programs, NAICS Code references and definitions updated to latest terms",
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2026-02-05",
-   "sponsor": "Lawrence",
+   "sponsor": "Kelvin Lawrence",
    "sponsorPid": "0e1643ee-370a-499d-80df-96116d63c216",
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "url": "https://alaleg.gov/legislation?session=current",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "AL-2026-HB361",
+   "number": "HB 361",
+   "title": "Living organ donors; to prohibit discrimination in obtaining insurance coverage, provide paid medical leave for public employees who donate organs and a tax credit to private sector employers that provide similar paid leave to their employees",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2026-01-29",
+   "sponsor": "Anthony Daniels",
+   "sponsorPid": "95f7541d-5429-41aa-85e5-7fc9cf33d688",
+   "url": "https://alaleg.gov/legislation?session=current",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "AL-2026-HB351",
+   "number": "HB 351",
+   "title": "Data privacy; processing of data regulated, consumer actions related to data authorized",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2026-01-29",
+   "sponsor": "Mike Shaw",
+   "sponsorPid": "cff09a3a-b81e-433d-80f5-45f6472f4642",
+   "url": "https://alaleg.gov/legislation?session=current",
    "chamber": "House",
    "classification": [
     "became-law"

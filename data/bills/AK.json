@@ -2,7 +2,7 @@
  "jurisdiction": "AK",
  "name": "Alaska",
  "session": "34th Legislature (2025-2026)",
- "generatedAt": "2026-11-28T11:10:42Z",
+ "generatedAt": "2026-12-04T19:32:48Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ak/bills/",
  "bills": [
@@ -114,6 +114,20 @@
    "sponsor": "Senate Education",
    "sponsorPid": null,
    "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SCR17",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "AK-2025-SCR16",
+   "number": "SCR 16",
+   "title": "Suspending Rules 24(c), 35, 41(b), and 42(e), Uniform Rules of the Alaska State Legislature, concerning House Concurrent Resolution No. 4, proclaiming May 2025 as Myositis Awareness Month.",
+   "status": "(S) PERMANENTLY FILED 9/22 LEGIS RESOLVE 59",
+   "date": "2026-09-30",
+   "introduced": "2026-03-30",
+   "sponsor": "Senate Health & Social Services",
+   "sponsorPid": null,
+   "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SCR16",
    "chamber": "Senate",
    "classification": [],
    "passed": false
@@ -521,6 +535,20 @@
    "sponsor": "House Rules",
    "sponsorPid": null,
    "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HCR19",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "AK-2025-HCR18",
+   "number": "HCR 18",
+   "title": "Suspending Rules 24(c), 35, 41(b), and 42(e), Uniform Rules of the Alaska State Legislature, concerning Senate Bill No. 21, establishing the Alaska Work and Save Program in the Department of Revenue.",
+   "status": "(H) PERMANENTLY FILED 9/22 LEGIS RESOLVE 47",
+   "date": "2026-09-30",
+   "introduced": "2026-05-07",
+   "sponsor": "House Labor & Commerce",
+   "sponsorPid": null,
+   "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HCR18",
    "chamber": "House",
    "classification": [],
    "passed": false
