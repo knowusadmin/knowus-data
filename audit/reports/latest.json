@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-03T20:48:42.768Z",
+ "generatedAt": "2026-12-04T03:01:07.056Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47198522730",
- "pagesChecked": 856,
- "longestShardSeconds": 402,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47255005999",
+ "pagesChecked": 848,
+ "longestShardSeconds": 396,
  "shardsMissing": [],
  "counts": {
   "high": 1,
   "medium": 2,
-  "low": 22
+  "low": 26
  },
  "coverage": {
-  "contact-box links checked": 244,
-  "source links checked": 5876,
-  "pages with AI text checked": 562,
-  "taps tested": 804,
+  "contact-box links checked": 206,
+  "source links checked": 5860,
+  "pages with AI text checked": 560,
+  "taps tested": 794,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -29,9 +29,9 @@
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 32,
+  "local officials": 28,
   "cities": 14,
-  "state legislators (from city pages)": 26,
+  "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
   "constitution pages": 70,
   "declaration": 2,
@@ -43,19 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 24,
-  "bills index age (hours)": 0,
+  "officials data age (hours)": 30,
+  "last good hourly refresh (hours ago)": 1.4,
+  "bills index age (hours)": 1,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28700,
-  "links the app already labels \"Website currently down\"": 785,
+  "outbound links known": 28840,
+  "links the app already labels \"Website currently down\"": 996,
   "outbound links checked": 221,
-  "dead links on the running list": 21,
-  "outbound links OK": 185,
-  "outbound links refused bots (401/403/429, not counted as broken)": 14,
+  "dead links on the running list": 22,
+  "outbound links OK": 170,
+  "outbound links refused bots (401/403/429, not counted as broken)": 25,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 8:41 PM",
+ "appStatusLine": "Live data · checked 2:54 AM",
  "issues": [
   {
    "severity": "high",
@@ -69,18 +70,18 @@
   {
    "severity": "medium",
    "type": "Broken source link",
-   "route": "#/s/MD/local/24031",
-   "element": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397",
+   "route": "#/p/p379/positions",
+   "element": "https://www.hca.nm.gov/2026/02/19/affordable-health-coverage-bill-headed-to-governors-desk/",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
   },
   {
    "severity": "medium",
-   "type": "Source link server error",
-   "route": "#/s/PA/local/42029/t02921480",
-   "element": "http://www.eastmarlborough.org",
-   "error": "HTTP 511 (twice)",
+   "type": "Broken source link",
+   "route": "#/s/MD/local/24031",
+   "element": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397",
+   "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
   },
@@ -106,6 +107,33 @@
     360,
     390
    ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/AL/local/01095/p21328",
+   "element": "https://www.douglasal.com/town-government/douglas-town-clerk/",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/MD/local/24043/p08625",
+   "element": "http://www.boonsboromd.govoffice2.com",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/TX/local/48141/p75668",
+   "element": "http://www.vintontx.govoffice2.com",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
    "screenshot": null
   },
   {
@@ -228,6 +256,24 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/PA/local/42029/t02921480",
+   "element": "http://www.eastmarlborough.org",
+   "error": "HTTP 511",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/SD/local/46109/p56340",
+   "element": "http://www.rosholtsd.com/",
+   "error": "No answer within 20 s",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/TN/local/47043/p09880",
    "element": "http://townofburnstn.net/admin.html",
    "error": "HTTP 404",
@@ -273,15 +319,6 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/UT/local/49041/p39370",
-   "element": "https://josephtownutah.gov/city-council-2/",
-   "error": "No answer within 20 s",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/WA/local/53033/p45005",
    "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "error": "HTTP 404",
@@ -295,147 +332,154 @@
    "status": 404,
    "route": "#/p/p117/positions",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "https://www.gasupreme.us/02-27-2025-nels-peterson-to-become-new-chief-justice/",
    "status": 404,
    "route": "#/p/p120/positions",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "url": "https://www.hca.nm.gov/2026/02/19/affordable-health-coverage-bill-headed-to-governors-desk/",
+   "status": 404,
+   "route": "#/p/p379/positions",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "https://www.englewoodco.gov/government/city-council",
    "status": 404,
    "route": "#/s/CO/local/08005/p24785",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "https://www.jasperfl.gov/",
    "status": 404,
    "route": "#/s/FL/local/12047/p35375",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "http://www.irshores.com",
    "status": 522,
    "route": "#/s/FL/local/12061/p33600",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials",
    "status": 404,
    "route": "#/s/FL/local/12086/p49450",
    "firstSeen": "2026-11-29",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "https://www.lansingks.org/m/newsflash/home/detail/100",
    "status": 404,
    "route": "#/s/KS/local/20103/p38650",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397",
    "status": 404,
    "route": "#/s/MD/local/24031",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "https://www.tenaflynj.gov/m/newsflash/home/detail/791",
    "status": 404,
    "route": "#/s/NJ/local/34003/p72420",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "https://www.amityville.gov/m/newsflash/home/detail/323",
    "status": 404,
    "route": "#/s/NY/local/36103/p02044",
    "firstSeen": "2026-11-29",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "http://www.camdentwp.us/about-kipton-village",
    "status": 404,
    "route": "#/s/OH/local/39093/p40544",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "http://www.vil.saint-henry.oh.us",
    "status": 404,
    "route": "#/s/OH/local/39107/p69540",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "http://www.co.berks.pa.us/Muni/robeson/Pages/",
    "status": 404,
    "route": "#/s/PA/local/42011/t01165320",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "http://www.middletownbucks.org",
    "status": 404,
    "route": "#/s/PA/local/42017/t01749120",
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "http://www.eastmarlborough.org",
    "status": 511,
    "route": "#/s/PA/local/42029/t02921480",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "http://townofburnstn.net/admin.html",
    "status": 404,
    "route": "#/s/TN/local/47043/p09880",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "https://www.spartatn.gov/board-mayor-aldermen",
    "status": 404,
    "route": "#/s/TN/local/47185/p70180",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "https://www.mountaincitytx.gov/contact_0",
    "status": 404,
    "route": "#/s/TX/local/48209/p49600",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "http://www.electratexas.org/",
    "status": 404,
    "route": "#/s/TX/local/48485/p22984",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "https://sunsetut.gov/mayor-and-city-council/",
    "status": 404,
    "route": "#/s/UT/local/49011/p74480",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   },
   {
    "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-04"
   }
  ]
 }
