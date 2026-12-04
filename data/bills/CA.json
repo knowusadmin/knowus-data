@@ -2,7 +2,7 @@
  "jurisdiction": "CA",
  "name": "California",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-12-01T23:00:45Z",
+ "generatedAt": "2026-12-04T21:12:59Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ca/bills/",
  "bills": [
@@ -73,6 +73,22 @@
    "passed": false
   },
   {
+   "id": "CA-2025-ACR98",
+   "number": "ACR 98",
+   "title": "Law enforcement: immigration actions.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2025-06-12",
+   "sponsor": "Gallagher",
+   "sponsorPid": "5d93a1cb-7a01-43ab-a26c-a2abecdee135",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260ACR98",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
    "id": "CA-2025-ACR25",
    "number": "ACR 25",
    "title": "Teen Dating Violence Awareness and Prevention Month.",
@@ -121,6 +137,22 @@
    "passed": false
   },
   {
+   "id": "CA-2025-AB2750",
+   "number": "AB 2750",
+   "title": "Development projects.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Gabriel",
+   "sponsorPid": "407f6fda-8638-4cca-9704-7aa8df7de26e",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2750",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
    "id": "CA-2025-AB2736",
    "number": "AB 2736",
    "title": "California Environmental Quality Act.",
@@ -130,6 +162,22 @@
    "sponsor": "Johnson",
    "sponsorPid": "0c47a1ba-99a2-44a9-8c65-fcad12aeee97",
    "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2736",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2735",
+   "number": "AB 2735",
+   "title": "Reproductive health care.",
+   "status": "Died at Desk.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Zbur",
+   "sponsorPid": "6b7e3458-361f-4fce-8a8c-069282db2af7",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2735",
    "chamber": "House",
    "classification": [
     "failure"
@@ -303,6 +351,24 @@
    "passed": false
   },
   {
+   "id": "CA-2025-AB2426",
+   "number": "AB 2426",
+   "title": "Online platforms: educational children's content.",
+   "status": "From committee without further action.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Wallis",
+   "sponsorPid": "50e55c91-8b18-45ea-a074-bf500e7a299e",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2426",
+   "chamber": "House",
+   "classification": [
+    "committee-passage",
+    "committee-passage-unfavorable",
+    "failure"
+   ],
+   "passed": false
+  },
+  {
    "id": "CA-2025-AB2416",
    "number": "AB 2416",
    "title": "Privacy: use of a person's name, voice, signature, photograph, or likeness.",
@@ -314,6 +380,24 @@
    "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2416",
    "chamber": "House",
    "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2387",
+   "number": "AB 2387",
+   "title": "California Dream for All Program: first-generation homebuyers.",
+   "status": "From committee without further action.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-20",
+   "sponsor": "Alvarez",
+   "sponsorPid": "52f6ccc1-eb4a-4c09-8614-5e4022395605",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2387",
+   "chamber": "House",
+   "classification": [
+    "committee-passage",
+    "committee-passage-unfavorable",
     "failure"
    ],
    "passed": false
@@ -412,6 +496,42 @@
    "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2159",
    "chamber": "House",
    "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2105",
+   "number": "AB 2105",
+   "title": "Elections: vote by mail ballots.",
+   "status": "From committee without further action.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-18",
+   "sponsor": "Macedo",
+   "sponsorPid": "eb9c8103-ac9d-4342-9d95-5086d867a9bd",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2105",
+   "chamber": "House",
+   "classification": [
+    "committee-passage",
+    "committee-passage-unfavorable",
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2025-AB2096",
+   "number": "AB 2096",
+   "title": "Vocational nursing: respiratory care.",
+   "status": "From committee without further action.",
+   "date": "2026-11-30",
+   "introduced": "2026-02-18",
+   "sponsor": "Pacheco",
+   "sponsorPid": "f2ba8154-6bf3-4e5e-af05-9412e2a189f2",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2096",
+   "chamber": "House",
+   "classification": [
+    "committee-passage",
+    "committee-passage-unfavorable",
     "failure"
    ],
    "passed": false
