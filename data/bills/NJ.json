@@ -2,7 +2,7 @@
  "jurisdiction": "NJ",
  "name": "New Jersey",
  "session": "2026-2027 Regular Session",
- "generatedAt": "2026-12-04T03:51:35Z",
+ "generatedAt": "2026-12-04T09:37:33Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nj/bills/",
  "bills": [
@@ -125,6 +125,40 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S5039",
+   "number": "S 5039",
+   "title": "Requires DCA to enact model ordinance concerning outdoor dining safety at restaurants.",
+   "status": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Holzapfel, James W.",
+   "sponsorPid": "32e625c0-5e22-40b4-a6a3-4040d10e6ff0",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5039",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5037",
+   "number": "S 5037",
+   "title": "Requires provision of reasoning for violation of State Uniform Construction Code or stop construction order.",
+   "status": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Moriarty, Paul D.",
+   "sponsorPid": "f15f8b7e-96ee-41e8-b59c-b277927985c0",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5037",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S5036",
    "number": "S 5036",
    "title": "Establishes Urban Agriculture Development Committee.",
@@ -159,6 +193,23 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S5032",
+   "number": "S 5032",
+   "title": "Revises penalties for certain fish and wildlife violations.",
+   "status": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Burzichelli, John J.",
+   "sponsorPid": "1b726d76-851a-487b-a6e6-42ee4fa5c050",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5032",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S5031",
    "number": "S 5031",
    "title": "Establishes requirements for performance-based value payment system for remote methadone administration for Medicaid enrollees.",
@@ -176,6 +227,40 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S5029",
+   "number": "S 5029",
+   "title": "Requires school districts to provide anti-hate instruction and programming to certain students; Requires DOE to develop anti-hate professional development materials.",
+   "status": "Introduced in the Senate, Referred to Senate Education Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Gopal, Vin",
+   "sponsorPid": "76afbcca-bed8-4e2e-bc3a-0fd6d53158a5",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5029",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5028",
+   "number": "S 5028",
+   "title": "\"Youth Heat Safety Act\"; establishes heat-related illness prevention program for youth serving entities.",
+   "status": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Gopal, Vin",
+   "sponsorPid": "76afbcca-bed8-4e2e-bc3a-0fd6d53158a5",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5028",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S5024",
    "number": "S 5024",
    "title": "Provides drivers in transportation network industry right to form transportation network driver organizations and negotiate with companies in industry on labor terms and conditions; provides app-based workers representation and collective bargaining rights.",
@@ -185,6 +270,23 @@
    "sponsor": "Diegnan, Patrick J., Jr.",
    "sponsorPid": null,
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5024",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5021",
+   "number": "S 5021",
+   "title": "Concerns State court motions related to Special Immigrant Juvenile Status.",
+   "status": "Introduced in the Senate, Referred to Senate Judiciary Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Mukherji, Raj",
+   "sponsorPid": "fe8bf5e4-85ed-423b-b2d8-301f29d3faea",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5021",
    "chamber": "Senate",
    "classification": [
     "introduction",
@@ -291,6 +393,22 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S4583",
+   "number": "S 4583",
+   "title": "Requires organ procurement organizations to verify and rely on MVC, Donate Life NJ Registry, or other authorized donor registry or data source organ donor designations and identification information to verify organ and tissue donation status of donors.",
+   "status": "Reported from Senate Committee with Amendments, 2nd Reading",
+   "date": "2026-12-03",
+   "introduced": "2026-09-28",
+   "sponsor": "Moriarty, Paul D.",
+   "sponsorPid": "f15f8b7e-96ee-41e8-b59c-b277927985c0",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4583",
+   "chamber": "Senate",
+   "classification": [
+    "reading-2"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S4395",
    "number": "S 4395",
    "title": "Revises regulation of certain health care facilities.",
@@ -303,6 +421,39 @@
    "chamber": "Senate",
    "classification": [
     "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S4128",
+   "number": "S 4128",
+   "title": "Requires county college to notify graduating high school students of acceptance into local county college.",
+   "status": "Reported out of Assembly Committee, 2nd Reading",
+   "date": "2026-12-03",
+   "introduced": "2026-05-11",
+   "sponsor": "Zwicker, Andrew",
+   "sponsorPid": "7782ffcd-73df-41b5-9857-fd7b10953bf3",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4128",
+   "chamber": "Senate",
+   "classification": [
+    "committee-passage",
+    "reading-2"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S4033",
+   "number": "S 4033",
+   "title": "Increases penalties for certain prohibited sales of tobacco and vapor products.",
+   "status": "Reported from Senate Committee with Amendments, 2nd Reading",
+   "date": "2026-12-03",
+   "introduced": "2026-03-19",
+   "sponsor": "Vitale, Joseph F.",
+   "sponsorPid": "97fba3ff-adc8-4323-bf77-37acfe18b735",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4033",
+   "chamber": "Senate",
+   "classification": [
+    "reading-2"
    ],
    "passed": false
   },
@@ -3238,21 +3389,6 @@
    "chamber": "Senate",
    "classification": [
     "amendment-passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-S4128",
-   "number": "S 4128",
-   "title": "Requires county college to notify graduating high school students of acceptance into local county college.",
-   "status": "Received in the Assembly, Referred to Assembly Higher Education Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-05-11",
-   "sponsor": "Zwicker, Andrew",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4128",
-   "chamber": "Senate",
-   "classification": [
-    "referral-committee"
    ],
    "passed": false
   },

@@ -2,7 +2,7 @@
  "jurisdiction": "AL",
  "name": "Alabama",
  "session": "2026 Regular Session",
- "generatedAt": "2026-12-04T07:51:47Z",
+ "generatedAt": "2026-12-04T09:37:13Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/al/bills/",
  "bills": [
@@ -197,9 +197,9 @@
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2026-01-13",
-   "sponsor": "Orr",
+   "sponsor": "Arthur Orr",
    "sponsorPid": "b38546ec-f8fb-4e99-8e0c-46715b2e8578",
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "url": "https://alaleg.gov/legislation?session=current",
    "chamber": "Senate",
    "classification": [
     "became-law"
@@ -309,9 +309,9 @@
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2026-01-29",
-   "sponsor": "Albritton",
+   "sponsor": "Greg Albritton",
    "sponsorPid": "7b9adc85-fd70-470a-b1bf-44ed412f3ba0",
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "url": "https://alaleg.gov/legislation?session=current",
    "chamber": "Senate",
    "classification": [
     "became-law"
@@ -325,14 +325,14 @@
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2026-01-29",
-   "sponsor": "Orr",
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "sponsor": "Arthur Orr",
+   "sponsorPid": "b38546ec-f8fb-4e99-8e0c-46715b2e8578",
+   "url": "https://alaleg.gov/legislation?session=current",
    "chamber": "Senate",
    "classification": [
     "became-law"
    ],
-   "passed": true,
-   "urlGeneric": true
+   "passed": true
   },
   {
    "id": "AL-2026-SB209",
@@ -389,9 +389,9 @@
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2026-01-14",
-   "sponsor": "Figures",
+   "sponsor": "Vivian Davis Figures",
    "sponsorPid": "63d0a35f-ec68-48e2-be94-d5e3cb60b3c3",
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "url": "https://alaleg.gov/legislation?session=current",
    "chamber": "Senate",
    "classification": [
     "became-law"
@@ -511,15 +511,47 @@
    "passed": true
   },
   {
+   "id": "AL-2026-HB75",
+   "number": "HB 75",
+   "title": "Public high schools; students excused from class for scholarship acceptance, college commitment, military enlistment",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2025-12-02",
+   "sponsor": "Chad Robertson",
+   "sponsorPid": "60ec1e11-da78-43be-90e5-5d850bf3edc7",
+   "url": "https://alaleg.gov/legislation?session=current",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
    "id": "AL-2026-HB630",
    "number": "HB 630",
    "title": "Etowah County; number of continuous days that lodging must be supplied before lodging tax no longer applies extended",
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2026-03-17",
-   "sponsor": "Butler (M)",
+   "sponsor": "Mack Butler",
    "sponsorPid": "5071243c-3e2d-4acb-ac8d-0d3a8af3eb8a",
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "url": "https://alaleg.gov/legislation?session=current",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "AL-2026-HB609",
+   "number": "HB 609",
+   "title": "Weatherization assistance; authorize ADECA to contract with certain nonprofit corporations to administer program; source of funds to Neighbors Helping Neighbors Fund expanded; household income threshold to qualify for assistance revised",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2026-03-11",
+   "sponsor": "Rex Reynolds",
+   "sponsorPid": "e95b6e20-1207-4cdc-9875-15d14bfd72d2",
+   "url": "https://alaleg.gov/legislation?session=current",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -552,6 +584,22 @@
    "sponsor": "Lawrence",
    "sponsorPid": "0e1643ee-370a-499d-80df-96116d63c216",
    "url": "https://alison.legislature.state.al.us/bill-search",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "AL-2026-HB533",
+   "number": "HB 533",
+   "title": "Public health, authorized forms of single-dose epinephrine used by public schools and authorized entities expanded",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2026-03-03",
+   "sponsor": "Margie Wilcox",
+   "sponsorPid": "050e1a72-402d-46ae-a9c3-1c5dff003ee6",
+   "url": "https://alaleg.gov/legislation?session=current",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -703,6 +751,22 @@
    "passed": true
   },
   {
+   "id": "AL-2026-HB250",
+   "number": "HB 250",
+   "title": "Individual income taxes, to allow an exclusion from gross income for contributions to Trump Accounts and to make permanent the exclusion for amounts paid by an employer on any qualified education loan.",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2026-01-15",
+   "sponsor": "Danny Garrett",
+   "sponsorPid": "4aab5f96-d36a-4274-9591-9922a353c10b",
+   "url": "https://alaleg.gov/legislation?session=current",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
    "id": "AL-2026-HB236",
    "number": "HB 236",
    "title": "Education Trust Fund Advancement and Technology Fund, appropriations for the fiscal year ending September 30, 2026",
@@ -741,9 +805,9 @@
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2026-01-14",
-   "sponsor": "Pringle",
+   "sponsor": "Chris Pringle",
    "sponsorPid": "f4133b43-f822-4d95-b1e0-a0a524de56f6",
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "url": "https://alaleg.gov/legislation?session=current",
    "chamber": "House",
    "classification": [
     "became-law"

@@ -2,7 +2,7 @@
  "jurisdiction": "NH",
  "name": "New Hampshire",
  "session": "2026 Regular Session",
- "generatedAt": "2026-12-04T01:31:26Z",
+ "generatedAt": "2026-12-04T09:37:26Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nh/bills/",
  "bills": [
@@ -71,6 +71,22 @@
    "passed": false
   },
   {
+   "id": "NH-2026-SB631",
+   "number": "SB 631",
+   "title": "authorizing the sale of toll credits to fund a newly established noise barrier construction fund for the design and construction of noise barrier projects.",
+   "status": "Inexpedient to Legislate, Senate Rule 3-23, Adjournment 12/02/2026;",
+   "date": "2026-12-02",
+   "introduced": "2025-11-25",
+   "sponsor": "Sharon Carson",
+   "sponsorPid": "00964fc0-dd57-44c3-87bf-b6d5bbc34560",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=1420&inflect=2",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
    "id": "NH-2026-SB626",
    "number": "SB 626",
    "title": "restricting right-to-know requests to persons domiciled or maintaining a permanent residence in New Hampshire and requiring proof of domicile or residency to file right-to-know requests.",
@@ -128,6 +144,22 @@
    "sponsor": "Donovan Fenton",
    "sponsorPid": "8e013e93-3dd2-4530-a42f-d9ba62ea5f04",
    "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=1259&inflect=2",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2026-SB476",
+   "number": "SB 476",
+   "title": "relative to consumer health care cost transparency.",
+   "status": "Inexpedient to Legislate, Senate Rule 3-23, Adjournment 12/02/2026;",
+   "date": "2026-12-02",
+   "introduced": "2025-11-21",
+   "sponsor": "Tim McGough",
+   "sponsorPid": "18d80f49-9f78-441e-bf28-1ed0929b5fd3",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=1224&inflect=2",
    "chamber": "Senate",
    "classification": [
     "failure"
@@ -231,6 +263,22 @@
    "passed": false
   },
   {
+   "id": "NH-2026-HB186",
+   "number": "HB 186",
+   "title": "relative to the legalization and regulation of cannabis and making appropriations therefor.",
+   "status": "Inexpedient to Legislate, Senate Rule 3-23, Adjournment 12/02/2026;",
+   "date": "2026-12-02",
+   "introduced": "2025-01-06",
+   "sponsor": "Jared Sullivan",
+   "sponsorPid": "80eb1932-bf31-4008-b48b-640178bfa0d3",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=175&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
    "id": "NH-2026-HB1600",
    "number": "HB 1600",
    "title": "relative to access to the centralized voter registration database on election days.",
@@ -256,6 +304,22 @@
    "sponsor": "Kristin Noble",
    "sponsorPid": "4246d501-b872-4cf9-bfd8-7ef21015da7a",
    "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=2062&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2026-HB1566",
+   "number": "HB 1566",
+   "title": "directing the department of health and human services to seek clarification from the Administration for Children and Families regarding the use of TANF reserve funds and repealing the requirement that the department of health and human services' biennial budget request include funding for certain c…",
+   "status": "Inexpedient to Legislate, Senate Rule 3-23, Adjournment 12/02/2026;",
+   "date": "2026-12-02",
+   "introduced": "2025-12-10",
+   "sponsor": "Mary Jane Wallner",
+   "sponsorPid": "0e6f806c-ba57-4dc6-b6b4-f2a926288ca3",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=1690&inflect=2",
    "chamber": "House",
    "classification": [
     "failure"
