@@ -1,18 +1,145 @@
 {
- "builtAt": "2026-12-02T06:04:57Z",
+ "builtAt": "2026-12-04T08:26:35Z",
  "site": "https://knowus.sites.tab.bot",
- "senate": {},
+ "senate": {
+  "IL": {
+   "votes": {
+    "Juliana Stratton": 2627752,
+    "Don Tracy": 1538203,
+    "Whitfield Harrington Jr": 67622,
+    "Write-ins": 1798
+   },
+   "src": {
+    "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx",
+    "fetchedAt": "2026-12-04T08:26:35Z"
+   }
+  }
+ },
  "gov": {},
  "house": {
-  "WA": {
-   "5": {
+  "IL": {
+   "1": {
     "votes": {
-     "Michael Baumgartner": 173037,
-     "Carmela Conroy": 157742
+     "Jonathan L. Jackson": 176852,
+     "Christian Maxwell": 66964
     },
     "src": {
-     "url": "https://results.votewa.gov/results/public/washington/20261103",
-     "fetchedAt": "2026-12-02T06:04:57Z"
+     "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx",
+     "fetchedAt": "2026-12-04T08:26:35Z"
+    }
+   },
+   "3": {
+    "votes": {
+     "Delia Ramirez": 158936,
+     "Angel Oakley": 45981
+    },
+    "src": {
+     "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx",
+     "fetchedAt": "2026-12-04T08:26:35Z"
+    }
+   },
+   "4": {
+    "votes": {
+     "Patty Garcia": 117293,
+     "Lupe Castillo": 25940,
+     "Chris Getty": 15023,
+     "Ed Hershey": 6033
+    },
+    "src": {
+     "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx",
+     "fetchedAt": "2026-12-04T08:26:35Z"
+    }
+   },
+   "5": {
+    "votes": {
+     "Mike Quigley": 216875,
+     "Tommy Hanson": 63675,
+     "Write-ins": 5
+    },
+    "src": {
+     "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx",
+     "fetchedAt": "2026-12-04T08:26:35Z"
+    }
+   },
+   "6": {
+    "votes": {
+     "Sean Casten": 169468,
+     "Niki Conforti": 99524
+    },
+    "src": {
+     "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx",
+     "fetchedAt": "2026-12-04T08:26:35Z"
+    }
+   },
+   "7": {
+    "votes": {
+     "La Shawn K. Ford": 187874,
+     "Chad Koppie": 22380,
+     "Write-ins": 9
+    },
+    "src": {
+     "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx",
+     "fetchedAt": "2026-12-04T08:26:35Z"
+    }
+   },
+   "8": {
+    "votes": {
+     "Melissa L. Bean": 140071,
+     "Jennifer Davis": 77335
+    },
+    "src": {
+     "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx",
+     "fetchedAt": "2026-12-04T08:26:35Z"
+    }
+   },
+   "9": {
+    "votes": {
+     "Daniel Biss": 204450,
+     "John Elleson": 61256
+    },
+    "src": {
+     "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx",
+     "fetchedAt": "2026-12-04T08:26:35Z"
+    }
+   },
+   "10": {
+    "votes": {
+     "Brad Schneider": 171351,
+     "Carl Lambrecht": 71862
+    },
+    "src": {
+     "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx",
+     "fetchedAt": "2026-12-04T08:26:35Z"
+    }
+   },
+   "11": {
+    "votes": {
+     "Bill Foster": 174344,
+     "Jeff Walter": 96060
+    },
+    "src": {
+     "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx",
+     "fetchedAt": "2026-12-04T08:26:35Z"
+    }
+   },
+   "13": {
+    "votes": {
+     "Nikki Budzinski": 160590,
+     "Jeff Wilson": 94515
+    },
+    "src": {
+     "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx",
+     "fetchedAt": "2026-12-04T08:26:35Z"
+    }
+   },
+   "14": {
+    "votes": {
+     "Lauren Underwood": 157420,
+     "James T. \"Jim\" Marter": 92930
+    },
+    "src": {
+     "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx",
+     "fetchedAt": "2026-12-04T08:26:35Z"
     }
    }
   }
