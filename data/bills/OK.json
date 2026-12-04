@@ -1,8 +1,8 @@
 {
  "jurisdiction": "OK",
  "name": "Oklahoma",
- "session": "2027 Regular Session",
- "generatedAt": "2026-12-04T03:52:13Z",
+ "session": "2026 Regular Session",
+ "generatedAt": "2026-12-04T11:21:20Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ok/bills/",
  "bills": [
@@ -591,6 +591,22 @@
    "passed": true
   },
   {
+   "id": "OK-2026-SB248",
+   "number": "SB 248",
+   "title": "Tourism; Oklahoma Tourism and Recreation Department Revolving Fund; properties; funds appropriated; creating the Real Property Proceeds Revolving Fund; funds appropriated; interest. Effective date.",
+   "status": "Approved by Governor 05/20/2026",
+   "date": "2026-05-29",
+   "introduced": "2025-02-03",
+   "sponsor": "Logan",
+   "sponsorPid": "a3c36ebe-151f-4632-ab04-31963f55f9d8",
+   "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB248&session=2600",
+   "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
    "id": "OK-2026-SB2182",
    "number": "SB 2182",
    "title": "Civil remedies; creating the Uniform Civil Remedies for Unauthorized Disclosure of Intimate Images Act. Effective date.",
@@ -616,6 +632,22 @@
    "sponsor": "Woods",
    "sponsorPid": "9b993707-70c1-4e3f-96ee-4257c0cf04e6",
    "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB206&session=2600",
+   "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OK-2026-SB1948",
+   "number": "SB 1948",
+   "title": "Fireworks; creating the Rocket's Red Glare Act; removing requirement to sell fireworks within certain time frame; prohibiting counties from restricting certain firework display under certain circumstances. Emergency.",
+   "status": "Approved by Governor 05/20/2026",
+   "date": "2026-05-29",
+   "introduced": "2026-02-02",
+   "sponsor": "Logan",
+   "sponsorPid": "a3c36ebe-151f-4632-ab04-31963f55f9d8",
+   "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB1948&session=2600",
    "chamber": "Senate",
    "classification": [
     "executive-signature"
@@ -680,6 +712,22 @@
    "sponsor": "Daniels",
    "sponsorPid": "14ac3593-aa7a-491e-aba0-93474e93673d",
    "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB1726&session=2600",
+   "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OK-2026-SB1687",
+   "number": "SB 1687",
+   "title": "Driver licenses; adding certain age requirement to qualification for certain license; permitting certain persons to proctor certain examination. Effective date.",
+   "status": "Approved by Governor 05/22/2026",
+   "date": "2026-05-29",
+   "introduced": "2026-02-02",
+   "sponsor": "Hines",
+   "sponsorPid": "595024d3-b5fd-45e4-a980-4774f531d051",
+   "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB1687&session=2600",
    "chamber": "Senate",
    "classification": [
     "executive-signature"

@@ -2,7 +2,7 @@
  "jurisdiction": "OH",
  "name": "Ohio",
  "session": "136th Legislature (2025-2026)",
- "generatedAt": "2026-12-04T03:52:07Z",
+ "generatedAt": "2026-12-04T11:21:14Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/oh/bills/",
  "bills": [
@@ -257,6 +257,22 @@
    "passed": false
   },
   {
+   "id": "OH-2025-SB202",
+   "number": "SB 202",
+   "title": "Enact the Chief Steven DiSario Act",
+   "status": "Passed",
+   "date": "2026-12-02",
+   "introduced": "2025-05-14",
+   "sponsor": "Tim Schaffer",
+   "sponsorPid": "01a80305-a667-4dda-9676-1e678bddde12",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb202",
+   "chamber": "Senate",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "OH-2025-HR597",
    "number": "HR 597",
    "title": "Honoring the McNicholas High School girls volleyball team as the 2026 Division III State Champion.",
@@ -337,6 +353,22 @@
    "passed": false
   },
   {
+   "id": "OH-2025-HR589",
+   "number": "HR 589",
+   "title": "Honoring the Versailles High School girls volleyball team as the 2026 Division V State Champion.",
+   "status": "Adopted",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Angela N. King",
+   "sponsorPid": "4ed8184a-01ff-4bdc-a06c-cbf8b4c73fd6",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr589",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "OH-2025-HR587",
    "number": "HR 587",
    "title": "Honoring the Avon High School boys soccer team as the 2026 Division II State Champion.",
@@ -378,6 +410,38 @@
    "sponsor": "Matt Huffman",
    "sponsorPid": "23d51717-c6eb-4a2c-bd55-038c72593a61",
    "url": "https://www.legislature.ohio.gov/legislation/136/hr566",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB948",
+   "number": "HB 948",
+   "title": "Regards electric bicycle operation, education, and traffic safety",
+   "status": "Passed",
+   "date": "2026-12-02",
+   "introduced": "2026-05-19",
+   "sponsor": "Andrea White",
+   "sponsorPid": "07c054e9-9a51-41b2-994a-8f63b0148d07",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb948",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB765",
+   "number": "HB 765",
+   "title": "Modify the affordable single-family home credit",
+   "status": "Passed",
+   "date": "2026-12-02",
+   "introduced": "2026-03-17",
+   "sponsor": "Andrea White",
+   "sponsorPid": "07c054e9-9a51-41b2-994a-8f63b0148d07",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb765",
    "chamber": "House",
    "classification": [
     "passage"
@@ -433,6 +497,38 @@
    "passed": false
   },
   {
+   "id": "OH-2025-HB686",
+   "number": "HB 686",
+   "title": "Enact the Parker Kahle Act",
+   "status": "Passed",
+   "date": "2026-12-02",
+   "introduced": "2026-02-10",
+   "sponsor": "Jean Schmidt",
+   "sponsorPid": "392629a2-7bb2-47df-8128-d4cd7d858324",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb686",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB532",
+   "number": "HB 532",
+   "title": "Regards custody of children who cannot be released to a parent",
+   "status": "Passed",
+   "date": "2026-12-02",
+   "introduced": "2025-10-21",
+   "sponsor": "Kevin D. Miller",
+   "sponsorPid": "cefb7a31-f46c-4145-9f38-901be3b70e60",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb532",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "OH-2025-HB503",
    "number": "HB 503",
    "title": "Regards voter approval of municipal income tax reciprocity credit",
@@ -442,6 +538,22 @@
    "sponsor": "Bill Roemer",
    "sponsorPid": "4cece9f3-e252-438b-8255-a2150a4ed599",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb503",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB478",
+   "number": "HB 478",
+   "title": "Create jury tampering offense; revise court intimidation offenses",
+   "status": "Passed",
+   "date": "2026-12-02",
+   "introduced": "2025-09-29",
+   "sponsor": "David Thomas",
+   "sponsorPid": "170299dd-f2e4-463e-8b8b-ea3b75946120",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb478",
    "chamber": "House",
    "classification": [
     "passage"
@@ -500,12 +612,44 @@
    "id": "OH-2025-HB372",
    "number": "HB 372",
    "title": "Enact the Larry Henderson Act",
-   "status": "Passed",
+   "status": "Concurred in Senate amendments",
    "date": "2026-12-02",
    "introduced": "2025-06-23",
    "sponsor": "Cindy Abrams",
    "sponsorPid": "9ae0194c-0f5b-44c6-b84f-a0ec4d3f3a61",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb372",
+   "chamber": "House",
+   "classification": [
+    "amendment-passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB180",
+   "number": "HB 180",
+   "title": "Bar adverse employment action against precinct election officials",
+   "status": "Passed",
+   "date": "2026-12-02",
+   "introduced": "2025-03-18",
+   "sponsor": "Roy Klopfenstein",
+   "sponsorPid": "73e72147-0d40-4478-bbf6-3419f0e00b46",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb180",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB162",
+   "number": "HB 162",
+   "title": "Enact the My Child-My Chart Act",
+   "status": "Passed",
+   "date": "2026-12-02",
+   "introduced": "2025-03-12",
+   "sponsor": "Gary Click",
+   "sponsorPid": "04e3c98a-4ede-4501-b914-4fa13fbad194",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb162",
    "chamber": "House",
    "classification": [
     "passage"
@@ -525,6 +669,22 @@
    "chamber": "House",
    "classification": [
     "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB1045",
+   "number": "HB 1045",
+   "title": "Designate Jeremiah Smith Day",
+   "status": "Referred to committee",
+   "date": "2026-12-02",
+   "introduced": "2026-12-01",
+   "sponsor": "Tim Barhorst",
+   "sponsorPid": "fa5ff978-34ff-49d1-958e-4e356a8ef9d4",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb1045",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
    ],
    "passed": false
   },
@@ -755,22 +915,6 @@
    "chamber": "House",
    "classification": [
     "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-HB1045",
-   "number": "HB 1045",
-   "title": "Designate Jeremiah Smith Day",
-   "status": "Introduced",
-   "date": "2026-12-01",
-   "introduced": "2026-12-01",
-   "sponsor": "Tim Barhorst",
-   "sponsorPid": "fa5ff978-34ff-49d1-958e-4e356a8ef9d4",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb1045",
-   "chamber": "House",
-   "classification": [
-    "introduction"
    ],
    "passed": false
   },
@@ -1504,20 +1648,6 @@
    "classification": [
     "passage"
    ],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-SB202",
-   "number": "SB 202",
-   "title": "Enact the Chief Steven DiSario Act",
-   "status": "Reported",
-   "date": "2026-11-17",
-   "introduced": "2025-05-14",
-   "sponsor": "Tim Schaffer",
-   "sponsorPid": "01a80305-a667-4dda-9676-1e678bddde12",
-   "url": "https://www.legislature.ohio.gov/legislation/136/sb202",
-   "chamber": "Senate",
-   "classification": [],
    "passed": false
   },
   {

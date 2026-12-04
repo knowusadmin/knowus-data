@@ -2,7 +2,7 @@
  "jurisdiction": "RI",
  "name": "Rhode Island",
  "session": "2026 Regular Session",
- "generatedAt": "2026-12-03T10:04:23Z",
+ "generatedAt": "2026-12-04T11:21:39Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ri/bills/",
  "bills": [
@@ -243,6 +243,22 @@
    "passed": true
   },
   {
+   "id": "RI-2026-SB3337",
+   "number": "SB 3337",
+   "title": "AN ACT RELATING TO TAXATION -- PROPERTY SUBJECT TO TAXATION",
+   "status": "06/26/2026 Effective without Governor's signature",
+   "date": "2026-06-26",
+   "introduced": "2026-06-01",
+   "sponsor": "Mack",
+   "sponsorPid": "b3d5296c-05df-46f5-9a93-4caf96121a84",
+   "url": "https://status.rilegislature.gov/",
+   "chamber": "Senate",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
    "id": "RI-2026-SB3335",
    "number": "SB 3335",
    "title": "AN ACT RELATING TO TOWNS AND CITIES -- GENERAL POWERS -- CITY OF WARWICK",
@@ -283,6 +299,22 @@
    "introduced": "2026-05-22",
    "sponsor": "Raptakis",
    "sponsorPid": "ef7ddd55-3351-4ca9-adfc-aef71505ec95",
+   "url": "https://status.rilegislature.gov/",
+   "chamber": "Senate",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "RI-2026-SB3314",
+   "number": "SB 3314",
+   "title": "AN ACT RELATING TO SOLEMNIZATION OF MARRIAGES",
+   "status": "06/26/2026 Effective without Governor's signature",
+   "date": "2026-06-26",
+   "introduced": "2026-05-22",
+   "sponsor": "Sosnowski",
+   "sponsorPid": "c5757781-d437-4b9b-b7a1-9bb96c9b74ab",
    "url": "https://status.rilegislature.gov/",
    "chamber": "Senate",
    "classification": [
@@ -363,6 +395,22 @@
    "introduced": "2026-03-13",
    "sponsor": "Gallo",
    "sponsorPid": "75750ad6-0bec-4d81-8561-85036c0d99df",
+   "url": "https://status.rilegislature.gov/",
+   "chamber": "Senate",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "RI-2026-SB3047",
+   "number": "SB 3047",
+   "title": "AN ACT RELATING TO COURTS AND CIVIL PROCEDURE -- PROCEDURE GENERALLY -- DISTRICT COURT PRACTICE",
+   "status": "06/26/2026 Effective without Governor's signature",
+   "date": "2026-06-26",
+   "introduced": "2026-03-05",
+   "sponsor": "Patalano",
+   "sponsorPid": "9f4a0209-d8b0-42e5-9217-d4fd2f0d67e6",
    "url": "https://status.rilegislature.gov/",
    "chamber": "Senate",
    "classification": [
@@ -475,6 +523,22 @@
    "introduced": "2026-06-05",
    "sponsor": "Paplauskas",
    "sponsorPid": "4f6ac85b-f69f-4916-beaf-a30087ba1214",
+   "url": "https://status.rilegislature.gov/",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "RI-2026-HB8586",
+   "number": "HB 8586",
+   "title": "AN ACT RELATING TO HIGHWAYS -- RHODE ISLAND TURNPIKE AND BRIDGE AUTHORITY",
+   "status": "06/26/2026 Effective without Governor's signature",
+   "date": "2026-06-26",
+   "introduced": "2026-05-27",
+   "sponsor": "DeSimone",
+   "sponsorPid": "b9359c6a-fbb2-4165-af9b-a6c63290d851",
    "url": "https://status.rilegislature.gov/",
    "chamber": "House",
    "classification": [
