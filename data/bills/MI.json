@@ -2,7 +2,7 @@
  "jurisdiction": "MI",
  "name": "Michigan",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-12-03T12:41:14Z",
+ "generatedAt": "2026-12-04T01:30:45Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/mi/bills/",
  "bills": [
@@ -20,6 +20,48 @@
    "classification": [
     "executive-receipt"
    ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB6492",
+   "number": "HB 6492",
+   "title": "Health occupations: pharmacists; pharmacists to prescribe and dispense PrEP medications; allow. Amends secs. 5111, 17707, 17708 & 17757 of 1978 PA 368 (MCL 333.5111 et seq.) & adds sec. 17744h.",
+   "status": "bill electronically reproduced 12/02/2026",
+   "date": "2026-12-03",
+   "introduced": "2026-12-02",
+   "sponsor": "Mike McFall",
+   "sponsorPid": "b34263be-1f2e-49db-a261-b30e76ba790a",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6492",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB6491",
+   "number": "HB 6491",
+   "title": "Insurance: health insurers; coverage for PrEP and PEP prescriptions; provide for. Amends 1956 PA 218 (MCL 500.100 - 500.8302) by adding sec. 3406dd. TIE BAR WITH: HB 6492'26",
+   "status": "bill electronically reproduced 12/02/2026",
+   "date": "2026-12-03",
+   "introduced": "2026-12-02",
+   "sponsor": "Mike McFall",
+   "sponsorPid": "b34263be-1f2e-49db-a261-b30e76ba790a",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6491",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB6490",
+   "number": "HB 6490",
+   "title": "Health occupations: dietitians and nutritionists; dietitian licensure compact; enact. Amends sec. 16346 of 1978 PA 368 (MCL 333.16346) & adds secs. 16187i & 18353a.",
+   "status": "bill electronically reproduced 12/02/2026",
+   "date": "2026-12-03",
+   "introduced": "2026-12-02",
+   "sponsor": "Laurie Pohutsky",
+   "sponsorPid": "64f12acb-0356-4726-ab8e-0c9c1945d5b0",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6490",
+   "chamber": "House",
+   "classification": [],
    "passed": false
   },
   {
@@ -153,6 +195,70 @@
    "passed": false
   },
   {
+   "id": "MI-2025-HR391",
+   "number": "HR 391",
+   "title": "A resolution of tribute for the Honorable Nancy DeBoer.",
+   "status": "adopted",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Matt Hall",
+   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0391",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HR390",
+   "number": "HR 390",
+   "title": "A resolution of tribute for the Honorable Karl Bohnak.",
+   "status": "adopted",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Matt Hall",
+   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0390",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HR389",
+   "number": "HR 389",
+   "title": "A resolution of tribute for the Honorable Reggie Miller.",
+   "status": "adopted",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Matt Hall",
+   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0389",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HR388",
+   "number": "HR 388",
+   "title": "A resolution of tribute for the Honorable Matt Koleszar.",
+   "status": "adopted",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Matt Hall",
+   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0388",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "MI-2025-HR387",
    "number": "HR 387",
    "title": "A resolution of tribute for the Honorable Donavan McKinney.",
@@ -165,6 +271,38 @@
    "chamber": "House",
    "classification": [
     "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HR386",
+   "number": "HR 386",
+   "title": "A resolution of tribute offered as a memorial for John Reilly, former member of the House of Representatives.",
+   "status": "adopted by unanimous standing vote",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Matt Hall",
+   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0386",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HR385",
+   "number": "HR 385",
+   "title": "A resolution to urge the United States Secretary of Commerce, Howard Lutnick, to resign.",
+   "status": "referred to Committee on Government Operations",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Brad Paquette",
+   "sponsorPid": "04a88313-6387-44ab-972c-b000b3c316f4",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0385",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
    ],
    "passed": false
   },
@@ -376,6 +514,20 @@
    "sponsor": "Joseph Aragona",
    "sponsorPid": "f66dcbe7-c834-4c23-83ca-38eb5d1a1ba9",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5100",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB5099",
+   "number": "HB 5099",
+   "title": "Taxation: convention tourism assessments; distribution of money in the convention facility development fund; modify. Amends secs. 10 & 20 of 1985 PA 106 (MCL 207.630 & 207.640).",
+   "status": "transmitted",
+   "date": "2026-12-02",
+   "introduced": "2025-10-21",
+   "sponsor": "Tyrone Carter",
+   "sponsorPid": "38d2f8c4-f40c-44b7-a2dd-57a4d5375572",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5099",
    "chamber": "House",
    "classification": [],
    "passed": false
