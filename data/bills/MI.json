@@ -2,7 +2,7 @@
  "jurisdiction": "MI",
  "name": "Michigan",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-12-04T22:14:30Z",
+ "generatedAt": "2026-12-04T23:17:23Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/mi/bills/",
  "bills": [
@@ -303,6 +303,176 @@
    "passed": false
   },
   {
+   "id": "MI-2025-SB936",
+   "number": "SB 936",
+   "title": "Mobile homes: other; procedure for declaring a mobile home abandoned; provide for. Amends secs. 5775, 5777, 5779 & 5783 of 1961 PA 236 (MCL 600.5775 et seq.) & repeals sec. 5781 of 1961 PA 236 (MCL 600.5781). TIE BAR WITH: SB 0934'26, SB 0935'26, SB 0937'26",
+   "status": "returned to Senate",
+   "date": "2026-12-03",
+   "introduced": "2026-04-29",
+   "sponsor": "Stephanie Chang",
+   "sponsorPid": "1d297b7e-2e51-4e1a-a208-2f5505e9f1f7",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0936",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB935",
+   "number": "SB 935",
+   "title": "Mobile homes: other; mobile home commission act; revise. Amends secs. 17, 18, 25, 28, 28a & 29 of 1987 PA 96 (MCL 125.2317 et seq.) & adds secs. 28d & 28e. TIE BAR WITH: SB 0934'26, SB 0936'26, SB 0937'26",
+   "status": "returned to Senate",
+   "date": "2026-12-03",
+   "introduced": "2026-04-29",
+   "sponsor": "Joseph N. Bellino Jr.",
+   "sponsorPid": "e394293d-abd7-46a9-a60f-6c75e369468e",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0935",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB934",
+   "number": "SB 934",
+   "title": "Mobile homes: other; mobile home commission act; revise. Amends title & secs. 2, 3, 4, 5, 6, 7, 14, 16 & 30a of 1987 PA 96 (MCL 125.2302 et seq.) & adds secs. 16b, 16c & 16d. TIE BAR WITH: SB 0935'26, SB 0937'26",
+   "status": "returned to Senate",
+   "date": "2026-12-03",
+   "introduced": "2026-04-29",
+   "sponsor": "John Cherry",
+   "sponsorPid": "de1a4de4-aa34-4487-98f8-27b140fed784",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0934",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB1243",
+   "number": "SB 1243",
+   "title": "Tobacco: other; 1915 PA 31; make subject to the electronic smoking device recycling act. Amends 1915 PA 31 (MCL 722.641 - 722.645) by adding sec. 4a. TIE BAR WITH: SB 1242'26, SB 1244'26, SB 1245'26",
+   "status": "REFERRED TO COMMITTEE ON REGULATORY AFFAIRS",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Jeff Irwin",
+   "sponsorPid": "a1c1163d-af8d-4b88-9365-07717d4a45c3",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1243",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB1241",
+   "number": "SB 1241",
+   "title": "School aid: other; reading requirements for virtual courses; provide for. Amends sec. 21f of 1979 PA 94 (MCL 388.1621f).",
+   "status": "REFERRED TO COMMITTEE ON EDUCATION",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Jeff Irwin",
+   "sponsorPid": "a1c1163d-af8d-4b88-9365-07717d4a45c3",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1241",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB1240",
+   "number": "SB 1240",
+   "title": "Courts: judges; circuit court judgeships for Washtenaw County; increase. Amends sec. 523 of 1961 PA 236 (MCL 600.523).",
+   "status": "REFERRED TO COMMITTEE ON CIVIL RIGHTS, JUDICIARY, AND PUBLIC SAFETY",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Jeff Irwin",
+   "sponsorPid": "a1c1163d-af8d-4b88-9365-07717d4a45c3",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1240",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB1239",
+   "number": "SB 1239",
+   "title": "Education: other; policies regarding artificial intelligence; require schools to create. Amends 1976 PA 451 (MCL 380.1 - 380.1852) by adding sec. 1314.",
+   "status": "REFERRED TO COMMITTEE ON EDUCATION",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Jeff Irwin",
+   "sponsorPid": "a1c1163d-af8d-4b88-9365-07717d4a45c3",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1239",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB1236",
+   "number": "SB 1236",
+   "title": "Liquor: beer; sale of low-THC beverages under certain conditions; provide for. Amends secs. 105, 107, 109, 307, 409, 504, 608 & 914b of 1998 PA 58 (MCL 436.1105 et seq.) & adds secs. 408, 408a, 408b & 408c.",
+   "status": "REFERRED TO COMMITTEE ON REGULATORY AFFAIRS",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Kevin Hertel",
+   "sponsorPid": "cbfd5eae-d312-4498-a988-bcb52883f637",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1236",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB1235",
+   "number": "SB 1235",
+   "title": "Industrial Hemp: licenses; industrial hemp licensing and registration program; exempt individuals licensed to manufacturer or sell beer. Amends sec. 2 of 2014 PA 547 (MCL 286.842). TIE BAR WITH: SB 1236'26",
+   "status": "REFERRED TO COMMITTEE ON REGULATORY AFFAIRS",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Kevin Hertel",
+   "sponsorPid": "cbfd5eae-d312-4498-a988-bcb52883f637",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1235",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HR401",
+   "number": "HR 401",
+   "title": "A resolution of tribute for the Honorable Jamie Thompson.",
+   "status": "adopted",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Matt Hall",
+   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0401",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HR394",
+   "number": "HR 394",
+   "title": "A resolution to recognize the historic, cultural, and religious significance of Diwali.",
+   "status": "adopted",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Sharon MacDonell",
+   "sponsorPid": "55a6fa48-006b-48ee-bffd-655ed7e56fce",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0394",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "MI-2025-HB6492",
    "number": "HB 6492",
    "title": "Health occupations: pharmacists; pharmacists to prescribe and dispense PrEP medications; allow. Amends secs. 5111, 17707, 17708 & 17757 of 1978 PA 368 (MCL 333.5111 et seq.) & adds sec. 17744h.",
@@ -340,6 +510,48 @@
    "sponsor": "Laurie Pohutsky",
    "sponsorPid": "64f12acb-0356-4726-ab8e-0c9c1945d5b0",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6490",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB6303",
+   "number": "HB 6303",
+   "title": "Construction: code; code requirement to use air tightness testing to test a commercial building's building envelope; prohibit. Amends 1972 PA 230 (MCL 125.1501 - 125.1531) by adding sec. 4j. TIE BAR WITH: HB 6304'26",
+   "status": "referred to second reading",
+   "date": "2026-12-03",
+   "introduced": "2026-08-27",
+   "sponsor": "Steve Carra",
+   "sponsorPid": "4dee484b-79f4-4ca2-92dc-2ed7e0623d6b",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6303",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB5738",
+   "number": "HB 5738",
+   "title": "Health: licensing; references to licenses for certain substance use disorder services programs in the adult foster care facility licensing act; modify to include those exempt from licensure. Amends secs. 3 & 26a of 1979 PA 218 (MCL 400.703 & 400.726a). TIE BAR WITH: HB 5729'26",
+   "status": "referred to second reading",
+   "date": "2026-12-03",
+   "introduced": "2026-03-18",
+   "sponsor": "Karl Bohnak",
+   "sponsorPid": "e3bae1dd-d4b9-48c3-8e40-112987214638",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5738",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB5103",
+   "number": "HB 5103",
+   "title": "Natural resources: shorelands; temporary erosion control structures; authorize without permit during high water levels. Amends secs. 32312, 32312a & 32510 of 1994 PA 451 (MCL 324.32312 et seq.) & adds sec. 32510a.",
+   "status": "transmitted",
+   "date": "2026-12-03",
+   "introduced": "2025-10-22",
+   "sponsor": "Greg VanWoerkom",
+   "sponsorPid": "960d6487-b202-46fa-8905-e001b6954d5a",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5103",
    "chamber": "House",
    "classification": [],
    "passed": false
@@ -396,48 +608,6 @@
    "sponsor": "Rosemary Bayer",
    "sponsorPid": "3e24c95f-2ed8-442a-a41f-1a3a9a0b95ed",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0937",
-   "chamber": "Senate",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SB936",
-   "number": "SB 936",
-   "title": "Mobile homes: other; procedure for declaring a mobile home abandoned; provide for. Amends secs. 5775, 5777, 5779 & 5783 of 1961 PA 236 (MCL 600.5775 et seq.) & repeals sec. 5781 of 1961 PA 236 (MCL 600.5781). TIE BAR WITH: SB 0934'26, SB 0935'26, SB 0937'26",
-   "status": "placed on second reading",
-   "date": "2026-12-02",
-   "introduced": "2026-04-29",
-   "sponsor": "Stephanie Chang",
-   "sponsorPid": "1d297b7e-2e51-4e1a-a208-2f5505e9f1f7",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0936",
-   "chamber": "Senate",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SB935",
-   "number": "SB 935",
-   "title": "Mobile homes: other; mobile home commission act; revise. Amends secs. 17, 18, 25, 28, 28a & 29 of 1987 PA 96 (MCL 125.2317 et seq.) & adds secs. 28d & 28e. TIE BAR WITH: SB 0934'26, SB 0936'26, SB 0937'26",
-   "status": "placed on second reading",
-   "date": "2026-12-02",
-   "introduced": "2026-04-29",
-   "sponsor": "Joseph N. Bellino Jr.",
-   "sponsorPid": "e394293d-abd7-46a9-a60f-6c75e369468e",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0935",
-   "chamber": "Senate",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SB934",
-   "number": "SB 934",
-   "title": "Mobile homes: other; mobile home commission act; revise. Amends title & secs. 2, 3, 4, 5, 6, 7, 14, 16 & 30a of 1987 PA 96 (MCL 125.2302 et seq.) & adds secs. 16b, 16c & 16d. TIE BAR WITH: SB 0935'26, SB 0937'26",
-   "status": "placed on second reading",
-   "date": "2026-12-02",
-   "introduced": "2026-04-29",
-   "sponsor": "John Cherry",
-   "sponsorPid": "de1a4de4-aa34-4487-98f8-27b140fed784",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0934",
    "chamber": "Senate",
    "classification": [],
    "passed": false
