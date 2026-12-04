@@ -1,5 +1,5 @@
 {
- "last": "2026-12-03T13:41:06Z",
+ "last": "2026-12-04T12:48:56Z",
  "runs": [
   {
    "at": "2026-11-11T01:49:35Z",
@@ -897,71 +897,83 @@
    "walled": []
   }
  ],
- "today": "2026-12-03",
+ "today": "2026-12-04",
  "upcoming": [
   {
    "date": "2026-12-05",
-   "daysLeft": 2,
+   "daysLeft": 1,
    "name": "Dagsboro Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-02",
-   "daysLeft": 30,
+   "daysLeft": 29,
    "name": "Ellendale Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-11",
-   "daysLeft": 39,
+   "daysLeft": 38,
    "name": "Magnolia Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-16",
-   "daysLeft": 44,
+   "daysLeft": 43,
    "name": "Greenwood Municipal Election",
    "state": "DE"
   },
   {
    "date": "2026-12-08",
-   "daysLeft": 5,
+   "daysLeft": 4,
    "name": "City of Lawtey Municipal election (Bradford County)",
    "state": "FL"
   },
   {
    "date": "2026-12-08",
-   "daysLeft": 5,
+   "daysLeft": 4,
    "name": "Doral Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
    "date": "2026-12-08",
-   "daysLeft": 5,
+   "daysLeft": 4,
    "name": "Opa-Locka Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
+   "date": "2027-02-02",
+   "daysLeft": 60,
+   "name": "City of Naples Special Election election (Collier County)",
+   "state": "FL"
+  },
+  {
    "date": "2026-12-12",
-   "daysLeft": 9,
+   "daysLeft": 8,
    "name": "Open U.S. Representative General / Open General / Special Primary (SD 14)",
    "state": "LA"
   },
   {
    "date": "2027-01-09",
-   "daysLeft": 37,
+   "daysLeft": 36,
    "name": "Special General — State Senate District 14",
    "state": "LA"
   },
   {
+   "date": "2027-02-02",
+   "daysLeft": 60,
+   "name": "February Bond Election Date",
+   "state": "MO"
+  },
+  {
    "date": "2027-01-26",
-   "daysLeft": 54,
+   "daysLeft": 53,
    "name": "Special School Election (January)",
    "state": "NJ"
   },
   {
    "date": "2026-12-12",
-   "daysLeft": 9,
+   "daysLeft": 8,
    "name": "Runoff Elections from the Nov 3, 2026 uniform election (local political subdivisions)",
    "state": "TX"
   }
