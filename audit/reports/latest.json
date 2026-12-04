@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-04T14:00:57.579Z",
+ "generatedAt": "2026-12-04T19:52:13.348Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47348156775",
- "pagesChecked": 854,
- "longestShardSeconds": 396,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47411498318",
+ "pagesChecked": 856,
+ "longestShardSeconds": 390,
  "shardsMissing": [],
  "counts": {
   "high": 1,
-  "medium": 2,
-  "low": 28
+  "medium": 1,
+  "low": 30
  },
  "coverage": {
-  "contact-box links checked": 244,
-  "source links checked": 5868,
-  "pages with AI text checked": 562,
-  "taps tested": 804,
+  "contact-box links checked": 210,
+  "source links checked": 6014,
+  "pages with AI text checked": 568,
+  "taps tested": 814,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -22,14 +22,14 @@
   "state pages": 18,
   "election views": 8,
   "election sheets": 16,
-  "candidate rows": 22,
-  "candidate profiles": 44,
+  "candidate rows": 20,
+  "candidate profiles": 40,
   "in-app links spot-checked": 240,
   "house members": 120,
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 30,
+  "local officials": 38,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -43,20 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 41,
-  "last good hourly refresh (hours ago)": 1.4,
-  "bills index age (hours)": 1,
+  "officials data age (hours)": 47,
+  "last good hourly refresh (hours ago)": 0.2,
+  "bills index age (hours)": 0,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 29034,
-  "links the app already labels \"Website currently down\"": 605,
-  "outbound links checked": 222,
-  "dead links on the running list": 24,
-  "outbound links OK": 180,
-  "outbound links refused bots (401/403/429, not counted as broken)": 14,
+  "outbound links known": 28704,
+  "links the app already labels \"Website currently down\"": 603,
+  "outbound links checked": 224,
+  "dead links on the running list": 25,
+  "outbound links OK": 175,
+  "outbound links refused bots (401/403/429, not counted as broken)": 20,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 1:54 PM",
+ "appStatusLine": "Live data · checked 7:45 PM",
  "issues": [
   {
    "severity": "high",
@@ -64,15 +64,6 @@
    "route": "data/candidates/photos.json",
    "element": "jktforak.com",
    "error": "1 citation(s) of jktforak.com, which data/sources-policy.json does not allow",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/p/p379/positions",
-   "element": "https://www.hca.nm.gov/2026/02/19/affordable-health-coverage-bill-headed-to-governors-desk/",
-   "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
   },
@@ -112,8 +103,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/IA/local/19141/p61905",
-   "element": "https://cityofpaullina.com/",
+   "route": "#/s/LA/local/22013",
+   "element": "http://www.bienvilleparish.org/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -121,8 +112,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/IA/local/19167/p59475",
-   "element": "https://orangecityiowa.com/government/city-directory/",
+   "route": "#/s/NY/local/36043/p27188",
+   "element": "https://www.villageoffrankfortny.gov/department/trustees/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -139,8 +130,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/PA/local/42081",
-   "element": "http://www.lyco.org",
+   "route": "#/s/OH/local/39133/p51058",
+   "element": "http://www.mogadorevillage.org",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -222,6 +213,15 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/NJ/local/34003/p72420",
    "element": "https://www.tenaflynj.gov/m/newsflash/home/detail/791",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/NJ/local/34025/p21570",
+   "element": "https://www.englishtownnj.com/team-2",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -338,6 +338,15 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/WA/local/53033/p45005",
+   "element": "https://www.mercerisland.gov/citycouncil",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/WA/local/53033/p45005",
    "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "error": "HTTP 404",
    "viewports": [],
@@ -357,13 +366,6 @@
    "status": 404,
    "route": "#/p/p120/positions",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-04"
-  },
-  {
-   "url": "https://www.hca.nm.gov/2026/02/19/affordable-health-coverage-bill-headed-to-governors-desk/",
-   "status": 404,
-   "route": "#/p/p379/positions",
-   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-04"
   },
   {
@@ -420,6 +422,13 @@
    "status": 404,
    "route": "#/s/NJ/local/34003/p72420",
    "firstSeen": "2026-11-27",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "url": "https://www.englishtownnj.com/team-2",
+   "status": 404,
+   "route": "#/s/NJ/local/34025/p21570",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-04"
   },
   {
@@ -504,6 +513,13 @@
    "status": 404,
    "route": "#/s/UT/local/49011/p74480",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-04"
   },
   {

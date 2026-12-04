@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T13:54:53.061Z",
+ "updated": "2026-12-04T19:46:41.396Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 24,
+ "count": 25,
  "links": [
   {
    "url": "https://www.janjonesforgeorgia.com/",
@@ -15,13 +15,6 @@
    "status": 404,
    "route": "#/p/p120/positions",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-04"
-  },
-  {
-   "url": "https://www.hca.nm.gov/2026/02/19/affordable-health-coverage-bill-headed-to-governors-desk/",
-   "status": 404,
-   "route": "#/p/p379/positions",
-   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-04"
   },
   {
@@ -78,6 +71,13 @@
    "status": 404,
    "route": "#/s/NJ/local/34003/p72420",
    "firstSeen": "2026-11-27",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "url": "https://www.englishtownnj.com/team-2",
+   "status": 404,
+   "route": "#/s/NJ/local/34025/p21570",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-04"
   },
   {
@@ -162,6 +162,13 @@
    "status": 404,
    "route": "#/s/UT/local/49011/p74480",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-04"
   },
   {
