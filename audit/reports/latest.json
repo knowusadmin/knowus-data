@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-04T08:11:42.164Z",
+ "generatedAt": "2026-12-04T14:00:57.579Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47294264416",
- "pagesChecked": 856,
- "longestShardSeconds": 408,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47348156775",
+ "pagesChecked": 854,
+ "longestShardSeconds": 396,
  "shardsMissing": [],
  "counts": {
   "high": 1,
   "medium": 2,
-  "low": 29
+  "low": 28
  },
  "coverage": {
-  "contact-box links checked": 252,
-  "source links checked": 5846,
-  "pages with AI text checked": 564,
-  "taps tested": 808,
+  "contact-box links checked": 244,
+  "source links checked": 5868,
+  "pages with AI text checked": 562,
+  "taps tested": 804,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -29,7 +29,7 @@
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 32,
+  "local officials": 30,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -43,19 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 36,
-  "bills index age (hours)": 0,
+  "officials data age (hours)": 41,
+  "last good hourly refresh (hours ago)": 1.4,
+  "bills index age (hours)": 1,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 29014,
-  "links the app already labels \"Website currently down\"": 1195,
+  "outbound links known": 29034,
+  "links the app already labels \"Website currently down\"": 605,
   "outbound links checked": 222,
-  "dead links on the running list": 22,
-  "outbound links OK": 166,
-  "outbound links refused bots (401/403/429, not counted as broken)": 27,
+  "dead links on the running list": 24,
+  "outbound links OK": 180,
+  "outbound links refused bots (401/403/429, not counted as broken)": 14,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 8:04 AM",
+ "appStatusLine": "Live data · checked 1:54 PM",
  "issues": [
   {
    "severity": "high",
@@ -111,8 +112,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/AL/local/01045/p21184",
-   "element": "https://www.dothan.org/",
+   "route": "#/s/IA/local/19141/p61905",
+   "element": "https://cityofpaullina.com/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -120,8 +121,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/GA/local/13073",
-   "element": "http://www.columbiacountyga.gov",
+   "route": "#/s/IA/local/19167/p59475",
+   "element": "https://orangecityiowa.com/government/city-directory/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -129,8 +130,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/GA/local/13153/p60340",
-   "element": "https://perry-ga.gov/government/city-manager",
+   "route": "#/s/NY/local/36075/p57661",
+   "element": "https://www.villageofphoenix-ny.gov/districtpage.cfm?pageid=3447",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -138,26 +139,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/MA/local/25017/t01709840",
-   "element": "http://www.burlington.org/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/NH/local/33015/t01543220",
-   "element": "http://www.londonderrynh.org/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/TX/local/48157/p70808",
-   "element": "https://www.sugarlandtx.gov/",
+   "route": "#/s/PA/local/42081",
+   "element": "http://www.lyco.org",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -212,6 +195,15 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/FL/local/12086/p49450",
    "element": "https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/ID/local/16087/p12520",
+   "element": "https://www.cambridge.id.gov/mayor-city-council",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -291,9 +283,9 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/PA/local/42077/p02000",
-   "element": "https://www.allentownpa.gov",
-   "error": "No answer within 20 s",
+   "route": "#/s/SD/local/46135/p73060",
+   "element": "https://www.cityofyankton.org/departments/city-commission/boards-and-committees",
+   "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
   },
@@ -403,6 +395,13 @@
    "lastSeen": "2026-12-04"
   },
   {
+   "url": "https://www.cambridge.id.gov/mayor-city-council",
+   "status": 404,
+   "route": "#/s/ID/local/16087/p12520",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04"
+  },
+  {
    "url": "https://www.lansingks.org/m/newsflash/home/detail/100",
    "status": 404,
    "route": "#/s/KS/local/20103/p38650",
@@ -463,6 +462,13 @@
    "status": 511,
    "route": "#/s/PA/local/42029/t02921480",
    "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "url": "https://www.cityofyankton.org/departments/city-commission/boards-and-committees",
+   "status": 404,
+   "route": "#/s/SD/local/46135/p73060",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-04"
   },
   {

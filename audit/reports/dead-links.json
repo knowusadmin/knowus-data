@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T08:05:41.689Z",
+ "updated": "2026-12-04T13:54:53.061Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 22,
+ "count": 24,
  "links": [
   {
    "url": "https://www.janjonesforgeorgia.com/",
@@ -50,6 +50,13 @@
    "status": 404,
    "route": "#/s/FL/local/12086/p49450",
    "firstSeen": "2026-11-29",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "url": "https://www.cambridge.id.gov/mayor-city-council",
+   "status": 404,
+   "route": "#/s/ID/local/16087/p12520",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-04"
   },
   {
@@ -113,6 +120,13 @@
    "status": 511,
    "route": "#/s/PA/local/42029/t02921480",
    "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-04"
+  },
+  {
+   "url": "https://www.cityofyankton.org/departments/city-commission/boards-and-committees",
+   "status": 404,
+   "route": "#/s/SD/local/46135/p73060",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-04"
   },
   {
