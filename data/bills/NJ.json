@@ -2,7 +2,7 @@
  "jurisdiction": "NJ",
  "name": "New Jersey",
  "session": "2026-2027 Regular Session",
- "generatedAt": "2026-12-05T17:12:29Z",
+ "generatedAt": "2026-12-05T21:09:32Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nj/bills/",
  "bills": [
@@ -763,6 +763,22 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S3661",
+   "number": "S 3661",
+   "title": "Requires local recreation departments, youth serving organizations, and youth camps to have defibrillators for youth athletic events.",
+   "status": "Referred to Senate Budget and Appropriations Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-02-24",
+   "sponsor": "Bucco, Anthony M.",
+   "sponsorPid": "f321f20f-b8af-4d0b-85ba-e7b8dcf9ae03",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S3661",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S2866",
    "number": "S 2866",
    "title": "Requires appointment of State Dementia Services Coordinator; appropriates $150,000.",
@@ -775,6 +791,22 @@
    "chamber": "Senate",
    "classification": [
     "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S2250",
+   "number": "S 2250",
+   "title": "Requires licensed health care professionals providing prenatal and postnatal care to provide education and screenings to certain patients.*",
+   "status": "Reported out of Assembly Comm. with Amendments, 2nd Reading",
+   "date": "2026-12-03",
+   "introduced": "2026-01-13",
+   "sponsor": "Ruiz, M. Teresa",
+   "sponsorPid": "907aae0b-1026-405a-9429-cadd01efd79d",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S2250",
+   "chamber": "Senate",
+   "classification": [
+    "reading-2"
    ],
    "passed": false
   },
@@ -828,6 +860,90 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-ACR164",
+   "number": "ACR 164",
+   "title": "Proposes constitutional amendment to require suspension of Lieutenant Governor under certain circumstances.",
+   "status": "Introduced, Referred to Assembly State and Local Government Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Sauickie, Alex",
+   "sponsorPid": "fc986c0e-c1cd-422f-80c1-4d3691f34f28",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/ACR164",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5838",
+   "number": "A 5838",
+   "title": "Requires Medicaid preferred drug lists to provide for coverage of buprenorphine for treatment of chronic pain.",
+   "status": "Introduced, Referred to Assembly Aging and Human Services Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Murphy, Carol A.",
+   "sponsorPid": "c33b5f2b-0494-414f-aa84-d2286ae46095",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5838",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5828",
+   "number": "A 5828",
+   "title": "Revises law on data brokers and disclosure of personal information.",
+   "status": "Introduced, Referred to Assembly Financial Institutions and Insurance Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Moen, William F., Jr.",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5828",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5826",
+   "number": "A 5826",
+   "title": "Allows farm breweries to operate commercial kitchen and sell food on licensed premises.",
+   "status": "Introduced, Referred to Assembly Agriculture and Natural Resources Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Katz, Andrea",
+   "sponsorPid": "acf3b54e-9725-4867-aaa5-9275ada21b37",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5826",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5775",
+   "number": "A 5775",
+   "title": "Establishes electronic delivery as default method for health insurance communications.*",
+   "status": "Reported as an Assembly Committee Substitute and Referred to Assembly Appropriations Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-11-16",
+   "sponsor": "Freiman, Roy",
+   "sponsorPid": "77b80e3f-bfdd-4c81-b92e-866c17abd398",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5775",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-A4848",
    "number": "A 4848",
    "title": "Provides for satisfaction of licensure requirements for certain elevator inspectors through certification as qualified elevator inspector; prohibits installation, maintenance, or repair of elevators by qualified elevator inspector or inspection firm.*",
@@ -840,6 +956,38 @@
    "chamber": "House",
    "classification": [
     "reading-2"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A3723",
+   "number": "A 3723",
+   "title": "Requires licensed health care professionals providing prenatal and postnatal care to provide education and screenings to certain patients.*",
+   "status": "Reported out of Assembly Comm. with Amendments, 2nd Reading",
+   "date": "2026-12-03",
+   "introduced": "2026-01-13",
+   "sponsor": "Collazos-Gill, Alixon",
+   "sponsorPid": "b5f9d8c9-0f98-4d89-8a5f-82152f41687d",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3723",
+   "chamber": "House",
+   "classification": [
+    "reading-2"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A1948",
+   "number": "A 1948",
+   "title": "Requires State Office of Emergency Management to coordinate Statewide emergency support management for residents with disabilities and those with access and functional needs.*",
+   "status": "Reported out of Asm. Comm. with Amendments, and Referred to Assembly Appropriations Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-01-13",
+   "sponsor": "Quijano, Annette",
+   "sponsorPid": "ec370db8-c51e-4022-9868-5cad9c38e97d",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A1948",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
    ],
    "passed": false
   },
@@ -3092,23 +3240,6 @@
    "sponsor": "Rowan, Maureen",
    "sponsorPid": null,
    "url": "https://www.njleg.state.nj.us/bill-search/2026/A5776",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5775",
-   "number": "A 5775",
-   "title": "Requires carriers to provide covered persons with option to electronically send and receive correspondence.",
-   "status": "Introduced, Referred to Assembly Financial Institutions and Insurance Committee",
-   "date": "2026-11-16",
-   "introduced": "2026-11-16",
-   "sponsor": "Freiman, Roy",
-   "sponsorPid": "77b80e3f-bfdd-4c81-b92e-866c17abd398",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5775",
    "chamber": "House",
    "classification": [
     "introduction",
