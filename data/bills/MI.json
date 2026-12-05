@@ -2,7 +2,7 @@
  "jurisdiction": "MI",
  "name": "Michigan",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-12-04T23:17:23Z",
+ "generatedAt": "2026-12-05T03:26:35Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/mi/bills/",
  "bills": [
@@ -287,6 +287,20 @@
    "passed": false
   },
   {
+   "id": "MI-2025-SCR16",
+   "number": "SCR 16",
+   "title": "A concurrent resolution of tribute offered as a memorial for John Pappageorge, former member of the Michigan Senate and Michigan House of Representatives.",
+   "status": "REFERRED TO SECRETARY FOR RECORD",
+   "date": "2026-12-03",
+   "introduced": "2026-10-14",
+   "sponsor": "Winnie Brinks",
+   "sponsorPid": "de38477b-6f3e-44cd-96d0-bd81ff831948",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SCR-0016",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "MI-2025-SB947",
    "number": "SB 947",
    "title": "Natural resources: inland lakes; dam safety regulations; provide for. Amends and adds (See bill). TIE BAR WITH: HB 5485'26",
@@ -342,6 +356,22 @@
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0934",
    "chamber": "Senate",
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB1245",
+   "number": "SB 1245",
+   "title": "Medical marihuana: other; 2016 PA 281; make subject to the electronic smoking device recycling act. Amends 2016 PA 281 (MCL 333.27101 - 333.26801) by adding sec. 209. TIE BAR WITH: SB 1242'26, SB 1243'26, SB 1244'26",
+   "status": "REFERRED TO COMMITTEE ON REGULATORY AFFAIRS",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Jeff Irwin",
+   "sponsorPid": "a1c1163d-af8d-4b88-9365-07717d4a45c3",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1245",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
    "passed": false
   },
   {
@@ -409,6 +439,22 @@
    "passed": false
   },
   {
+   "id": "MI-2025-SB1238",
+   "number": "SB 1238",
+   "title": "Human services: medical services; asset limits for eligibility under the medical assistance program; modify. Amends secs. 105 & 112g of 1939 PA 280 (MCL 400.105 & 400.112g).",
+   "status": "REFERRED TO COMMITTEE ON HOUSING AND HUMAN SERVICES",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Jeff Irwin",
+   "sponsorPid": "a1c1163d-af8d-4b88-9365-07717d4a45c3",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1238",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "MI-2025-SB1236",
    "number": "SB 1236",
    "title": "Liquor: beer; sale of low-THC beverages under certain conditions; provide for. Amends secs. 105, 107, 109, 307, 409, 504, 608 & 914b of 1998 PA 58 (MCL 436.1105 et seq.) & adds secs. 408, 408a, 408b & 408c.",
@@ -441,6 +487,22 @@
    "passed": false
   },
   {
+   "id": "MI-2025-HR402",
+   "number": "HR 402",
+   "title": "A resolution of tribute for the Honorable Mark Tisdel.",
+   "status": "adopted",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Matt Hall",
+   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0402",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "MI-2025-HR401",
    "number": "HR 401",
    "title": "A resolution of tribute for the Honorable Jamie Thompson.",
@@ -457,6 +519,54 @@
    "passed": false
   },
   {
+   "id": "MI-2025-HR400",
+   "number": "HR 400",
+   "title": "A resolution of tribute for the Honorable Ron Robinson.",
+   "status": "adopted",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Matt Hall",
+   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0400",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HR399",
+   "number": "HR 399",
+   "title": "A resolution of tribute for the Honorable David Martin.",
+   "status": "adopted",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Matt Hall",
+   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0399",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HR397",
+   "number": "HR 397",
+   "title": "A resolution of tribute for the Honorable Helena Scott.",
+   "status": "adopted",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Matt Hall",
+   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0397",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "MI-2025-HR394",
    "number": "HR 394",
    "title": "A resolution to recognize the historic, cultural, and religious significance of Diwali.",
@@ -466,6 +576,22 @@
    "sponsor": "Sharon MacDonell",
    "sponsorPid": "55a6fa48-006b-48ee-bffd-655ed7e56fce",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0394",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HR377",
+   "number": "HR 377",
+   "title": "A resolution to urge President Donald J. Trump to protect the continued economic security and viability of American industry and commerce in the State of Michigan and surrounding states, by constructing and sending two Arctic Security Cutters (ASCs) to icebreaking service in the Great Lakes.",
+   "status": "adopted",
+   "date": "2026-12-03",
+   "introduced": "2026-12-01",
+   "sponsor": "Parker Fairbairn",
+   "sponsorPid": "9cf66125-7bd7-4991-bee6-ddc21fd23b5d",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0377",
    "chamber": "House",
    "classification": [
     "passage"
@@ -515,6 +641,52 @@
    "passed": false
   },
   {
+   "id": "MI-2025-HB6489",
+   "number": "HB 6489",
+   "title": "Property: conveyances; conveyance of Asylum Lake Preserve to Kalamazoo County; provide for. Creates land transfer act.",
+   "status": "REFERRED TO COMMITTEE ON APPROPRIATIONS",
+   "date": "2026-12-03",
+   "introduced": "2026-11-12",
+   "sponsor": "Matt Hall",
+   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6489",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB6336",
+   "number": "HB 6336",
+   "title": "Counties: boards and commissions; requirement for competitive bidding by county road commissions on certain purchases; modify. Amends sec. 10, ch. IV of 1909 PA 283 (MCL 224.10).",
+   "status": "REFERRED TO COMMITTEE ON TRANSPORTATION AND INFRASTRUCTURE",
+   "date": "2026-12-03",
+   "introduced": "2026-09-23",
+   "sponsor": "Thomas Kuhn",
+   "sponsorPid": "58e6e432-e6a2-44f4-8dda-cc3d8e01ca7e",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6336",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB6304",
+   "number": "HB 6304",
+   "title": "Construction: code; definitions under Stille-DeRossett-Hale single state construction code act; modify. Amends sec. 2a of 1972 PA 230 (MCL 125.1502a). TIE BAR WITH: HB 6303'26",
+   "status": "referred to second reading",
+   "date": "2026-12-03",
+   "introduced": "2026-08-27",
+   "sponsor": "Steve Frisbie",
+   "sponsorPid": "c62d1d8e-1e35-48c2-a869-6801ad396875",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6304",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "MI-2025-HB6303",
    "number": "HB 6303",
    "title": "Construction: code; code requirement to use air tightness testing to test a commercial building's building envelope; prohibit. Amends 1972 PA 230 (MCL 125.1501 - 125.1531) by adding sec. 4j. TIE BAR WITH: HB 6304'26",
@@ -557,16 +729,16 @@
    "passed": false
   },
   {
-   "id": "MI-2025-SCR16",
-   "number": "SCR 16",
-   "title": "A concurrent resolution of tribute offered as a memorial for John Pappageorge, former member of the Michigan Senate and Michigan House of Representatives.",
-   "status": "returned to Senate",
-   "date": "2026-12-02",
-   "introduced": "2026-10-14",
-   "sponsor": "Winnie Brinks",
-   "sponsorPid": "de38477b-6f3e-44cd-96d0-bd81ff831948",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SCR-0016",
-   "chamber": "Senate",
+   "id": "MI-2025-HB4894",
+   "number": "HB 4894",
+   "title": "Occupations: residential builders; restrictions on qualifying experience for building inspectors; modify. Amends sec. 207 of 2016 PA 407 (MCL 339.5207) & adds sec. 1020.",
+   "status": "referred to second reading",
+   "date": "2026-12-03",
+   "introduced": "2025-09-11",
+   "sponsor": "Ron Robinson",
+   "sponsorPid": "cda45c1f-0a65-4c08-b912-a90cd945f4ec",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4894",
+   "chamber": "House",
    "classification": [],
    "passed": false
   },
@@ -1161,20 +1333,6 @@
    "passed": false
   },
   {
-   "id": "MI-2025-HB6336",
-   "number": "HB 6336",
-   "title": "Counties: boards and commissions; requirement for competitive bidding by county road commissions on certain purchases; modify. Amends sec. 10, ch. IV of 1909 PA 283 (MCL 224.10).",
-   "status": "transmitted",
-   "date": "2026-12-01",
-   "introduced": "2026-09-23",
-   "sponsor": "Thomas Kuhn",
-   "sponsorPid": "58e6e432-e6a2-44f4-8dda-cc3d8e01ca7e",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6336",
-   "chamber": "House",
-   "classification": [],
-   "passed": false
-  },
-  {
    "id": "MI-2025-HB6027",
    "number": "HB 6027",
    "title": "Land use: zoning and growth management; short-term rentals; clarify prohibition on total ban of. Amends sec. 207 of 2006 PA 110 (MCL 125.3207). TIE BAR WITH: HB 6026'26",
@@ -1240,20 +1398,6 @@
    "sponsor": "Joseph Aragona",
    "sponsorPid": "f66dcbe7-c834-4c23-83ca-38eb5d1a1ba9",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4678",
-   "chamber": "House",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-HB6489",
-   "number": "HB 6489",
-   "title": "Property: conveyances; conveyance of Asylum Lake Preserve to Kalamazoo County; provide for. Creates land transfer act.",
-   "status": "bill electronically reproduced 11/12/2026",
-   "date": "2026-11-17",
-   "introduced": "2026-11-12",
-   "sponsor": "Matt Hall",
-   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6489",
    "chamber": "House",
    "classification": [],
    "passed": false

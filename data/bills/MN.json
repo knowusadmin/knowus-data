@@ -2,7 +2,7 @@
  "jurisdiction": "MN",
  "name": "Minnesota",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-12-02T15:36:31Z",
+ "generatedAt": "2026-12-05T03:26:42Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/mn/bills/",
  "bills": [
@@ -441,6 +441,20 @@
    "passed": true
   },
   {
+   "id": "MN-2025-HF3875",
+   "number": "HF 3875",
+   "title": "Judiciary policy bill.",
+   "status": "Effective date 07/01/2026",
+   "date": "2026-07-01",
+   "introduced": "2026-03-02",
+   "sponsor": "Liebling",
+   "sponsorPid": "ed6e8851-f7a8-41af-b2b6-570bd2004587",
+   "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3875?body=House",
+   "chamber": "House",
+   "classification": [],
+   "passed": true
+  },
+  {
    "id": "MN-2025-HF3718",
    "number": "HF 3718",
    "title": "Veterinary medicine and veterinary technology practice provisions modified.",
@@ -658,6 +672,7 @@
    "date": "2026-05-26",
    "introduced": "2026-04-22",
    "sponsor": "Limmer",
+   "sponsorPid": "dc676c57-0779-4d0e-9ba4-a07d7034dfa1",
    "url": "https://www.revisor.mn.gov/bills/94/2026/0/SF/5200?body=Senate",
    "chamber": "Senate",
    "classification": [],
@@ -715,6 +730,20 @@
    "sponsorPid": "834a2c10-beb0-454e-8e08-619309d8a08a",
    "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/3432?body=Senate",
    "chamber": "Senate",
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "MN-2025-HF3900",
+   "number": "HF 3900",
+   "title": "Permanent school fund investment, management, and distribution policy modified; and constitutional amendment proposed.",
+   "status": "Secretary of State Chapter 114 05/26/26",
+   "date": "2026-05-26",
+   "introduced": "2026-03-02",
+   "sponsor": "Igo",
+   "sponsorPid": "2e342c55-f56d-4895-9dd2-ef1271f784c0",
+   "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3900?body=House",
+   "chamber": "House",
    "classification": [],
    "passed": true
   },

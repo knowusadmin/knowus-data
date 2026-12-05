@@ -2,7 +2,7 @@
  "jurisdiction": "ME",
  "name": "Maine",
  "session": "132nd Legislature (2025-2026)",
- "generatedAt": "2026-12-04T19:32:09Z",
+ "generatedAt": "2026-12-05T03:26:22Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/me/bills/",
  "bills": [
@@ -347,6 +347,22 @@
    "chamber": "House",
    "classification": [
     "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "ME-2024-LD900",
+   "number": "LD 900",
+   "title": "An Act To Protect State Retiree Pensions From Inflation",
+   "status": "Died in Possession of the Senate when the Legislature adjourned Sine Die and was PLACED IN THE LEGISLATIVE FILES. (DEAD)",
+   "date": "2026-04-29",
+   "introduced": "2025-03-05",
+   "sponsor": "Joseph BALDACCI",
+   "sponsorPid": "34231d57-22e2-4f2f-be41-d2734fa6211f",
+   "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280097179",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
    ],
    "passed": false
   },
@@ -945,6 +961,22 @@
    "sponsor": "Allison HEPLER",
    "sponsorPid": "82b51bea-5f96-46d6-bbcf-4d973f701b27",
    "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280097827",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "ME-2024-LD1226",
+   "number": "LD 1226",
+   "title": "An Act To Protect Consumers By Licensing Residential Building Contractors",
+   "status": "Died in Possession of the Senate when the Legislature adjourned Sine Die and was PLACED IN THE LEGISLATIVE FILES. (DEAD)",
+   "date": "2026-04-29",
+   "introduced": "2025-03-25",
+   "sponsor": "Tiffany ROBERTS",
+   "sponsorPid": "524f6cce-8333-442a-aff3-2e92bd9df894",
+   "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280097778",
    "chamber": "House",
    "classification": [
     "failure"
