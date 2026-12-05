@@ -2,7 +2,7 @@
  "jurisdiction": "WV",
  "name": "West Virginia",
  "session": "2026",
- "generatedAt": "2026-12-04T19:32:22Z",
+ "generatedAt": "2026-12-05T18:05:33Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/wv/bills/",
  "bills": [
@@ -539,6 +539,7 @@
    "date": "2026-06-29",
    "introduced": "2026-02-12",
    "sponsor": "Hornbuckle",
+   "sponsorPid": "916ee127-a228-4dac-b945-312a5f76121a",
    "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5480&year=2026&sessiontype=RS&btype=bill",
    "chamber": "House",
    "classification": [
@@ -641,6 +642,22 @@
    "passed": true
   },
   {
+   "id": "WV-2026-HB5168",
+   "number": "HB 5168",
+   "title": "To increase funding for EMS first responders.",
+   "status": "Chapter 267, Acts, Regular Session, 2026",
+   "date": "2026-06-29",
+   "introduced": "2026-02-04",
+   "sponsor": "Statler",
+   "sponsorPid": "79271821-3d79-4f99-bba3-a147779bb3d0",
+   "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5168&year=2026&sessiontype=RS&btype=bill",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
    "id": "WV-2026-HB5110",
    "number": "HB 5110",
    "title": "Amend section providing for waiver of tuition and fees for senior citizens auditing certain college classes",
@@ -664,6 +681,7 @@
    "date": "2026-06-29",
    "introduced": "2026-02-03",
    "sponsor": "Cannon, D.",
+   "sponsorPid": "79e71ddf-33fc-4e28-8324-dd52aaa0e653",
    "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5065&year=2026&sessiontype=RS&btype=bill",
    "chamber": "House",
    "classification": [
@@ -808,6 +826,22 @@
    "introduced": "2026-01-26",
    "sponsor": "Crouse",
    "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4819&year=2026&sessiontype=RS&btype=bill",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "WV-2026-HB4799",
+   "number": "HB 4799",
+   "title": "To establish the cold case task force for the State of West Virginia",
+   "status": "Chapter 93, Acts, Regular Session, 2026",
+   "date": "2026-06-29",
+   "introduced": "2026-01-23",
+   "sponsor": "Pinson",
+   "sponsorPid": "a71cd621-aa1e-4338-b0bd-ca9f7a03f667",
+   "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4799&year=2026&sessiontype=RS&btype=bill",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -1017,6 +1051,22 @@
    "passed": true
   },
   {
+   "id": "WV-2026-HB4364",
+   "number": "HB 4364",
+   "title": "Relating to concurrent juvenile jurisdiction on military installations",
+   "status": "Chapter 227, Acts, Regular Session, 2026",
+   "date": "2026-06-29",
+   "introduced": "2026-01-15",
+   "sponsor": "Smith, D.",
+   "sponsorPid": "70ac0a53-79d8-426b-950b-83e9be022bf3",
+   "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4364&year=2026&sessiontype=RS&btype=bill",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
    "id": "WV-2026-HB4215",
    "number": "HB 4215",
    "title": "Department of Health Rules Bundle",
@@ -1024,6 +1074,7 @@
    "date": "2026-06-29",
    "introduced": "2026-01-14",
    "sponsor": "Smith, D.",
+   "sponsorPid": "70ac0a53-79d8-426b-950b-83e9be022bf3",
    "url": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=4215&year=2026&sessiontype=RS&btype=bill",
    "chamber": "House",
    "classification": [

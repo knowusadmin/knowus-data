@@ -2,7 +2,7 @@
  "jurisdiction": "TX",
  "name": "Texas",
  "session": "90th Legislature (2027)",
- "generatedAt": "2026-12-04T11:21:58Z",
+ "generatedAt": "2026-12-05T18:05:13Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/tx/bills/",
  "bills": [
@@ -448,6 +448,22 @@
    "sponsor": "Sethi",
    "sponsorPid": null,
    "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1357",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1356",
+   "number": "HB 1356",
+   "title": "Relating to prohibiting minors from entering firearm retail establishments without their parents or legal guardians; creating a criminal offense.",
+   "status": "Filed",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Sethi",
+   "sponsorPid": null,
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1356",
    "chamber": "House",
    "classification": [
     "filing"
@@ -4784,22 +4800,6 @@
    "sponsor": "Miles",
    "sponsorPid": "3475b324-1c9b-4513-90e6-063aba5ac04e",
    "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB352",
-   "chamber": "Senate",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-SB349",
-   "number": "SB 349",
-   "title": "Relating to the office of community violence intervention and prevention within the Department of State Health Services and a grant program for violence intervention and prevention services.",
-   "status": "Filed",
-   "date": "2026-11-12",
-   "introduced": "2026-11-12",
-   "sponsor": "Miles",
-   "sponsorPid": "3475b324-1c9b-4513-90e6-063aba5ac04e",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB349",
    "chamber": "Senate",
    "classification": [
     "filing"

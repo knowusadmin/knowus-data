@@ -2,7 +2,7 @@
  "jurisdiction": "VT",
  "name": "Vermont",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-11-29T21:10:45Z",
+ "generatedAt": "2026-12-05T18:05:26Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/vt/bills/",
  "bills": [
@@ -62,13 +62,13 @@
    "date": "2026-05-29",
    "introduced": "2026-01-30",
    "sponsor": "Senate Committee on Natural Resources and Energy",
+   "sponsorPid": null,
    "url": "http://legislature.vermont.gov/bill/loadBillsIntroduced/2026/",
    "chamber": "Senate",
    "classification": [
     "executive-signature"
    ],
-   "passed": true,
-   "urlGeneric": true
+   "passed": true
   },
   {
    "id": "VT-2025-S323",
@@ -306,6 +306,20 @@
    "date": "2026-05-29",
    "introduced": "2026-03-24",
    "sponsor": "House Committee on Appropriations",
+   "sponsorPid": null,
+   "url": "http://legislature.vermont.gov/bill/loadBillsIntroduced/2026/",
+   "chamber": "House",
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "VT-2025-H949",
+   "number": "H 949",
+   "title": "An act relating to homestead property tax yields, the nonhomestead property tax rate, and technical changes to education finance",
+   "status": "House message: Governor approved bill on June 18, 2026",
+   "date": "2026-05-29",
+   "introduced": "2026-03-20",
+   "sponsor": "House Committee on Ways and Means",
    "sponsorPid": null,
    "url": "http://legislature.vermont.gov/bill/loadBillsIntroduced/2026/",
    "chamber": "House",

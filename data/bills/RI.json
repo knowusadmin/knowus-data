@@ -2,7 +2,7 @@
  "jurisdiction": "RI",
  "name": "Rhode Island",
  "session": "2026 Regular Session",
- "generatedAt": "2026-12-04T11:21:39Z",
+ "generatedAt": "2026-12-05T18:04:53Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ri/bills/",
  "bills": [
@@ -339,6 +339,22 @@
    "passed": true
   },
   {
+   "id": "RI-2026-SB3252",
+   "number": "SB 3252",
+   "title": "AN ACT RELATING TO TOWNS AND CITIES -- RELATING TO CENTRAL FALLS PENSION PLAN",
+   "status": "06/26/2026 Effective without Governor's signature",
+   "date": "2026-06-26",
+   "introduced": "2026-05-05",
+   "sponsor": "Acosta",
+   "sponsorPid": "23ac0ada-a340-4539-a4c9-33e4c437add6",
+   "url": "https://status.rilegislature.gov/",
+   "chamber": "Senate",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
    "id": "RI-2026-SB3243",
    "number": "SB 3243",
    "title": "AN ACT AUTHORIZING THE TOWN OF PORTSMOUTH TO ISSUE NOT TO EXCEED $41,000,000 GENERAL OBLIGATION BONDS, NOTES AND OTHER EVIDENCES OF INDEBTEDNESS TO FINANCE THE CONSTRUCTION, ADDITIONS, RENOVATION, IMPROVEMENT, ALTERATION, REPAIR, FURNISHING AND EQUIPPING OF SCHOOLS AND SCHOOL FACILITIES THROUGHOUT…",
@@ -619,6 +635,22 @@
    "introduced": "2026-04-29",
    "sponsor": "Casimiro",
    "sponsorPid": "6e1cd170-ab5c-4095-9fb2-8e92138f6db3",
+   "url": "https://status.rilegislature.gov/",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "RI-2026-HB8435",
+   "number": "HB 8435",
+   "title": "AN ACT RELATING TO ALCOHOLIC BEVERAGES -- RETAIL LICENSES",
+   "status": "06/26/2026 Effective without Governor's signature",
+   "date": "2026-06-26",
+   "introduced": "2026-04-10",
+   "sponsor": "Azzinaro",
+   "sponsorPid": "c9229f5a-b4ac-4cf2-b227-a0b4e56cca2f",
    "url": "https://status.rilegislature.gov/",
    "chamber": "House",
    "classification": [
@@ -1034,13 +1066,13 @@
    "date": "2026-06-24",
    "introduced": "2026-02-11",
    "sponsor": "Read",
+   "sponsorPid": "6e9979b1-f131-4d71-8146-71f10bd06e57",
    "url": "https://status.rilegislature.gov/",
    "chamber": "House",
    "classification": [
     "became-law"
    ],
-   "passed": true,
-   "urlGeneric": true
+   "passed": true
   },
   {
    "id": "RI-2026-HB7606",
