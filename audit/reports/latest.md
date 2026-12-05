@@ -1,16 +1,22 @@
-# KnowUS site audit — 2026-12-04 19:52 UTC
+# KnowUS site audit — 2026-12-05 02:13 UTC
 
-**1 high · 1 medium · 30 low** — 856 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/47411498318) (screenshots are in the run's artifacts)
+**2 high · 1 medium · 30 low** — 844 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/47465525106) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
-## High (1)
+## High (2)
 
 ### Banned source cited — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `data/candidates/photos.json` | jktforak.com | 1 citation(s) of jktforak.com, which data/sources-policy.json does not allow | — |  |
+
+### Stale data — 1
+
+| Route | Element | Problem | Width | Screenshot |
+|---|---|---|---|---|
+| `#/` | officials-meta.json checkedAt 2026-12-02T20:24:44.774Z | The app's "Updated" time is 54 hours old (limit 48) | — |  |
 
 ## Medium (1)
 
@@ -28,27 +34,27 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `(start)` |  | requestStorageAccess: Permission denied. | 360/390 |  |
 
-### Failed network request — 1
+### Failed network request — 2
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
+| `#/p/J000301` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 390 |  |
 
-### Source link unreachable — 4
+### Source link unreachable — 2
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/LA/local/22013` | http://www.bienvilleparish.org/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/NY/local/36043/p27188` | https://www.villageoffrankfortny.gov/department/trustees/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/NY/local/36075/p57661` | https://www.villageofphoenix-ny.gov/districtpage.cfm?pageid=3447 | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/OH/local/39133/p51058` | http://www.mogadorevillage.org | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/MN/local/27115/p58396` | http://www.sandstone.govoffice.com/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/WA/local/53047/p14310` | https://townofconconully.com/towncouncil.htm | No answer within 20 s (may block automated checks) | — |  |
 
-### Website down (app shows "Website currently down") — 24
+### Website down (app shows "Website currently down") — 25
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `#/p/p117/positions` | https://www.janjonesforgeorgia.com/ | HTTP 404 | — |  |
 | `#/p/p120/positions` | https://www.gasupreme.us/02-27-2025-nels-peterson-to-become-new-chief-justice/ | HTTP 404 | — |  |
+| `#/s/AR/local/05007/p05320` | https://www.bentonville.ar.gov/m/newsflash/home/detail/1483 | HTTP 404 | — |  |
 | `#/s/CO/local/08005/p24785` | https://www.englewoodco.gov/government/city-council | HTTP 404 | — |  |
 | `#/s/FL/local/12047/p35375` | https://www.jasperfl.gov/ | HTTP 404 | — |  |
 | `#/s/FL/local/12061/p33600` | http://www.irshores.com | HTTP 522 | — |  |
@@ -72,12 +78,13 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/WA/local/53033/p45005` | https://www.mercerisland.gov/citycouncil | HTTP 404 | — |  |
 | `#/s/WA/local/53033/p45005` | https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit | HTTP 404 | — |  |
 
-## Dead source links on the running list (25)
+## Dead source links on the running list (26)
 
 Every link here answered 404/410 or a server error; each run re-checks them and drops the ones that work again. Full list: `audit/reports/dead-links.json`.
 
 - `#/p/p117/positions` → https://www.janjonesforgeorgia.com/ (HTTP 404, since 2026-11-21)
 - `#/p/p120/positions` → https://www.gasupreme.us/02-27-2025-nels-peterson-to-become-new-chief-justice/ (HTTP 404, since 2026-12-02)
+- `#/s/AR/local/05007/p05320` → https://www.bentonville.ar.gov/m/newsflash/home/detail/1483 (HTTP 404, since 2026-12-05)
 - `#/s/CO/local/08005/p24785` → https://www.englewoodco.gov/government/city-council (HTTP 404, since 2026-12-02)
 - `#/s/FL/local/12047/p35375` → https://www.jasperfl.gov/ (HTTP 404, since 2026-11-24)
 - `#/s/FL/local/12061/p33600` → http://www.irshores.com (HTTP 522, since 2026-11-23)
@@ -104,10 +111,10 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 
 ## What was covered
 
-- contact-box links checked: 210
-- source links checked: 6014
-- pages with AI text checked: 568
-- taps tested: 814
+- contact-box links checked: 194
+- source links checked: 5766
+- pages with AI text checked: 554
+- taps tested: 782
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -115,16 +122,16 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - state pages: 18
 - election views: 8
 - election sheets: 16
-- candidate rows: 20
-- candidate profiles: 40
+- candidate rows: 22
+- candidate profiles: 42
 - in-app links spot-checked: 240
 - house members: 120
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 38
+- local officials: 24
 - cities: 14
-- state legislators (from city pages): 28
+- state legislators (from city pages): 26
 - sign-in screen checked: 2
 - constitution pages: 70
 - declaration: 2
@@ -136,18 +143,18 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 328
-- officials data age (hours): 47
+- officials data age (hours): 54
 - last good hourly refresh (hours ago): 0.2
 - bills index age (hours): 0
 - dead links dropped (no longer in the app): 0
-- outbound links known: 28704
-- links the app already labels "Website currently down": 603
-- outbound links checked: 224
-- dead links on the running list: 25
-- outbound links OK: 175
-- outbound links refused bots (401/403/429, not counted as broken): 20
+- outbound links known: 29056
+- links the app already labels "Website currently down": 819
+- outbound links checked: 225
+- dead links on the running list: 26
+- outbound links OK: 183
+- outbound links refused bots (401/403/429, not counted as broken): 14
 - cited sources checked: 218301
 - banned citations: 1
-- app status line: "Live data · checked 7:45 PM"
+- app status line: "Live data · checked 2:07 AM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_
