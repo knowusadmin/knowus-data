@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-05T13:53:27.067Z",
+ "generatedAt": "2026-12-05T19:43:58.419Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47526752190",
- "pagesChecked": 856,
- "longestShardSeconds": 405,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47560519657",
+ "pagesChecked": 868,
+ "longestShardSeconds": 408,
  "shardsMissing": [],
  "counts": {
-  "high": 3,
+  "high": 2,
   "medium": 1,
-  "low": 33
+  "low": 30
  },
  "coverage": {
-  "contact-box links checked": 248,
-  "source links checked": 5906,
-  "pages with AI text checked": 566,
-  "taps tested": 810,
+  "contact-box links checked": 244,
+  "source links checked": 5934,
+  "pages with AI text checked": 570,
+  "taps tested": 822,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -23,13 +23,13 @@
   "election views": 8,
   "election sheets": 16,
   "candidate rows": 22,
-  "candidate profiles": 42,
+  "candidate profiles": 44,
   "in-app links spot-checked": 240,
   "house members": 120,
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 34,
+  "local officials": 38,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -43,20 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 65,
-  "last good hourly refresh (hours ago)": 0.2,
+  "officials data age (hours)": 71,
+  "last good hourly refresh (hours ago)": 0.3,
   "bills index age (hours)": 0,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28646,
-  "links the app already labels \"Website currently down\"": 612,
+  "outbound links known": 28664,
+  "links the app already labels \"Website currently down\"": 803,
   "outbound links checked": 227,
-  "dead links on the running list": 27,
-  "outbound links OK": 170,
+  "dead links on the running list": 28,
+  "outbound links OK": 173,
   "outbound links refused bots (401/403/429, not counted as broken)": 25,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 1:46 PM",
+ "appStatusLine": "Live data · checked 7:36 PM",
  "issues": [
   {
    "severity": "high",
@@ -69,21 +69,10 @@
   },
   {
    "severity": "high",
-   "type": "Dead tap",
-   "route": "#/candidate/senate_ak_write-in",
-   "element": "a \"Source ↗\"",
-   "error": "Link is covered by another element: p.small \"Vote count: State of Alaska, Division of Elections, Unofficial results — first-choice tota\"",
-   "viewports": [
-    390
-   ],
-   "screenshot": "screenshots/A-390-001-covered.jpg"
-  },
-  {
-   "severity": "high",
    "type": "Stale data",
    "route": "#/",
    "element": "officials-meta.json checkedAt 2026-12-02T20:24:44.774Z",
-   "error": "The app's \"Updated\" time is 65 hours old (limit 48)",
+   "error": "The app's \"Updated\" time is 71 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
@@ -123,44 +112,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/FL/local/12003/p26075",
-   "element": "http://www.glenstmary.govoffice.com",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/IN/local/18019",
-   "element": "http://www.co.clark.in.us",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/NY/local/36043/p27188",
-   "element": "https://www.villageoffrankfortny.gov/department/trustees/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/PA/local/42081/t08128352",
-   "element": "http://www.gambletownship.org",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/WI/local/55127/p83250",
-   "element": "http://www.villageofwalworth.govoffice2.com/",
+   "route": "#/s/ND/local/38099/p22260",
+   "element": "http://www.edinburgnd.com/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -198,6 +151,15 @@
    "route": "#/s/CO/local/08005/p24785",
    "element": "https://www.englewoodco.gov/government/city-council",
    "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/CO/local/08081/p20495",
+   "element": "https://townofdinosaur.colorado.gov/divisions/town-council",
+   "error": "HTTP 502",
    "viewports": [],
    "screenshot": null
   },
@@ -385,7 +347,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/WA/local/53033/p45005",
-   "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
+   "element": "https://www.mercerisland.gov/citycouncil",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -394,7 +356,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/WA/local/53033/p45005",
-   "element": "https://www.mercerisland.gov/citycouncil",
+   "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -427,6 +389,13 @@
    "status": 404,
    "route": "#/s/CO/local/08005/p24785",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-05"
+  },
+  {
+   "url": "https://townofdinosaur.colorado.gov/divisions/town-council",
+   "status": 502,
+   "route": "#/s/CO/local/08081/p20495",
+   "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05"
   },
   {
@@ -577,17 +546,17 @@
    "lastSeen": "2026-12-05"
   },
   {
-   "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
-   "status": 404,
-   "route": "#/s/WA/local/53033/p45005",
-   "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-05"
-  },
-  {
    "url": "https://www.mercerisland.gov/citycouncil",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-05"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-05"
   }
  ]

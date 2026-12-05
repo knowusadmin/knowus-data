@@ -1,10 +1,10 @@
-# KnowUS site audit — 2026-12-05 13:53 UTC
+# KnowUS site audit — 2026-12-05 19:43 UTC
 
-**3 high · 1 medium · 33 low** — 856 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/47526752190) (screenshots are in the run's artifacts)
+**2 high · 1 medium · 30 low** — 868 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/47560519657) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
-## High (3)
+## High (2)
 
 ### Banned source cited — 1
 
@@ -12,17 +12,11 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `data/candidates/photos.json` | jktforak.com | 1 citation(s) of jktforak.com, which data/sources-policy.json does not allow | — |  |
 
-### Dead tap — 1
-
-| Route | Element | Problem | Width | Screenshot |
-|---|---|---|---|---|
-| `#/candidate/senate_ak_write-in` | a "Source ↗" | Link is covered by another element: p.small "Vote count: State of Alaska, Division of Elections, Unofficial results — first-choice tota" | 390 | `screenshots/A-390-001-covered.jpg` |
-
 ### Stale data — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/` | officials-meta.json checkedAt 2026-12-02T20:24:44.774Z | The app's "Updated" time is 65 hours old (limit 48) | — |  |
+| `#/` | officials-meta.json checkedAt 2026-12-02T20:24:44.774Z | The app's "Updated" time is 71 hours old (limit 48) | — |  |
 
 ## Medium (1)
 
@@ -32,7 +26,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `#/s/MD/local/24031` | https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 | HTTP 404 | — |  |
 
-## Low (33)
+## Low (30)
 
 ### Console error — 1
 
@@ -46,17 +40,13 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
 
-### Source link unreachable — 5
+### Source link unreachable — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/FL/local/12003/p26075` | http://www.glenstmary.govoffice.com | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/IN/local/18019` | http://www.co.clark.in.us | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/NY/local/36043/p27188` | https://www.villageoffrankfortny.gov/department/trustees/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/PA/local/42081/t08128352` | http://www.gambletownship.org | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/WI/local/55127/p83250` | http://www.villageofwalworth.govoffice2.com/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/ND/local/38099/p22260` | http://www.edinburgnd.com/ | No answer within 20 s (may block automated checks) | — |  |
 
-### Website down (app shows "Website currently down") — 26
+### Website down (app shows "Website currently down") — 27
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
@@ -64,6 +54,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/p/p120/positions` | https://www.gasupreme.us/02-27-2025-nels-peterson-to-become-new-chief-justice/ | HTTP 404 | — |  |
 | `#/s/AR/local/05007/p05320` | https://www.bentonville.ar.gov/m/newsflash/home/detail/1483 | HTTP 404 | — |  |
 | `#/s/CO/local/08005/p24785` | https://www.englewoodco.gov/government/city-council | HTTP 404 | — |  |
+| `#/s/CO/local/08081/p20495` | https://townofdinosaur.colorado.gov/divisions/town-council | HTTP 502 | — |  |
 | `#/s/FL/local/12047/p35375` | https://www.jasperfl.gov/ | HTTP 404 | — |  |
 | `#/s/FL/local/12061/p33600` | http://www.irshores.com | HTTP 522 | — |  |
 | `#/s/FL/local/12086/p49450` | https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials | HTTP 404 | — |  |
@@ -84,11 +75,10 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/TX/local/48209/p49600` | https://www.mountaincitytx.gov/contact_0 | HTTP 404 | — |  |
 | `#/s/TX/local/48485/p22984` | http://www.electratexas.org/ | HTTP 404 | — |  |
 | `#/s/UT/local/49011/p74480` | https://sunsetut.gov/mayor-and-city-council/ | HTTP 404 | — |  |
-| `#/s/WA/local/53033/p45005` | https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit | HTTP 404 | — |  |
 
-…and 1 more (all in `latest.json`).
+…and 2 more (all in `latest.json`).
 
-## Dead source links on the running list (27)
+## Dead source links on the running list (28)
 
 Every link here answered 404/410 or a server error; each run re-checks them and drops the ones that work again. Full list: `audit/reports/dead-links.json`.
 
@@ -96,6 +86,7 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/p/p120/positions` → https://www.gasupreme.us/02-27-2025-nels-peterson-to-become-new-chief-justice/ (HTTP 404, since 2026-12-02)
 - `#/s/AR/local/05007/p05320` → https://www.bentonville.ar.gov/m/newsflash/home/detail/1483 (HTTP 404, since 2026-12-05)
 - `#/s/CO/local/08005/p24785` → https://www.englewoodco.gov/government/city-council (HTTP 404, since 2026-12-02)
+- `#/s/CO/local/08081/p20495` → https://townofdinosaur.colorado.gov/divisions/town-council (HTTP 502, since 2026-12-05)
 - `#/s/FL/local/12047/p35375` → https://www.jasperfl.gov/ (HTTP 404, since 2026-11-24)
 - `#/s/FL/local/12061/p33600` → http://www.irshores.com (HTTP 522, since 2026-11-23)
 - `#/s/FL/local/12086/p49450` → https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials (HTTP 404, since 2026-11-29)
@@ -117,15 +108,15 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/TX/local/48209/p49600` → https://www.mountaincitytx.gov/contact_0 (HTTP 404, since 2026-12-01)
 - `#/s/TX/local/48485/p22984` → http://www.electratexas.org/ (HTTP 404, since 2026-11-16)
 - `#/s/UT/local/49011/p74480` → https://sunsetut.gov/mayor-and-city-council/ (HTTP 404, since 2026-12-02)
-- `#/s/WA/local/53033/p45005` → https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit (HTTP 404, since 2026-12-02)
 - `#/s/WA/local/53033/p45005` → https://www.mercerisland.gov/citycouncil (HTTP 404, since 2026-12-04)
+- `#/s/WA/local/53033/p45005` → https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit (HTTP 404, since 2026-12-02)
 
 ## What was covered
 
-- contact-box links checked: 248
-- source links checked: 5906
-- pages with AI text checked: 566
-- taps tested: 810
+- contact-box links checked: 244
+- source links checked: 5934
+- pages with AI text checked: 570
+- taps tested: 822
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -134,13 +125,13 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - election views: 8
 - election sheets: 16
 - candidate rows: 22
-- candidate profiles: 42
+- candidate profiles: 44
 - in-app links spot-checked: 240
 - house members: 120
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 34
+- local officials: 38
 - cities: 14
 - state legislators (from city pages): 28
 - sign-in screen checked: 2
@@ -154,18 +145,18 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 328
-- officials data age (hours): 65
-- last good hourly refresh (hours ago): 0.2
+- officials data age (hours): 71
+- last good hourly refresh (hours ago): 0.3
 - bills index age (hours): 0
 - dead links dropped (no longer in the app): 0
-- outbound links known: 28646
-- links the app already labels "Website currently down": 612
+- outbound links known: 28664
+- links the app already labels "Website currently down": 803
 - outbound links checked: 227
-- dead links on the running list: 27
-- outbound links OK: 170
+- dead links on the running list: 28
+- outbound links OK: 173
 - outbound links refused bots (401/403/429, not counted as broken): 25
 - cited sources checked: 218301
 - banned citations: 1
-- app status line: "Live data · checked 1:46 PM"
+- app status line: "Live data · checked 7:36 PM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_

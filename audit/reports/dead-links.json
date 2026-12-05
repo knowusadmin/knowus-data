@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T13:47:25.783Z",
+ "updated": "2026-12-05T19:37:54.546Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 27,
+ "count": 28,
  "links": [
   {
    "url": "https://www.janjonesforgeorgia.com/",
@@ -29,6 +29,13 @@
    "status": 404,
    "route": "#/s/CO/local/08005/p24785",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-05"
+  },
+  {
+   "url": "https://townofdinosaur.colorado.gov/divisions/town-council",
+   "status": 502,
+   "route": "#/s/CO/local/08081/p20495",
+   "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05"
   },
   {
@@ -179,17 +186,17 @@
    "lastSeen": "2026-12-05"
   },
   {
-   "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
-   "status": 404,
-   "route": "#/s/WA/local/53033/p45005",
-   "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-05"
-  },
-  {
    "url": "https://www.mercerisland.gov/citycouncil",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-05"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-05"
   }
  ]
