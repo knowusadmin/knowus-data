@@ -2,7 +2,7 @@
  "jurisdiction": "OH",
  "name": "Ohio",
  "session": "136th Legislature (2025-2026)",
- "generatedAt": "2026-12-04T11:21:14Z",
+ "generatedAt": "2026-12-05T00:15:54Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/oh/bills/",
  "bills": [
@@ -165,6 +165,38 @@
    "passed": false
   },
   {
+   "id": "OH-2025-HB249",
+   "number": "HB 249",
+   "title": "Enact the Indecent Exposure Modernization Act",
+   "status": "Sent To The Governor",
+   "date": "2026-12-03",
+   "introduced": "2025-04-29",
+   "sponsor": "Angela N. King",
+   "sponsorPid": "4ed8184a-01ff-4bdc-a06c-cbf8b4c73fd6",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb249",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB125",
+   "number": "HB 125",
+   "title": "Regards excused school absences for 4-H and FFA programs",
+   "status": "Sent To The Governor",
+   "date": "2026-12-03",
+   "introduced": "2025-02-24",
+   "sponsor": "Thomas Hall",
+   "sponsorPid": "7948afad-ec3c-4e4c-a073-305fb8cd1b21",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb125",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "OH-2025-SR482",
    "number": "SR 482",
    "title": "Honoring the Mariemont High School girls soccer team as the 2026 Division IV State Champion.",
@@ -244,7 +276,7 @@
    "id": "OH-2025-SB306",
    "number": "SB 306",
    "title": "Regards insurance transactions, plans, and policies",
-   "status": "Concurred in House amendments",
+   "status": "Passed",
    "date": "2026-12-02",
    "introduced": "2025-10-28",
    "sponsor": "George F. Lang",
@@ -252,7 +284,7 @@
    "url": "https://www.legislature.ohio.gov/legislation/136/sb306",
    "chamber": "Senate",
    "classification": [
-    "amendment-passage"
+    "passage"
    ],
    "passed": false
   },
@@ -506,6 +538,22 @@
    "sponsor": "Jean Schmidt",
    "sponsorPid": "392629a2-7bb2-47df-8128-d4cd7d858324",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb686",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB652",
+   "number": "HB 652",
+   "title": "Regards time frames for insurance policy nonrenewal notifications",
+   "status": "Passed",
+   "date": "2026-12-02",
+   "introduced": "2026-01-20",
+   "sponsor": "Brian Lorenz",
+   "sponsorPid": "a3ccce64-ea28-47dc-8bab-3af6ed2dd860",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb652",
    "chamber": "House",
    "classification": [
     "passage"
@@ -808,20 +856,6 @@
    "sponsor": "Matthew Kishman",
    "sponsorPid": "7ab0cf86-d569-4a6e-8677-8cd7721a9475",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb860",
-   "chamber": "House",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-HB652",
-   "number": "HB 652",
-   "title": "Regards time frames for insurance policy nonrenewal notifications",
-   "status": "Reported - Substitute",
-   "date": "2026-12-01",
-   "introduced": "2026-01-20",
-   "sponsor": "Brian Lorenz",
-   "sponsorPid": "a3ccce64-ea28-47dc-8bab-3af6ed2dd860",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb652",
    "chamber": "House",
    "classification": [],
    "passed": false

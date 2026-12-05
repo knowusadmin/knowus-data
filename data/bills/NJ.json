@@ -2,10 +2,27 @@
  "jurisdiction": "NJ",
  "name": "New Jersey",
  "session": "2026-2027 Regular Session",
- "generatedAt": "2026-12-04T09:37:33Z",
+ "generatedAt": "2026-12-05T00:15:24Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nj/bills/",
  "bills": [
+  {
+   "id": "NJ-2026-SJR165",
+   "number": "SJR 165",
+   "title": "Designates month of September of each year as \"Sepsis Awareness Month\" in NJ.",
+   "status": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Mukherji, Raj",
+   "sponsorPid": "fe8bf5e4-85ed-423b-b2d8-301f29d3faea",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/SJR165",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
   {
    "id": "NJ-2026-SJR14",
    "number": "SJR 14",
@@ -74,6 +91,23 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S5048",
+   "number": "S 5048",
+   "title": "Establishes Integrated Domestic Violence Court program Statewide; makes appropriation.",
+   "status": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "McKnight, Angela V.",
+   "sponsorPid": "d8c826c4-95c7-465b-8448-1f05495bfc45",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5048",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S5047",
    "number": "S 5047",
    "title": "Increases penalty for domestic violence offense; increases domestic violence-related unpaid employment leave.",
@@ -108,6 +142,23 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S5045",
+   "number": "S 5045",
+   "title": "Revises law on data brokers and disclosure of personal information.",
+   "status": "Introduced in the Senate, Referred to Senate Commerce Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "McKeon, John F.",
+   "sponsorPid": "1fec06e0-00df-4d84-8c9a-18e80a6f29e2",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5045",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S5044",
    "number": "S 5044",
    "title": "Establishes venous thromboembolism State registry; establishes healthcare facility requirements to prevent venous thromboembolism.",
@@ -134,6 +185,23 @@
    "sponsor": "Holzapfel, James W.",
    "sponsorPid": "32e625c0-5e22-40b4-a6a3-4040d10e6ff0",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5039",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5038",
+   "number": "S 5038",
+   "title": "Upgrades simple assault to aggravated assault for State-employed civil investigators.",
+   "status": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Moriarty, Paul D.",
+   "sponsorPid": "f15f8b7e-96ee-41e8-b59c-b277927985c0",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5038",
    "chamber": "Senate",
    "classification": [
     "introduction",
@@ -278,6 +346,23 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S5022",
+   "number": "S 5022",
+   "title": "Requires NJ FamilyCare reimbursement for pediatric medication management services provided for certain children by licensed pharmacist.",
+   "status": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Mukherji, Raj",
+   "sponsorPid": "fe8bf5e4-85ed-423b-b2d8-301f29d3faea",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5022",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S5021",
    "number": "S 5021",
    "title": "Concerns State court motions related to Special Immigrant Juvenile Status.",
@@ -295,6 +380,23 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S5019",
+   "number": "S 5019",
+   "title": "\"Improved Suicide Prevention, Response, and Treatment Act.\"",
+   "status": "Introduced in the Senate, Referred to Senate Health, Human Services and Senior Citizens Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Greenstein, Linda R.",
+   "sponsorPid": "27646653-40e2-4c79-b608-0f2edcaa0322",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5019",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S5018",
    "number": "S 5018",
    "title": "Authorizes EDA to use Global Warming Solutions Fund moneys for agroforestry and sustainable farming grants.",
@@ -304,6 +406,23 @@
    "sponsor": "Zwicker, Andrew",
    "sponsorPid": "7782ffcd-73df-41b5-9857-fd7b10953bf3",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5018",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5016",
+   "number": "S 5016",
+   "title": "Increases penalties for animal abandonment offenses; designated as \"Winston's Law.\"",
+   "status": "Introduced in the Senate, Referred to Senate Economic Growth Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Henry, Owen",
+   "sponsorPid": "fee23b32-9f92-4951-889e-6d09749a78b9",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5016",
    "chamber": "Senate",
    "classification": [
     "introduction",
@@ -393,6 +512,23 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S4677",
+   "number": "S 4677",
+   "title": "Requires electric public utilities to notify customers of Residential Universal Bill Credit.",
+   "status": "Reported out of Assembly Committee, 2nd Reading",
+   "date": "2026-12-03",
+   "introduced": "2026-10-01",
+   "sponsor": "Burzichelli, John J.",
+   "sponsorPid": "1b726d76-851a-487b-a6e6-42ee4fa5c050",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4677",
+   "chamber": "Senate",
+   "classification": [
+    "committee-passage",
+    "reading-2"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S4583",
    "number": "S 4583",
    "title": "Requires organ procurement organizations to verify and rely on MVC, Donate Life NJ Registry, or other authorized donor registry or data source organ donor designations and identification information to verify organ and tissue donation status of donors.",
@@ -467,6 +603,22 @@
    "sponsor": "McKnight, Angela V.",
    "sponsorPid": "d8c826c4-95c7-465b-8448-1f05495bfc45",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S2866",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S2216",
+   "number": "S 2216",
+   "title": "Establishes tuition reimbursement program for students enrolled in certain private postsecondary educational schools.",
+   "status": "Reported and Referred to Assembly Appropriations Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-01-13",
+   "sponsor": "Ruiz, M. Teresa",
+   "sponsorPid": "907aae0b-1026-405a-9429-cadd01efd79d",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S2216",
    "chamber": "Senate",
    "classification": [
     "referral-committee"
