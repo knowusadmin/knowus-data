@@ -1,10 +1,10 @@
-# KnowUS site audit — 2026-12-05 08:00 UTC
+# KnowUS site audit — 2026-12-05 13:53 UTC
 
-**2 high · 1 medium · 31 low** — 850 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/47496275948) (screenshots are in the run's artifacts)
+**3 high · 1 medium · 33 low** — 856 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/47526752190) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
-## High (2)
+## High (3)
 
 ### Banned source cited — 1
 
@@ -12,11 +12,17 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `data/candidates/photos.json` | jktforak.com | 1 citation(s) of jktforak.com, which data/sources-policy.json does not allow | — |  |
 
+### Dead tap — 1
+
+| Route | Element | Problem | Width | Screenshot |
+|---|---|---|---|---|
+| `#/candidate/senate_ak_write-in` | a "Source ↗" | Link is covered by another element: p.small "Vote count: State of Alaska, Division of Elections, Unofficial results — first-choice tota" | 390 | `screenshots/A-390-001-covered.jpg` |
+
 ### Stale data — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/` | officials-meta.json checkedAt 2026-12-02T20:24:44.774Z | The app's "Updated" time is 59 hours old (limit 48) | — |  |
+| `#/` | officials-meta.json checkedAt 2026-12-02T20:24:44.774Z | The app's "Updated" time is 65 hours old (limit 48) | — |  |
 
 ## Medium (1)
 
@@ -26,27 +32,29 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `#/s/MD/local/24031` | https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 | HTTP 404 | — |  |
 
-## Low (31)
+## Low (33)
 
-### Console error — 2
+### Console error — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `(start)` |  | requestStorageAccess: Permission denied. | 360/390 |  |
-| `(start)` |  | Framing 'https://www.google.com/' violates the following report-only Content Security Policy directive: "frame-ancestors 'self'". The violation has been logged, but no further action has been taken. | 360 |  |
 
-### Failed network request — 2
+### Failed network request — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
-| `(start)` | https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d | net::ERR_BLOCKED_BY_ORB | 360 |  |
 
-### Source link unreachable — 1
+### Source link unreachable — 5
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/NC/local/37141/p68040` | http://www.topsailbeach.org/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/FL/local/12003/p26075` | http://www.glenstmary.govoffice.com | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/IN/local/18019` | http://www.co.clark.in.us | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/NY/local/36043/p27188` | https://www.villageoffrankfortny.gov/department/trustees/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/PA/local/42081/t08128352` | http://www.gambletownship.org | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/WI/local/55127/p83250` | http://www.villageofwalworth.govoffice2.com/ | No answer within 20 s (may block automated checks) | — |  |
 
 ### Website down (app shows "Website currently down") — 26
 
@@ -114,10 +122,10 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 
 ## What was covered
 
-- contact-box links checked: 190
-- source links checked: 5834
-- pages with AI text checked: 558
-- taps tested: 796
+- contact-box links checked: 248
+- source links checked: 5906
+- pages with AI text checked: 566
+- taps tested: 810
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -126,13 +134,13 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - election views: 8
 - election sheets: 16
 - candidate rows: 22
-- candidate profiles: 44
+- candidate profiles: 42
 - in-app links spot-checked: 240
 - house members: 120
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 26
+- local officials: 34
 - cities: 14
 - state legislators (from city pages): 28
 - sign-in screen checked: 2
@@ -146,18 +154,18 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 328
-- officials data age (hours): 59
+- officials data age (hours): 65
 - last good hourly refresh (hours ago): 0.2
 - bills index age (hours): 0
 - dead links dropped (no longer in the app): 0
-- outbound links known: 28616
-- links the app already labels "Website currently down": 615
-- outbound links checked: 226
+- outbound links known: 28646
+- links the app already labels "Website currently down": 612
+- outbound links checked: 227
 - dead links on the running list: 27
-- outbound links OK: 179
-- outbound links refused bots (401/403/429, not counted as broken): 19
+- outbound links OK: 170
+- outbound links refused bots (401/403/429, not counted as broken): 25
 - cited sources checked: 218301
 - banned citations: 1
-- app status line: "Live data · checked 7:53 AM"
+- app status line: "Live data · checked 1:46 PM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_

@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-05T08:00:35.127Z",
+ "generatedAt": "2026-12-05T13:53:27.067Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47496275948",
- "pagesChecked": 850,
- "longestShardSeconds": 395,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47526752190",
+ "pagesChecked": 856,
+ "longestShardSeconds": 405,
  "shardsMissing": [],
  "counts": {
-  "high": 2,
+  "high": 3,
   "medium": 1,
-  "low": 31
+  "low": 33
  },
  "coverage": {
-  "contact-box links checked": 190,
-  "source links checked": 5834,
-  "pages with AI text checked": 558,
-  "taps tested": 796,
+  "contact-box links checked": 248,
+  "source links checked": 5906,
+  "pages with AI text checked": 566,
+  "taps tested": 810,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -23,13 +23,13 @@
   "election views": 8,
   "election sheets": 16,
   "candidate rows": 22,
-  "candidate profiles": 44,
+  "candidate profiles": 42,
   "in-app links spot-checked": 240,
   "house members": 120,
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 26,
+  "local officials": 34,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -43,20 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 59,
+  "officials data age (hours)": 65,
   "last good hourly refresh (hours ago)": 0.2,
   "bills index age (hours)": 0,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28616,
-  "links the app already labels \"Website currently down\"": 615,
-  "outbound links checked": 226,
+  "outbound links known": 28646,
+  "links the app already labels \"Website currently down\"": 612,
+  "outbound links checked": 227,
   "dead links on the running list": 27,
-  "outbound links OK": 179,
-  "outbound links refused bots (401/403/429, not counted as broken)": 19,
+  "outbound links OK": 170,
+  "outbound links refused bots (401/403/429, not counted as broken)": 25,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 7:53 AM",
+ "appStatusLine": "Live data · checked 1:46 PM",
  "issues": [
   {
    "severity": "high",
@@ -69,10 +69,21 @@
   },
   {
    "severity": "high",
+   "type": "Dead tap",
+   "route": "#/candidate/senate_ak_write-in",
+   "element": "a \"Source ↗\"",
+   "error": "Link is covered by another element: p.small \"Vote count: State of Alaska, Division of Elections, Unofficial results — first-choice tota\"",
+   "viewports": [
+    390
+   ],
+   "screenshot": "screenshots/A-390-001-covered.jpg"
+  },
+  {
+   "severity": "high",
    "type": "Stale data",
    "route": "#/",
    "element": "officials-meta.json checkedAt 2026-12-02T20:24:44.774Z",
-   "error": "The app's \"Updated\" time is 59 hours old (limit 48)",
+   "error": "The app's \"Updated\" time is 65 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
@@ -99,17 +110,6 @@
   },
   {
    "severity": "low",
-   "type": "Console error",
-   "route": "(start)",
-   "element": "",
-   "error": "Framing 'https://www.google.com/' violates the following report-only Content Security Policy directive: \"frame-ancestors 'self'\". The violation has been logged, but no further action has been taken.",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
    "type": "Failed network request",
    "route": "(start)",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
@@ -122,20 +122,45 @@
   },
   {
    "severity": "low",
-   "type": "Failed network request",
-   "route": "(start)",
-   "element": "https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d",
-   "error": "net::ERR_BLOCKED_BY_ORB",
-   "viewports": [
-    360
-   ],
+   "type": "Source link unreachable",
+   "route": "#/s/FL/local/12003/p26075",
+   "element": "http://www.glenstmary.govoffice.com",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
    "screenshot": null
   },
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/NC/local/37141/p68040",
-   "element": "http://www.topsailbeach.org/",
+   "route": "#/s/IN/local/18019",
+   "element": "http://www.co.clark.in.us",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/NY/local/36043/p27188",
+   "element": "https://www.villageoffrankfortny.gov/department/trustees/",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/PA/local/42081/t08128352",
+   "element": "http://www.gambletownship.org",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/WI/local/55127/p83250",
+   "element": "http://www.villageofwalworth.govoffice2.com/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
