@@ -1,8 +1,8 @@
 {
  "jurisdiction": "WY",
  "name": "Wyoming",
- "session": "2026",
- "generatedAt": "2026-12-04T19:32:35Z",
+ "session": "2027",
+ "generatedAt": "2026-12-05T07:40:36Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/wy/bills/",
  "bills": [
@@ -33,6 +33,22 @@
    "sponsorPid": null,
    "url": "https://wyoleg.gov/Legislation/2027/SF0010",
    "chamber": "Senate",
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "WY-2027-HB12",
+   "number": "HB 12",
+   "title": "Vehicle registration fees-amendments.",
+   "status": "Bill Number Assigned",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Riggins",
+   "sponsorPid": "25e8e592-1425-4e8d-bcce-97ec84ef66c3",
+   "url": "https://wyoleg.gov/Legislation/2027/HB0012",
+   "chamber": "House",
    "classification": [
     "reading-1"
    ],
