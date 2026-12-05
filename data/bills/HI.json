@@ -2,7 +2,7 @@
  "jurisdiction": "HI",
  "name": "Hawaii",
  "session": "2026 Regular Session",
- "generatedAt": "2026-12-05T13:31:04Z",
+ "generatedAt": "2026-12-05T15:04:03Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/hi/bills/",
  "bills": [
@@ -374,7 +374,7 @@
    "introduced": "2025-01-17",
    "sponsor": "KANUHA",
    "sponsorPid": "e75469cc-851a-4e63-9908-9e63b5215448",
-   "url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=888&year=2026",
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=888&year=2026",
    "chamber": "Senate",
    "classification": [
     "became-law",
@@ -544,7 +544,7 @@
    "introduced": "2026-01-14",
    "sponsor": "KEOHOKALOLE",
    "sponsorPid": "07ed1559-820e-4ea1-803e-024ce5359a87",
-   "url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2043&year=2026",
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=2043&year=2026",
    "chamber": "Senate",
    "classification": [
     "became-law",
@@ -629,7 +629,7 @@
    "introduced": "2026-01-23",
    "sponsor": "CHUN",
    "sponsorPid": "00c3bae0-1087-4a2f-bee8-af0fbd2c6cf6",
-   "url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1973&year=2026",
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1973&year=2026",
    "chamber": "House",
    "classification": [
     "became-law",
@@ -697,7 +697,7 @@
    "introduced": "2026-01-23",
    "sponsor": "TAKAYAMA",
    "sponsorPid": "33584899-9773-4fa2-96aa-869a6da7cf19",
-   "url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1853&year=2026",
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=1853&year=2026",
    "chamber": "House",
    "classification": [
     "became-law",
@@ -774,6 +774,22 @@
    "passed": true
   },
   {
+   "id": "HI-2026-GM1358",
+   "number": "GM 1358",
+   "title": "Informing the Legislature that on July 14, 2026, the Governor signed the following bill into law: SB2964 SD1 HD1 CD1 (ACT 256).",
+   "status": "Received.",
+   "date": "2026-07-14",
+   "introduced": "2026-07-14",
+   "sponsor": "governor",
+   "sponsorPid": null,
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=GM&billnumber=1358&year=2026",
+   "chamber": "Senate",
+   "classification": [
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
    "id": "HI-2026-GM1357",
    "number": "GM 1357",
    "title": "Informing the Legislature that on July 14, 2026, the Governor signed the following bill into law: SB2043 SD1 HD1 CD1 (ACT 255).",
@@ -782,7 +798,7 @@
    "introduced": "2026-07-14",
    "sponsor": "governor",
    "sponsorPid": null,
-   "url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=GM&billnumber=1357&year=2026",
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=GM&billnumber=1357&year=2026",
    "chamber": "Senate",
    "classification": [
     "receipt"
@@ -798,7 +814,7 @@
    "introduced": "2026-07-14",
    "sponsor": "governor",
    "sponsorPid": null,
-   "url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=GM&billnumber=1356&year=2026",
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=GM&billnumber=1356&year=2026",
    "chamber": "Senate",
    "classification": [
     "receipt"
@@ -813,7 +829,72 @@
    "date": "2026-07-14",
    "introduced": "2026-07-14",
    "sponsor": "governor",
-   "url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=GM&billnumber=1355&year=2026",
+   "sponsorPid": null,
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=GM&billnumber=1355&year=2026",
+   "chamber": "Senate",
+   "classification": [
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "HI-2026-GM1354",
+   "number": "GM 1354",
+   "title": "Informing the Legislature that on July 14, 2026, the Governor signed the following bill into law: HB1753 HD2 SD2 CD2 (ACT 252).",
+   "status": "Received.",
+   "date": "2026-07-14",
+   "introduced": "2026-07-14",
+   "sponsor": "governor",
+   "sponsorPid": null,
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=GM&billnumber=1354&year=2026",
+   "chamber": "Senate",
+   "classification": [
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "HI-2026-GM1353",
+   "number": "GM 1353",
+   "title": "Informing the Legislature that on July 14, 2026, the Governor signed the following bill into law: SB2259 SD1 HD1 CD1 (ACT 251).",
+   "status": "Received.",
+   "date": "2026-07-14",
+   "introduced": "2026-07-14",
+   "sponsor": "governor",
+   "sponsorPid": null,
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=GM&billnumber=1353&year=2026",
+   "chamber": "Senate",
+   "classification": [
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "HI-2026-GM1352",
+   "number": "GM 1352",
+   "title": "Informing the Legislature that on July 14, 2026, the Governor signed the following bill into law: SB2866 SD1 HD1 CD1 (ACT 250).",
+   "status": "Received.",
+   "date": "2026-07-14",
+   "introduced": "2026-07-14",
+   "sponsor": "governor",
+   "sponsorPid": null,
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=GM&billnumber=1352&year=2026",
+   "chamber": "Senate",
+   "classification": [
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "HI-2026-GM1350",
+   "number": "GM 1350",
+   "title": "Informing the Legislature that on July 14, 2026, the Governor signed the following bill into law: SB3001 SD2 HD3 CD1 (ACT 248).",
+   "status": "Received.",
+   "date": "2026-07-14",
+   "introduced": "2026-07-14",
+   "sponsor": "governor",
+   "sponsorPid": null,
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=GM&billnumber=1350&year=2026",
    "chamber": "Senate",
    "classification": [
     "receipt"
@@ -829,6 +910,22 @@
    "introduced": "2026-07-14",
    "sponsor": "governor",
    "url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=GM&billnumber=1349&year=2026",
+   "chamber": "Senate",
+   "classification": [
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "HI-2026-GM1347",
+   "number": "GM 1347",
+   "title": "Informing the Legislature that on July 14, 2026, the Governor signed the following bill into law: HB1853 HD1 SD1 CD1 (ACT 245).",
+   "status": "Received.",
+   "date": "2026-07-14",
+   "introduced": "2026-07-14",
+   "sponsor": "governor",
+   "sponsorPid": null,
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=GM&billnumber=1347&year=2026",
    "chamber": "Senate",
    "classification": [
     "receipt"
@@ -890,7 +987,40 @@
    "date": "2026-07-14",
    "introduced": "2026-07-14",
    "sponsor": "governor",
-   "url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=GM&billnumber=1342&year=2026",
+   "sponsorPid": null,
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=GM&billnumber=1342&year=2026",
+   "chamber": "Senate",
+   "classification": [
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "HI-2026-GM1341",
+   "number": "GM 1341",
+   "title": "Informing the Legislature that on July 13, 2026, the Governor signed the following bill into law: SB3118 SD1 HD2 (ACT 239).",
+   "status": "Received.",
+   "date": "2026-07-14",
+   "introduced": "2026-07-14",
+   "sponsor": "governor",
+   "sponsorPid": null,
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=GM&billnumber=1341&year=2026",
+   "chamber": "Senate",
+   "classification": [
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "HI-2026-GM1340",
+   "number": "GM 1340",
+   "title": "Informing the Legislature that on July 13, 2026, the Governor signed the following bill into law: HB1785 HD1 SD1 CD1 (ACT 238).",
+   "status": "Received.",
+   "date": "2026-07-14",
+   "introduced": "2026-07-14",
+   "sponsor": "governor",
+   "sponsorPid": null,
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=GM&billnumber=1340&year=2026",
    "chamber": "Senate",
    "classification": [
     "receipt"
@@ -930,6 +1060,22 @@
    "passed": false
   },
   {
+   "id": "HI-2026-GM1337",
+   "number": "GM 1337",
+   "title": "Informing the Legislature that on July 13, 2026, the Governor signed the following bill into law: HB2338 HD1 SD1 CD1 (ACT 235).",
+   "status": "Received.",
+   "date": "2026-07-14",
+   "introduced": "2026-07-14",
+   "sponsor": "governor",
+   "sponsorPid": null,
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=GM&billnumber=1337&year=2026",
+   "chamber": "Senate",
+   "classification": [
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
    "id": "HI-2026-GM1336",
    "number": "GM 1336",
    "title": "Informing the Legislature that on July 13, 2026, the Governor signed the following bill into law: HB1888 HD3 SD2 CD1 (ACT 234).",
@@ -938,7 +1084,7 @@
    "introduced": "2026-07-14",
    "sponsor": "governor",
    "sponsorPid": null,
-   "url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=GM&billnumber=1336&year=2026",
+   "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=GM&billnumber=1336&year=2026",
    "chamber": "Senate",
    "classification": [
     "receipt"
