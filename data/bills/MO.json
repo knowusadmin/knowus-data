@@ -2,7 +2,7 @@
  "jurisdiction": "MO",
  "name": "Missouri",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-04T22:14:50Z",
+ "generatedAt": "2026-12-05T12:13:04Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/mo/bills/",
  "bills": [
@@ -590,6 +590,34 @@
    "sponsor": "Melissa Douglas",
    "sponsorPid": "9815268f-50dc-451b-9bb2-b36f3c556ac4",
    "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB381&year=2027&code=R&style=new",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MO-2027-HB380",
+   "number": "HB 380",
+   "title": "Modifies provisions relating to state identification cards for at-risk youth",
+   "status": "Prefiled (H)",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Melissa Douglas",
+   "sponsorPid": "9815268f-50dc-451b-9bb2-b36f3c556ac4",
+   "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB380&year=2027&code=R&style=new",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MO-2027-HB379",
+   "number": "HB 379",
+   "title": "Establishes the \"Missouri Free School Meals Program\" to reimburse schools for providing free breakfasts and lunches to all students",
+   "status": "Prefiled (H)",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Jaclyn Zimmermann",
+   "sponsorPid": "b7335950-e605-45b7-9c64-1e725315deca",
+   "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB379&year=2027&code=R&style=new",
    "chamber": "House",
    "classification": [],
    "passed": false

@@ -2,7 +2,7 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-12-05T10:18:34Z",
+ "generatedAt": "2026-12-05T12:12:43Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
@@ -408,15 +408,17 @@
    "id": "DC-2025-CER260267",
    "number": "CER 26-0267",
    "title": "Margarine S. Neal Recognition Resolution of 2026",
-   "status": "Retained by the Council",
+   "status": "Approved with Resolution Number ACR26-0262",
    "date": "2026-12-01",
    "introduced": "2026-11-23",
    "sponsor": "Holtz, Jamal",
    "sponsorPid": null,
    "url": "https://lims.dccouncil.gov/Legislation/CER26-0267",
    "chamber": null,
-   "classification": [],
-   "passed": false
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
   },
   {
    "id": "DC-2025-CER260266",
