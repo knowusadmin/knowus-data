@@ -1,11 +1,27 @@
 {
  "jurisdiction": "AR",
  "name": "Arkansas",
- "session": "2026 Fiscal Session",
- "generatedAt": "2026-12-04T14:39:02Z",
+ "session": "2027 Regular Session",
+ "generatedAt": "2026-12-05T09:16:11Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ar/bills/",
  "bills": [
+  {
+   "id": "AR-2027-HB1015",
+   "number": "HB 1015",
+   "title": "TO AMEND THE LAW CONCERNING VOTER REGISTRATION LISTS; AND TO PROVIDE COPIES OF DEATH CERTIFICATES TO THE SECRETARY OF STATE AND THE COUNTY CLERK.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Painter",
+   "sponsorPid": "120ce349-5d8a-4fa6-902e-4fa39945d7d7",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1015&ddBienniumSession=2027%2F2027R",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
   {
    "id": "AR-2027-SB11",
    "number": "SB 11",

@@ -1,11 +1,171 @@
 {
  "jurisdiction": "AZ",
  "name": "Arizona",
- "session": "57th Legislature - Second Regular Session",
- "generatedAt": "2026-12-04T19:33:49Z",
+ "session": "58th Legislature - First Regular Session",
+ "generatedAt": "2026-12-05T09:16:05Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/az/bills/",
  "bills": [
+  {
+   "id": "AZ-2027-HB2013",
+   "number": "HB 2013",
+   "title": "Pinal county; distribution; governing entities",
+   "status": "Prefiled.",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Teresa Martinez",
+   "sponsorPid": "0fa874b7-acab-4f29-b800-56bd54f375fe",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85803?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2012",
+   "number": "HB 2012",
+   "title": "motor fuel dispensers; audio; limits",
+   "status": "Prefiled.",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Cody Reim",
+   "sponsorPid": "367990a3-3e02-455b-97b3-6b8dc34d9bbf",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85802?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2011",
+   "number": "HB 2011",
+   "title": "energy standards; pool pump motors",
+   "status": "Prefiled.",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Cody Reim",
+   "sponsorPid": "367990a3-3e02-455b-97b3-6b8dc34d9bbf",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85801?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2010",
+   "number": "HB 2010",
+   "title": "pickup trucks; height; splash guards",
+   "status": "Prefiled.",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Cody Reim",
+   "sponsorPid": "367990a3-3e02-455b-97b3-6b8dc34d9bbf",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85800?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2009",
+   "number": "HB 2009",
+   "title": "vehicle registration; county residence",
+   "status": "Prefiled.",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Cody Reim",
+   "sponsorPid": "367990a3-3e02-455b-97b3-6b8dc34d9bbf",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85799?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2008",
+   "number": "HB 2008",
+   "title": "emissions; model year; penalty",
+   "status": "Prefiled.",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Cody Reim",
+   "sponsorPid": "367990a3-3e02-455b-97b3-6b8dc34d9bbf",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85798?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2007",
+   "number": "HB 2007",
+   "title": "delinquent registration; penalty; reduction",
+   "status": "Prefiled.",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Cody Reim",
+   "sponsorPid": "367990a3-3e02-455b-97b3-6b8dc34d9bbf",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85797?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2006",
+   "number": "HB 2006",
+   "title": "vehicle registration; out of state",
+   "status": "Prefiled.",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Cody Reim",
+   "sponsorPid": "367990a3-3e02-455b-97b3-6b8dc34d9bbf",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85796?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2005",
+   "number": "HB 2005",
+   "title": "vehicle license tax; maximum rate",
+   "status": "Prefiled.",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Cody Reim",
+   "sponsorPid": "367990a3-3e02-455b-97b3-6b8dc34d9bbf",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85795?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2004",
+   "number": "HB 2004",
+   "title": "vehicle license tax; flat amount",
+   "status": "Prefiled.",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Cody Reim",
+   "sponsorPid": "367990a3-3e02-455b-97b3-6b8dc34d9bbf",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85794?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "AZ-2027-SCM1002",
    "number": "SCM 1002",
