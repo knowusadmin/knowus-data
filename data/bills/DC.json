@@ -2,7 +2,7 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-12-05T09:16:44Z",
+ "generatedAt": "2026-12-05T10:18:34Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
@@ -240,15 +240,17 @@
    "id": "DC-2025-PR260842",
    "number": "PR 26-0842",
    "title": "Local rent Supplement Program Contract No. 2026-LRSP-04A Approval Resolution of 2026",
-   "status": "Retained by the Council",
+   "status": "Approved with Resolution Number R26-0547",
    "date": "2026-12-01",
    "introduced": "2026-11-19",
    "sponsor": "Mendelson, Phil",
    "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
    "url": "https://lims.dccouncil.gov/Legislation/PR26-0842",
    "chamber": null,
-   "classification": [],
-   "passed": false
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
   },
   {
    "id": "DC-2025-PR260841",
@@ -670,14 +672,16 @@
    "id": "DC-2025-B260814",
    "number": "B 26-0814",
    "title": "Dolores Tucker Way Designation Act of 2026",
-   "status": "Committee Mark-up of B26-0814 by the Committee of the Whole",
+   "status": "First Reading, CC",
    "date": "2026-12-01",
    "introduced": "2026-09-22",
    "sponsor": "Nadeau, Brianne K.",
    "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0814",
    "chamber": null,
-   "classification": [],
+   "classification": [
+    "reading-1"
+   ],
    "passed": false
   },
   {
@@ -723,6 +727,22 @@
    "chamber": null,
    "classification": [
     "reading-1"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260708",
+   "number": "B 26-0708",
+   "title": "Combined Reporting Amendment Act of 2026",
+   "status": "Final Reading",
+   "date": "2026-12-01",
+   "introduced": "2026-06-23",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0708",
+   "chamber": null,
+   "classification": [
+    "reading-3"
    ],
    "passed": false
   },
@@ -775,6 +795,22 @@
    "passed": false
   },
   {
+   "id": "DC-2025-B260602",
+   "number": "B 26-0602",
+   "title": "Guiding Renewable Interconnection and Distribution (GRID) Amendment Act of 2026",
+   "status": "Final Reading",
+   "date": "2026-12-01",
+   "introduced": "2026-02-24",
+   "sponsor": "Allen, Charles",
+   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0602",
+   "chamber": null,
+   "classification": [
+    "reading-3"
+   ],
+   "passed": false
+  },
+  {
    "id": "DC-2025-B260599",
    "number": "B 26-0599",
    "title": "Emergency Medical Services Clarification Amendment Act of 2026",
@@ -810,14 +846,16 @@
    "id": "DC-2025-B260495",
    "number": "B 26-0495",
    "title": "Condominium Insurance Amendment Act of 2025",
-   "status": "Committee Mark-up of B26-0495 by the Committee of the Whole",
+   "status": "First Reading",
    "date": "2026-12-01",
    "introduced": "2025-11-20",
    "sponsor": "Bonds, Anita",
    "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0495",
    "chamber": null,
-   "classification": [],
+   "classification": [
+    "reading-1"
+   ],
    "passed": false
   },
   {
@@ -844,6 +882,22 @@
    "sponsor": "Henderson, Christina",
    "sponsorPid": "43dcb6c4-0eb1-48c7-965b-4979eb747b5b",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0441",
+   "chamber": null,
+   "classification": [
+    "reading-3"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260428",
+   "number": "B 26-0428",
+   "title": "Youth Work Permit and Employment Protection Act of 2025",
+   "status": "Final Reading",
+   "date": "2026-12-01",
+   "introduced": "2025-10-09",
+   "sponsor": "Bonds, Anita",
+   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0428",
    "chamber": null,
    "classification": [
     "reading-3"
@@ -2075,22 +2129,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260708",
-   "number": "B 26-0708",
-   "title": "Combined Reporting Amendment Act of 2026",
-   "status": "First Reading, CC",
-   "date": "2026-11-17",
-   "introduced": "2026-06-23",
-   "sponsor": "Mendelson, Phil",
-   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0708",
-   "chamber": null,
-   "classification": [
-    "reading-1"
-   ],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260493",
    "number": "B 26-0493",
    "title": "Strengthening Tenant Receivership and Oversight for Neighborhood Growth (STRONG) Homes Amendment Act of 2025",
@@ -3098,22 +3136,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260602",
-   "number": "B 26-0602",
-   "title": "Guiding Renewable Interconnection and Distribution (GRID) Amendment Act of 2026",
-   "status": "First Reading",
-   "date": "2026-11-10",
-   "introduced": "2026-02-24",
-   "sponsor": "Allen, Charles",
-   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0602",
-   "chamber": null,
-   "classification": [
-    "reading-1"
-   ],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260594",
    "number": "B 26-0594",
    "title": "Contracting and Procurement Reform Amendment Act of 2026",
@@ -3222,19 +3244,6 @@
    "introduced": "2025-12-15",
    "sponsor": "Lewis George, Janeese",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0549",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260428",
-   "number": "B 26-0428",
-   "title": "Youth Work Permit and Employment Protection Act of 2025",
-   "status": "Committee Mark-up of B26-0428 by the Executive Administration and Labor Committee",
-   "date": "2026-11-05",
-   "introduced": "2025-10-09",
-   "sponsor": "Bonds, Anita",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0428",
    "chamber": null,
    "classification": [],
    "passed": false
