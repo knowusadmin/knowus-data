@@ -2,7 +2,7 @@
  "jurisdiction": "MI",
  "name": "Michigan",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-12-05T20:13:26Z",
+ "generatedAt": "2026-12-05T23:05:00Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/mi/bills/",
  "bills": [
@@ -396,6 +396,20 @@
    "sponsor": "Rick Outman",
    "sponsorPid": "9c525554-fb85-45f3-87fa-cf6a3208ce32",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0939",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB937",
+   "number": "SB 937",
+   "title": "Mobile homes: other; mobile home commission act; revise. Amends secs. 35, 41, 43 & 48 of 1987 PA 96 (MCL 125.2335 et seq.) & adds sec. 30m. TIE BAR WITH: SB 0934'26, SB 0935'26",
+   "status": "returned to Senate",
+   "date": "2026-12-03",
+   "introduced": "2026-04-29",
+   "sponsor": "Rosemary Bayer",
+   "sponsorPid": "3e24c95f-2ed8-442a-a41f-1a3a9a0b95ed",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0937",
    "chamber": "Senate",
    "classification": [],
    "passed": false
@@ -882,20 +896,6 @@
    "sponsor": "Roger Hauck",
    "sponsorPid": "b6d8b86d-2975-4d07-83fe-a1841f39806b",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0938",
-   "chamber": "Senate",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SB937",
-   "number": "SB 937",
-   "title": "Mobile homes: other; mobile home commission act; revise. Amends secs. 35, 41, 43 & 48 of 1987 PA 96 (MCL 125.2335 et seq.) & adds sec. 30m. TIE BAR WITH: SB 0934'26, SB 0935'26",
-   "status": "placed on second reading",
-   "date": "2026-12-02",
-   "introduced": "2026-04-29",
-   "sponsor": "Rosemary Bayer",
-   "sponsorPid": "3e24c95f-2ed8-442a-a41f-1a3a9a0b95ed",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0937",
    "chamber": "Senate",
    "classification": [],
    "passed": false
