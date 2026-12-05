@@ -2,7 +2,7 @@
  "jurisdiction": "MI",
  "name": "Michigan",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-12-05T19:20:25Z",
+ "generatedAt": "2026-12-05T20:13:26Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/mi/bills/",
  "bills": [
@@ -387,6 +387,20 @@
    "passed": false
   },
   {
+   "id": "MI-2025-SB939",
+   "number": "SB 939",
+   "title": "Housing: manufactured, modular, or mobile homes; authority to administer the resident ownership revolving fund created in the mobile home commission act; provide. Amends sec. 22 of 1966 PA 346 (MCL 125.1422). TIE BAR WITH: SB 0934'26",
+   "status": "returned to Senate",
+   "date": "2026-12-03",
+   "introduced": "2026-04-29",
+   "sponsor": "Rick Outman",
+   "sponsorPid": "9c525554-fb85-45f3-87fa-cf6a3208ce32",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0939",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "MI-2025-SB936",
    "number": "SB 936",
    "title": "Mobile homes: other; procedure for declaring a mobile home abandoned; provide for. Amends secs. 5775, 5777, 5779 & 5783 of 1961 PA 236 (MCL 600.5775 et seq.) & repeals sec. 5781 of 1961 PA 236 (MCL 600.5781). TIE BAR WITH: SB 0934'26, SB 0935'26, SB 0937'26",
@@ -621,6 +635,22 @@
    "passed": false
   },
   {
+   "id": "MI-2025-HR398",
+   "number": "HR 398",
+   "title": "A resolution of tribute for the Honorable Donni Steele.",
+   "status": "adopted",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Matt Hall",
+   "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0398",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "MI-2025-HR397",
    "number": "HR 397",
    "title": "A resolution of tribute for the Honorable Helena Scott.",
@@ -630,6 +660,22 @@
    "sponsor": "Matt Hall",
    "sponsorPid": "dc7344e8-b8bf-4f0d-924d-4f4b5ea40554",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0397",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HR395",
+   "number": "HR 395",
+   "title": "A resolution to declare November 29-December 24, 2026, as Advent in the state of Michigan.",
+   "status": "adopted",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Jennifer Wortz",
+   "sponsorPid": "be12c20b-e96b-4326-a1c2-8cabe83f4f2b",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HR-0395",
    "chamber": "House",
    "classification": [
     "passage"
@@ -785,6 +831,20 @@
    "passed": false
   },
   {
+   "id": "MI-2025-HB5731",
+   "number": "HB 5731",
+   "title": "Health facilities: licensing; exemptions from the substance use disorder license requirement; include crisis stabilization units. Amends secs. 100a & 260 of 1974 PA 258 (MCL 330.1100a & 330.1260) & repeals sec. 973 of 1974 PA 258 (MCL 330.1973). TIE BAR WITH: HB 5729'26",
+   "status": "referred to second reading",
+   "date": "2026-12-03",
+   "introduced": "2026-03-18",
+   "sponsor": "Mark Tisdel",
+   "sponsorPid": "a5bb89cb-ac42-47c0-bcc8-96bf18e4d865",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5731",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "MI-2025-HB5103",
    "number": "HB 5103",
    "title": "Natural resources: shorelands; temporary erosion control structures; authorize without permit during high water levels. Amends secs. 32312, 32312a & 32510 of 1994 PA 451 (MCL 324.32312 et seq.) & adds sec. 32510a.",
@@ -809,20 +869,6 @@
    "sponsorPid": "cda45c1f-0a65-4c08-b912-a90cd945f4ec",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4894",
    "chamber": "House",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SB939",
-   "number": "SB 939",
-   "title": "Housing: manufactured, modular, or mobile homes; authority to administer the resident ownership revolving fund created in the mobile home commission act; provide. Amends sec. 22 of 1966 PA 346 (MCL 125.1422). TIE BAR WITH: SB 0934'26",
-   "status": "placed on second reading",
-   "date": "2026-12-02",
-   "introduced": "2026-04-29",
-   "sponsor": "Rick Outman",
-   "sponsorPid": "9c525554-fb85-45f3-87fa-cf6a3208ce32",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0939",
-   "chamber": "Senate",
    "classification": [],
    "passed": false
   },
