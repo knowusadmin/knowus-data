@@ -2,7 +2,7 @@
  "jurisdiction": "NJ",
  "name": "New Jersey",
  "session": "2026-2027 Regular Session",
- "generatedAt": "2026-12-05T00:15:24Z",
+ "generatedAt": "2026-12-05T01:52:28Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nj/bills/",
  "bills": [
@@ -176,6 +176,23 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S5043",
+   "number": "S 5043",
+   "title": "Establishes pilot program to assess safety of railway crossings.",
+   "status": "Introduced in the Senate, Referred to Senate Transportation Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Diegnan, Patrick J., Jr.",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5043",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S5039",
    "number": "S 5039",
    "title": "Requires DCA to enact model ordinance concerning outdoor dining safety at restaurants.",
@@ -329,6 +346,23 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S5025",
+   "number": "S 5025",
+   "title": "Authorizes use of summer flounder fins as bait.",
+   "status": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Gopal, Vin",
+   "sponsorPid": "76afbcca-bed8-4e2e-bc3a-0fd6d53158a5",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5025",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S5024",
    "number": "S 5024",
    "title": "Provides drivers in transportation network industry right to form transportation network driver organizations and negotiate with companies in industry on labor terms and conditions; provides app-based workers representation and collective bargaining rights.",
@@ -338,6 +372,23 @@
    "sponsor": "Diegnan, Patrick J., Jr.",
    "sponsorPid": null,
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5024",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5023",
+   "number": "S 5023",
+   "title": "Concerns school district finances regarding unanticipated cost increases and unused leave liabilities.",
+   "status": "Introduced in the Senate, Referred to Senate Budget and Appropriations Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Beach, James",
+   "sponsorPid": "87714b2b-1868-4d3f-aa3f-a3d25db0fbc6",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5023",
    "chamber": "Senate",
    "classification": [
     "introduction",
@@ -372,6 +423,23 @@
    "sponsor": "Mukherji, Raj",
    "sponsorPid": "fe8bf5e4-85ed-423b-b2d8-301f29d3faea",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5021",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5020",
+   "number": "S 5020",
+   "title": "Requires public sector employers entering into collective negotiations agreements for health benefits to prioritize access to healthcare providers and facilities in NJ for cost-containment purposes.",
+   "status": "Introduced in the Senate, Referred to Senate State Government, Wagering, Tourism & Historic Preservation Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Sarlo, Paul A.",
+   "sponsorPid": "1d8eb6cf-cff2-4948-ba03-7f31fcadd4ec",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5020",
    "chamber": "Senate",
    "classification": [
     "introduction",

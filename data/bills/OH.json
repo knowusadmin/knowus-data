@@ -2,7 +2,7 @@
  "jurisdiction": "OH",
  "name": "Ohio",
  "session": "136th Legislature (2025-2026)",
- "generatedAt": "2026-12-05T00:15:54Z",
+ "generatedAt": "2026-12-05T01:53:00Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/oh/bills/",
  "bills": [
@@ -353,6 +353,22 @@
    "passed": false
   },
   {
+   "id": "OH-2025-HR593",
+   "number": "HR 593",
+   "title": "Honoring the Oakwood High School girls cross country team on securing the 2026 Division III State Championship.",
+   "status": "Adopted",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Andrea White",
+   "sponsorPid": "07c054e9-9a51-41b2-994a-8f63b0148d07",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr593",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "OH-2025-HR592",
    "number": "HR 592",
    "title": "Honoring The University of Toledo men’s cross country team as the 2026 Mid-American Conference and Great Lakes Regional champion.",
@@ -426,6 +442,22 @@
    "sponsor": "Michele Grim",
    "sponsorPid": "100ae6b0-0c5d-4b97-9ac5-8ccb42b9168b",
    "url": "https://www.legislature.ohio.gov/legislation/136/hr586",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HR568",
+   "number": "HR 568",
+   "title": "In memory of Marilyn Ruth Stanford Slaby.",
+   "status": "Adopted",
+   "date": "2026-12-02",
+   "introduced": "2026-12-02",
+   "sponsor": "Ty Moore",
+   "sponsorPid": "392b392f-7424-4826-9f65-6b84a805473b",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr568",
    "chamber": "House",
    "classification": [
     "passage"
@@ -666,6 +698,22 @@
    "sponsor": "Cindy Abrams",
    "sponsorPid": "9ae0194c-0f5b-44c6-b84f-a0ec4d3f3a61",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb372",
+   "chamber": "House",
+   "classification": [
+    "amendment-passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB252",
+   "number": "HB 252",
+   "title": "Modify offenses of burglary, breaking and entering, and trespass",
+   "status": "Concurred in Senate amendments",
+   "date": "2026-12-02",
+   "introduced": "2025-04-30",
+   "sponsor": "Gary Click",
+   "sponsorPid": "04e3c98a-4ede-4501-b914-4fa13fbad194",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb252",
    "chamber": "House",
    "classification": [
     "amendment-passage"
