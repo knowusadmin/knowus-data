@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-05T02:13:55.921Z",
+ "generatedAt": "2026-12-05T08:00:35.127Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47465525106",
- "pagesChecked": 844,
- "longestShardSeconds": 391,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47496275948",
+ "pagesChecked": 850,
+ "longestShardSeconds": 395,
  "shardsMissing": [],
  "counts": {
   "high": 2,
   "medium": 1,
-  "low": 30
+  "low": 31
  },
  "coverage": {
-  "contact-box links checked": 194,
-  "source links checked": 5766,
-  "pages with AI text checked": 554,
-  "taps tested": 782,
+  "contact-box links checked": 190,
+  "source links checked": 5834,
+  "pages with AI text checked": 558,
+  "taps tested": 796,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -23,15 +23,15 @@
   "election views": 8,
   "election sheets": 16,
   "candidate rows": 22,
-  "candidate profiles": 42,
+  "candidate profiles": 44,
   "in-app links spot-checked": 240,
   "house members": 120,
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 24,
+  "local officials": 26,
   "cities": 14,
-  "state legislators (from city pages)": 26,
+  "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
   "constitution pages": 70,
   "declaration": 2,
@@ -43,20 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 54,
+  "officials data age (hours)": 59,
   "last good hourly refresh (hours ago)": 0.2,
   "bills index age (hours)": 0,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 29056,
-  "links the app already labels \"Website currently down\"": 819,
-  "outbound links checked": 225,
-  "dead links on the running list": 26,
-  "outbound links OK": 183,
-  "outbound links refused bots (401/403/429, not counted as broken)": 14,
+  "outbound links known": 28616,
+  "links the app already labels \"Website currently down\"": 615,
+  "outbound links checked": 226,
+  "dead links on the running list": 27,
+  "outbound links OK": 179,
+  "outbound links refused bots (401/403/429, not counted as broken)": 19,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 2:07 AM",
+ "appStatusLine": "Live data · checked 7:53 AM",
  "issues": [
   {
    "severity": "high",
@@ -72,7 +72,7 @@
    "type": "Stale data",
    "route": "#/",
    "element": "officials-meta.json checkedAt 2026-12-02T20:24:44.774Z",
-   "error": "The app's \"Updated\" time is 54 hours old (limit 48)",
+   "error": "The app's \"Updated\" time is 59 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
@@ -99,6 +99,17 @@
   },
   {
    "severity": "low",
+   "type": "Console error",
+   "route": "(start)",
+   "element": "",
+   "error": "Framing 'https://www.google.com/' violates the following report-only Content Security Policy directive: \"frame-ancestors 'self'\". The violation has been logged, but no further action has been taken.",
+   "viewports": [
+    360
+   ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
    "type": "Failed network request",
    "route": "(start)",
    "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
@@ -112,28 +123,19 @@
   {
    "severity": "low",
    "type": "Failed network request",
-   "route": "#/p/J000301",
-   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
-   "error": "HTTP 403",
+   "route": "(start)",
+   "element": "https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d",
+   "error": "net::ERR_BLOCKED_BY_ORB",
    "viewports": [
-    390
+    360
    ],
    "screenshot": null
   },
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/MN/local/27115/p58396",
-   "element": "http://www.sandstone.govoffice.com/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/WA/local/53047/p14310",
-   "element": "https://townofconconully.com/towncouncil.htm",
+   "route": "#/s/NC/local/37141/p68040",
+   "element": "http://www.topsailbeach.org/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -215,6 +217,15 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/KS/local/20103/p38650",
    "element": "https://www.lansingks.org/m/newsflash/home/detail/100",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/MO/local/29099/p17632",
+   "element": "https://www.crystalcitymo.gov/city-council",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -349,7 +360,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/WA/local/53033/p45005",
-   "element": "https://www.mercerisland.gov/citycouncil",
+   "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -358,7 +369,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/WA/local/53033/p45005",
-   "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
+   "element": "https://www.mercerisland.gov/citycouncil",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -433,6 +444,13 @@
    "status": 404,
    "route": "#/s/MD/local/24031",
    "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-05"
+  },
+  {
+   "url": "https://www.crystalcitymo.gov/city-council",
+   "status": 404,
+   "route": "#/s/MO/local/29099/p17632",
+   "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05"
   },
   {
@@ -534,17 +552,17 @@
    "lastSeen": "2026-12-05"
   },
   {
-   "url": "https://www.mercerisland.gov/citycouncil",
-   "status": 404,
-   "route": "#/s/WA/local/53033/p45005",
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-05"
-  },
-  {
    "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-05"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-05"
   }
  ]

@@ -1,6 +1,6 @@
-# KnowUS site audit — 2026-12-05 02:13 UTC
+# KnowUS site audit — 2026-12-05 08:00 UTC
 
-**2 high · 1 medium · 30 low** — 844 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/47465525106) (screenshots are in the run's artifacts)
+**2 high · 1 medium · 31 low** — 850 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/47496275948) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
@@ -16,7 +16,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/` | officials-meta.json checkedAt 2026-12-02T20:24:44.774Z | The app's "Updated" time is 54 hours old (limit 48) | — |  |
+| `#/` | officials-meta.json checkedAt 2026-12-02T20:24:44.774Z | The app's "Updated" time is 59 hours old (limit 48) | — |  |
 
 ## Medium (1)
 
@@ -26,29 +26,29 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `#/s/MD/local/24031` | https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 | HTTP 404 | — |  |
 
-## Low (30)
+## Low (31)
 
-### Console error — 1
+### Console error — 2
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `(start)` |  | requestStorageAccess: Permission denied. | 360/390 |  |
+| `(start)` |  | Framing 'https://www.google.com/' violates the following report-only Content Security Policy directive: "frame-ancestors 'self'". The violation has been logged, but no further action has been taken. | 360 |  |
 
 ### Failed network request — 2
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
-| `#/p/J000301` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 390 |  |
+| `(start)` | https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d | net::ERR_BLOCKED_BY_ORB | 360 |  |
 
-### Source link unreachable — 2
+### Source link unreachable — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/MN/local/27115/p58396` | http://www.sandstone.govoffice.com/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/WA/local/53047/p14310` | https://townofconconully.com/towncouncil.htm | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/NC/local/37141/p68040` | http://www.topsailbeach.org/ | No answer within 20 s (may block automated checks) | — |  |
 
-### Website down (app shows "Website currently down") — 25
+### Website down (app shows "Website currently down") — 26
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
@@ -61,6 +61,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/FL/local/12086/p49450` | https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials | HTTP 404 | — |  |
 | `#/s/ID/local/16087/p12520` | https://www.cambridge.id.gov/mayor-city-council | HTTP 404 | — |  |
 | `#/s/KS/local/20103/p38650` | https://www.lansingks.org/m/newsflash/home/detail/100 | HTTP 404 | — |  |
+| `#/s/MO/local/29099/p17632` | https://www.crystalcitymo.gov/city-council | HTTP 404 | — |  |
 | `#/s/NJ/local/34003/p72420` | https://www.tenaflynj.gov/m/newsflash/home/detail/791 | HTTP 404 | — |  |
 | `#/s/NJ/local/34025/p21570` | https://www.englishtownnj.com/team-2 | HTTP 404 | — |  |
 | `#/s/NY/local/36103/p02044` | https://www.amityville.gov/m/newsflash/home/detail/323 | HTTP 404 | — |  |
@@ -75,10 +76,11 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/TX/local/48209/p49600` | https://www.mountaincitytx.gov/contact_0 | HTTP 404 | — |  |
 | `#/s/TX/local/48485/p22984` | http://www.electratexas.org/ | HTTP 404 | — |  |
 | `#/s/UT/local/49011/p74480` | https://sunsetut.gov/mayor-and-city-council/ | HTTP 404 | — |  |
-| `#/s/WA/local/53033/p45005` | https://www.mercerisland.gov/citycouncil | HTTP 404 | — |  |
 | `#/s/WA/local/53033/p45005` | https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit | HTTP 404 | — |  |
 
-## Dead source links on the running list (26)
+…and 1 more (all in `latest.json`).
+
+## Dead source links on the running list (27)
 
 Every link here answered 404/410 or a server error; each run re-checks them and drops the ones that work again. Full list: `audit/reports/dead-links.json`.
 
@@ -92,6 +94,7 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/ID/local/16087/p12520` → https://www.cambridge.id.gov/mayor-city-council (HTTP 404, since 2026-12-04)
 - `#/s/KS/local/20103/p38650` → https://www.lansingks.org/m/newsflash/home/detail/100 (HTTP 404, since 2026-12-01)
 - `#/s/MD/local/24031` → https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 (HTTP 404, since 2026-12-01)
+- `#/s/MO/local/29099/p17632` → https://www.crystalcitymo.gov/city-council (HTTP 404, since 2026-12-05)
 - `#/s/NJ/local/34003/p72420` → https://www.tenaflynj.gov/m/newsflash/home/detail/791 (HTTP 404, since 2026-11-27)
 - `#/s/NJ/local/34025/p21570` → https://www.englishtownnj.com/team-2 (HTTP 404, since 2026-12-04)
 - `#/s/NY/local/36103/p02044` → https://www.amityville.gov/m/newsflash/home/detail/323 (HTTP 404, since 2026-11-29)
@@ -106,15 +109,15 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/TX/local/48209/p49600` → https://www.mountaincitytx.gov/contact_0 (HTTP 404, since 2026-12-01)
 - `#/s/TX/local/48485/p22984` → http://www.electratexas.org/ (HTTP 404, since 2026-11-16)
 - `#/s/UT/local/49011/p74480` → https://sunsetut.gov/mayor-and-city-council/ (HTTP 404, since 2026-12-02)
-- `#/s/WA/local/53033/p45005` → https://www.mercerisland.gov/citycouncil (HTTP 404, since 2026-12-04)
 - `#/s/WA/local/53033/p45005` → https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit (HTTP 404, since 2026-12-02)
+- `#/s/WA/local/53033/p45005` → https://www.mercerisland.gov/citycouncil (HTTP 404, since 2026-12-04)
 
 ## What was covered
 
-- contact-box links checked: 194
-- source links checked: 5766
-- pages with AI text checked: 554
-- taps tested: 782
+- contact-box links checked: 190
+- source links checked: 5834
+- pages with AI text checked: 558
+- taps tested: 796
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -123,15 +126,15 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - election views: 8
 - election sheets: 16
 - candidate rows: 22
-- candidate profiles: 42
+- candidate profiles: 44
 - in-app links spot-checked: 240
 - house members: 120
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 24
+- local officials: 26
 - cities: 14
-- state legislators (from city pages): 26
+- state legislators (from city pages): 28
 - sign-in screen checked: 2
 - constitution pages: 70
 - declaration: 2
@@ -143,18 +146,18 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 328
-- officials data age (hours): 54
+- officials data age (hours): 59
 - last good hourly refresh (hours ago): 0.2
 - bills index age (hours): 0
 - dead links dropped (no longer in the app): 0
-- outbound links known: 29056
-- links the app already labels "Website currently down": 819
-- outbound links checked: 225
-- dead links on the running list: 26
-- outbound links OK: 183
-- outbound links refused bots (401/403/429, not counted as broken): 14
+- outbound links known: 28616
+- links the app already labels "Website currently down": 615
+- outbound links checked: 226
+- dead links on the running list: 27
+- outbound links OK: 179
+- outbound links refused bots (401/403/429, not counted as broken): 19
 - cited sources checked: 218301
 - banned citations: 1
-- app status line: "Live data · checked 2:07 AM"
+- app status line: "Live data · checked 7:53 AM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_

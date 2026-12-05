@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T02:08:23.165Z",
+ "updated": "2026-12-05T07:54:59.512Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 26,
+ "count": 27,
  "links": [
   {
    "url": "https://www.janjonesforgeorgia.com/",
@@ -71,6 +71,13 @@
    "status": 404,
    "route": "#/s/MD/local/24031",
    "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-05"
+  },
+  {
+   "url": "https://www.crystalcitymo.gov/city-council",
+   "status": 404,
+   "route": "#/s/MO/local/29099/p17632",
+   "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05"
   },
   {
@@ -172,17 +179,17 @@
    "lastSeen": "2026-12-05"
   },
   {
-   "url": "https://www.mercerisland.gov/citycouncil",
-   "status": 404,
-   "route": "#/s/WA/local/53033/p45005",
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-05"
-  },
-  {
    "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-05"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-05"
   }
  ]
