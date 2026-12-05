@@ -2,7 +2,7 @@
  "jurisdiction": "NH",
  "name": "New Hampshire",
  "session": "2026 Regular Session",
- "generatedAt": "2026-12-04T09:37:26Z",
+ "generatedAt": "2026-12-05T17:12:22Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nh/bills/",
  "bills": [
@@ -16,6 +16,22 @@
    "sponsor": "David Rochefort",
    "sponsorPid": "e849b9fb-0e1d-4ed5-b684-2a6b3520be6a",
    "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=2474&inflect=2",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2026-SB662",
+   "number": "SB 662",
+   "title": "making an appropriation to the department of natural and cultural resources for renovations to the Northwood Meadows Lake Dam.",
+   "status": "Inexpedient to Legislate, Senate Rule 3-23, Adjournment 12/02/2026;",
+   "date": "2026-12-02",
+   "introduced": "2026-02-04",
+   "sponsor": "Howard Pearl",
+   "sponsorPid": "c4122c6a-ed23-492e-b813-59a0fed1ec86",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=2480&inflect=2",
    "chamber": "Senate",
    "classification": [
     "failure"
@@ -231,6 +247,22 @@
    "passed": false
   },
   {
+   "id": "NH-2026-HB751",
+   "number": "HB 751",
+   "title": "establishing a committee to study licensure of outpatient substance use disorder treatment facilities, authorizing parents to enroll their children in any public school in the state, and creating a limited exemption from parental consent required for certain recordings under the parental bill of ri…",
+   "status": "Inexpedient to Legislate, Senate Rule 3-23, Adjournment 12/02/2026;",
+   "date": "2026-12-02",
+   "introduced": "2025-01-23",
+   "sponsor": "Mark McLean",
+   "sponsorPid": "b089786f-4435-4822-a7d6-3725cca787bf",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=275&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
    "id": "NH-2026-HB704",
    "number": "HB 704",
    "title": "making an appropriation to the retired senior volunteer program.",
@@ -272,6 +304,38 @@
    "sponsor": "Jared Sullivan",
    "sponsorPid": "80eb1932-bf31-4008-b48b-640178bfa0d3",
    "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=175&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2026-HB1808",
+   "number": "HB 1808",
+   "title": "establishing the position of academic research and improvement performance data analyst in the department of education and making an appropriation therefor.",
+   "status": "Inexpedient to Legislate, Senate Rule 3-23, Adjournment 12/02/2026;",
+   "date": "2026-12-02",
+   "introduced": "2025-12-18",
+   "sponsor": "Rick Ladd",
+   "sponsorPid": "1bd6c569-f2dd-4670-bf82-ef3ea4b15960",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=1798&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2026-HB1709",
+   "number": "HB 1709",
+   "title": "prohibiting certain unlawfully present felons from occupying or renting real property, relative to pet vendor foster home and defining pet vendor foster facility, and providing procedures for the potential confiscation of livestock involved in cruelty to animal cases.",
+   "status": "Inexpedient to Legislate, Senate Rule 3-23, Adjournment 12/02/2026;",
+   "date": "2026-12-02",
+   "introduced": "2025-12-12",
+   "sponsor": "Joe Alexander",
+   "sponsorPid": "e7800d58-1019-4aff-8d1a-22faba9d3e23",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=1879&inflect=2",
    "chamber": "House",
    "classification": [
     "failure"
@@ -368,6 +432,22 @@
    "sponsor": "Katy Peternel",
    "sponsorPid": "437d084e-35d3-4a37-9ccb-61d6fcc43b1c",
    "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=1918&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2026-HB1128",
+   "number": "HB 1128",
+   "title": "restricting the use of weather modification technologies to declared emergencies.",
+   "status": "Inexpedient to Legislate, Senate Rule 3-23, Adjournment 12/02/2026;",
+   "date": "2026-12-02",
+   "introduced": "2025-12-01",
+   "sponsor": "Kelley Potenza",
+   "sponsorPid": "b9b6f587-2395-497d-8f04-dfaae1b3d7f4",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=1552&inflect=2",
    "chamber": "House",
    "classification": [
     "failure"

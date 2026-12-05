@@ -2,10 +2,27 @@
  "jurisdiction": "NJ",
  "name": "New Jersey",
  "session": "2026-2027 Regular Session",
- "generatedAt": "2026-12-05T01:52:28Z",
+ "generatedAt": "2026-12-05T17:12:29Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nj/bills/",
  "bills": [
+  {
+   "id": "NJ-2026-SJR166",
+   "number": "SJR 166",
+   "title": "Declares last Wednesday of October of each year as \"Vocational Training Day\" in New Jersey.",
+   "status": "Introduced in the Senate, Referred to Senate Labor Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "McKnight, Angela V.",
+   "sponsorPid": "d8c826c4-95c7-465b-8448-1f05495bfc45",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/SJR166",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
   {
    "id": "NJ-2026-SJR165",
    "number": "SJR 165",
@@ -66,6 +83,40 @@
    "sponsor": "Scutari, Nicholas P.",
    "sponsorPid": "4d47b297-b5f4-4d83-94e6-bb95eb91ecd7",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5053",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5052",
+   "number": "S 5052",
+   "title": "Concerns observation and evaluation of nontenured teaching staff members.",
+   "status": "Introduced in the Senate, Referred to Senate Education Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "McKnight, Angela V.",
+   "sponsorPid": "d8c826c4-95c7-465b-8448-1f05495bfc45",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5052",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5051",
+   "number": "S 5051",
+   "title": "Prohibits denial of health benefits coverage for prescription drugs based on accelerated FDA approval.",
+   "status": "Introduced in the Senate, Referred to Senate Commerce Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "McKnight, Angela V.",
+   "sponsorPid": "d8c826c4-95c7-465b-8448-1f05495bfc45",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5051",
    "chamber": "Senate",
    "classification": [
     "introduction",
@@ -270,6 +321,40 @@
    "sponsor": "Diegnan, Patrick J., Jr.",
    "sponsorPid": null,
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5035",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5034",
+   "number": "S 5034",
+   "title": "Establishes \"New Jersey Family Stability and Opportunity Voucher Program\"; appropriates $30 million.",
+   "status": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Singleton, Troy",
+   "sponsorPid": "a1c9ec59-4127-4973-b100-f35c30bb817c",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5034",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5033",
+   "number": "S 5033",
+   "title": "Provides closing credit for resident first-time homebuyers; appropriates $20 million.",
+   "status": "Introduced in the Senate, Referred to Senate Community and Urban Affairs Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-12-03",
+   "sponsor": "Singleton, Troy",
+   "sponsorPid": "a1c9ec59-4127-4973-b100-f35c30bb817c",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5033",
    "chamber": "Senate",
    "classification": [
     "introduction",
@@ -646,6 +731,22 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S4085",
+   "number": "S 4085",
+   "title": "Establishes Second Chance Program in charge of providing opportunities through labor organizations for formerly incarcerated individuals.",
+   "status": "Referred to Senate Budget and Appropriations Committee",
+   "date": "2026-12-03",
+   "introduced": "2026-05-04",
+   "sponsor": "Bucco, Anthony M.",
+   "sponsorPid": "f321f20f-b8af-4d0b-85ba-e7b8dcf9ae03",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4085",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S4033",
    "number": "S 4033",
    "title": "Increases penalties for certain prohibited sales of tobacco and vapor products.",
@@ -678,6 +779,23 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S2243",
+   "number": "S 2243",
+   "title": "Requires each public institution of higher education to develop menstrual plan.*",
+   "status": "Reported out of Assembly Committee, 2nd Reading",
+   "date": "2026-12-03",
+   "introduced": "2026-01-13",
+   "sponsor": "Ruiz, M. Teresa",
+   "sponsorPid": "907aae0b-1026-405a-9429-cadd01efd79d",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S2243",
+   "chamber": "Senate",
+   "classification": [
+    "committee-passage",
+    "reading-2"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S2216",
    "number": "S 2216",
    "title": "Establishes tuition reimbursement program for students enrolled in certain private postsecondary educational schools.",
@@ -704,6 +822,22 @@
    "sponsorPid": null,
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S1576",
    "chamber": "Senate",
+   "classification": [
+    "reading-2"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A4848",
+   "number": "A 4848",
+   "title": "Provides for satisfaction of licensure requirements for certain elevator inspectors through certification as qualified elevator inspector; prohibits installation, maintenance, or repair of elevators by qualified elevator inspector or inspection firm.*",
+   "status": "Reported out of Assembly Comm. with Amendments, 2nd Reading",
+   "date": "2026-12-03",
+   "introduced": "2026-05-04",
+   "sponsor": "Speight, Shanique",
+   "sponsorPid": "304c7552-b833-4b9c-b125-39030b8376ff",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4848",
+   "chamber": "House",
    "classification": [
     "reading-2"
    ],

@@ -2,7 +2,7 @@
  "jurisdiction": "OH",
  "name": "Ohio",
  "session": "136th Legislature (2025-2026)",
- "generatedAt": "2026-12-05T01:53:00Z",
+ "generatedAt": "2026-12-05T17:13:01Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/oh/bills/",
  "bills": [
@@ -259,6 +259,22 @@
    "passed": false
   },
   {
+   "id": "OH-2025-SB340",
+   "number": "SB 340",
+   "title": "Require elector approval for a municipal traffic camera program",
+   "status": "Referred to committee",
+   "date": "2026-12-02",
+   "introduced": "2026-01-14",
+   "sponsor": "Thomas F. Patton",
+   "sponsorPid": "a57f6c78-ac58-4f7d-870e-0d8052984cd9",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb340",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "OH-2025-SB328",
    "number": "SB 328",
    "title": "Regards Education and Workforce Return on Investment Initiative",
@@ -490,6 +506,22 @@
    "sponsor": "Andrea White",
    "sponsorPid": "07c054e9-9a51-41b2-994a-8f63b0148d07",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb948",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB945",
+   "number": "HB 945",
+   "title": "Regards regulation of hospice care programs",
+   "status": "Passed",
+   "date": "2026-12-02",
+   "introduced": "2026-05-19",
+   "sponsor": "Andrea White",
+   "sponsorPid": "07c054e9-9a51-41b2-994a-8f63b0148d07",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb945",
    "chamber": "House",
    "classification": [
     "passage"
@@ -1122,22 +1154,6 @@
    "sponsor": "Theresa Gavarone",
    "sponsorPid": "0fe32749-fe89-4f96-87d3-3d831bea2459",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb357",
-   "chamber": "Senate",
-   "classification": [
-    "introduction"
-   ],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-SB340",
-   "number": "SB 340",
-   "title": "Require elector approval for a municipal traffic camera program",
-   "status": "Introduced",
-   "date": "2026-11-24",
-   "introduced": "2026-01-14",
-   "sponsor": "Thomas F. Patton",
-   "sponsorPid": "a57f6c78-ac58-4f7d-870e-0d8052984cd9",
-   "url": "https://www.legislature.ohio.gov/legislation/136/sb340",
    "chamber": "Senate",
    "classification": [
     "introduction"
