@@ -1,58 +1,4 @@
 {
- "GA": {
-  "started": "2026-12-05T13:30:56Z",
-  "pages": 3,
-  "max_page": 1702,
-  "requests": 3
- },
- "HI": {
-  "started": "2026-12-05T13:30:58Z",
-  "pages": 3,
-  "max_page": 2658,
-  "requests": 3
- },
- "ID": {
-  "started": "2026-12-05T13:31:04Z",
-  "pages": 3,
-  "max_page": 342,
-  "requests": 3
- },
- "IN": {
-  "started": "2026-12-05T13:31:11Z",
-  "pages": 3,
-  "max_page": 626,
-  "requests": 3
- },
- "IA": {
-  "started": "2026-12-05T13:31:18Z",
-  "pages": 3,
-  "max_page": 923,
-  "requests": 3
- },
- "KS": {
-  "started": "2026-12-05T13:31:22Z",
-  "pages": 3,
-  "max_page": 371,
-  "requests": 3
- },
- "KY": {
-  "started": "2026-12-05T13:31:28Z",
-  "pages": 3,
-  "max_page": 754,
-  "requests": 3
- },
- "LA": {
-  "started": "2026-12-05T13:31:35Z",
-  "pages": 3,
-  "max_page": 951,
-  "requests": 3
- },
- "ME": {
-  "started": "2026-12-05T13:31:42Z",
-  "pages": 3,
-  "max_page": 588,
-  "requests": 3
- },
  "MD": {
   "started": "2026-12-05T19:20:12Z",
   "pages": 3,
@@ -5363,6 +5309,60 @@
   "started": "2026-12-06T08:02:31Z",
   "pages": 1,
   "max_page": 1256,
+  "requests": 1
+ },
+ "GA": {
+  "started": "2026-12-06T09:39:22Z",
+  "pages": 1,
+  "max_page": 1702,
+  "requests": 1
+ },
+ "HI": {
+  "started": "2026-12-06T09:39:23Z",
+  "pages": 1,
+  "max_page": 2658,
+  "requests": 1
+ },
+ "ID": {
+  "started": "2026-12-06T09:39:29Z",
+  "pages": 1,
+  "max_page": 342,
+  "requests": 1
+ },
+ "IN": {
+  "started": "2026-12-06T09:39:35Z",
+  "pages": 1,
+  "max_page": 626,
+  "requests": 1
+ },
+ "IA": {
+  "started": "2026-12-06T09:39:42Z",
+  "pages": 1,
+  "max_page": 923,
+  "requests": 1
+ },
+ "KS": {
+  "started": "2026-12-06T09:39:49Z",
+  "pages": 1,
+  "max_page": 371,
+  "requests": 1
+ },
+ "KY": {
+  "started": "2026-12-06T09:39:55Z",
+  "pages": 1,
+  "max_page": 754,
+  "requests": 1
+ },
+ "LA": {
+  "started": "2026-12-06T09:40:02Z",
+  "pages": 1,
+  "max_page": 951,
+  "requests": 1
+ },
+ "ME": {
+  "started": "2026-12-06T09:40:39Z",
+  "pages": 1,
+  "max_page": 588,
   "requests": 1
  }
 }
