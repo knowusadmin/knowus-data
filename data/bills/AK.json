@@ -2,7 +2,7 @@
  "jurisdiction": "AK",
  "name": "Alaska",
  "session": "34th Legislature (2025-2026)",
- "generatedAt": "2026-12-04T19:32:48Z",
+ "generatedAt": "2026-12-06T11:36:25Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ak/bills/",
  "bills": [
@@ -493,6 +493,20 @@
    "sponsor": "House State Affairs",
    "sponsorPid": null,
    "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HCR26",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "AK-2025-HCR24",
+   "number": "HCR 24",
+   "title": "Suspending Rules 24(c), 35, 41(b), and 42(e), Uniform Rules of the Alaska State Legislature, concerning Senate Bill No. 200, relating to municipal assessments of farm or agricultural land.",
+   "status": "(H) PERMANENTLY FILED 9/22 LEGIS RESOLVE 53",
+   "date": "2026-09-30",
+   "introduced": "2026-05-16",
+   "sponsor": "House State Affairs",
+   "sponsorPid": null,
+   "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HCR24",
    "chamber": "House",
    "classification": [],
    "passed": false
