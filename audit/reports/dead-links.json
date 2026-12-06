@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T01:56:04.885Z",
+ "updated": "2026-12-06T07:56:42.447Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 29,
+ "count": 28,
  "links": [
   {
    "url": "https://www.janjonesforgeorgia.com/",
@@ -85,13 +85,6 @@
    "status": 404,
    "route": "#/s/MO/local/29099/p17632",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-06"
-  },
-  {
-   "url": "http://www.ridgelandms.org/",
-   "status": 500,
-   "route": "#/s/MS/local/28089/p62520",
-   "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-06"
   },
   {
