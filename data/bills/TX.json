@@ -2,10 +2,282 @@
  "jurisdiction": "TX",
  "name": "Texas",
  "session": "90th Legislature (2027)",
- "generatedAt": "2026-12-05T18:05:13Z",
+ "generatedAt": "2026-12-06T01:41:01Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/tx/bills/",
  "bills": [
+  {
+   "id": "TX-2027-SB487",
+   "number": "SB 487",
+   "title": "Relating to the participation of the School of Podiatric Medicine at The University of Texas Rio Grande Valley in the Joint Admission Medical Program.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Hinojosa, Juan \"Chuy\"",
+   "sponsorPid": "72766791-084c-4a20-a12c-6e809b51e95c",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB487",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-SB486",
+   "number": "SB 486",
+   "title": "Relating to the authority of a county constable to apply for a grant to defray the cost of implementing a body worn camera program and to equip peace officers in the constable's office with body worn cameras.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Hinojosa, Juan \"Chuy\"",
+   "sponsorPid": "72766791-084c-4a20-a12c-6e809b51e95c",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB486",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HR33",
+   "number": "HR 33",
+   "title": "Commemorating the 100th anniversary of Texas Southern University.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Jones, Jolanda",
+   "sponsorPid": "45cd43ff-77b3-467c-aa61-890ebee8ece5",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HR33",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HR32",
+   "number": "HR 32",
+   "title": "Recognizing October 10, 2027, as Pastor Appreciation Day.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Schoolcraft",
+   "sponsorPid": "1493b76f-b77d-48db-9ecd-26d0e2dfc843",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HR32",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1386",
+   "number": "HB 1386",
+   "title": "Relating to the authority of a county to restrict sex offenders from child safety zones in the unincorporated area of the county; creating a criminal offense.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Kerwin",
+   "sponsorPid": "92b45572-c15c-4270-8356-6c3db1846c7b",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1386",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1385",
+   "number": "HB 1385",
+   "title": "Relating to health benefit plan coverage of fertility preservation services provided to an individual receiving certain treatments for endometriosis.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Plesa",
+   "sponsorPid": null,
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1385",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1384",
+   "number": "HB 1384",
+   "title": "Relating to the required disclosure of a third-party litigation funding agreement in an action against an insurer or health maintenance organization.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Barry",
+   "sponsorPid": "988efb07-ace2-4419-ac40-ccec69ebe875",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1384",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1383",
+   "number": "HB 1383",
+   "title": "Relating to the failure to pay child support by certain biological fathers; creating a criminal offense.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Jones, Jolanda",
+   "sponsorPid": "45cd43ff-77b3-467c-aa61-890ebee8ece5",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1383",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1382",
+   "number": "HB 1382",
+   "title": "Relating to certain pretrial hearings for defendants charged with certain controlled substance offenses and the expunction of all records and files related to arrests for certain controlled substance offenses.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Jones, Jolanda",
+   "sponsorPid": "45cd43ff-77b3-467c-aa61-890ebee8ece5",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1382",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1381",
+   "number": "HB 1381",
+   "title": "Relating to a landlord's duty to provide and maintain a functioning air conditioning system or unit in an apartment.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Ward Johnson",
+   "sponsorPid": "e6ccd3a9-8f52-46d4-af8d-d0301a8e3a05",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1381",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1380",
+   "number": "HB 1380",
+   "title": "Relating to the authority of a local toll project entity to regulate signs located outside of a toll road right-of-way.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Curry",
+   "sponsorPid": "0e79cc57-2894-432e-9aca-505a41d4de2c",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1380",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1379",
+   "number": "HB 1379",
+   "title": "Relating to a study by the Texas Department of Transportation on county road administration systems in this state and county roads located in counties bordering the United Mexican States.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Canales",
+   "sponsorPid": "3e4ae7d4-dbb2-4991-8b44-8ada6023d7da",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1379",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1378",
+   "number": "HB 1378",
+   "title": "Relating to license plates and license plate windshield insignia issued for and displayed on a vehicle; authorizing a fee; creating a criminal offense.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Metcalf",
+   "sponsorPid": "e7a379ec-9de2-48a2-918b-5ba58e1fd3f3",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1378",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1377",
+   "number": "HB 1377",
+   "title": "Relating to the delegation of purchasing functions regarding certain equipment to the Texas Department of Transportation.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Canales",
+   "sponsorPid": "3e4ae7d4-dbb2-4991-8b44-8ada6023d7da",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1377",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1376",
+   "number": "HB 1376",
+   "title": "Relating to the regulation and retail sale of raw milk and raw milk products; authorizing fees.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Money",
+   "sponsorPid": "469f1932-49dc-4a46-8341-b2cd9bc0f96d",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1376",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1375",
+   "number": "HB 1375",
+   "title": "Relating to the disciplinary investigation of fire fighters and police officers employed by certain municipalities.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Little",
+   "sponsorPid": "96dfe856-d5b0-4f7a-86f6-06c2175a4d4a",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1375",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1374",
+   "number": "HB 1374",
+   "title": "Relating to prohibiting the use of credit scoring in certain lines of personal insurance.",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Plesa",
+   "sponsorPid": null,
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1374",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "TX-2027-SB485",
    "number": "SB 485",
@@ -4529,278 +4801,6 @@
    "sponsorPid": "26090510-8782-4d64-b981-3d1cde573090",
    "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1156",
    "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1154",
-   "number": "HB 1154",
-   "title": "Relating to the payment of an emergency award for relocation or housing rental expenses under the Crime Victims' Compensation Act.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Manuel",
-   "sponsorPid": "26090510-8782-4d64-b981-3d1cde573090",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1154",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1153",
-   "number": "HB 1153",
-   "title": "Relating to coverage for screening mammograms, diagnostic imaging, and supplemental breast examinations under certain health benefit plans.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Gervin-Hawkins",
-   "sponsorPid": "9c37e80d-af10-4433-a78a-408b2b798fb6",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1153",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1152",
-   "number": "HB 1152",
-   "title": "Relating to the authority of certain counties to clarify the existence of a public interest in certain roads.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Raymond",
-   "sponsorPid": "d4a94a68-02a7-44c0-901f-9cd57350229a",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1152",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1151",
-   "number": "HB 1151",
-   "title": "Relating to the applicability of sex offender registration requirements to certain offenses.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Curry",
-   "sponsorPid": "0e79cc57-2894-432e-9aca-505a41d4de2c",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1151",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1150",
-   "number": "HB 1150",
-   "title": "Relating to the determination of whether a person is intoxicated for purposes of the Texas Workers' Compensation Act.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Curry",
-   "sponsorPid": "0e79cc57-2894-432e-9aca-505a41d4de2c",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1150",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1149",
-   "number": "HB 1149",
-   "title": "Relating to the establishment of the Texas airport investment partnership program.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Martinez",
-   "sponsorPid": "e2d786e9-5e46-4807-be42-546203016996",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1149",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1148",
-   "number": "HB 1148",
-   "title": "Relating to the establishment of a middle school career and academic advising program in public schools and to postsecondary education and career counseling academies developed for school counselors and other public school advisors.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Lalani",
-   "sponsorPid": "51927936-c6fc-453b-8afd-5f0b53de7d46",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1148",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1147",
-   "number": "HB 1147",
-   "title": "Relating to seeking a waiver under Medicaid to provide a continuous period of eligibility under the program for certain children.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Lalani",
-   "sponsorPid": "51927936-c6fc-453b-8afd-5f0b53de7d46",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1147",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1146",
-   "number": "HB 1146",
-   "title": "Relating to grounds for recounting paperless electronic voting system ballots.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Raymond",
-   "sponsorPid": "d4a94a68-02a7-44c0-901f-9cd57350229a",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1146",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1145",
-   "number": "HB 1145",
-   "title": "Relating to the conversion of all or a portion of a municipal sales and use tax originally adopted for the purpose of sports and community venues to a municipal sales and use tax for economic development purposes.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Raymond",
-   "sponsorPid": "d4a94a68-02a7-44c0-901f-9cd57350229a",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1145",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1144",
-   "number": "HB 1144",
-   "title": "Relating to the Texas emissions reduction plan and other related programs to reduce emissions.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Landgraf",
-   "sponsorPid": "83030f8b-5f1f-4475-b564-a07ae42f6d98",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1144",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1143",
-   "number": "HB 1143",
-   "title": "Relating to county purchasing agents in certain counties located on the international border.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Raymond",
-   "sponsorPid": "d4a94a68-02a7-44c0-901f-9cd57350229a",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1143",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1142",
-   "number": "HB 1142",
-   "title": "Relating to the use of automated traffic control systems by local authorities and law enforcement agencies.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Canales",
-   "sponsorPid": "3e4ae7d4-dbb2-4991-8b44-8ada6023d7da",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1142",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1141",
-   "number": "HB 1141",
-   "title": "Relating to creation and funding of professional teacher academies which are owned and operated by highly qualified teaching professionals in Texas and authorizing the commissioner of education to adopt rules to administer and fund the professional teacher academy program.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Schoolcraft",
-   "sponsorPid": "1493b76f-b77d-48db-9ecd-26d0e2dfc843",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1141",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1140",
-   "number": "HB 1140",
-   "title": "Relating to the use of dynamic message signs for the Keep 'Em Safe Texas Gun Storage Campaign.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Howard",
-   "sponsorPid": "349071fd-3c36-43c6-aaca-6d7f9d04322d",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1140",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1138",
-   "number": "HB 1138",
-   "title": "Relating to requiring an election judge to provide a watcher removed from a polling place a signed statement containing the reason for the removal.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Hayes",
-   "sponsorPid": "f8e0a89e-889a-4fcf-8a0a-1e0e091d89d0",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1138",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-SB352",
-   "number": "SB 352",
-   "title": "Relating to establishment of the Texas Rare Disease Advisory Council.",
-   "status": "Filed",
-   "date": "2026-11-12",
-   "introduced": "2026-11-12",
-   "sponsor": "Miles",
-   "sponsorPid": "3475b324-1c9b-4513-90e6-063aba5ac04e",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB352",
-   "chamber": "Senate",
    "classification": [
     "filing"
    ],
