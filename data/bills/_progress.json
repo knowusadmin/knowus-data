@@ -1,58 +1,4 @@
 {
- "MD": {
-  "started": "2026-12-05T19:20:12Z",
-  "pages": 3,
-  "max_page": 1322,
-  "requests": 3
- },
- "MI": {
-  "started": "2026-12-05T19:20:21Z",
-  "pages": 3,
-  "max_page": 1091,
-  "requests": 3
- },
- "MN": {
-  "started": "2026-12-05T19:20:25Z",
-  "pages": 3,
-  "max_page": 2890,
-  "requests": 3
- },
- "MS": {
-  "started": "2026-12-05T19:20:28Z",
-  "pages": 3,
-  "max_page": 1600,
-  "requests": 3
- },
- "MO": {
-  "started": "2026-12-05T19:20:34Z",
-  "pages": 3,
-  "max_page": 1166,
-  "requests": 3
- },
- "MT": {
-  "started": "2026-12-05T19:20:41Z",
-  "pages": 3,
-  "max_page": 1130,
-  "requests": 3
- },
- "NE": {
-  "started": "2026-12-05T19:20:47Z",
-  "pages": 3,
-  "max_page": 464,
-  "requests": 3
- },
- "NV": {
-  "started": "2026-12-05T19:20:54Z",
-  "pages": 3,
-  "max_page": 337,
-  "requests": 3
- },
- "NH": {
-  "started": "2026-12-05T19:21:00Z",
-  "pages": 3,
-  "max_page": 546,
-  "requests": 3
- },
  "NJ": {
   "started": "2026-12-05T21:09:31Z",
   "pages": 3,
@@ -5364,5 +5310,59 @@
   "pages": 2,
   "max_page": 588,
   "requests": 2
+ },
+ "MD": {
+  "started": "2026-12-06T16:11:23Z",
+  "pages": 1,
+  "max_page": 1322,
+  "requests": 1
+ },
+ "MI": {
+  "started": "2026-12-06T16:11:25Z",
+  "pages": 1,
+  "max_page": 1091,
+  "requests": 1
+ },
+ "MN": {
+  "started": "2026-12-06T16:11:31Z",
+  "pages": 1,
+  "max_page": 2890,
+  "requests": 1
+ },
+ "MS": {
+  "started": "2026-12-06T16:11:37Z",
+  "pages": 1,
+  "max_page": 1600,
+  "requests": 1
+ },
+ "MO": {
+  "started": "2026-12-06T16:11:43Z",
+  "pages": 1,
+  "max_page": 1166,
+  "requests": 1
+ },
+ "MT": {
+  "started": "2026-12-06T16:11:50Z",
+  "pages": 1,
+  "max_page": 1130,
+  "requests": 1
+ },
+ "NE": {
+  "started": "2026-12-06T16:11:56Z",
+  "pages": 1,
+  "max_page": 464,
+  "requests": 1
+ },
+ "NV": {
+  "started": "2026-12-06T16:12:03Z",
+  "pages": 1,
+  "max_page": 337,
+  "requests": 1
+ },
+ "NH": {
+  "started": "2026-12-06T16:12:09Z",
+  "pages": 1,
+  "max_page": 546,
+  "requests": 1
  }
 }
