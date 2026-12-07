@@ -1,6 +1,6 @@
-# KnowUS site audit — 2026-12-07 14:06 UTC
+# KnowUS site audit — 2026-12-07 20:13 UTC
 
-**2 high · 2 medium · 28 low** — 850 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/47836464521) (screenshots are in the run's artifacts)
+**2 high · 3 medium · 31 low** — 854 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/47907238689) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
@@ -16,18 +16,19 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/` | officials-meta.json checkedAt 2026-12-02T20:24:44.774Z | The app's "Updated" time is 114 hours old (limit 48) | — |  |
+| `#/` | officials-meta.json checkedAt 2026-12-02T20:24:44.774Z | The app's "Updated" time is 120 hours old (limit 48) | — |  |
 
-## Medium (2)
+## Medium (3)
 
-### Broken source link — 2
+### Broken source link — 3
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `#/s/KS/local/20027/p14200` | https://cityofcliftonkansas.com/city-business | HTTP 404 | — |  |
 | `#/s/MD/local/24031` | https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 | HTTP 404 | — |  |
+| `#/s/NY/local/36119/p55530` | https://www.villageofossiningny.gov/environmental-advisory-council | HTTP 404 | — |  |
 
-## Low (28)
+## Low (31)
 
 ### Console error — 1
 
@@ -41,7 +42,14 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
 
-### Website down (app shows "Website currently down") — 26
+### Source link unreachable — 2
+
+| Route | Element | Problem | Width | Screenshot |
+|---|---|---|---|---|
+| `#/s/ID/local/16013/p78850` | http://www.sunvalley.govoffice.com/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/PA/local/42085/p31656` | https://grovecityonline.com/borough-officials-and-staff/ | No answer within 20 s (may block automated checks) | — |  |
+
+### Website down (app shows "Website currently down") — 27
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
@@ -51,7 +59,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/CO/local/08005/p24785` | https://www.englewoodco.gov/government/city-council | HTTP 404 | — |  |
 | `#/s/CO/local/08081/p20495` | https://townofdinosaur.colorado.gov/divisions/town-council | HTTP 502 | — |  |
 | `#/s/FL/local/12047/p35375` | https://www.jasperfl.gov/ | HTTP 404 | — |  |
-| `#/s/FL/local/12061/p33600` | http://www.irshores.com | HTTP 522 | — |  |
+| `#/s/FL/local/12061/p33600` | http://www.irshores.com | No answer within 20 s | — |  |
 | `#/s/FL/local/12086/p49450` | https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials | HTTP 404 | — |  |
 | `#/s/ID/local/16087/p12520` | https://www.cambridge.id.gov/mayor-city-council | HTTP 404 | — |  |
 | `#/s/KS/local/20103/p38650` | https://www.lansingks.org/m/newsflash/home/detail/100 | HTTP 404 | — |  |
@@ -68,10 +76,10 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/TN/local/47185/p70180` | https://www.spartatn.gov/board-mayor-aldermen | HTTP 404 | — |  |
 | `#/s/TX/local/48209/p49600` | https://www.mountaincitytx.gov/contact_0 | HTTP 404 | — |  |
 | `#/s/TX/local/48485/p22984` | http://www.electratexas.org/ | HTTP 404 | — |  |
+| `#/s/UT/local/49005/p54550` | https://www.newtonutah.gov/ | No answer within 20 s | — |  |
 | `#/s/UT/local/49011/p74480` | https://sunsetut.gov/mayor-and-city-council/ | HTTP 404 | — |  |
-| `#/s/WA/local/53033/p45005` | https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit | HTTP 404 | — |  |
 
-…and 1 more (all in `latest.json`).
+…and 2 more (all in `latest.json`).
 
 ## Dead source links on the running list (28)
 
@@ -83,7 +91,6 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/CO/local/08005/p24785` → https://www.englewoodco.gov/government/city-council (HTTP 404, since 2026-12-02)
 - `#/s/CO/local/08081/p20495` → https://townofdinosaur.colorado.gov/divisions/town-council (HTTP 502, since 2026-12-05)
 - `#/s/FL/local/12047/p35375` → https://www.jasperfl.gov/ (HTTP 404, since 2026-11-24)
-- `#/s/FL/local/12061/p33600` → http://www.irshores.com (HTTP 522, since 2026-11-23)
 - `#/s/FL/local/12086/p49450` → https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials (HTTP 404, since 2026-11-29)
 - `#/s/ID/local/16087/p12520` → https://www.cambridge.id.gov/mayor-city-council (HTTP 404, since 2026-12-04)
 - `#/s/KS/local/20027/p14200` → https://cityofcliftonkansas.com/city-business (HTTP 404, since 2026-12-07)
@@ -93,6 +100,7 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/NJ/local/34003/p72420` → https://www.tenaflynj.gov/m/newsflash/home/detail/791 (HTTP 404, since 2026-11-27)
 - `#/s/NJ/local/34025/p21570` → https://www.englishtownnj.com/team-2 (HTTP 404, since 2026-12-04)
 - `#/s/NY/local/36103/p02044` → https://www.amityville.gov/m/newsflash/home/detail/323 (HTTP 404, since 2026-11-29)
+- `#/s/NY/local/36119/p55530` → https://www.villageofossiningny.gov/environmental-advisory-council (HTTP 404, since 2026-12-07)
 - `#/s/OH/local/39093/p40544` → http://www.camdentwp.us/about-kipton-village (HTTP 404, since 2026-11-23)
 - `#/s/OH/local/39107/p69540` → http://www.vil.saint-henry.oh.us (HTTP 404, since 2026-11-21)
 - `#/s/PA/local/42011/t01165320` → http://www.co.berks.pa.us/Muni/robeson/Pages/ (HTTP 404, since 2026-11-24)
@@ -108,10 +116,10 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 
 ## What was covered
 
-- contact-box links checked: 206
-- source links checked: 5746
-- pages with AI text checked: 562
-- taps tested: 794
+- contact-box links checked: 186
+- source links checked: 5896
+- pages with AI text checked: 566
+- taps tested: 808
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -119,14 +127,14 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - state pages: 18
 - election views: 8
 - election sheets: 16
-- candidate rows: 20
-- candidate profiles: 40
+- candidate rows: 22
+- candidate profiles: 44
 - in-app links spot-checked: 240
 - house members: 120
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 30
+- local officials: 34
 - cities: 14
 - state legislators (from city pages): 28
 - sign-in screen checked: 2
@@ -140,18 +148,17 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 328
-- officials data age (hours): 114
-- last good hourly refresh (hours ago): 1.5
-- bills index age (hours): 2
+- officials data age (hours): 120
+- bills index age (hours): 0
 - dead links dropped (no longer in the app): 0
-- outbound links known: 28710
-- links the app already labels "Website currently down": 624
-- outbound links checked: 233
+- outbound links known: 28693
+- links the app already labels "Website currently down": 620
+- outbound links checked: 228
 - dead links on the running list: 28
-- outbound links OK: 183
-- outbound links refused bots (401/403/429, not counted as broken): 22
+- outbound links OK: 178
+- outbound links refused bots (401/403/429, not counted as broken): 18
 - cited sources checked: 218301
 - banned citations: 1
-- app status line: "Live data · checked 1:59 PM"
+- app status line: "Live data · checked 8:05 PM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_
