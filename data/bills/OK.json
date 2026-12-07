@@ -2,7 +2,7 @@
  "jurisdiction": "OK",
  "name": "Oklahoma",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-07T14:39:56Z",
+ "generatedAt": "2026-12-07T19:53:20Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ok/bills/",
  "bills": [
@@ -310,6 +310,20 @@
    "sponsor": "Gann",
    "sponsorPid": "fc634688-e6d0-4b9b-919c-0c1f001d51a7",
    "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=HR1001&session=2700",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "OK-2027-HB1010",
+   "number": "HB 1010",
+   "title": "Schools; Eli's Act; School Safety and Bullying Prevention Act; definitions; bullying investigation reports; policy notices; time requirements; training requirements; bullying prevention efforts; annual report; compliance procedures; publication of annual data; effective date.",
+   "status": "Authored by Representative Rosecrants",
+   "date": "2027-02-01",
+   "introduced": "2027-02-01",
+   "sponsor": "Rosecrants",
+   "sponsorPid": "df4d2b89-39a6-4157-90ea-fd229c84f98b",
+   "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=HB1010&session=2700",
    "chamber": "House",
    "classification": [],
    "passed": false

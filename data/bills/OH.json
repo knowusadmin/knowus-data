@@ -2,7 +2,7 @@
  "jurisdiction": "OH",
  "name": "Ohio",
  "session": "136th Legislature (2025-2026)",
- "generatedAt": "2026-12-05T17:13:01Z",
+ "generatedAt": "2026-12-07T19:53:13Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/oh/bills/",
  "bills": [
@@ -497,6 +497,22 @@
    "passed": false
   },
   {
+   "id": "OH-2025-HB969",
+   "number": "HB 969",
+   "title": "Revise the composition of some local boards of health",
+   "status": "Passed",
+   "date": "2026-12-02",
+   "introduced": "2026-07-01",
+   "sponsor": "Roy Klopfenstein",
+   "sponsorPid": "73e72147-0d40-4478-bbf6-3419f0e00b46",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb969",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "OH-2025-HB948",
    "number": "HB 948",
    "title": "Regards electric bicycle operation, education, and traffic safety",
@@ -734,6 +750,20 @@
    "classification": [
     "amendment-passage"
    ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB3",
+   "number": "HB 3",
+   "title": "Enact the School Bus Safety Act",
+   "status": "Insist on amendments; asks for committee of conference",
+   "date": "2026-12-02",
+   "introduced": "2025-01-23",
+   "sponsor": "Bernard Willis",
+   "sponsorPid": "550986e6-b595-4fa8-9424-8e09327cf060",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb3",
+   "chamber": "House",
+   "classification": [],
    "passed": false
   },
   {
@@ -2366,22 +2396,6 @@
    "sponsor": "Desiree Tims",
    "sponsorPid": "86352961-5ebc-408a-9f16-8d801c7476dc",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb970",
-   "chamber": "House",
-   "classification": [
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-HB969",
-   "number": "HB 969",
-   "title": "Revise the composition of some local boards of health",
-   "status": "Referred to committee",
-   "date": "2026-11-10",
-   "introduced": "2026-07-01",
-   "sponsor": "Roy Klopfenstein",
-   "sponsorPid": "73e72147-0d40-4478-bbf6-3419f0e00b46",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb969",
    "chamber": "House",
    "classification": [
     "referral-committee"
