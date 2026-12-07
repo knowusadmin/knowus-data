@@ -3,12 +3,12 @@
   "US": {
    "chunks": 64,
    "count": 916,
-   "withSummary": 335,
+   "withSummary": 336,
    "withActions": 916,
    "withCosponsors": 691,
    "source": "GovInfo bulk BILLSTATUS XML (Library of Congress / Congress.gov data; summaries by the Congressional Research Service)",
-   "generatedAt": "2026-12-04T21:13:53Z",
-   "withDescription": 581,
+   "generatedAt": "2026-12-07T21:23:06Z",
+   "withDescription": 580,
    "withAiSummary": 916
   },
   "IL": {
@@ -946,6 +946,6 @@
    "withAiSummary": 100
   }
  },
- "generatedAt": "2026-12-04T21:13:53Z",
- "summariesCheckedAt": "2026-12-04T21:13:53Z"
+ "generatedAt": "2026-12-07T21:23:06Z",
+ "summariesCheckedAt": "2026-12-07T21:23:06Z"
 }
