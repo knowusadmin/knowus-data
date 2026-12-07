@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-07T02:06:19.818Z",
+ "generatedAt": "2026-12-07T08:27:36.389Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47732435951",
- "pagesChecked": 868,
- "longestShardSeconds": 400,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/47779285174",
+ "pagesChecked": 860,
+ "longestShardSeconds": 417,
  "shardsMissing": [],
  "counts": {
-  "high": 2,
-  "medium": 1,
-  "low": 30
+  "high": 4,
+  "medium": 5,
+  "low": 34
  },
  "coverage": {
-  "contact-box links checked": 300,
-  "source links checked": 5896,
-  "pages with AI text checked": 572,
-  "taps tested": 822,
+  "contact-box links checked": 252,
+  "source links checked": 5988,
+  "pages with AI text checked": 566,
+  "taps tested": 806,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -22,14 +22,14 @@
   "state pages": 18,
   "election views": 8,
   "election sheets": 16,
-  "candidate rows": 22,
-  "candidate profiles": 44,
+  "candidate rows": 20,
+  "candidate profiles": 40,
   "in-app links spot-checked": 240,
   "house members": 120,
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 40,
+  "local officials": 34,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -43,19 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 102,
-  "bills index age (hours)": 0,
+  "officials data age (hours)": 108,
+  "last good hourly refresh (hours ago)": 1.6,
+  "bills index age (hours)": 2,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28621,
-  "links the app already labels \"Website currently down\"": 637,
-  "outbound links checked": 228,
-  "dead links on the running list": 29,
-  "outbound links OK": 183,
-  "outbound links refused bots (401/403/429, not counted as broken)": 16,
+  "outbound links known": 29126,
+  "links the app already labels \"Website currently down\"": 733,
+  "outbound links checked": 229,
+  "dead links on the running list": 33,
+  "outbound links OK": 174,
+  "outbound links refused bots (401/403/429, not counted as broken)": 18,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 1:59 AM",
+ "appStatusLine": "Live data · checked 8:20 AM",
  "issues": [
   {
    "severity": "high",
@@ -68,10 +69,32 @@
   },
   {
    "severity": "high",
+   "type": "Dead tap",
+   "route": "#/candidate/gov_az_teri-hourihan",
+   "element": "a \"Source ↗\"",
+   "error": "Link is covered by another element: p.small \"Vote count: Arizona Secretary of State (official results portal on app.enhancedvoting.com)\"",
+   "viewports": [
+    360
+   ],
+   "screenshot": "screenshots/A-360-002-covered.jpg"
+  },
+  {
+   "severity": "high",
+   "type": "Dead tap",
+   "route": "#/candidate/gov_az_unofficial-in",
+   "element": "a \"Source ↗\"",
+   "error": "Link is covered by another element: p.small \"Vote count: Arizona Secretary of State (official results portal on app.enhancedvoting.com)\"",
+   "viewports": [
+    360
+   ],
+   "screenshot": "screenshots/A-360-001-covered.jpg"
+  },
+  {
+   "severity": "high",
    "type": "Stale data",
    "route": "#/",
    "element": "officials-meta.json checkedAt 2026-12-02T20:24:44.774Z",
-   "error": "The app's \"Updated\" time is 102 hours old (limit 48)",
+   "error": "The app's \"Updated\" time is 108 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
@@ -81,6 +104,42 @@
    "route": "#/s/MD/local/24031",
    "element": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397",
    "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "medium",
+   "type": "Source link server error",
+   "route": "#/s/CO/local/08123/p69150",
+   "element": "http://www.townofseverance.org",
+   "error": "HTTP 503 (twice)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "medium",
+   "type": "Source link server error",
+   "route": "#/s/IL/local/17031/p48892",
+   "element": "http://villageofmidlothian.net/",
+   "error": "HTTP 503 (twice)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "medium",
+   "type": "Source link server error",
+   "route": "#/s/OH/local/39153/t15318658",
+   "element": "https://www.copley.oh.us/",
+   "error": "HTTP 503 (twice)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "medium",
+   "type": "Source link server error",
+   "route": "#/s/PA/local/42091/t09179256",
+   "element": "http://www.uprov-montco.org",
+   "error": "HTTP 503 (twice)",
    "viewports": [],
    "screenshot": null
   },
@@ -106,6 +165,42 @@
     360,
     390
    ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/CA/local/06047/p19612",
+   "element": "https://www.cityofdospalos.org",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/IA/local/19005",
+   "element": "http://www.co.allamakee.ia.us",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/IA/local/19005/p82740",
+   "element": "https://www.cityofwaukon.com/waukon-city-hall",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/NJ/local/34025/p66240",
+   "element": "https://www.seabrightnj.org/sbnj/#gsc.tab=0",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
    "screenshot": null
   },
   {
@@ -221,7 +316,7 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/NJ/local/34003/p72420",
    "element": "https://www.tenaflynj.gov/m/newsflash/home/detail/791",
-   "error": "HTTP 404",
+   "error": "HTTP 503",
    "viewports": [],
    "screenshot": null
   },
@@ -398,6 +493,13 @@
    "lastSeen": "2026-12-07"
   },
   {
+   "url": "http://www.townofseverance.org",
+   "status": 503,
+   "route": "#/s/CO/local/08123/p69150",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
    "url": "https://www.jasperfl.gov/",
    "status": 404,
    "route": "#/s/FL/local/12047/p35375",
@@ -423,6 +525,13 @@
    "status": 404,
    "route": "#/s/ID/local/16087/p12520",
    "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "url": "http://villageofmidlothian.net/",
+   "status": 503,
+   "route": "#/s/IL/local/17031/p48892",
+   "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-07"
   },
   {
@@ -455,7 +564,7 @@
   },
   {
    "url": "https://www.tenaflynj.gov/m/newsflash/home/detail/791",
-   "status": 404,
+   "status": 503,
    "route": "#/s/NJ/local/34003/p72420",
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-07"
@@ -489,6 +598,13 @@
    "lastSeen": "2026-12-07"
   },
   {
+   "url": "https://www.copley.oh.us/",
+   "status": 503,
+   "route": "#/s/OH/local/39153/t15318658",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
    "url": "http://www.co.berks.pa.us/Muni/robeson/Pages/",
    "status": 404,
    "route": "#/s/PA/local/42011/t01165320",
@@ -507,6 +623,13 @@
    "status": 511,
    "route": "#/s/PA/local/42029/t02921480",
    "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "url": "http://www.uprov-montco.org",
+   "status": 503,
+   "route": "#/s/PA/local/42091/t09179256",
+   "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-07"
   },
   {
