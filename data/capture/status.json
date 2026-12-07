@@ -1,5 +1,5 @@
 {
- "last": "2026-12-06T12:34:48Z",
+ "last": "2026-12-07T12:39:05Z",
  "runs": [
   {
    "at": "2026-11-11T01:49:35Z",
@@ -918,79 +918,119 @@
    "walled": [
     "Miami-Dade: sample ballots (per-election pages)"
    ]
+  },
+  {
+   "at": "2026-12-07T12:39:05Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T5",
+   "election": "2026-12-12",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [
+    "LA SOS Voter Portal sample ballot (statewide, by voter or by parish/precinct)"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 1,
+   "state": "LA",
+   "upload": "nothing new",
+   "walled": []
+  },
+  {
+   "at": "2026-12-07T12:39:05Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T5",
+   "election": "2026-12-12",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [
+    "TX SOS 2026 sample ballot form / election advisories"
+   ],
+   "needsPage": [
+    "Dallas: Full sample ballot (countywide) + per-style PDFs on Clarity Connect: the registered page is for another election",
+    "Hidalgo: Sample Ballots 2026 General Election (DocumentCenter PDFs) + lookup: the registered page is for another election"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 3,
+   "state": "TX",
+   "upload": "nothing new",
+   "walled": []
   }
  ],
- "today": "2026-12-06",
+ "today": "2026-12-07",
  "upcoming": [
   {
    "date": "2027-01-02",
-   "daysLeft": 27,
+   "daysLeft": 26,
    "name": "Ellendale Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-11",
-   "daysLeft": 36,
+   "daysLeft": 35,
    "name": "Magnolia Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-16",
-   "daysLeft": 41,
+   "daysLeft": 40,
    "name": "Greenwood Municipal Election",
    "state": "DE"
   },
   {
    "date": "2026-12-08",
-   "daysLeft": 2,
+   "daysLeft": 1,
    "name": "City of Lawtey Municipal election (Bradford County)",
    "state": "FL"
   },
   {
    "date": "2026-12-08",
-   "daysLeft": 2,
+   "daysLeft": 1,
    "name": "Doral Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
    "date": "2026-12-08",
-   "daysLeft": 2,
+   "daysLeft": 1,
    "name": "Opa-Locka Runoff election (Miami-Dade County)",
    "state": "FL"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 58,
+   "daysLeft": 57,
    "name": "City of Naples Special Election election (Collier County)",
    "state": "FL"
   },
   {
    "date": "2026-12-12",
-   "daysLeft": 6,
+   "daysLeft": 5,
    "name": "Open U.S. Representative General / Open General / Special Primary (SD 14)",
    "state": "LA"
   },
   {
    "date": "2027-01-09",
-   "daysLeft": 34,
+   "daysLeft": 33,
    "name": "Special General — State Senate District 14",
    "state": "LA"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 58,
+   "daysLeft": 57,
    "name": "February Bond Election Date",
    "state": "MO"
   },
   {
    "date": "2027-01-26",
-   "daysLeft": 51,
+   "daysLeft": 50,
    "name": "Special School Election (January)",
    "state": "NJ"
   },
   {
    "date": "2026-12-12",
-   "daysLeft": 6,
+   "daysLeft": 5,
    "name": "Runoff Elections from the Nov 3, 2026 uniform election (local political subdivisions)",
    "state": "TX"
   }
