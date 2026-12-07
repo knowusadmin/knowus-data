@@ -9,10 +9,10 @@
    "sessions_in_file": {
     "2026rs": 20
    },
-   "pages_fetched": 3,
+   "pages_fetched": 1,
    "max_page": 670,
-   "requests_used": 3,
-   "generatedAt": "2026-12-07T00:04:16Z"
+   "requests_used": 1,
+   "generatedAt": "2026-12-07T18:20:12Z"
   },
   "AK": {
    "count": 109,
@@ -529,10 +529,10 @@
    "sessions_in_file": {
     "2026": 20
    },
-   "pages_fetched": 2,
+   "pages_fetched": 1,
    "max_page": 1257,
-   "requests_used": 2,
-   "generatedAt": "2026-12-06T23:08:16Z"
+   "requests_used": 1,
+   "generatedAt": "2026-12-07T18:20:19Z"
   },
   "SC": {
    "count": 93,
@@ -543,10 +543,10 @@
    "sessions_in_file": {
     "2025-2026": 20
    },
-   "pages_fetched": 2,
+   "pages_fetched": 1,
    "max_page": 980,
-   "requests_used": 2,
-   "generatedAt": "2026-12-06T23:08:26Z"
+   "requests_used": 1,
+   "generatedAt": "2026-12-07T18:20:25Z"
   },
   "TN": {
    "count": 101,
@@ -557,24 +557,24 @@
    "sessions_in_file": {
     "115": 20
    },
-   "pages_fetched": 2,
+   "pages_fetched": 1,
    "max_page": 2349,
-   "requests_used": 2,
-   "generatedAt": "2026-12-06T23:08:27Z"
+   "requests_used": 1,
+   "generatedAt": "2026-12-07T18:20:32Z"
   },
   "TX": {
    "count": 300,
-   "newest": "2026-12-04",
+   "newest": "2026-12-07",
    "oldest": "2026-11-13",
    "passed": 0,
    "session": "90th Legislature (2027)",
    "sessions_in_file": {
     "90R": 20
    },
-   "pages_fetched": 2,
+   "pages_fetched": 1,
    "max_page": 2587,
-   "requests_used": 2,
-   "generatedAt": "2026-12-06T23:08:46Z"
+   "requests_used": 1,
+   "generatedAt": "2026-12-07T18:20:38Z"
   },
   "UT": {
    "count": 146,
@@ -585,10 +585,10 @@
    "sessions_in_file": {
     "2027": 20
    },
-   "pages_fetched": 2,
+   "pages_fetched": 1,
    "max_page": 448,
-   "requests_used": 2,
-   "generatedAt": "2026-12-06T23:08:46Z"
+   "requests_used": 1,
+   "generatedAt": "2026-12-07T18:20:44Z"
   },
   "VT": {
    "count": 70,
@@ -599,10 +599,10 @@
    "sessions_in_file": {
     "2025-2026": 20
    },
-   "pages_fetched": 2,
+   "pages_fetched": 1,
    "max_page": 415,
-   "requests_used": 2,
-   "generatedAt": "2026-12-06T23:08:55Z"
+   "requests_used": 1,
+   "generatedAt": "2026-12-07T18:20:51Z"
   },
   "WV": {
    "count": 72,
@@ -611,12 +611,13 @@
    "passed": 72,
    "session": "2026",
    "sessions_in_file": {
-    "2026": 20
+    "2024": 1,
+    "2026": 19
    },
-   "pages_fetched": 2,
+   "pages_fetched": 1,
    "max_page": 1197,
-   "requests_used": 2,
-   "generatedAt": "2026-12-06T23:09:00Z"
+   "requests_used": 1,
+   "generatedAt": "2026-12-07T18:20:58Z"
   },
   "WI": {
    "count": 88,
@@ -625,12 +626,13 @@
    "passed": 13,
    "session": "2025",
    "sessions_in_file": {
-    "2025": 20
+    "2025": 18,
+    "2026S1": 2
    },
-   "pages_fetched": 2,
+   "pages_fetched": 1,
    "max_page": 608,
-   "requests_used": 2,
-   "generatedAt": "2026-12-06T23:09:07Z"
+   "requests_used": 1,
+   "generatedAt": "2026-12-07T18:21:11Z"
   },
   "WY": {
    "count": 121,
@@ -648,9 +650,9 @@
    "generatedAt": "2026-12-07T04:44:40Z"
   }
  },
- "generatedAt": "2026-12-07T16:31:28Z",
+ "generatedAt": "2026-12-07T18:21:11Z",
  "requests": {
-  "used_today": 90,
+  "used_today": 99,
   "this_run": 9,
   "daily_limit_assumed": 250,
   "limits_seen": {},
