@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T08:21:25.238Z",
+ "updated": "2026-12-07T14:00:20.108Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 33,
+ "count": 28,
  "links": [
   {
    "url": "https://www.janjonesforgeorgia.com/",
@@ -39,13 +39,6 @@
    "lastSeen": "2026-12-07"
   },
   {
-   "url": "http://www.townofseverance.org",
-   "status": 503,
-   "route": "#/s/CO/local/08123/p69150",
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07"
-  },
-  {
    "url": "https://www.jasperfl.gov/",
    "status": 404,
    "route": "#/s/FL/local/12047/p35375",
@@ -74,9 +67,9 @@
    "lastSeen": "2026-12-07"
   },
   {
-   "url": "http://villageofmidlothian.net/",
-   "status": 503,
-   "route": "#/s/IL/local/17031/p48892",
+   "url": "https://cityofcliftonkansas.com/city-business",
+   "status": 404,
+   "route": "#/s/KS/local/20027/p14200",
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-07"
   },
@@ -102,15 +95,8 @@
    "lastSeen": "2026-12-07"
   },
   {
-   "url": "https://www.littleferrynj.org/content/121/default.aspx",
-   "status": 404,
-   "route": "#/s/NJ/local/34003/p40680",
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07"
-  },
-  {
    "url": "https://www.tenaflynj.gov/m/newsflash/home/detail/791",
-   "status": 503,
+   "status": 404,
    "route": "#/s/NJ/local/34003/p72420",
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-07"
@@ -144,13 +130,6 @@
    "lastSeen": "2026-12-07"
   },
   {
-   "url": "https://www.copley.oh.us/",
-   "status": 503,
-   "route": "#/s/OH/local/39153/t15318658",
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07"
-  },
-  {
    "url": "http://www.co.berks.pa.us/Muni/robeson/Pages/",
    "status": 404,
    "route": "#/s/PA/local/42011/t01165320",
@@ -162,20 +141,6 @@
    "status": 404,
    "route": "#/s/PA/local/42017/t01749120",
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-07"
-  },
-  {
-   "url": "http://www.eastmarlborough.org",
-   "status": 511,
-   "route": "#/s/PA/local/42029/t02921480",
-   "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-07"
-  },
-  {
-   "url": "http://www.uprov-montco.org",
-   "status": 503,
-   "route": "#/s/PA/local/42091/t09179256",
-   "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-07"
   },
   {
@@ -221,17 +186,17 @@
    "lastSeen": "2026-12-07"
   },
   {
-   "url": "https://www.mercerisland.gov/citycouncil",
-   "status": 404,
-   "route": "#/s/WA/local/53033/p45005",
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-07"
-  },
-  {
    "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-07"
   }
  ]
