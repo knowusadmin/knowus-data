@@ -1,11 +1,27 @@
 {
  "jurisdiction": "AZ",
  "name": "Arizona",
- "session": "57th Legislature - Second Regular Session",
- "generatedAt": "2026-12-08T01:45:32Z",
+ "session": "58th Legislature - First Regular Session",
+ "generatedAt": "2026-12-08T18:51:38Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/az/bills/",
  "bills": [
+  {
+   "id": "AZ-2027-SB1017",
+   "number": "SB 1017",
+   "title": "electric utility; monopoly; annual report",
+   "status": "Prefiled.",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Jake Hoffman",
+   "sponsorPid": "35f7056c-9f29-4b66-9ae0-f041fe6e7e05",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85804?SessionId=131",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "AZ-2027-HB2013",
    "number": "HB 2013",

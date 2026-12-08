@@ -1,11 +1,27 @@
 {
  "jurisdiction": "AR",
  "name": "Arkansas",
- "session": "2026 Fiscal Session",
- "generatedAt": "2026-12-08T00:14:22Z",
+ "session": "2027 Regular Session",
+ "generatedAt": "2026-12-08T18:51:45Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ar/bills/",
  "bills": [
+  {
+   "id": "AR-2027-HB1021",
+   "number": "HB 1021",
+   "title": "TO CREATE THE ARKANSAS MILITARY SKILLS CREDENTIALING ACT.",
+   "status": "Filed",
+   "date": "2026-12-08",
+   "introduced": "2026-12-08",
+   "sponsor": "Painter",
+   "sponsorPid": "120ce349-5d8a-4fa6-902e-4fa39945d7d7",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1021&ddBienniumSession=2027%2F2027R",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
   {
    "id": "AR-2027-HB1020",
    "number": "HB 1020",
