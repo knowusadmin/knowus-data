@@ -1,58 +1,4 @@
 {
- "GA": {
-  "started": "2026-12-07T06:41:44Z",
-  "pages": 3,
-  "max_page": 1702,
-  "requests": 3
- },
- "HI": {
-  "started": "2026-12-07T06:41:45Z",
-  "pages": 3,
-  "max_page": 2658,
-  "requests": 3
- },
- "ID": {
-  "started": "2026-12-07T06:41:52Z",
-  "pages": 3,
-  "max_page": 342,
-  "requests": 3
- },
- "IN": {
-  "started": "2026-12-07T06:41:57Z",
-  "pages": 3,
-  "max_page": 626,
-  "requests": 3
- },
- "IA": {
-  "started": "2026-12-07T06:42:05Z",
-  "pages": 3,
-  "max_page": 923,
-  "requests": 3
- },
- "KS": {
-  "started": "2026-12-07T06:42:12Z",
-  "pages": 3,
-  "max_page": 371,
-  "requests": 3
- },
- "KY": {
-  "started": "2026-12-07T06:42:18Z",
-  "pages": 2,
-  "max_page": 754,
-  "requests": 2
- },
- "LA": {
-  "started": "2026-12-07T06:42:26Z",
-  "pages": 2,
-  "max_page": 951,
-  "requests": 2
- },
- "ME": {
-  "started": "2026-12-07T06:42:31Z",
-  "pages": 2,
-  "max_page": 588,
-  "requests": 2
- },
  "MD": {
   "started": "2026-12-07T12:26:23Z",
   "pages": 2,
@@ -5374,5 +5320,59 @@
   "pages": 2,
   "max_page": 1258,
   "requests": 2
+ },
+ "GA": {
+  "started": "2026-12-08T03:24:10Z",
+  "pages": 1,
+  "max_page": 1702,
+  "requests": 1
+ },
+ "HI": {
+  "started": "2026-12-08T03:24:11Z",
+  "pages": 1,
+  "max_page": 2658,
+  "requests": 1
+ },
+ "ID": {
+  "started": "2026-12-08T03:24:17Z",
+  "pages": 1,
+  "max_page": 342,
+  "requests": 1
+ },
+ "IN": {
+  "started": "2026-12-08T03:24:24Z",
+  "pages": 1,
+  "max_page": 626,
+  "requests": 1
+ },
+ "IA": {
+  "started": "2026-12-08T03:24:30Z",
+  "pages": 1,
+  "max_page": 923,
+  "requests": 1
+ },
+ "KS": {
+  "started": "2026-12-08T03:24:37Z",
+  "pages": 1,
+  "max_page": 371,
+  "requests": 1
+ },
+ "KY": {
+  "started": "2026-12-08T03:24:43Z",
+  "pages": 1,
+  "max_page": 754,
+  "requests": 1
+ },
+ "LA": {
+  "started": "2026-12-08T03:24:50Z",
+  "pages": 1,
+  "max_page": 951,
+  "requests": 1
+ },
+ "ME": {
+  "started": "2026-12-08T03:24:56Z",
+  "pages": 1,
+  "max_page": 588,
+  "requests": 1
  }
 }
