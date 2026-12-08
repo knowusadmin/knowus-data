@@ -2,7 +2,7 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-12-08T00:14:55Z",
+ "generatedAt": "2026-12-08T06:23:27Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
@@ -404,7 +404,7 @@
    "id": "DC-2025-PR260846",
    "number": "PR 26-0846",
    "title": "Income Tax Decoupling Emergency Declaration Resolution of 2026",
-   "status": "Retained by the Council",
+   "status": "Agendized; not considered at the request of Nadeau",
    "date": "2026-12-01",
    "introduced": "2026-11-30",
    "sponsor": "Nadeau, Brianne K.",
@@ -998,6 +998,22 @@
    "sponsor": "Allen, Charles",
    "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0642",
+   "chamber": null,
+   "classification": [
+    "reading-3"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260625",
+   "number": "B 26-0625",
+   "title": "RFK Campus Small Area Plan Amendment Act of 2026",
+   "status": "Final Reading",
+   "date": "2026-12-01",
+   "introduced": "2026-03-06",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0625",
    "chamber": null,
    "classification": [
     "reading-3"
@@ -3347,20 +3363,6 @@
    "classification": [
     "reading-1"
    ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260625",
-   "number": "B 26-0625",
-   "title": "RFK Campus Small Area Plan Amendment Act of 2026",
-   "status": "Legislative Meeting",
-   "date": "2026-11-10",
-   "introduced": "2026-03-06",
-   "sponsor": "Mendelson, Phil",
-   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0625",
-   "chamber": null,
-   "classification": [],
    "passed": false
   },
   {

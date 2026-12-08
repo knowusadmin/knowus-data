@@ -2,7 +2,7 @@
  "jurisdiction": "FL",
  "name": "Florida",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-08T01:45:05Z",
+ "generatedAt": "2026-12-08T06:23:31Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/fl/bills/",
  "bills": [
@@ -1052,6 +1052,20 @@
    "sponsor": "State Affairs Committee",
    "sponsorPid": null,
    "url": "https://flsenate.gov/Session/Bill/2026/4091/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "FL-2026-HB4085",
+   "number": "HB 4085",
+   "title": "Okeechobee Utility Authority, Okeechobee County",
+   "status": "Chapter No. 2026-219",
+   "date": "2026-07-01",
+   "introduced": "2026-01-09",
+   "sponsor": "Tuck",
+   "sponsorPid": "43356d29-3396-423e-9286-f7bd1e52ebde",
+   "url": "https://flsenate.gov/Session/Bill/2026/4085/ByCategory",
    "chamber": "House",
    "classification": [],
    "passed": true
