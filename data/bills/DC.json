@@ -2,7 +2,7 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-12-07T22:28:26Z",
+ "generatedAt": "2026-12-08T00:14:55Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
@@ -835,6 +835,22 @@
    "passed": false
   },
   {
+   "id": "DC-2025-B260834",
+   "number": "B 26-0834",
+   "title": "Reeves Center Surplus Declaration and Disposition Approval Act of 2026",
+   "status": "First Reading, CC",
+   "date": "2026-12-01",
+   "introduced": "2026-09-29",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0834",
+   "chamber": null,
+   "classification": [
+    "reading-1"
+   ],
+   "passed": false
+  },
+  {
    "id": "DC-2025-B260822",
    "number": "B 26-0822",
    "title": "Understanding the Cost of Housing Regulations Act of 2026",
@@ -1138,6 +1154,22 @@
    "sponsor": "Mendelson, Phil",
    "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0369",
+   "chamber": null,
+   "classification": [
+    "reading-3"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260361",
+   "number": "B 26-0361",
+   "title": "Shine Safely Act of 2025",
+   "status": "Final Reading",
+   "date": "2026-12-01",
+   "introduced": "2025-09-22",
+   "sponsor": "Lewis George, Janeese",
+   "sponsorPid": "4fc6d65b-d6d2-46d7-bdea-48b5458576ab",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0361",
    "chamber": null,
    "classification": [
     "reading-3"
@@ -1483,20 +1515,6 @@
    "sponsor": "Mendelson, Phil",
    "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0861",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260834",
-   "number": "B 26-0834",
-   "title": "Reeves Center Surplus Declaration and Disposition Approval Act of 2026",
-   "status": "Committee Mark-up of B26-0834 by the Facilities Committee",
-   "date": "2026-11-23",
-   "introduced": "2026-09-29",
-   "sponsor": "Mendelson, Phil",
-   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0834",
    "chamber": null,
    "classification": [],
    "passed": false
@@ -3467,19 +3485,6 @@
    "introduced": "2026-05-27",
    "sponsor": "Mendelson, Phil",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0697",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260361",
-   "number": "B 26-0361",
-   "title": "Shine Safely Act of 2025",
-   "status": "Committee Mark-up of B26-0361 by the Transportation and the Environment Committee",
-   "date": "2026-11-04",
-   "introduced": "2025-09-22",
-   "sponsor": "Lewis George, Janeese",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0361",
    "chamber": null,
    "classification": [],
    "passed": false
