@@ -1,11 +1,651 @@
 {
  "jurisdiction": "FL",
  "name": "Florida",
- "session": "2026 Regular Session",
- "generatedAt": "2026-12-06T10:40:31Z",
+ "session": "2027 Regular Session",
+ "generatedAt": "2026-12-08T01:45:05Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/fl/bills/",
  "bills": [
+  {
+   "id": "FL-2027-SB78",
+   "number": "SB 78",
+   "title": "Living Organ Donation",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Harrell",
+   "sponsorPid": "cd3ba8e7-7c51-444b-bff3-e0c29de30660",
+   "url": "https://flsenate.gov/Session/Bill/2027/78/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB76",
+   "number": "SB 76",
+   "title": "Designation of the State Birds",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Rodriguez",
+   "sponsorPid": "afd55a58-b8f6-4dd7-9d93-a2207b65e425",
+   "url": "https://flsenate.gov/Session/Bill/2027/76/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB74",
+   "number": "SB 74",
+   "title": "Assault and Battery of Public Safety Personnel",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Silvers",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/74/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB72",
+   "number": "SB 72",
+   "title": "Florida Indian River Lagoon Specialty License Plate",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Harrell",
+   "sponsorPid": "cd3ba8e7-7c51-444b-bff3-e0c29de30660",
+   "url": "https://flsenate.gov/Session/Bill/2027/72/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB70",
+   "number": "SB 70",
+   "title": "Specialty License Plates",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Arrington",
+   "sponsorPid": "e4a84025-e4fd-4d36-8e12-64bd9f61ed6d",
+   "url": "https://flsenate.gov/Session/Bill/2027/70/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB68",
+   "number": "SB 68",
+   "title": "Public Records and Meetings/Social Work Licensure Compact",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Harrell",
+   "sponsorPid": "cd3ba8e7-7c51-444b-bff3-e0c29de30660",
+   "url": "https://flsenate.gov/Session/Bill/2027/68/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB66",
+   "number": "SB 66",
+   "title": "Social Work Licensure Compact",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Harrell",
+   "sponsorPid": "cd3ba8e7-7c51-444b-bff3-e0c29de30660",
+   "url": "https://flsenate.gov/Session/Bill/2027/66/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB64",
+   "number": "SB 64",
+   "title": "Medicaid Providers",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Sharief",
+   "sponsorPid": "2af7bd80-7f71-4530-8d69-ee448bc32255",
+   "url": "https://flsenate.gov/Session/Bill/2027/64/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB62",
+   "number": "SB 62",
+   "title": "Commercial Motor Vehicle Lane Restrictions",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Sharief",
+   "sponsorPid": "2af7bd80-7f71-4530-8d69-ee448bc32255",
+   "url": "https://flsenate.gov/Session/Bill/2027/62/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB60",
+   "number": "SB 60",
+   "title": "Standards of Practice for End-of-life Care",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Sharief",
+   "sponsorPid": "2af7bd80-7f71-4530-8d69-ee448bc32255",
+   "url": "https://flsenate.gov/Session/Bill/2027/60/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB58",
+   "number": "SB 58",
+   "title": "Water and Wastewater Utility Cybersecurity",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Sharief",
+   "sponsorPid": "2af7bd80-7f71-4530-8d69-ee448bc32255",
+   "url": "https://flsenate.gov/Session/Bill/2027/58/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB56",
+   "number": "SB 56",
+   "title": "Treatment of Inmates",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Osgood",
+   "sponsorPid": "3194701f-dfa8-40e9-9081-56aa20c63f6e",
+   "url": "https://flsenate.gov/Session/Bill/2027/56/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB54",
+   "number": "SB 54",
+   "title": "Suicide Prevention for Active and Former Members of the United States Armed Forces, the National Guard, and their Reserve Components",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Sharief",
+   "sponsorPid": "2af7bd80-7f71-4530-8d69-ee448bc32255",
+   "url": "https://flsenate.gov/Session/Bill/2027/54/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB52",
+   "number": "SB 52",
+   "title": "Public Records/Injunctions for Protection Against Serious Violence by a Known Person",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Sharief",
+   "sponsorPid": "2af7bd80-7f71-4530-8d69-ee448bc32255",
+   "url": "https://flsenate.gov/Session/Bill/2027/52/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB50",
+   "number": "SB 50",
+   "title": "Injunctions for Protection",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Sharief",
+   "sponsorPid": "2af7bd80-7f71-4530-8d69-ee448bc32255",
+   "url": "https://flsenate.gov/Session/Bill/2027/50/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB48",
+   "number": "SB 48",
+   "title": "Impact of Perimenopause and Menopause on Women’s Health",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Sharief",
+   "sponsorPid": "2af7bd80-7f71-4530-8d69-ee448bc32255",
+   "url": "https://flsenate.gov/Session/Bill/2027/48/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB46",
+   "number": "SB 46",
+   "title": "Use of Substances Affecting Cognitive Function",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Sharief",
+   "sponsorPid": "2af7bd80-7f71-4530-8d69-ee448bc32255",
+   "url": "https://flsenate.gov/Session/Bill/2027/46/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB49",
+   "number": "HB 49",
+   "title": "Booking Officer Duties Related to Minor Children of Arrested Persons",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Woodson",
+   "sponsorPid": "5eb39c7e-3582-4269-a012-7a88c54623c9",
+   "url": "https://flsenate.gov/Session/Bill/2027/49/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB47",
+   "number": "HB 47",
+   "title": "Pub. Rec. and Meetings/Social Work Licensure Interstate Compact",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Hunschofsky",
+   "sponsorPid": "89d7d4d0-82e7-4535-bb79-3260a7b432b5",
+   "url": "https://flsenate.gov/Session/Bill/2027/47/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB45",
+   "number": "HB 45",
+   "title": "Social Work Licensure Interstate Compact",
+   "status": "Filed",
+   "date": "2026-12-07",
+   "introduced": "2026-12-07",
+   "sponsor": "Hunschofsky",
+   "sponsorPid": "89d7d4d0-82e7-4535-bb79-3260a7b432b5",
+   "url": "https://flsenate.gov/Session/Bill/2027/45/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB6503",
+   "number": "HB 6503",
+   "title": "Relief/Eugene Wyatt/Department of Legal Affairs",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Trabulsy",
+   "sponsorPid": "767d2aef-21ee-4b6d-b64b-ed9350abaa60",
+   "url": "https://flsenate.gov/Session/Bill/2027/6503/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB6501",
+   "number": "HB 6501",
+   "title": "Relief/Estate of Lisa-Maria Carter/University of South Florida",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Chaney",
+   "sponsorPid": "7d59a4fe-d0f1-43a8-93b4-bcd3b7fe5b4e",
+   "url": "https://flsenate.gov/Session/Bill/2027/6501/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB6003",
+   "number": "HB 6003",
+   "title": "Bump-fire Stocks",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Hawkins",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/6003/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB6001",
+   "number": "HB 6001",
+   "title": "Recovery of Damages for Medical Negligence Resulting in Death",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Trabulsy",
+   "sponsorPid": "767d2aef-21ee-4b6d-b64b-ed9350abaa60",
+   "url": "https://flsenate.gov/Session/Bill/2027/6001/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB43",
+   "number": "HB 43",
+   "title": "Adoption of Comprehensive Plan Amendments",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Hawkins",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/43/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB41",
+   "number": "HB 41",
+   "title": "Public Waters",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Gossett-Seidman",
+   "sponsorPid": "ab654947-84ed-4526-9b00-487642499106",
+   "url": "https://flsenate.gov/Session/Bill/2027/41/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB39",
+   "number": "HB 39",
+   "title": "Medicaid Eligibility for Medical Assistance and Related Services",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Fox",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/39/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB37",
+   "number": "HB 37",
+   "title": "Designation of the State Birds",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Mooney",
+   "sponsorPid": "d03b8661-852b-44ab-b7c2-aa3bf14acd39",
+   "url": "https://flsenate.gov/Session/Bill/2027/37/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB33",
+   "number": "HB 33",
+   "title": "Suits Against the Government",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "McFarland",
+   "sponsorPid": "741003ec-e46f-4ae8-a3af-ce2a2aba5cd4",
+   "url": "https://flsenate.gov/Session/Bill/2027/33/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB31",
+   "number": "HB 31",
+   "title": "Registration of Convicted Felons",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Grow",
+   "sponsorPid": "b65fb87d-0544-4058-8ad6-9cbd3622a330",
+   "url": "https://flsenate.gov/Session/Bill/2027/31/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB29",
+   "number": "HB 29",
+   "title": "Disability Provisions for Firefighters and Law Enforcement and Correctional Officers",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Sapp",
+   "sponsorPid": "09ff6379-dbcc-4aa2-bc70-0b2fa9fd69ec",
+   "url": "https://flsenate.gov/Session/Bill/2027/29/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB27",
+   "number": "HB 27",
+   "title": "Persons Designated as First Responders",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Alvarez",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/27/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB25",
+   "number": "HB 25",
+   "title": "Acupuncture",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Alvarez",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/25/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB23",
+   "number": "HB 23",
+   "title": "Tax Credits for Contributions to Assist Homebuyers",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Edmonds",
+   "sponsorPid": "bb2ae855-2e7a-4744-9271-a8ae1af89428",
+   "url": "https://flsenate.gov/Session/Bill/2027/23/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB21",
+   "number": "HB 21",
+   "title": "Parental Rights",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Kendall",
+   "sponsorPid": "e809e1f7-641f-47c7-8754-964f1ceae10d",
+   "url": "https://flsenate.gov/Session/Bill/2027/21/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB19",
+   "number": "HB 19",
+   "title": "Local Government Residential Occupancy Permitting Limits",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Alvarez",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/19/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB17",
+   "number": "HB 17",
+   "title": "Electric Motorcycles and Electric Bicycles",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Kendall",
+   "sponsorPid": "e809e1f7-641f-47c7-8754-964f1ceae10d",
+   "url": "https://flsenate.gov/Session/Bill/2027/17/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB15",
+   "number": "HB 15",
+   "title": "Coverage for Orthotics and Prosthetics Services",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Robinson",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/15/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB13",
+   "number": "HB 13",
+   "title": "Restoration of Voting Rights Database",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Robinson",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/13/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB11",
+   "number": "HB 11",
+   "title": "Postsurgical Recovery Homes",
+   "status": "Filed",
+   "date": "2026-12-04",
+   "introduced": "2026-12-04",
+   "sponsor": "Robinson",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/11/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "FL-2027-SB44",
    "number": "SB 44",
