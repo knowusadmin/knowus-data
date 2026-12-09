@@ -2,10 +2,298 @@
  "jurisdiction": "CA",
  "name": "California",
  "session": "2027-2028 Regular Session",
- "generatedAt": "2026-12-08T18:51:51Z",
+ "generatedAt": "2026-12-09T18:03:46Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ca/bills/",
  "bills": [
+  {
+   "id": "CA-2027-ACR4",
+   "number": "ACR 4",
+   "title": "Relative to redistricting.",
+   "status": "Introduced. To print.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-08",
+   "sponsor": "Belza",
+   "sponsorPid": null,
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280ACR4",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB60",
+   "number": "AB 60",
+   "title": "Employment: leave for reproductive loss.",
+   "status": "Introduced. To print.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-08",
+   "sponsor": "Michelle Rodriguez",
+   "sponsorPid": "c8e36b71-c739-4afb-b8e9-cbdd4d362693",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB60",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB58",
+   "number": "AB 58",
+   "title": "Wildlife: bird habitat: private lands incentive programs.",
+   "status": "Introduced. To print.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-08",
+   "sponsor": "Aguiar-Curry",
+   "sponsorPid": "434bcfb4-1279-40cc-916b-f89af5805a9c",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB58",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB54",
+   "number": "AB 54",
+   "title": "Public utilities.",
+   "status": "Introduced. To print.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-08",
+   "sponsor": "DeMaio",
+   "sponsorPid": "053d119b-847e-43bf-9a22-18b5f309067f",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB54",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB51",
+   "number": "AB 51",
+   "title": "Child welfare services.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Perea",
+   "sponsorPid": null,
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB51",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB50",
+   "number": "AB 50",
+   "title": "Housing Accountability Act.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Pellerin",
+   "sponsorPid": "2944d19a-c288-4f32-b6a0-72e35f48e570",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB50",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB5",
+   "number": "AB 5",
+   "title": "Sexually violent predators.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Hughes",
+   "sponsorPid": null,
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB5",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB49",
+   "number": "AB 49",
+   "title": "Vehicles: driver's license suspension and revocation.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Wilson",
+   "sponsorPid": "926d1337-0318-4c12-a291-178f10199b23",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB49",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB48",
+   "number": "AB 48",
+   "title": "Emergency alerts.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Calderon",
+   "sponsorPid": "ed58ae30-ffe5-4395-9353-141e4018cbe3",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB48",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB46",
+   "number": "AB 46",
+   "title": "County and city health officers: private detention facilities.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Carrillo",
+   "sponsorPid": "092bda0e-23a9-4d25-92a9-5808e996702b",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB46",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB41",
+   "number": "AB 41",
+   "title": "Countering Unmanned Aircraft Systems Task Force.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Calderon",
+   "sponsorPid": "ed58ae30-ffe5-4395-9353-141e4018cbe3",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB41",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB39",
+   "number": "AB 39",
+   "title": "The Public Safety Data Integrity and Accountability Act.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Haney",
+   "sponsorPid": "cc6eb833-e16b-472a-83ec-31e7df1b1cd9",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB39",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB34",
+   "number": "AB 34",
+   "title": "Electricity: public safety power shutoffs.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Addis",
+   "sponsorPid": "eddfcfb5-2d07-4e5b-81a0-88e5703dc0bb",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB34",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB33",
+   "number": "AB 33",
+   "title": "Elections officials: disqualification.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Pellerin",
+   "sponsorPid": "2944d19a-c288-4f32-b6a0-72e35f48e570",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB33",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB28",
+   "number": "AB 28",
+   "title": "Affordable health care coverage.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Bonta",
+   "sponsorPid": "a467d09d-289d-4e5a-a2af-a0ce20af14e1",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB28",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB25",
+   "number": "AB 25",
+   "title": "Worker data: prohibitions: artificial intelligence.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Ward",
+   "sponsorPid": "71590420-10d6-4deb-8d59-453256d625b6",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB25",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB2",
+   "number": "AB 2",
+   "title": "Medi-Cal: telehealth.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Aguiar-Curry",
+   "sponsorPid": "434bcfb4-1279-40cc-916b-f89af5805a9c",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB2",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB19",
+   "number": "AB 19",
+   "title": "California Indian Freedom Act.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Ramos",
+   "sponsorPid": "156660b1-4c3f-45e3-8384-53cda60d7ea5",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB19",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB12",
+   "number": "AB 12",
+   "title": "Data centers: moratorium.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Elward",
+   "sponsorPid": null,
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB12",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB10",
+   "number": "AB 10",
+   "title": "Electricity and natural gas: legislation imposing mandated programs and requirements: third-party review.",
+   "status": "From printer. May be heard in committee January 7.",
+   "date": "2026-12-08",
+   "introduced": "2026-12-07",
+   "sponsor": "Blanca Pacheco",
+   "sponsorPid": "f2ba8154-6bf3-4e5e-af05-9412e2a189f2",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB10",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
   {
    "id": "CA-2027-SR4",
    "number": "SR 4",
@@ -89,38 +377,6 @@
    "passed": false
   },
   {
-   "id": "CA-2027-AB49",
-   "number": "AB 49",
-   "title": "Vehicles: driver's license suspension and revocation.",
-   "status": "Read first time. To print.",
-   "date": "2026-12-07",
-   "introduced": "2026-12-07",
-   "sponsor": "Wilson",
-   "sponsorPid": "926d1337-0318-4c12-a291-178f10199b23",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB49",
-   "chamber": "House",
-   "classification": [
-    "reading-1"
-   ],
-   "passed": false
-  },
-  {
-   "id": "CA-2027-AB46",
-   "number": "AB 46",
-   "title": "County and city health officers: private detention facilities.",
-   "status": "Read first time. To print.",
-   "date": "2026-12-07",
-   "introduced": "2026-12-07",
-   "sponsor": "Carrillo",
-   "sponsorPid": "092bda0e-23a9-4d25-92a9-5808e996702b",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB46",
-   "chamber": "House",
-   "classification": [
-    "reading-1"
-   ],
-   "passed": false
-  },
-  {
    "id": "CA-2027-AB44",
    "number": "AB 44",
    "title": "Workplace artificial intelligence tools.",
@@ -185,38 +441,6 @@
    "passed": false
   },
   {
-   "id": "CA-2027-AB34",
-   "number": "AB 34",
-   "title": "Electricity: public safety power shutoffs.",
-   "status": "Read first time. To print.",
-   "date": "2026-12-07",
-   "introduced": "2026-12-07",
-   "sponsor": "Addis",
-   "sponsorPid": "eddfcfb5-2d07-4e5b-81a0-88e5703dc0bb",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB34",
-   "chamber": "House",
-   "classification": [
-    "reading-1"
-   ],
-   "passed": false
-  },
-  {
-   "id": "CA-2027-AB33",
-   "number": "AB 33",
-   "title": "Elections officials: disqualification.",
-   "status": "Read first time. To print.",
-   "date": "2026-12-07",
-   "introduced": "2026-12-07",
-   "sponsor": "Pellerin",
-   "sponsorPid": "2944d19a-c288-4f32-b6a0-72e35f48e570",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB33",
-   "chamber": "House",
-   "classification": [
-    "reading-1"
-   ],
-   "passed": false
-  },
-  {
    "id": "CA-2027-AB32",
    "number": "AB 32",
    "title": "Chiquita Canyon Landfill disaster.",
@@ -274,22 +498,6 @@
    "sponsor": "Ramos",
    "sponsorPid": "156660b1-4c3f-45e3-8384-53cda60d7ea5",
    "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB20",
-   "chamber": "House",
-   "classification": [
-    "reading-1"
-   ],
-   "passed": false
-  },
-  {
-   "id": "CA-2027-AB19",
-   "number": "AB 19",
-   "title": "California Indian Freedom Act.",
-   "status": "Read first time. To print.",
-   "date": "2026-12-07",
-   "introduced": "2026-12-07",
-   "sponsor": "Ramos",
-   "sponsorPid": "156660b1-4c3f-45e3-8384-53cda60d7ea5",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB19",
    "chamber": "House",
    "classification": [
     "reading-1"
