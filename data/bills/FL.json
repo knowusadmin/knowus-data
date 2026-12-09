@@ -2,10 +2,26 @@
  "jurisdiction": "FL",
  "name": "Florida",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-08T06:23:31Z",
+ "generatedAt": "2026-12-09T04:10:48Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/fl/bills/",
  "bills": [
+  {
+   "id": "FL-2027-SB80",
+   "number": "SB 80",
+   "title": "Recovery of Damages for Claims of Medical Negligence",
+   "status": "Filed",
+   "date": "2026-12-08",
+   "introduced": "2026-12-08",
+   "sponsor": "Yarborough",
+   "sponsorPid": "f1eda85d-37f2-4475-a318-8278a11c9466",
+   "url": "https://flsenate.gov/Session/Bill/2027/80/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "FL-2027-SB78",
    "number": "SB 78",
