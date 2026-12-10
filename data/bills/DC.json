@@ -2,7 +2,7 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-12-09T04:10:36Z",
+ "generatedAt": "2026-12-10T07:44:36Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
@@ -52,6 +52,20 @@
    "classification": [
     "referral-committee"
    ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-CER260276",
+   "number": "CER 26-0276",
+   "title": "Heather Moran Recognition Resolution of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-15",
+   "introduced": "2026-12-09",
+   "sponsor": "Silverman, Elissa",
+   "sponsorPid": "438f747e-7345-47f9-ba1b-bb20c8844383",
+   "url": "https://lims.dccouncil.gov/Legislation/CER26-0276",
+   "chamber": null,
+   "classification": [],
    "passed": false
   },
   {
@@ -202,6 +216,34 @@
    "passed": true
   },
   {
+   "id": "DC-2025-B260698",
+   "number": "B 26-0698",
+   "title": "Malcolm X Elementary School Designation Act of 2026",
+   "status": "Returned from Mayor",
+   "date": "2026-12-08",
+   "introduced": "2026-05-28",
+   "sponsor": "White, Trayon Sr.",
+   "sponsorPid": "8c48b12b-59a2-41bb-96c5-fc3b367637aa",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0698",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260689",
+   "number": "B 26-0689",
+   "title": "Closing of a Portion of a Public Alley in Square 785, S.O. 21-03369, Act of 2026",
+   "status": "Returned from Mayor",
+   "date": "2026-12-08",
+   "introduced": "2026-05-11",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0689",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
    "id": "DC-2025-B260589",
    "number": "B 26-0589",
    "title": "William Brockenberry Way Designation Act of 2026",
@@ -310,6 +352,20 @@
     "receipt"
    ],
    "passed": false
+  },
+  {
+   "id": "DC-2025-B260012",
+   "number": "B 26-0012",
+   "title": "Dolores Tucker Middle School Designation Act of 2025 (now known as \"Alma W. Thomas Middle School Designation Act of 2026\")",
+   "status": "Returned from Mayor",
+   "date": "2026-12-08",
+   "introduced": "2025-01-03",
+   "sponsor": "Nadeau, Brianne K.",
+   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0012",
+   "chamber": null,
+   "classification": [],
+   "passed": true
   },
   {
    "id": "DC-2025-B260768",
@@ -1522,40 +1578,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260698",
-   "number": "B 26-0698",
-   "title": "Malcolm X Elementary School Designation Act of 2026",
-   "status": "Transmitted to Mayor, Response Due on Dec 09, 2026",
-   "date": "2026-11-24",
-   "introduced": "2026-05-28",
-   "sponsor": "White, Trayon Sr.",
-   "sponsorPid": "8c48b12b-59a2-41bb-96c5-fc3b367637aa",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0698",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260689",
-   "number": "B 26-0689",
-   "title": "Closing of a Portion of a Public Alley in Square 785, S.O. 21-03369, Act of 2026",
-   "status": "Transmitted to Mayor, Response Due on Dec 09, 2026",
-   "date": "2026-11-24",
-   "introduced": "2026-05-11",
-   "sponsor": "Mendelson, Phil",
-   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0689",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
-   ],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260624",
    "number": "B 26-0624",
    "title": "Elizabeth M. Goodman Health School Redesignation Act of 2026",
@@ -1565,23 +1587,6 @@
    "sponsor": "Lewis George, Janeese",
    "sponsorPid": "4fc6d65b-d6d2-46d7-bdea-48b5458576ab",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0624",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260012",
-   "number": "B 26-0012",
-   "title": "Dolores Tucker Middle School Designation Act of 2025 (now known as \"Alma W. Thomas Middle School Designation Act of 2026\")",
-   "status": "Transmitted to Mayor, Response Due on Dec 09, 2026",
-   "date": "2026-11-24",
-   "introduced": "2025-01-03",
-   "sponsor": "Nadeau, Brianne K.",
-   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0012",
    "chamber": null,
    "classification": [
     "executive-receipt",

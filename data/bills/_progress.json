@@ -1,58 +1,4 @@
 {
- "FL": {
-  "started": "2026-12-09T04:10:36Z",
-  "pages": 1,
-  "max_page": 1258,
-  "requests": 1
- },
- "GA": {
-  "started": "2026-12-09T04:10:48Z",
-  "pages": 1,
-  "max_page": 1702,
-  "requests": 1
- },
- "HI": {
-  "started": "2026-12-09T04:10:53Z",
-  "pages": 1,
-  "max_page": 2658,
-  "requests": 1
- },
- "ID": {
-  "started": "2026-12-09T04:10:55Z",
-  "pages": 1,
-  "max_page": 342,
-  "requests": 1
- },
- "IN": {
-  "started": "2026-12-09T04:11:01Z",
-  "pages": 1,
-  "max_page": 626,
-  "requests": 1
- },
- "IA": {
-  "started": "2026-12-09T04:11:08Z",
-  "pages": 1,
-  "max_page": 923,
-  "requests": 1
- },
- "KS": {
-  "started": "2026-12-09T04:11:14Z",
-  "pages": 1,
-  "max_page": 371,
-  "requests": 1
- },
- "KY": {
-  "started": "2026-12-09T04:11:20Z",
-  "pages": 1,
-  "max_page": 754,
-  "requests": 1
- },
- "LA": {
-  "started": "2026-12-09T04:11:27Z",
-  "pages": 0,
-  "max_page": null,
-  "requests": 0
- },
  "_sessions": {
   "started": "2026-12-09T18:03:14Z",
   "names": {
@@ -5203,6 +5149,54 @@
  },
  "DC": {
   "started": "2026-12-09T18:04:05Z",
+  "pages": 1,
+  "max_page": 745,
+  "requests": 1
+ },
+ "FL": {
+  "started": "2026-12-10T07:44:36Z",
+  "pages": 1,
+  "max_page": 1258,
+  "requests": 1
+ },
+ "GA": {
+  "started": "2026-12-10T07:44:41Z",
+  "pages": 1,
+  "max_page": 1702,
+  "requests": 1
+ },
+ "HI": {
+  "started": "2026-12-10T07:44:51Z",
+  "pages": 1,
+  "max_page": 2658,
+  "requests": 1
+ },
+ "ID": {
+  "started": "2026-12-10T07:44:55Z",
+  "pages": 1,
+  "max_page": 342,
+  "requests": 1
+ },
+ "IN": {
+  "started": "2026-12-10T07:45:05Z",
+  "pages": 1,
+  "max_page": 626,
+  "requests": 1
+ },
+ "IA": {
+  "started": "2026-12-10T07:45:14Z",
+  "pages": 1,
+  "max_page": 923,
+  "requests": 1
+ },
+ "KS": {
+  "started": "2026-12-10T07:45:22Z",
+  "pages": 1,
+  "max_page": 371,
+  "requests": 1
+ },
+ "KY": {
+  "started": "2026-12-10T07:45:23Z",
   "pages": 0,
   "max_page": null,
   "requests": 0

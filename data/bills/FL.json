@@ -2,10 +2,26 @@
  "jurisdiction": "FL",
  "name": "Florida",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-09T04:10:48Z",
+ "generatedAt": "2026-12-10T07:44:41Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/fl/bills/",
  "bills": [
+  {
+   "id": "FL-2027-HB51",
+   "number": "HB 51",
+   "title": "Local Government Infrastructure Surtax",
+   "status": "Filed",
+   "date": "2026-12-09",
+   "introduced": "2026-12-09",
+   "sponsor": "Aman",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/51/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "FL-2027-SB80",
    "number": "SB 80",
