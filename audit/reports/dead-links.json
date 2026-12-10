@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T03:36:53.168Z",
+ "updated": "2026-12-10T23:30:57.569Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 28,
+ "count": 30,
  "links": [
   {
    "url": "https://www.janjonesforgeorgia.com/",
@@ -53,10 +53,24 @@
    "lastSeen": "2026-12-10"
   },
   {
+   "url": "https://www.perryia.org/mayor--council.html",
+   "status": 404,
+   "route": "#/s/IA/local/19049/p62355",
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10"
+  },
+  {
    "url": "https://www.cambridge.id.gov/mayor-city-council",
    "status": 404,
    "route": "#/s/ID/local/16087/p12520",
    "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-10"
+  },
+  {
+   "url": "http://madison-in.gov/",
+   "status": 500,
+   "route": "#/s/IN/local/18077/p45990",
+   "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-10"
   },
   {
