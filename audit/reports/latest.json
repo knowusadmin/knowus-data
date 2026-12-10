@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-09T12:04:52.415Z",
+ "generatedAt": "2026-12-10T03:43:39.047Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/48296523555",
- "pagesChecked": 838,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/48465552450",
+ "pagesChecked": 872,
  "longestShardSeconds": 399,
  "shardsMissing": [],
  "counts": {
   "high": 3,
-  "medium": 5,
-  "low": 31
+  "medium": 4,
+  "low": 32
  },
  "coverage": {
-  "contact-box links checked": 210,
-  "source links checked": 5546,
-  "pages with AI text checked": 546,
-  "taps tested": 774,
+  "contact-box links checked": 310,
+  "source links checked": 5970,
+  "pages with AI text checked": 578,
+  "taps tested": 838,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -29,9 +29,9 @@
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 18,
-  "cities": 12,
-  "state legislators (from city pages)": 24,
+  "local officials": 46,
+  "cities": 14,
+  "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
   "constitution pages": 70,
   "declaration": 2,
@@ -39,24 +39,24 @@
   "learn/role pages": 16,
   "bills": 24,
   "exec orders": 10,
-  "full profiles scanned": 150,
+  "full profiles scanned": 151,
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 160,
-  "last good hourly refresh (hours ago)": 7.8,
-  "bills index age (hours)": 8,
+  "officials data age (hours)": 175,
+  "last good hourly refresh (hours ago)": 9.5,
+  "bills index age (hours)": 10,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28749,
-  "links the app already labels \"Website currently down\"": 797,
-  "outbound links checked": 226,
-  "dead links on the running list": 27,
-  "outbound links OK": 177,
-  "outbound links refused bots (401/403/429, not counted as broken)": 18,
+  "outbound links known": 28695,
+  "links the app already labels \"Website currently down\"": 916,
+  "outbound links checked": 227,
+  "dead links on the running list": 28,
+  "outbound links OK": 176,
+  "outbound links refused bots (401/403/429, not counted as broken)": 17,
   "cited sources checked": 218301,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 11:57 AM",
+ "appStatusLine": "Live data · checked 3:36 AM",
  "issues": [
   {
    "severity": "high",
@@ -72,7 +72,7 @@
    "type": "Hourly refresh failing",
    "route": "(GitHub Actions)",
    "element": "refresh.yml",
-   "error": "Last successful run was 8 hours ago",
+   "error": "Last successful run was 10 hours ago",
    "viewports": [],
    "screenshot": null
   },
@@ -81,7 +81,7 @@
    "type": "Stale data",
    "route": "#/",
    "element": "officials-meta.json checkedAt 2026-12-02T20:24:44.774Z",
-   "error": "The app's \"Updated\" time is 160 hours old (limit 48)",
+   "error": "The app's \"Updated\" time is 175 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
@@ -122,18 +122,6 @@
    "screenshot": null
   },
   {
-   "severity": "medium",
-   "type": "Local tab empty",
-   "route": "#/s/HI/local/15005",
-   "element": "",
-   "error": "County shows no cities or towns",
-   "viewports": [
-    360,
-    390
-   ],
-   "screenshot": null
-  },
-  {
    "severity": "low",
    "type": "Console error",
    "route": "(start)",
@@ -142,17 +130,6 @@
    "viewports": [
     360,
     390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Console error",
-   "route": "(start)",
-   "element": "",
-   "error": "Framing 'https://www.google.com/' violates the following report-only Content Security Policy directive: \"frame-ancestors 'self'\". The violation has been logged, but no further action has been taken.",
-   "viewports": [
-    360
    ],
    "screenshot": null
   },
@@ -170,20 +147,9 @@
   },
   {
    "severity": "low",
-   "type": "Failed network request",
-   "route": "(start)",
-   "element": "https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d",
-   "error": "net::ERR_BLOCKED_BY_ORB",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/NJ/local/34025/p74540",
-   "element": "https://www.unionbeachnj.gov/ubnj/Administration/Mayor%20and%20Borough%20Council/",
+   "route": "#/s/AR/local/05099/p10480",
+   "element": "https://calearkansas.gov/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -191,8 +157,35 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/VT/local/50001/t00100325",
-   "element": "https://www.addisonvt.net/",
+   "route": "#/s/IA/local/19141/p61905",
+   "element": "https://cityofpaullina.com/",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/NJ/local/34025/p02110",
+   "element": "https://www.ahnj.com/ahnj/Government/Mayor%27s%20Office/",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/NY/local/36013/p25164",
+   "element": "https://www.falconerny.gov/government/",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/PA/local/42047/t04738368",
+   "element": "http://www.jonestownship.com",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -281,18 +274,18 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/KY/local/21121",
-   "element": "https://knoxfiscalcourt.com/",
-   "error": "No answer within 20 s",
+   "route": "#/s/MO/local/29099/p17632",
+   "element": "https://www.crystalcitymo.gov/city-council",
+   "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
   },
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/MO/local/29099/p17632",
-   "element": "https://www.crystalcitymo.gov/city-council",
-   "error": "HTTP 404",
+   "route": "#/s/ND/local/38095",
+   "element": "http://townercountynd.com",
+   "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
   },
@@ -335,6 +328,15 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/OH/local/39135/p24234",
+   "element": "http://www.eatonoh.org/",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/PA/local/42011/t01165320",
    "element": "http://www.co.berks.pa.us/Muni/robeson/Pages/",
    "error": "HTTP 404",
@@ -347,15 +349,6 @@
    "route": "#/s/PA/local/42017/t01749120",
    "element": "http://www.middletownbucks.org",
    "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/PA/local/42091/t09127280",
-   "element": "http://www.franconiatownship.org",
-   "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
   },
@@ -429,189 +422,196 @@
    "status": 404,
    "route": "#/p/p117/positions",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.gasupreme.us/02-27-2025-nels-peterson-to-become-new-chief-justice/",
    "status": 404,
    "route": "#/p/p120/positions",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.englewoodco.gov/government/city-council",
    "status": 404,
    "route": "#/s/CO/local/08005/p24785",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://townofdinosaur.colorado.gov/divisions/town-council",
    "status": 502,
    "route": "#/s/CO/local/08081/p20495",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.jasperfl.gov/blank-2-1-1-3-2",
    "status": 404,
    "route": "#/s/FL/local/12047/p35375",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.jasperfl.gov/",
    "status": 404,
    "route": "#/s/FL/local/12047/p35375",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials",
    "status": 404,
    "route": "#/s/FL/local/12086/p49450",
    "firstSeen": "2026-11-29",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.cambridge.id.gov/mayor-city-council",
    "status": 404,
    "route": "#/s/ID/local/16087/p12520",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://cityofcliftonkansas.com/city-business",
    "status": 404,
    "route": "#/s/KS/local/20027/p14200",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.lansingks.org/m/newsflash/home/detail/100",
    "status": 404,
    "route": "#/s/KS/local/20103/p38650",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397",
    "status": 404,
    "route": "#/s/MD/local/24031",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.crystalcitymo.gov/city-council",
    "status": 404,
    "route": "#/s/MO/local/29099/p17632",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.cityofstjohn.org/government/city-council/",
    "status": 404,
    "route": "#/s/MO/local/29189/p64478",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.tenaflynj.gov/m/newsflash/home/detail/791",
    "status": 404,
    "route": "#/s/NJ/local/34003/p72420",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.amityville.gov/m/newsflash/home/detail/323",
    "status": 404,
    "route": "#/s/NY/local/36103/p02044",
    "firstSeen": "2026-11-29",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.villageofossiningny.gov/environmental-advisory-council",
    "status": 404,
    "route": "#/s/NY/local/36119/p55530",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "http://www.camdentwp.us/about-kipton-village",
    "status": 404,
    "route": "#/s/OH/local/39093/p40544",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "http://www.vil.saint-henry.oh.us",
    "status": 404,
    "route": "#/s/OH/local/39107/p69540",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
+  },
+  {
+   "url": "http://www.eatonoh.org/",
+   "status": 404,
+   "route": "#/s/OH/local/39135/p24234",
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "http://www.co.berks.pa.us/Muni/robeson/Pages/",
    "status": 404,
    "route": "#/s/PA/local/42011/t01165320",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "http://www.middletownbucks.org",
    "status": 404,
    "route": "#/s/PA/local/42017/t01749120",
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.cityofyankton.org/departments/city-commission/boards-and-committees",
    "status": 404,
    "route": "#/s/SD/local/46135/p73060",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "http://townofburnstn.net/admin.html",
    "status": 404,
    "route": "#/s/TN/local/47043/p09880",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.spartatn.gov/board-mayor-aldermen",
    "status": 404,
    "route": "#/s/TN/local/47185/p70180",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.mountaincitytx.gov/contact_0",
    "status": 404,
    "route": "#/s/TX/local/48209/p49600",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "http://www.electratexas.org/",
    "status": 404,
    "route": "#/s/TX/local/48485/p22984",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "url": "https://www.mercerisland.gov/citycouncil",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   }
  ]
 }

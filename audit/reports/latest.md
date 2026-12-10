@@ -1,6 +1,6 @@
-# KnowUS site audit — 2026-12-09 12:04 UTC
+# KnowUS site audit — 2026-12-10 03:43 UTC
 
-**3 high · 5 medium · 31 low** — 838 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/48296523555) (screenshots are in the run's artifacts)
+**3 high · 4 medium · 32 low** — 872 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/48465552450) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
@@ -16,15 +16,15 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `(GitHub Actions)` | refresh.yml | Last successful run was 8 hours ago | — |  |
+| `(GitHub Actions)` | refresh.yml | Last successful run was 10 hours ago | — |  |
 
 ### Stale data — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/` | officials-meta.json checkedAt 2026-12-02T20:24:44.774Z | The app's "Updated" time is 160 hours old (limit 48) | — |  |
+| `#/` | officials-meta.json checkedAt 2026-12-02T20:24:44.774Z | The app's "Updated" time is 175 hours old (limit 48) | — |  |
 
-## Medium (5)
+## Medium (4)
 
 ### Broken source link — 4
 
@@ -35,34 +35,29 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/MO/local/29189/p64478` | https://www.cityofstjohn.org/government/city-council/ | HTTP 404 | — |  |
 | `#/s/NY/local/36119/p55530` | https://www.villageofossiningny.gov/environmental-advisory-council | HTTP 404 | — |  |
 
-### Local tab empty — 1
+## Low (32)
 
-| Route | Element | Problem | Width | Screenshot |
-|---|---|---|---|---|
-| `#/s/HI/local/15005` |  | County shows no cities or towns | 360/390 |  |
-
-## Low (31)
-
-### Console error — 2
+### Console error — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `(start)` |  | requestStorageAccess: Permission denied. | 360/390 |  |
-| `(start)` |  | Framing 'https://www.google.com/' violates the following report-only Content Security Policy directive: "frame-ancestors 'self'". The violation has been logged, but no further action has been taken. | 360 |  |
 
-### Failed network request — 2
+### Failed network request — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
-| `(start)` | https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d | net::ERR_BLOCKED_BY_ORB | 360 |  |
 
-### Source link unreachable — 2
+### Source link unreachable — 5
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/NJ/local/34025/p74540` | https://www.unionbeachnj.gov/ubnj/Administration/Mayor%20and%20Borough%20Council/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/VT/local/50001/t00100325` | https://www.addisonvt.net/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/AR/local/05099/p10480` | https://calearkansas.gov/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/IA/local/19141/p61905` | https://cityofpaullina.com/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/NJ/local/34025/p02110` | https://www.ahnj.com/ahnj/Government/Mayor%27s%20Office/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/NY/local/36013/p25164` | https://www.falconerny.gov/government/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/PA/local/42047/t04738368` | http://www.jonestownship.com | No answer within 20 s (may block automated checks) | — |  |
 
 ### Website down (app shows "Website currently down") — 25
 
@@ -77,15 +72,15 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/FL/local/12086/p49450` | https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials | HTTP 404 | — |  |
 | `#/s/ID/local/16087/p12520` | https://www.cambridge.id.gov/mayor-city-council | HTTP 404 | — |  |
 | `#/s/KS/local/20103/p38650` | https://www.lansingks.org/m/newsflash/home/detail/100 | HTTP 404 | — |  |
-| `#/s/KY/local/21121` | https://knoxfiscalcourt.com/ | No answer within 20 s | — |  |
 | `#/s/MO/local/29099/p17632` | https://www.crystalcitymo.gov/city-council | HTTP 404 | — |  |
+| `#/s/ND/local/38095` | http://townercountynd.com | No answer within 20 s | — |  |
 | `#/s/NJ/local/34003/p72420` | https://www.tenaflynj.gov/m/newsflash/home/detail/791 | HTTP 404 | — |  |
 | `#/s/NY/local/36103/p02044` | https://www.amityville.gov/m/newsflash/home/detail/323 | HTTP 404 | — |  |
 | `#/s/OH/local/39093/p40544` | http://www.camdentwp.us/about-kipton-village | HTTP 404 | — |  |
 | `#/s/OH/local/39107/p69540` | http://www.vil.saint-henry.oh.us | HTTP 404 | — |  |
+| `#/s/OH/local/39135/p24234` | http://www.eatonoh.org/ | HTTP 404 | — |  |
 | `#/s/PA/local/42011/t01165320` | http://www.co.berks.pa.us/Muni/robeson/Pages/ | HTTP 404 | — |  |
 | `#/s/PA/local/42017/t01749120` | http://www.middletownbucks.org | HTTP 404 | — |  |
-| `#/s/PA/local/42091/t09127280` | http://www.franconiatownship.org | No answer within 20 s | — |  |
 | `#/s/SD/local/46135/p73060` | https://www.cityofyankton.org/departments/city-commission/boards-and-committees | HTTP 404 | — |  |
 | `#/s/TN/local/47043/p09880` | http://townofburnstn.net/admin.html | HTTP 404 | — |  |
 | `#/s/TN/local/47185/p70180` | https://www.spartatn.gov/board-mayor-aldermen | HTTP 404 | — |  |
@@ -94,7 +89,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/WA/local/53033/p45005` | https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit | HTTP 404 | — |  |
 | `#/s/WA/local/53033/p45005` | https://www.mercerisland.gov/citycouncil | HTTP 404 | — |  |
 
-## Dead source links on the running list (27)
+## Dead source links on the running list (28)
 
 Every link here answered 404/410 or a server error; each run re-checks them and drops the ones that work again. Full list: `audit/reports/dead-links.json`.
 
@@ -116,6 +111,7 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/NY/local/36119/p55530` → https://www.villageofossiningny.gov/environmental-advisory-council (HTTP 404, since 2026-12-07)
 - `#/s/OH/local/39093/p40544` → http://www.camdentwp.us/about-kipton-village (HTTP 404, since 2026-11-23)
 - `#/s/OH/local/39107/p69540` → http://www.vil.saint-henry.oh.us (HTTP 404, since 2026-11-21)
+- `#/s/OH/local/39135/p24234` → http://www.eatonoh.org/ (HTTP 404, since 2026-12-10)
 - `#/s/PA/local/42011/t01165320` → http://www.co.berks.pa.us/Muni/robeson/Pages/ (HTTP 404, since 2026-11-24)
 - `#/s/PA/local/42017/t01749120` → http://www.middletownbucks.org (HTTP 404, since 2026-11-11)
 - `#/s/SD/local/46135/p73060` → https://www.cityofyankton.org/departments/city-commission/boards-and-committees (HTTP 404, since 2026-12-04)
@@ -128,10 +124,10 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 
 ## What was covered
 
-- contact-box links checked: 210
-- source links checked: 5546
-- pages with AI text checked: 546
-- taps tested: 774
+- contact-box links checked: 310
+- source links checked: 5970
+- pages with AI text checked: 578
+- taps tested: 838
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -146,9 +142,9 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 18
-- cities: 12
-- state legislators (from city pages): 24
+- local officials: 46
+- cities: 14
+- state legislators (from city pages): 28
 - sign-in screen checked: 2
 - constitution pages: 70
 - declaration: 2
@@ -156,22 +152,22 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - learn/role pages: 16
 - bills: 24
 - exec orders: 10
-- full profiles scanned: 150
+- full profiles scanned: 151
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 328
-- officials data age (hours): 160
-- last good hourly refresh (hours ago): 7.8
-- bills index age (hours): 8
+- officials data age (hours): 175
+- last good hourly refresh (hours ago): 9.5
+- bills index age (hours): 10
 - dead links dropped (no longer in the app): 0
-- outbound links known: 28749
-- links the app already labels "Website currently down": 797
-- outbound links checked: 226
-- dead links on the running list: 27
-- outbound links OK: 177
-- outbound links refused bots (401/403/429, not counted as broken): 18
+- outbound links known: 28695
+- links the app already labels "Website currently down": 916
+- outbound links checked: 227
+- dead links on the running list: 28
+- outbound links OK: 176
+- outbound links refused bots (401/403/429, not counted as broken): 17
 - cited sources checked: 218301
 - banned citations: 1
-- app status line: "Live data · checked 11:57 AM"
+- app status line: "Live data · checked 3:36 AM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_
