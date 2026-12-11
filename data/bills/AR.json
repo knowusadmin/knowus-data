@@ -2,10 +2,42 @@
  "jurisdiction": "AR",
  "name": "Arkansas",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-08T18:51:45Z",
+ "generatedAt": "2026-12-11T01:41:42Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ar/bills/",
  "bills": [
+  {
+   "id": "AR-2027-HB1023",
+   "number": "HB 1023",
+   "title": "TO REQUIRE SECURE STORAGE AT THE STATE CAPITOL BUILDING AND MULTI-AGENCY COMPLEX BUILDING FOR PERSONS PROHIBITED FROM CARRYING A FIREARM INTO THOSE BUILDINGS.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "C. Fite",
+   "sponsorPid": null,
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1023&ddBienniumSession=2027%2F2027R",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AR-2027-HB1022",
+   "number": "HB 1022",
+   "title": "TO AMEND THE LAW CONCERNING PROPERTY TAXES; TO EXEMPT CERTAIN PROPERTY FROM TAXATION; AND TO EXEMPT THE HOMESTEAD OF PERSONS AGED SIXTY-FIVE OR OLDER FROM PROPERTY TAX IN CERTAIN CIRCUMSTANCES.",
+   "status": "Filed",
+   "date": "2026-12-09",
+   "introduced": "2026-12-09",
+   "sponsor": "Steimel",
+   "sponsorPid": "9d4e09cb-8d9f-4c8c-a8df-481af146436d",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1022&ddBienniumSession=2027%2F2027R",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
   {
    "id": "AR-2027-HB1021",
    "number": "HB 1021",
