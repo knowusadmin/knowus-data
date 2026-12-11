@@ -2,10 +2,74 @@
  "jurisdiction": "FL",
  "name": "Florida",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-10T07:44:41Z",
+ "generatedAt": "2026-12-11T18:23:59Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/fl/bills/",
  "bills": [
+  {
+   "id": "FL-2027-SB86",
+   "number": "SB 86",
+   "title": "Relief of Michelle F. Meikle and of Z.M. by the North Broward Hospital District",
+   "status": "Filed",
+   "date": "2026-12-11",
+   "introduced": "2026-12-11",
+   "sponsor": "Book",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/86/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB84",
+   "number": "SB 84",
+   "title": "Relief of the Estate of Michael Keen by the Hillsborough County Sheriff’s Office",
+   "status": "Filed",
+   "date": "2026-12-11",
+   "introduced": "2026-12-11",
+   "sponsor": "Book",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/84/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB82",
+   "number": "SB 82",
+   "title": "Registration of Convicted Felons",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "McClain",
+   "sponsorPid": "5844fc0a-b2d2-4a09-baa7-6774e684326a",
+   "url": "https://flsenate.gov/Session/Bill/2027/82/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB53",
+   "number": "HB 53",
+   "title": "Impact of Perimenopause and Menopause on Women's Health",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Dunkley",
+   "sponsorPid": "314f9b75-2167-4b73-b7b8-9c7dee31aaee",
+   "url": "https://flsenate.gov/Session/Bill/2027/53/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "FL-2027-HB51",
    "number": "HB 51",
