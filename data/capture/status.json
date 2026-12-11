@@ -1,5 +1,5 @@
 {
- "last": "2026-12-10T01:45:20Z",
+ "last": "2026-12-11T04:46:10Z",
  "runs": [
   {
    "at": "2026-11-11T01:49:35Z",
@@ -958,73 +958,131 @@
    "state": "TX",
    "upload": "nothing new",
    "walled": []
+  },
+  {
+   "at": "2026-12-11T04:46:10Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T2",
+   "election": "2026-12-12",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [
+    "LA SOS Voter Portal sample ballot (statewide, by voter or by parish/precinct)"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 1,
+   "state": "LA",
+   "upload": "nothing new",
+   "walled": []
+  },
+  {
+   "at": "2026-12-11T04:46:10Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T2",
+   "election": "2026-12-12",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [
+    "TX SOS 2026 sample ballot form / election advisories"
+   ],
+   "needsPage": [
+    "Dallas: Full sample ballot (countywide) + per-style PDFs on Clarity Connect: the registered page is for another election",
+    "Hidalgo: Sample Ballots 2026 General Election (DocumentCenter PDFs) + lookup: the registered page is for another election"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 3,
+   "state": "TX",
+   "upload": "nothing new",
+   "walled": []
+  },
+  {
+   "at": "2026-12-11T04:46:10Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T30",
+   "election": "2027-01-09",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [
+    "LA SOS Voter Portal sample ballot (statewide, by voter or by parish/precinct)"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 1,
+   "state": "LA",
+   "upload": "nothing new",
+   "walled": []
   }
  ],
- "today": "2026-12-09",
+ "today": "2026-12-10",
  "upcoming": [
   {
    "date": "2027-01-02",
-   "daysLeft": 24,
+   "daysLeft": 23,
    "name": "Ellendale Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-11",
-   "daysLeft": 33,
+   "daysLeft": 32,
    "name": "Magnolia Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-16",
-   "daysLeft": 38,
+   "daysLeft": 37,
    "name": "Greenwood Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 59,
+   "daysLeft": 58,
    "name": "Frankford Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 55,
+   "daysLeft": 54,
    "name": "City of Naples Special Election election (Collier County)",
    "state": "FL"
   },
   {
    "date": "2026-12-12",
-   "daysLeft": 3,
+   "daysLeft": 2,
    "name": "Open U.S. Representative General / Open General / Special Primary (SD 14)",
    "state": "LA"
   },
   {
    "date": "2027-01-09",
-   "daysLeft": 31,
+   "daysLeft": 30,
    "name": "Special General — State Senate District 14",
    "state": "LA"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 59,
+   "daysLeft": 58,
    "name": "Special Legislative Primary — State Representative District 77",
    "state": "LA"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 55,
+   "daysLeft": 54,
    "name": "February Bond Election Date",
    "state": "MO"
   },
   {
    "date": "2027-01-26",
-   "daysLeft": 48,
+   "daysLeft": 47,
    "name": "Special School Election (January)",
    "state": "NJ"
   },
   {
    "date": "2026-12-12",
-   "daysLeft": 3,
+   "daysLeft": 2,
    "name": "Runoff Elections from the Nov 3, 2026 uniform election (local political subdivisions)",
    "state": "TX"
   }
