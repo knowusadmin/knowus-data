@@ -1,5 +1,5 @@
 {
- "last": "2026-12-11T04:46:10Z",
+ "last": "2026-12-12T04:31:00Z",
  "runs": [
   {
    "at": "2026-11-11T01:49:35Z",
@@ -1018,73 +1018,91 @@
    "walled": []
   }
  ],
- "today": "2026-12-10",
+ "today": "2026-12-11",
  "upcoming": [
   {
    "date": "2027-01-02",
-   "daysLeft": 23,
+   "daysLeft": 22,
    "name": "Ellendale Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-11",
-   "daysLeft": 32,
+   "daysLeft": 31,
    "name": "Magnolia Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-16",
-   "daysLeft": 37,
+   "daysLeft": 36,
    "name": "Greenwood Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 58,
+   "daysLeft": 57,
    "name": "Frankford Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 54,
+   "daysLeft": 53,
    "name": "City of Naples Special Election election (Collier County)",
    "state": "FL"
   },
   {
    "date": "2026-12-12",
-   "daysLeft": 2,
+   "daysLeft": 1,
    "name": "Open U.S. Representative General / Open General / Special Primary (SD 14)",
    "state": "LA"
   },
   {
    "date": "2027-01-09",
-   "daysLeft": 30,
+   "daysLeft": 29,
    "name": "Special General — State Senate District 14",
    "state": "LA"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 58,
+   "daysLeft": 57,
    "name": "Special Legislative Primary — State Representative District 77",
    "state": "LA"
   },
   {
+   "date": "2027-02-09",
+   "daysLeft": 60,
+   "name": "February Uniform Election Date",
+   "state": "MN"
+  },
+  {
    "date": "2027-02-02",
-   "daysLeft": 54,
+   "daysLeft": 53,
    "name": "February Bond Election Date",
    "state": "MO"
   },
   {
    "date": "2027-01-26",
-   "daysLeft": 47,
+   "daysLeft": 46,
    "name": "Special School Election (January)",
    "state": "NJ"
   },
   {
+   "date": "2027-02-09",
+   "daysLeft": 60,
+   "name": "Board of Education Primary + Special Elections",
+   "state": "OK"
+  },
+  {
    "date": "2026-12-12",
-   "daysLeft": 2,
+   "daysLeft": 1,
    "name": "Runoff Elections from the Nov 3, 2026 uniform election (local political subdivisions)",
    "state": "TX"
+  },
+  {
+   "date": "2027-02-09",
+   "daysLeft": 60,
+   "name": "February Special Election",
+   "state": "WA"
   }
  ]
 }
