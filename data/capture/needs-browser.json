@@ -65,5 +65,40 @@
   "state": "FL",
   "url": "https://www.votemiamidade.gov/elections/index.page",
   "why": "the election pages render their sample-ballot links only in a browser (their data API api2.miamidade.gov answers 403 to plain fetches); the PDFs themselves are plain files on www.miamidade.gov"
+ },
+ "2027-01-26|NJ|bergen-county-clerk-sample-ballots-one-pdf-per-municipality": {
+  "browserDone": "2026-12-13T03:24:01Z",
+  "election": "2027-01-26",
+  "queued": "2026-12-13T03:18:20Z",
+  "source": "Bergen: County Clerk sample ballots: one PDF per municipality",
+  "state": "NJ",
+  "url": "https://bergencountyclerk.gov/services/88",
+  "why": "robots.txt disallows automated fetches"
+ },
+ "2027-01-26|NJ|camden-sample-ballots-page-one-pdf-per-municipality": {
+  "browserDone": "2026-12-13T03:24:06Z",
+  "election": "2027-01-26",
+  "queued": "2026-12-13T03:18:20Z",
+  "source": "Camden: Sample ballots page: one PDF per municipality",
+  "state": "NJ",
+  "url": "https://www.camdencounty.com/service/voting-and-elections/sample-ballots/",
+  "why": "HTTP 403"
+ },
+ "2027-01-26|NJ|monmouth-sample-ballots-page-one-pdf-per-municipality-on-cla": {
+  "election": "2027-01-26",
+  "queued": "2026-12-13T03:18:20Z",
+  "source": "Monmouth: Sample ballots page: one PDF per municipality on Clarity Connect assets",
+  "state": "NJ",
+  "url": "https://www.monmouthcountyvotes.gov/elections/sample-ballots/",
+  "why": "HTTP 202"
+ },
+ "2027-01-26|NJ|morris-county-clerk-sample-ballots-one-pdf-per-municipality": {
+  "browserDone": "2026-12-13T03:24:07Z",
+  "election": "2027-01-26",
+  "queued": "2026-12-13T03:18:20Z",
+  "source": "Morris: County Clerk sample ballots: one PDF per municipality",
+  "state": "NJ",
+  "url": "https://www.morriscountyclerk.org/Elections/Sample-Ballots",
+  "why": "plain GET answered 403 (Cloudflare/challenge page)"
  }
 }

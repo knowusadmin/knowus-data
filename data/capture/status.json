@@ -1,5 +1,5 @@
 {
- "last": "2026-12-12T04:31:00Z",
+ "last": "2026-12-13T03:18:41Z",
  "runs": [
   {
    "at": "2026-11-11T01:49:35Z",
@@ -1016,91 +1016,146 @@
    "state": "LA",
    "upload": "nothing new",
    "walled": []
+  },
+  {
+   "at": "2026-12-13T03:18:20Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T30",
+   "election": "2027-01-11",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [],
+   "needsPage": [
+    "DE Dept of Elections: sample ballot per election district (RD-ED) HTML pages: its template is for general elections only"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 1,
+   "state": "DE",
+   "upload": "nothing new",
+   "walled": []
+  },
+  {
+   "at": "2026-12-13T03:18:20Z",
+   "bytesNew": 12439418,
+   "captured": [
+    "Burlington: Sample ballots page (DocumentCenter): all-county samples PDF: 1 files (1 new)",
+    "Ocean: County Clerk election services: sample ballot PDFs (opaque names): 20 files (20 new)"
+   ],
+   "checkpoint": "T45",
+   "election": "2027-01-26",
+   "errors": [],
+   "files": 21,
+   "lookupOnly": [
+    "NJ Division of Elections voter information page",
+    "Middlesex: Board of elections sample ballot page",
+    "Passaic: Sample ballots page",
+    "Mercer: Election sample ballots page",
+    "Somerset: County clerk election division"
+   ],
+   "needsPage": [
+    "Hudson: County Clerk 2026 general election sample ballots: one PDF per municipality: the registered page is for another election",
+    "Union: Sample ballots for Nov 3 2026: one PDF per municipality (FORM-n): the registered page is for another election"
+   ],
+   "new": 21,
+   "notPosted": [
+    "Essex: County Clerk: one countywide sample ballots PDF: page HTTP 404"
+   ],
+   "sources": 14,
+   "state": "NJ",
+   "upload": "2 asset(s) to release capture-2027-01-26-NJ",
+   "walled": [
+    "Bergen: County Clerk sample ballots: one PDF per municipality",
+    "Monmouth: Sample ballots page: one PDF per municipality on Clarity Connect assets",
+    "Camden: Sample ballots page: one PDF per municipality",
+    "Morris: County Clerk sample ballots: one PDF per municipality"
+   ]
   }
  ],
- "today": "2026-12-11",
+ "today": "2026-12-12",
  "upcoming": [
   {
    "date": "2027-01-02",
-   "daysLeft": 22,
+   "daysLeft": 21,
    "name": "Ellendale Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-11",
-   "daysLeft": 31,
+   "daysLeft": 30,
    "name": "Magnolia Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-16",
-   "daysLeft": 36,
+   "daysLeft": 35,
    "name": "Greenwood Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 57,
+   "daysLeft": 56,
    "name": "Frankford Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 53,
+   "daysLeft": 52,
    "name": "City of Naples Special Election election (Collier County)",
    "state": "FL"
   },
   {
    "date": "2026-12-12",
-   "daysLeft": 1,
+   "daysLeft": 0,
    "name": "Open U.S. Representative General / Open General / Special Primary (SD 14)",
    "state": "LA"
   },
   {
    "date": "2027-01-09",
-   "daysLeft": 29,
+   "daysLeft": 28,
    "name": "Special General — State Senate District 14",
    "state": "LA"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 57,
+   "daysLeft": 56,
    "name": "Special Legislative Primary — State Representative District 77",
    "state": "LA"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 60,
+   "daysLeft": 59,
    "name": "February Uniform Election Date",
    "state": "MN"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 53,
+   "daysLeft": 52,
    "name": "February Bond Election Date",
    "state": "MO"
   },
   {
    "date": "2027-01-26",
-   "daysLeft": 46,
+   "daysLeft": 45,
    "name": "Special School Election (January)",
    "state": "NJ"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 60,
+   "daysLeft": 59,
    "name": "Board of Education Primary + Special Elections",
    "state": "OK"
   },
   {
    "date": "2026-12-12",
-   "daysLeft": 1,
+   "daysLeft": 0,
    "name": "Runoff Elections from the Nov 3, 2026 uniform election (local political subdivisions)",
    "state": "TX"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 60,
+   "daysLeft": 59,
    "name": "February Special Election",
    "state": "WA"
   }
