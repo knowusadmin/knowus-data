@@ -2,7 +2,7 @@
  "jurisdiction": "CT",
  "name": "Connecticut",
  "session": "2026 Regular Session",
- "generatedAt": "2026-11-24T00:08:27Z",
+ "generatedAt": "2026-12-15T03:51:06Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ct/bills/",
  "bills": [
@@ -399,6 +399,22 @@
    "sponsorPid": "686df3d6-3199-4d48-a27e-7b3e7c65de66",
    "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB125&which_year=2026",
    "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "CT-2026-HB5583",
+   "number": "HB 5583",
+   "title": "AN ACT CONCERNING CONVEYANCE OF PARCELS OF STATE LAND IN THE TOWN OF DERBY.",
+   "status": "SIGNED BY GOVERNOR",
+   "date": "2026-06-04",
+   "introduced": "2026-03-27",
+   "sponsor": "Jorge Cabrera",
+   "sponsorPid": "bb280880-afa9-43f3-91bf-b05af25b023d",
+   "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=HB5583&which_year=2026",
+   "chamber": "House",
    "classification": [
     "executive-signature"
    ],

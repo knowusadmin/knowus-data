@@ -2,10 +2,90 @@
  "jurisdiction": "AR",
  "name": "Arkansas",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-11T01:41:42Z",
+ "generatedAt": "2026-12-15T03:50:46Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ar/bills/",
  "bills": [
+  {
+   "id": "AR-2027-SB12",
+   "number": "SB 12",
+   "title": "TO AMEND THE LAW CONCERNING MEDICARE SUPPLEMENT POLICIES; TO AMEND THE MEDICARE SUPPLEMENT INSURANCE MINIMUM STANDARDS ACT; AND TO CREATE AN ANNUAL GUARANTEED-ISSUE \"BIRTHDAY RULE\" ENROLLMENT RIGHT.",
+   "status": "Filed",
+   "date": "2026-12-14",
+   "introduced": "2026-12-14",
+   "sponsor": "J. Wooldridge",
+   "sponsorPid": null,
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=SB12&ddBienniumSession=2027%2F2027R",
+   "chamber": "Senate",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AR-2027-HB1027",
+   "number": "HB 1027",
+   "title": "TO AMEND THE LAW CONCERNING STATE-MANDATED MINIMUM MOTOR VEHICLE LIABILITY INSURANCE COVERAGE REQUIREMENTS.",
+   "status": "Filed",
+   "date": "2026-12-14",
+   "introduced": "2026-12-14",
+   "sponsor": "Cozart",
+   "sponsorPid": "49608f14-5f53-40fc-b662-0d48a2aa1340",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1027&ddBienniumSession=2027%2F2027R",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AR-2027-HB1026",
+   "number": "HB 1026",
+   "title": "TO INCREASE THE PRODUCTION CAPACITIES OF SMALL BREWERIES AND MICROBREWERY-RESTAURANTS.",
+   "status": "Filed",
+   "date": "2026-12-14",
+   "introduced": "2026-12-14",
+   "sponsor": "Ray",
+   "sponsorPid": "4b6071ae-58c1-4400-a49f-416579c6371e",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1026&ddBienniumSession=2027%2F2027R",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AR-2027-HB1025",
+   "number": "HB 1025",
+   "title": "TO TRANSFER THE PRACTICE AND REGULATION OF VETERINARY MEDICINE TO THE ARKANSAS VETERINARY MEDICAL EXAMINING COMMITTEE; TO MAKE CHANGES TO THE ARKANSAS VETERINARY MEDICAL PRACTICE ACT; AND TO DECLARE AN EMERGENCY.",
+   "status": "Filed",
+   "date": "2026-12-14",
+   "introduced": "2026-12-14",
+   "sponsor": "Vaught",
+   "sponsorPid": "b165a0c6-fe5a-4505-9f6f-aaafce582b6a",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1025&ddBienniumSession=2027%2F2027R",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AR-2027-HB1024",
+   "number": "HB 1024",
+   "title": "TO AMEND THE LAW CONCERNING PROPERTY TAXES; TO EXEMPT CERTAIN PROPERTY FROM TAXATION; AND TO EXEMPT THE HOMESTEAD OF PERSONS AGED SIXTY-FIVE OR OLDER FROM PROPERTY TAX IN CERTAIN CIRCUMSTANCES.",
+   "status": "Filed",
+   "date": "2026-12-14",
+   "introduced": "2026-12-14",
+   "sponsor": "Steimel",
+   "sponsorPid": "9d4e09cb-8d9f-4c8c-a8df-481af146436d",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1024&ddBienniumSession=2027%2F2027R",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
   {
    "id": "AR-2027-HB1023",
    "number": "HB 1023",
