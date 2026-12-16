@@ -2,10 +2,74 @@
  "jurisdiction": "AR",
  "name": "Arkansas",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-15T03:50:46Z",
+ "generatedAt": "2026-12-16T00:33:16Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ar/bills/",
  "bills": [
+  {
+   "id": "AR-2027-SB13",
+   "number": "SB 13",
+   "title": "TO ESTABLISH ENHANCED PUBLIC NOTIFICATION REQUIREMENTS FOR DATA CENTERS; AND TO PROVIDE OPPORTUNITIES FOR PUBLIC INPUT.",
+   "status": "Filed",
+   "date": "2026-12-15",
+   "introduced": "2026-12-15",
+   "sponsor": "Shephard",
+   "sponsorPid": null,
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=SB13&ddBienniumSession=2027%2F2027R",
+   "chamber": "Senate",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AR-2027-HJR1001",
+   "number": "HJR 1001",
+   "title": "AN AMENDMENT TO THE ARKANSAS CONSTITUTION TO CREATE THE ARKANSAS TAXPAYER BILL OF RIGHTS.",
+   "status": "Filed",
+   "date": "2026-12-15",
+   "introduced": "2026-12-15",
+   "sponsor": "Long",
+   "sponsorPid": "e8865ad0-46d2-49a0-8273-da14fe929f3e",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HJR1001&ddBienniumSession=2027%2F2027R",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AR-2027-HB1029",
+   "number": "HB 1029",
+   "title": "TO INCLUDE GENETIC COUNSELING IN THE DEFINITION OF \"GENETIC TESTING FOR AN INHERITED GENE MUTATION\" AS THE DEFINITION APPLIES TO REQUIRED INSURANCE COVERAGE FOR TESTING FOR THAT CONDITION.",
+   "status": "Filed",
+   "date": "2026-12-15",
+   "introduced": "2026-12-15",
+   "sponsor": "J. Richardson",
+   "sponsorPid": "65961429-87cb-4c8c-b9c9-006622ea63c7",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1029&ddBienniumSession=2027%2F2027R",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AR-2027-HB1028",
+   "number": "HB 1028",
+   "title": "TO PROHIBIT COLLECTION OF RETIREMENT BENEFITS BY JUDGES WHO HAVE BEEN CONVICTED OF A PUBLIC TRUST CRIME.",
+   "status": "Filed",
+   "date": "2026-12-15",
+   "introduced": "2026-12-15",
+   "sponsor": "Dalby",
+   "sponsorPid": "247b430e-d46a-474a-87bc-24d03c636fd8",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1028&ddBienniumSession=2027%2F2027R",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
   {
    "id": "AR-2027-SB12",
    "number": "SB 12",

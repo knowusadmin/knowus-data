@@ -1,6 +1,6 @@
 {
  "_sessions": {
-  "started": "2026-12-14T06:33:05Z",
+  "started": "2026-12-16T00:32:49Z",
   "names": {
    "Alabama|2011rs": {
     "name": "2011 Regular Session",
@@ -107,13 +107,13 @@
     "start": "2023",
     "cls": "primary"
    },
-   "Alabama|2023s2": {
-    "name": "2023 Second Special Session",
+   "Alabama|2023s1": {
+    "name": "2023 First Special Session",
     "start": "2023",
     "cls": "special"
    },
-   "Alabama|2023s1": {
-    "name": "2023 First Special Session",
+   "Alabama|2023s2": {
+    "name": "2023 Second Special Session",
     "start": "2023",
     "cls": "special"
    },
@@ -467,12 +467,12 @@
     "start": "2021",
     "cls": "special"
    },
-   "Arkansas|2022F": {
+   "Arkansas|2022": {
     "name": "2022 Fiscal Session",
     "start": "2022",
     "cls": "primary"
    },
-   "Arkansas|2022": {
+   "Arkansas|2022F": {
     "name": "2022 Fiscal Session",
     "start": "2022",
     "cls": "primary"
@@ -637,11 +637,6 @@
     "start": "2003",
     "cls": "special"
    },
-   "California|20032004 Special Session 5": {
-    "name": "2003-2004, 5th Special Session",
-    "start": "2003",
-    "cls": "special"
-   },
    "California|20032004 Special Session 3": {
     "name": "2003-2004, 3rd Special Session",
     "start": "2003",
@@ -649,6 +644,11 @@
    },
    "California|20032004 Special Session 4": {
     "name": "2003-2004, 4th Special Session",
+    "start": "2003",
+    "cls": "special"
+   },
+   "California|20032004 Special Session 5": {
+    "name": "2003-2004, 5th Special Session",
     "start": "2003",
     "cls": "special"
    },
@@ -737,15 +737,15 @@
     "start": "2010",
     "cls": "special"
    },
-   "California|20112012 Special Session 1": {
-    "name": "2011-2012, 1st Special Session",
-    "start": "2010",
-    "cls": "special"
-   },
    "California|20112012": {
     "name": "2011-2012 Regular Session",
     "start": "2010",
     "cls": "primary"
+   },
+   "California|20112012 Special Session 1": {
+    "name": "2011-2012, 1st Special Session",
+    "start": "2010",
+    "cls": "special"
    },
    "California|20132014": {
     "name": "2013-2014 Regular Session",
@@ -792,15 +792,15 @@
     "start": "2020",
     "cls": "primary"
    },
-   "California|20232024 Special Session 1": {
-    "name": "2023-2024, Special Session 1",
-    "start": "2022",
-    "cls": "special"
-   },
    "California|20232024": {
     "name": "2023-2024 Regular Session",
     "start": "2022",
     "cls": "primary"
+   },
+   "California|20232024 Special Session 1": {
+    "name": "2023-2024, Special Session 1",
+    "start": "2022",
+    "cls": "special"
    },
    "California|20232024 Special Session 2": {
     "name": "2023-2024, Special Session 2",
@@ -1267,13 +1267,13 @@
     "start": "2024",
     "cls": "primary"
    },
-   "Florida|2025A": {
-    "name": "2025 Special Session A",
+   "Florida|2025B": {
+    "name": "2025 Special Session B",
     "start": "2025",
     "cls": "special"
    },
-   "Florida|2025B": {
-    "name": "2025 Special Session B",
+   "Florida|2025A": {
+    "name": "2025 Special Session A",
     "start": "2025",
     "cls": "special"
    },
@@ -4767,13 +4767,13 @@
     "start": "2021",
     "cls": "primary"
    },
-   "Utah|2021S1H": {
-    "name": "2021 First House Extraordinary Session",
+   "Utah|2021S1S": {
+    "name": "2021 First Senate Extraordinary Session",
     "start": "2021",
     "cls": "special"
    },
-   "Utah|2021S1S": {
-    "name": "2021 First Senate Extraordinary Session",
+   "Utah|2021S1H": {
+    "name": "2021 First House Extraordinary Session",
     "start": "2021",
     "cls": "special"
    },
@@ -5105,55 +5105,55 @@
   }
  },
  "AL": {
-  "started": "2026-12-14T06:33:05Z",
+  "started": "2026-12-16T00:32:49Z",
   "pages": 1,
   "max_page": 670,
   "requests": 1
  },
  "AK": {
-  "started": "2026-12-14T06:33:13Z",
+  "started": "2026-12-16T00:32:54Z",
   "pages": 1,
   "max_page": 192,
   "requests": 1
  },
  "AZ": {
-  "started": "2026-12-14T06:33:20Z",
+  "started": "2026-12-16T00:33:01Z",
   "pages": 1,
   "max_page": 844,
   "requests": 1
  },
  "AR": {
-  "started": "2026-12-14T06:33:23Z",
+  "started": "2026-12-16T00:33:07Z",
   "pages": 1,
   "max_page": 448,
   "requests": 1
  },
  "CA": {
-  "started": "2026-12-14T06:33:30Z",
+  "started": "2026-12-16T00:33:16Z",
   "pages": 1,
-  "max_page": 4225,
+  "max_page": 4226,
   "requests": 1
  },
  "CO": {
-  "started": "2026-12-14T06:33:37Z",
+  "started": "2026-12-16T00:33:24Z",
   "pages": 1,
   "max_page": 368,
   "requests": 1
  },
  "CT": {
-  "started": "2026-12-14T06:33:43Z",
+  "started": "2026-12-16T00:33:26Z",
   "pages": 1,
   "max_page": 1259,
   "requests": 1
  },
  "DE": {
-  "started": "2026-12-14T06:33:49Z",
+  "started": "2026-12-16T00:33:33Z",
   "pages": 1,
   "max_page": 274,
   "requests": 1
  },
  "DC": {
-  "started": "2026-12-14T06:33:56Z",
+  "started": "2026-12-16T00:33:39Z",
   "pages": 0,
   "max_page": null,
   "requests": 0

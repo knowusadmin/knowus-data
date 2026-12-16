@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-02T20:24:44.774Z",
+ "checkedAt": "2026-12-16T00:31:45.784Z",
  "sources": {
   "congress": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
   "everyoneElse": "baked data.js (official government sites; no live source)"
@@ -13,6 +13,16 @@
    "k": "new",
    "who": "Mark Tedford",
    "role": "U.S. Representative, Oklahoma's 1st district"
+  },
+  {
+   "k": "new",
+   "who": "Sherrod Brown",
+   "role": "Junior U.S. Senator from Ohio"
+  },
+  {
+   "k": "left",
+   "who": "Jon Husted",
+   "role": "Junior U.S. Senator from Ohio"
   },
   {
    "k": "left",
@@ -37,8 +47,8 @@
   "cabinet": 22,
   "president": 1,
   "vp": 1,
-  "people": 1222,
-  "liveOverrides": 2
+  "people": 1223,
+  "liveOverrides": 3
  },
  "fed": {
   "president": "Donald Trump",
