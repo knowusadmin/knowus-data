@@ -2,10 +2,40 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-12-13T02:06:24Z",
+ "generatedAt": "2026-12-16T12:33:55Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
+  {
+   "id": "DC-2025-PR260869",
+   "number": "PR 26-0869",
+   "title": "OSSE Postsecondary Eligibility Emergency Declaration Resolution of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-15",
+   "introduced": "2026-12-14",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/PR26-0869",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-PR260863",
+   "number": "PR 26-0863",
+   "title": "Proposed Modification and Extension No. 1 to the Employment Agreement between Maurice D. Edington and the University of the District of Columbia Resolution of 2026",
+   "status": "Retained by the Council with comments from the Committee of the Whole",
+   "date": "2026-12-15",
+   "introduced": "2026-12-08",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/PR26-0863",
+   "chamber": null,
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
   {
    "id": "DC-2025-PR260858",
    "number": "PR 26-0858",
@@ -335,6 +365,52 @@
    "passed": false
   },
   {
+   "id": "DC-2025-B260911",
+   "number": "B 26-0911",
+   "title": "Modification Nos. M25, M26, M27, M28, M29, M30, M31, M32, M33, and M34 to Contract No. CW34843 with Covanta Fairfax, Inc. Approval and Payment Authorization Emergency Act of 2026",
+   "status": "Amendment (Nadeau)",
+   "date": "2026-12-15",
+   "introduced": "2026-12-09",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0911",
+   "chamber": null,
+   "classification": [
+    "amendment-introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260909",
+   "number": "B 26-0909",
+   "title": "Modification Nos. M0003 and M0004 to Contract No. CW115280 with Unity Health Care, Inc. Approval and Payment Authorization Emergency Act of 2026",
+   "status": "Retained by the Council with comments from the Committee on Judiciary and Public Safety",
+   "date": "2026-12-15",
+   "introduced": "2026-12-08",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0909",
+   "chamber": null,
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260907",
+   "number": "B 26-0907",
+   "title": "National Engineering Products Eminent Domain Emergency Act of 2026",
+   "status": "Retained by the Council",
+   "date": "2026-12-15",
+   "introduced": "2026-12-14",
+   "sponsor": "Parker, Zachary",
+   "sponsorPid": "30cb555a-f684-418e-8b63-8101e7a34552",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0907",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "DC-2025-B260902",
    "number": "B 26-0902",
    "title": "Vacant Property Conversion Temporary Amendment Act of 2026",
@@ -403,6 +479,255 @@
    "chamber": null,
    "classification": [
     "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260861",
+   "number": "B 26-0861",
+   "title": "Dupont Underground and Anacostia Boathouse Lease Extension Authority Act of 2026",
+   "status": "Amendment (Frumin)",
+   "date": "2026-12-15",
+   "introduced": "2026-10-15",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0861",
+   "chamber": null,
+   "classification": [
+    "amendment-introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260770",
+   "number": "B 26-0770",
+   "title": "Restoration of Covenanted Roads and Alleys by the District Government Clarification Amendment Act of 2026",
+   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
+   "date": "2026-12-15",
+   "introduced": "2026-07-13",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0770",
+   "chamber": null,
+   "classification": [
+    "executive-receipt",
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260651",
+   "number": "B 26-0651",
+   "title": "Arena Safety Conformity Amendment Act of 2026",
+   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
+   "date": "2026-12-15",
+   "introduced": "2026-03-30",
+   "sponsor": "Pinto, Brooke",
+   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0651",
+   "chamber": null,
+   "classification": [
+    "executive-receipt",
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260648",
+   "number": "B 26-0648",
+   "title": "DC Hospitality Amendment Act of 2026",
+   "status": "Amendment (Pinto)",
+   "date": "2026-12-15",
+   "introduced": "2026-03-20",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0648",
+   "chamber": null,
+   "classification": [
+    "amendment-introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260602",
+   "number": "B 26-0602",
+   "title": "Guiding Renewable Interconnection and Distribution (GRID) Amendment Act of 2026",
+   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
+   "date": "2026-12-15",
+   "introduced": "2026-02-24",
+   "sponsor": "Allen, Charles",
+   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0602",
+   "chamber": null,
+   "classification": [
+    "executive-receipt",
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260599",
+   "number": "B 26-0599",
+   "title": "Emergency Medical Services Clarification Amendment Act of 2026",
+   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
+   "date": "2026-12-15",
+   "introduced": "2026-02-19",
+   "sponsor": "Pinto, Brooke",
+   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0599",
+   "chamber": null,
+   "classification": [
+    "executive-receipt",
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260530",
+   "number": "B 26-0530",
+   "title": "St. Elizabeths East Parcel 6 Surplus Declaration and Disposition Approval Act of 2025",
+   "status": "Amendment (White)",
+   "date": "2026-12-15",
+   "introduced": "2025-12-05",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0530",
+   "chamber": null,
+   "classification": [
+    "amendment-introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260441",
+   "number": "B 26-0441",
+   "title": "Let Our Vows Endure Amendment Act of 2025",
+   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
+   "date": "2026-12-15",
+   "introduced": "2025-10-20",
+   "sponsor": "Henderson, Christina",
+   "sponsorPid": "43dcb6c4-0eb1-48c7-965b-4979eb747b5b",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0441",
+   "chamber": null,
+   "classification": [
+    "executive-receipt",
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260428",
+   "number": "B 26-0428",
+   "title": "Youth Work Permit and Employment Protection Act of 2025",
+   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
+   "date": "2026-12-15",
+   "introduced": "2025-10-09",
+   "sponsor": "Bonds, Anita",
+   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0428",
+   "chamber": null,
+   "classification": [
+    "executive-receipt",
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260425",
+   "number": "B 26-0425",
+   "title": "St. Elizabeths East Parcels 7, 8, and 9 Surplus Declaration and Disposition Approval Act of 2025",
+   "status": "Amendment (White)",
+   "date": "2026-12-15",
+   "introduced": "2025-10-08",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0425",
+   "chamber": null,
+   "classification": [
+    "amendment-introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260403",
+   "number": "B 26-0403",
+   "title": "Education Continuity for Students in the Care of D.C. Amendment Act of 2025",
+   "status": "Amendment (Mendelson)",
+   "date": "2026-12-15",
+   "introduced": "2025-10-06",
+   "sponsor": "Parker, Zachary",
+   "sponsorPid": "30cb555a-f684-418e-8b63-8101e7a34552",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0403",
+   "chamber": null,
+   "classification": [
+    "amendment-introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260361",
+   "number": "B 26-0361",
+   "title": "Shine Safely Act of 2025",
+   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
+   "date": "2026-12-15",
+   "introduced": "2025-09-22",
+   "sponsor": "Lewis George, Janeese",
+   "sponsorPid": "4fc6d65b-d6d2-46d7-bdea-48b5458576ab",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0361",
+   "chamber": null,
+   "classification": [
+    "executive-receipt",
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260332",
+   "number": "B 26-0332",
+   "title": "Vending Modernization Amendment Act of 2025",
+   "status": "Amendment (Pinto)",
+   "date": "2026-12-15",
+   "introduced": "2025-07-14",
+   "sponsor": "Nadeau, Brianne K.",
+   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0332",
+   "chamber": null,
+   "classification": [
+    "amendment-introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260100",
+   "number": "B 26-0100",
+   "title": "Deferred Retirement Option Program Amendment Act of 2025",
+   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
+   "date": "2026-12-15",
+   "introduced": "2025-01-30",
+   "sponsor": "Pinto, Brooke",
+   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0100",
+   "chamber": null,
+   "classification": [
+    "executive-receipt",
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260071",
+   "number": "B 26-0071",
+   "title": "Uniform Unregulated Transfer of Child Custody Act of 2025",
+   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
+   "date": "2026-12-15",
+   "introduced": "2025-01-24",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0071",
+   "chamber": null,
+   "classification": [
+    "executive-receipt",
+    "receipt"
    ],
    "passed": false
   },
@@ -1650,38 +1975,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260602",
-   "number": "B 26-0602",
-   "title": "Guiding Renewable Interconnection and Distribution (GRID) Amendment Act of 2026",
-   "status": "Final Reading",
-   "date": "2026-12-01",
-   "introduced": "2026-02-24",
-   "sponsor": "Allen, Charles",
-   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0602",
-   "chamber": null,
-   "classification": [
-    "reading-3"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260599",
-   "number": "B 26-0599",
-   "title": "Emergency Medical Services Clarification Amendment Act of 2026",
-   "status": "Final Reading",
-   "date": "2026-12-01",
-   "introduced": "2026-02-19",
-   "sponsor": "Pinto, Brooke",
-   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0599",
-   "chamber": null,
-   "classification": [
-    "reading-3"
-   ],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260495",
    "number": "B 26-0495",
    "title": "Condominium Insurance Amendment Act of 2025",
@@ -1712,52 +2005,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260441",
-   "number": "B 26-0441",
-   "title": "Let Our Vows Endure Amendment Act of 2025",
-   "status": "Final Reading, CC",
-   "date": "2026-12-01",
-   "introduced": "2025-10-20",
-   "sponsor": "Henderson, Christina",
-   "sponsorPid": "43dcb6c4-0eb1-48c7-965b-4979eb747b5b",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0441",
-   "chamber": null,
-   "classification": [
-    "reading-3"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260428",
-   "number": "B 26-0428",
-   "title": "Youth Work Permit and Employment Protection Act of 2025",
-   "status": "Final Reading",
-   "date": "2026-12-01",
-   "introduced": "2025-10-09",
-   "sponsor": "Bonds, Anita",
-   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0428",
-   "chamber": null,
-   "classification": [
-    "reading-3"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260403",
-   "number": "B 26-0403",
-   "title": "Education Continuity for Students in the Care of D.C. Amendment Act of 2025",
-   "status": "Committee Mark-up of B26-0403 by the Committee of the Whole",
-   "date": "2026-12-01",
-   "introduced": "2025-10-06",
-   "sponsor": "Parker, Zachary",
-   "sponsorPid": "30cb555a-f684-418e-8b63-8101e7a34552",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0403",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260369",
    "number": "B 26-0369",
    "title": "Nightlife Noise Balance Amendment Act of 2025",
@@ -1774,36 +2021,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260361",
-   "number": "B 26-0361",
-   "title": "Shine Safely Act of 2025",
-   "status": "Final Reading",
-   "date": "2026-12-01",
-   "introduced": "2025-09-22",
-   "sponsor": "Lewis George, Janeese",
-   "sponsorPid": "4fc6d65b-d6d2-46d7-bdea-48b5458576ab",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0361",
-   "chamber": null,
-   "classification": [
-    "reading-3"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260332",
-   "number": "B 26-0332",
-   "title": "Vending Modernization Amendment Act of 2025",
-   "status": "Committee Mark-up of B26-0332 by the Committee of the Whole",
-   "date": "2026-12-01",
-   "introduced": "2025-07-14",
-   "sponsor": "Nadeau, Brianne K.",
-   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0332",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260324",
    "number": "B 26-0324",
    "title": "Pass-Through Entities Income Tax and Tax Credit on Certain S Corporations and Partnerships Amendment Act of 2025 (now known as \"Pass-Through Entity Election and Tax Credit Amendment Act of 2026\")",
@@ -1815,38 +2032,6 @@
    "url": "https://lims.dccouncil.gov/Legislation/B26-0324",
    "chamber": null,
    "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260100",
-   "number": "B 26-0100",
-   "title": "Deferred Retirement Option Program Amendment Act of 2025",
-   "status": "Final Reading",
-   "date": "2026-12-01",
-   "introduced": "2025-01-30",
-   "sponsor": "Pinto, Brooke",
-   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0100",
-   "chamber": null,
-   "classification": [
-    "reading-3"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260071",
-   "number": "B 26-0071",
-   "title": "Uniform Unregulated Transfer of Child Custody Act of 2025",
-   "status": "Final Reading, CC",
-   "date": "2026-12-01",
-   "introduced": "2025-01-24",
-   "sponsor": "Mendelson, Phil",
-   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0071",
-   "chamber": null,
-   "classification": [
-    "reading-3"
-   ],
    "passed": false
   },
   {
@@ -1917,20 +2102,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260861",
-   "number": "B 26-0861",
-   "title": "Dupont Underground and Anacostia Boathouse Lease Extension Authority Act of 2026",
-   "status": "Committee Mark-up of B26-0861 by the Human Services Committee",
-   "date": "2026-11-23",
-   "introduced": "2026-10-15",
-   "sponsor": "Mendelson, Phil",
-   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0861",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260829",
    "number": "B 26-0829",
    "title": "Shared Housing Agreements and Resolution Effort Pilot Program Amendment Act of 2026",
@@ -1987,20 +2158,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260530",
-   "number": "B 26-0530",
-   "title": "St. Elizabeths East Parcel 6 Surplus Declaration and Disposition Approval Act of 2025",
-   "status": "Committee Mark-up of B26-0530 by the Facilities Committee",
-   "date": "2026-11-23",
-   "introduced": "2025-12-05",
-   "sponsor": "Mendelson, Phil",
-   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0530",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260480",
    "number": "B 26-0480",
    "title": "Ensuring Access and Supporting Engagement (EASE) for DOC residents Act of 2025",
@@ -2010,20 +2167,6 @@
    "sponsor": "Pinto, Brooke",
    "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0480",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260425",
-   "number": "B 26-0425",
-   "title": "St. Elizabeths East Parcels 7, 8, and 9 Surplus Declaration and Disposition Approval Act of 2025",
-   "status": "Committee Mark-up of B26-0425 by the Facilities Committee",
-   "date": "2026-11-23",
-   "introduced": "2025-10-08",
-   "sponsor": "Mendelson, Phil",
-   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0425",
    "chamber": null,
    "classification": [],
    "passed": false
@@ -2606,20 +2749,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260648",
-   "number": "B 26-0648",
-   "title": "DC Hospitality Amendment Act of 2026",
-   "status": "Committee Mark-up of B26-0648 by the Public Works and Operations Committee",
-   "date": "2026-11-19",
-   "introduced": "2026-03-20",
-   "sponsor": "Mendelson, Phil",
-   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0648",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260570",
    "number": "B 26-0570",
    "title": "Office of Human Rights Rulemaking Authority Amendment Act of 2026",
@@ -2749,22 +2878,6 @@
    "url": "https://lims.dccouncil.gov/Legislation/B26-0843",
    "chamber": null,
    "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260770",
-   "number": "B 26-0770",
-   "title": "Restoration of Covenanted Roads and Alleys by the District Government Clarification Amendment Act of 2026",
-   "status": "First Reading, CC",
-   "date": "2026-11-17",
-   "introduced": "2026-07-13",
-   "sponsor": "Mendelson, Phil",
-   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0770",
-   "chamber": null,
-   "classification": [
-    "reading-1"
-   ],
    "passed": false
   },
   {
@@ -3899,19 +4012,6 @@
     "became-law"
    ],
    "passed": true
-  },
-  {
-   "id": "DC-2025-B260651",
-   "number": "B 26-0651",
-   "title": "Arena Safety Conformity Amendment Act of 2026",
-   "status": "Committee Mark-up of B26-0651 by the Judiciary and Public Safety Committee",
-   "date": "2026-11-02",
-   "introduced": "2026-03-30",
-   "sponsor": "Pinto, Brooke",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0651",
-   "chamber": null,
-   "classification": [],
-   "passed": false
   },
   {
    "id": "DC-2025-PR260828",
