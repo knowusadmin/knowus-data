@@ -2,7 +2,7 @@
  "jurisdiction": "AZ",
  "name": "Arizona",
  "session": "58th Legislature - First Regular Session",
- "generatedAt": "2026-12-16T00:33:07Z",
+ "generatedAt": "2026-12-16T21:51:04Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/az/bills/",
  "bills": [
@@ -81,6 +81,22 @@
    "sponsorPid": "b6144266-5383-491f-8c87-df8fd11805ea",
    "url": "https://apps.azleg.gov/BillStatus/BillOverview/85820?SessionId=131",
    "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HCR2001",
+   "number": "HCR 2001",
+   "title": "sale of lethal ketamine; sentence",
+   "status": "Prefiled.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-15",
+   "sponsor": "David Rose",
+   "sponsorPid": null,
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85828?SessionId=131",
+   "chamber": "House",
    "classification": [
     "filing"
    ],

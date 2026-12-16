@@ -2,10 +2,236 @@
  "jurisdiction": "CA",
  "name": "California",
  "session": "2027-2028 Regular Session",
- "generatedAt": "2026-12-16T00:33:24Z",
+ "generatedAt": "2026-12-16T21:51:17Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ca/bills/",
  "bills": [
+  {
+   "id": "CA-2027-AB97",
+   "number": "AB 97",
+   "title": "Business.",
+   "status": "Introduced. To print.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-15",
+   "sponsor": "Ahrens",
+   "sponsorPid": "a86994f3-ffe3-4dc6-9e79-bcba7346f919",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB97",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB96",
+   "number": "AB 96",
+   "title": "Distressed Hospital Loan Program.",
+   "status": "Introduced. To print.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-15",
+   "sponsor": "Bonta",
+   "sponsorPid": "a467d09d-289d-4e5a-a2af-a0ce20af14e1",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB96",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB95",
+   "number": "AB 95",
+   "title": "Homelessness services.",
+   "status": "Introduced. To print.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-15",
+   "sponsor": "Caloza",
+   "sponsorPid": "81d9225e-7584-43c9-9e9b-f12b7e7dbd4e",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB95",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB94",
+   "number": "AB 94",
+   "title": "Navigation rules.",
+   "status": "Introduced. To print.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-15",
+   "sponsor": "Ahrens",
+   "sponsorPid": "a86994f3-ffe3-4dc6-9e79-bcba7346f919",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB94",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB93",
+   "number": "AB 93",
+   "title": "Natural gas: appliances.",
+   "status": "Introduced. To print.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-15",
+   "sponsor": "DeMaio",
+   "sponsorPid": "053d119b-847e-43bf-9a22-18b5f309067f",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB93",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB92",
+   "number": "AB 92",
+   "title": "Special education: services.",
+   "status": "Introduced. To print.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-15",
+   "sponsor": "Caloza",
+   "sponsorPid": "81d9225e-7584-43c9-9e9b-f12b7e7dbd4e",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB92",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB91",
+   "number": "AB 91",
+   "title": "Health care coverage: utilization review.",
+   "status": "Introduced. To print.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-15",
+   "sponsor": "Bonta",
+   "sponsorPid": "a467d09d-289d-4e5a-a2af-a0ce20af14e1",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB91",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB90",
+   "number": "AB 90",
+   "title": "Gold and silver mining: fees.",
+   "status": "Introduced. To print.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-15",
+   "sponsor": "Aguiar-Curry",
+   "sponsorPid": "434bcfb4-1279-40cc-916b-f89af5805a9c",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB90",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB89",
+   "number": "AB 89",
+   "title": "Earthquake insurance.",
+   "status": "From printer. May be heard in committee January 14.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-14",
+   "sponsor": "Calderon",
+   "sponsorPid": "ed58ae30-ffe5-4395-9353-141e4018cbe3",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB89",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB88",
+   "number": "AB 88",
+   "title": "Crimes: corruption.",
+   "status": "From printer. May be heard in committee January 14.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-14",
+   "sponsor": "Krell",
+   "sponsorPid": "e8ac7b26-03a5-4818-b05d-0f379029bbdb",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB88",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB87",
+   "number": "AB 87",
+   "title": "Financial institutions.",
+   "status": "From printer. May be heard in committee January 14.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-14",
+   "sponsor": "Ahrens",
+   "sponsorPid": "a86994f3-ffe3-4dc6-9e79-bcba7346f919",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB87",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB86",
+   "number": "AB 86",
+   "title": "Medi-Cal eligibility: assets or resources.",
+   "status": "From printer. May be heard in committee January 14.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-14",
+   "sponsor": "Schiavo",
+   "sponsorPid": "d12d3275-2086-4bf5-886b-c4de3823fbf9",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB86",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB85",
+   "number": "AB 85",
+   "title": "Motor vehicle fuel.",
+   "status": "From printer. May be heard in committee January 14.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-14",
+   "sponsor": "Ransom",
+   "sponsorPid": "86d18985-f35b-4e16-9fcc-663394a156ff",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB85",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB84",
+   "number": "AB 84",
+   "title": "Elections: ballots.",
+   "status": "From printer. May be heard in committee January 14.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-14",
+   "sponsor": "Ahrens",
+   "sponsorPid": "a86994f3-ffe3-4dc6-9e79-bcba7346f919",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB84",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "CA-2027-AB83",
+   "number": "AB 83",
+   "title": "Health facilities: emergency medical services.",
+   "status": "From printer. May be heard in committee January 14.",
+   "date": "2026-12-15",
+   "introduced": "2026-12-14",
+   "sponsor": "Alanis",
+   "sponsorPid": "dfb00d6c-1d0d-410f-8a06-d54841495a62",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB83",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
   {
    "id": "CA-2027-SCR2",
    "number": "SCR 2",
@@ -19,118 +245,6 @@
    "chamber": "Senate",
    "classification": [
     "executive-receipt"
-   ],
-   "passed": false
-  },
-  {
-   "id": "CA-2027-AB89",
-   "number": "AB 89",
-   "title": "Earthquake insurance.",
-   "status": "Introduced. To print.",
-   "date": "2026-12-14",
-   "introduced": "2026-12-14",
-   "sponsor": "Calderon",
-   "sponsorPid": "ed58ae30-ffe5-4395-9353-141e4018cbe3",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB89",
-   "chamber": "House",
-   "classification": [
-    "introduction"
-   ],
-   "passed": false
-  },
-  {
-   "id": "CA-2027-AB88",
-   "number": "AB 88",
-   "title": "Crimes: corruption.",
-   "status": "Introduced. To print.",
-   "date": "2026-12-14",
-   "introduced": "2026-12-14",
-   "sponsor": "Krell",
-   "sponsorPid": "e8ac7b26-03a5-4818-b05d-0f379029bbdb",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB88",
-   "chamber": "House",
-   "classification": [
-    "introduction"
-   ],
-   "passed": false
-  },
-  {
-   "id": "CA-2027-AB87",
-   "number": "AB 87",
-   "title": "Financial institutions.",
-   "status": "Introduced. To print.",
-   "date": "2026-12-14",
-   "introduced": "2026-12-14",
-   "sponsor": "Ahrens",
-   "sponsorPid": "a86994f3-ffe3-4dc6-9e79-bcba7346f919",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB87",
-   "chamber": "House",
-   "classification": [
-    "introduction"
-   ],
-   "passed": false
-  },
-  {
-   "id": "CA-2027-AB86",
-   "number": "AB 86",
-   "title": "Medi-Cal eligibility: assets or resources.",
-   "status": "Introduced. To print.",
-   "date": "2026-12-14",
-   "introduced": "2026-12-14",
-   "sponsor": "Schiavo",
-   "sponsorPid": "d12d3275-2086-4bf5-886b-c4de3823fbf9",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB86",
-   "chamber": "House",
-   "classification": [
-    "introduction"
-   ],
-   "passed": false
-  },
-  {
-   "id": "CA-2027-AB85",
-   "number": "AB 85",
-   "title": "Motor vehicle fuel.",
-   "status": "Introduced. To print.",
-   "date": "2026-12-14",
-   "introduced": "2026-12-14",
-   "sponsor": "Ransom",
-   "sponsorPid": "86d18985-f35b-4e16-9fcc-663394a156ff",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB85",
-   "chamber": "House",
-   "classification": [
-    "introduction"
-   ],
-   "passed": false
-  },
-  {
-   "id": "CA-2027-AB84",
-   "number": "AB 84",
-   "title": "Elections: ballots.",
-   "status": "Introduced. To print.",
-   "date": "2026-12-14",
-   "introduced": "2026-12-14",
-   "sponsor": "Ahrens",
-   "sponsorPid": "a86994f3-ffe3-4dc6-9e79-bcba7346f919",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB84",
-   "chamber": "House",
-   "classification": [
-    "introduction"
-   ],
-   "passed": false
-  },
-  {
-   "id": "CA-2027-AB83",
-   "number": "AB 83",
-   "title": "Health facilities: emergency medical services.",
-   "status": "Introduced. To print.",
-   "date": "2026-12-14",
-   "introduced": "2026-12-14",
-   "sponsor": "Alanis",
-   "sponsorPid": "dfb00d6c-1d0d-410f-8a06-d54841495a62",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB83",
-   "chamber": "House",
-   "classification": [
-    "introduction"
    ],
    "passed": false
   },
