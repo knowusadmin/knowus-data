@@ -2,10 +2,42 @@
  "jurisdiction": "AR",
  "name": "Arkansas",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-16T21:51:10Z",
+ "generatedAt": "2026-12-17T21:21:39Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ar/bills/",
  "bills": [
+  {
+   "id": "AR-2027-HB1033",
+   "number": "HB 1033",
+   "title": "TO AMEND THE LAW CONCERNING THE NET OPERATING LOSS INCOME TAX DEDUCTION; AND TO INCREASE THE CARRY-FORWARD PERIOD FOR THE NET OPERATING LOSS INCOME TAX DEDUCTION.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Ray",
+   "sponsorPid": "4b6071ae-58c1-4400-a49f-416579c6371e",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1033&ddBienniumSession=2027%2F2027R",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AR-2027-HB1032",
+   "number": "HB 1032",
+   "title": "TO CREATE THE ARKANSAS FARM AND FOOD PROTECTION ACT; AND TO PROHIBIT CULTIVATED FOOD PRODUCTS.",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Vaught",
+   "sponsorPid": "b165a0c6-fe5a-4505-9f6f-aaafce582b6a",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1032&ddBienniumSession=2027%2F2027R",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
   {
    "id": "AR-2027-HB1031",
    "number": "HB 1031",

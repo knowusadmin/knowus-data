@@ -1,6 +1,108 @@
 {
+ "ME": {
+  "started": "2026-12-17T02:34:10Z",
+  "pages": 1,
+  "max_page": 588,
+  "requests": 1
+ },
+ "MD": {
+  "started": "2026-12-17T02:34:16Z",
+  "pages": 1,
+  "max_page": 1322,
+  "requests": 1
+ },
+ "MI": {
+  "started": "2026-12-17T02:34:23Z",
+  "pages": 1,
+  "max_page": 1096,
+  "requests": 1
+ },
+ "MN": {
+  "started": "2026-12-17T02:34:29Z",
+  "pages": 1,
+  "max_page": 2890,
+  "requests": 1
+ },
+ "MS": {
+  "started": "2026-12-17T02:34:36Z",
+  "pages": 1,
+  "max_page": 1600,
+  "requests": 1
+ },
+ "MO": {
+  "started": "2026-12-17T02:34:42Z",
+  "pages": 1,
+  "max_page": 1180,
+  "requests": 1
+ },
+ "MT": {
+  "started": "2026-12-17T02:34:49Z",
+  "pages": 1,
+  "max_page": 1217,
+  "requests": 1
+ },
+ "NE": {
+  "started": "2026-12-17T02:34:55Z",
+  "pages": 0,
+  "max_page": null,
+  "requests": 0
+ },
+ "FL": {
+  "started": "2026-12-17T16:43:42Z",
+  "pages": 1,
+  "max_page": 1259,
+  "requests": 1
+ },
+ "GA": {
+  "started": "2026-12-17T16:43:43Z",
+  "pages": 1,
+  "max_page": 1702,
+  "requests": 1
+ },
+ "HI": {
+  "started": "2026-12-17T16:43:49Z",
+  "pages": 1,
+  "max_page": 2658,
+  "requests": 1
+ },
+ "ID": {
+  "started": "2026-12-17T16:43:56Z",
+  "pages": 1,
+  "max_page": 342,
+  "requests": 1
+ },
+ "IN": {
+  "started": "2026-12-17T16:44:03Z",
+  "pages": 1,
+  "max_page": 627,
+  "requests": 1
+ },
+ "IA": {
+  "started": "2026-12-17T16:44:08Z",
+  "pages": 1,
+  "max_page": 923,
+  "requests": 1
+ },
+ "KS": {
+  "started": "2026-12-17T16:44:15Z",
+  "pages": 1,
+  "max_page": 371,
+  "requests": 1
+ },
+ "KY": {
+  "started": "2026-12-17T16:44:21Z",
+  "pages": 1,
+  "max_page": 754,
+  "requests": 1
+ },
+ "LA": {
+  "started": "2026-12-17T16:44:28Z",
+  "pages": 1,
+  "max_page": 951,
+  "requests": 1
+ },
  "_sessions": {
-  "started": "2026-12-16T21:50:45Z",
+  "started": "2026-12-17T21:21:13Z",
   "names": {
    "Alabama|2011rs": {
     "name": "2011 Regular Session",
@@ -377,15 +479,15 @@
     "start": "2013",
     "cls": "special"
    },
-   "Arkansas|2014F": {
-    "name": "2014 Fiscal Session",
-    "start": "2014",
-    "cls": "special"
-   },
    "Arkansas|2014": {
     "name": "2014 Regular Session",
     "start": "2014",
     "cls": "primary"
+   },
+   "Arkansas|2014F": {
+    "name": "2014 Fiscal Session",
+    "start": "2014",
+    "cls": "special"
    },
    "Arkansas|2014S2": {
     "name": "2014 Second Extraordinary Session",
@@ -637,6 +739,11 @@
     "start": "2003",
     "cls": "special"
    },
+   "California|20032004 Special Session 5": {
+    "name": "2003-2004, 5th Special Session",
+    "start": "2003",
+    "cls": "special"
+   },
    "California|20032004 Special Session 3": {
     "name": "2003-2004, 3rd Special Session",
     "start": "2003",
@@ -644,11 +751,6 @@
    },
    "California|20032004 Special Session 4": {
     "name": "2003-2004, 4th Special Session",
-    "start": "2003",
-    "cls": "special"
-   },
-   "California|20032004 Special Session 5": {
-    "name": "2003-2004, 5th Special Session",
     "start": "2003",
     "cls": "special"
    },
@@ -672,13 +774,13 @@
     "start": "2006",
     "cls": "primary"
    },
-   "California|20072008 Special Session 1": {
-    "name": "2007-2008, 1st Special Session",
+   "California|20072008 Special Session 2": {
+    "name": "2007-2008, 2nd Special Session",
     "start": "2007",
     "cls": "special"
    },
-   "California|20072008 Special Session 2": {
-    "name": "2007-2008, 2nd Special Session",
+   "California|20072008 Special Session 1": {
+    "name": "2007-2008, 1st Special Session",
     "start": "2007",
     "cls": "special"
    },
@@ -737,15 +839,15 @@
     "start": "2010",
     "cls": "special"
    },
-   "California|20112012": {
-    "name": "2011-2012 Regular Session",
-    "start": "2010",
-    "cls": "primary"
-   },
    "California|20112012 Special Session 1": {
     "name": "2011-2012, 1st Special Session",
     "start": "2010",
     "cls": "special"
+   },
+   "California|20112012": {
+    "name": "2011-2012 Regular Session",
+    "start": "2010",
+    "cls": "primary"
    },
    "California|20132014": {
     "name": "2013-2014 Regular Session",
@@ -807,15 +909,15 @@
     "start": "2024",
     "cls": "special"
    },
-   "California|20252026 Special Session 1": {
-    "name": "2025-2026, Special Session 1",
-    "start": "2024",
-    "cls": "special"
-   },
    "California|20252026": {
     "name": "2025-2026 Regular Session",
     "start": "2024",
     "cls": "primary"
+   },
+   "California|20252026 Special Session 1": {
+    "name": "2025-2026, Special Session 1",
+    "start": "2024",
+    "cls": "special"
    },
    "California|20272028": {
     "name": "2027-2028 Regular Session",
@@ -4772,13 +4874,13 @@
     "start": "2021",
     "cls": "special"
    },
-   "Utah|2021S1H": {
-    "name": "2021 First House Extraordinary Session",
+   "Utah|2021S1": {
+    "name": "2021 First Special Session",
     "start": "2021",
     "cls": "special"
    },
-   "Utah|2021S1": {
-    "name": "2021 First Special Session",
+   "Utah|2021S1H": {
+    "name": "2021 First House Extraordinary Session",
     "start": "2021",
     "cls": "special"
    },
@@ -5105,159 +5207,57 @@
   }
  },
  "AL": {
-  "started": "2026-12-16T21:50:45Z",
+  "started": "2026-12-17T21:21:13Z",
   "pages": 1,
   "max_page": 670,
   "requests": 1
  },
  "AK": {
-  "started": "2026-12-16T21:50:51Z",
+  "started": "2026-12-17T21:21:19Z",
   "pages": 1,
   "max_page": 192,
   "requests": 1
  },
  "AZ": {
-  "started": "2026-12-16T21:50:59Z",
+  "started": "2026-12-17T21:21:26Z",
   "pages": 1,
-  "max_page": 844,
+  "max_page": 847,
   "requests": 1
  },
  "AR": {
-  "started": "2026-12-16T21:51:04Z",
+  "started": "2026-12-17T21:21:32Z",
   "pages": 1,
   "max_page": 448,
   "requests": 1
  },
  "CA": {
-  "started": "2026-12-16T21:51:10Z",
+  "started": "2026-12-17T21:21:39Z",
   "pages": 1,
-  "max_page": 4226,
+  "max_page": 4233,
   "requests": 1
  },
  "CO": {
-  "started": "2026-12-16T21:51:17Z",
+  "started": "2026-12-17T21:21:45Z",
   "pages": 1,
   "max_page": 368,
   "requests": 1
  },
  "CT": {
-  "started": "2026-12-16T21:51:24Z",
+  "started": "2026-12-17T21:21:52Z",
   "pages": 1,
   "max_page": 1259,
   "requests": 1
  },
  "DE": {
-  "started": "2026-12-16T21:51:31Z",
+  "started": "2026-12-17T21:21:59Z",
   "pages": 1,
   "max_page": 274,
   "requests": 1
  },
  "DC": {
-  "started": "2026-12-16T21:51:37Z",
-  "pages": 1,
-  "max_page": 748,
-  "requests": 1
- },
- "ME": {
-  "started": "2026-12-17T02:34:10Z",
-  "pages": 1,
-  "max_page": 588,
-  "requests": 1
- },
- "MD": {
-  "started": "2026-12-17T02:34:16Z",
-  "pages": 1,
-  "max_page": 1322,
-  "requests": 1
- },
- "MI": {
-  "started": "2026-12-17T02:34:23Z",
-  "pages": 1,
-  "max_page": 1096,
-  "requests": 1
- },
- "MN": {
-  "started": "2026-12-17T02:34:29Z",
-  "pages": 1,
-  "max_page": 2890,
-  "requests": 1
- },
- "MS": {
-  "started": "2026-12-17T02:34:36Z",
-  "pages": 1,
-  "max_page": 1600,
-  "requests": 1
- },
- "MO": {
-  "started": "2026-12-17T02:34:42Z",
-  "pages": 1,
-  "max_page": 1180,
-  "requests": 1
- },
- "MT": {
-  "started": "2026-12-17T02:34:49Z",
-  "pages": 1,
-  "max_page": 1217,
-  "requests": 1
- },
- "NE": {
-  "started": "2026-12-17T02:34:55Z",
+  "started": "2026-12-17T21:22:05Z",
   "pages": 0,
   "max_page": null,
   "requests": 0
- },
- "FL": {
-  "started": "2026-12-17T16:43:42Z",
-  "pages": 1,
-  "max_page": 1259,
-  "requests": 1
- },
- "GA": {
-  "started": "2026-12-17T16:43:43Z",
-  "pages": 1,
-  "max_page": 1702,
-  "requests": 1
- },
- "HI": {
-  "started": "2026-12-17T16:43:49Z",
-  "pages": 1,
-  "max_page": 2658,
-  "requests": 1
- },
- "ID": {
-  "started": "2026-12-17T16:43:56Z",
-  "pages": 1,
-  "max_page": 342,
-  "requests": 1
- },
- "IN": {
-  "started": "2026-12-17T16:44:03Z",
-  "pages": 1,
-  "max_page": 627,
-  "requests": 1
- },
- "IA": {
-  "started": "2026-12-17T16:44:08Z",
-  "pages": 1,
-  "max_page": 923,
-  "requests": 1
- },
- "KS": {
-  "started": "2026-12-17T16:44:15Z",
-  "pages": 1,
-  "max_page": 371,
-  "requests": 1
- },
- "KY": {
-  "started": "2026-12-17T16:44:21Z",
-  "pages": 1,
-  "max_page": 754,
-  "requests": 1
- },
- "LA": {
-  "started": "2026-12-17T16:44:28Z",
-  "pages": 1,
-  "max_page": 951,
-  "requests": 1
  }
 }
