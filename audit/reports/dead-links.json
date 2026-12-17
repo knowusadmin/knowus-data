@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T13:44:44.183Z",
+ "updated": "2026-12-17T22:28:09.034Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 35,
+ "count": 34,
  "links": [
   {
    "url": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -32,6 +32,13 @@
    "lastSeen": "2026-12-17"
   },
   {
+   "url": "https://ag.nv.gov/News/PR/2019/Attorney_General_Ford_Sworn_in_as_Nevada%E2%80%99s_34th_Attorney_General/",
+   "status": 404,
+   "route": "#/p/p334/positions",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17"
+  },
+  {
    "url": "https://www.wyden.senate.gov/priorities/wyden-coats-tax-plan",
    "status": 404,
    "route": "#/p/W000779/positions",
@@ -50,13 +57,6 @@
    "status": 502,
    "route": "#/s/CO/local/08081/p20495",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-17"
-  },
-  {
-   "url": "https://www.jasperfl.gov/blank-2-1-1-3-2",
-   "status": 404,
-   "route": "#/s/FL/local/12047/p35375",
-   "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-17"
   },
   {
@@ -172,13 +172,6 @@
    "lastSeen": "2026-12-17"
   },
   {
-   "url": "http://www.co.berks.pa.us/Muni/robeson/Pages/",
-   "status": 404,
-   "route": "#/s/PA/local/42011/t01165320",
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-17"
-  },
-  {
    "url": "http://www.middletownbucks.org",
    "status": 404,
    "route": "#/s/PA/local/42017/t01749120",
@@ -228,17 +221,17 @@
    "lastSeen": "2026-12-17"
   },
   {
-   "url": "https://www.mercerisland.gov/citycouncil",
-   "status": 404,
-   "route": "#/s/WA/local/53033/p45005",
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-17"
-  },
-  {
    "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-17"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-17"
   },
   {

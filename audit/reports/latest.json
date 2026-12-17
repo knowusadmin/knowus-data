@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-17T13:51:04.089Z",
+ "generatedAt": "2026-12-17T22:35:00.153Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/50066899944",
- "pagesChecked": 858,
- "longestShardSeconds": 394,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/50172836945",
+ "pagesChecked": 862,
+ "longestShardSeconds": 423,
  "shardsMissing": [],
  "counts": {
   "high": 1,
   "medium": 3,
-  "low": 38
+  "low": 39
  },
  "coverage": {
-  "contact-box links checked": 204,
-  "source links checked": 5834,
-  "pages with AI text checked": 566,
-  "taps tested": 812,
+  "contact-box links checked": 232,
+  "source links checked": 5942,
+  "pages with AI text checked": 570,
+  "taps tested": 814,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -23,13 +23,13 @@
   "election views": 8,
   "election sheets": 16,
   "candidate rows": 22,
-  "candidate profiles": 42,
+  "candidate profiles": 44,
   "in-app links spot-checked": 240,
   "house members": 120,
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 36,
+  "local officials": 40,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -39,24 +39,23 @@
   "learn/role pages": 16,
   "bills": 24,
   "exec orders": 10,
-  "full profiles scanned": 150,
+  "full profiles scanned": 151,
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 37,
-  "last good hourly refresh (hours ago)": 3.6,
-  "bills index age (hours)": 4,
+  "officials data age (hours)": 46,
+  "bills index age (hours)": 1,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28612,
-  "links the app already labels \"Website currently down\"": 683,
-  "outbound links checked": 236,
-  "dead links on the running list": 35,
-  "outbound links OK": 179,
-  "outbound links refused bots (401/403/429, not counted as broken)": 18,
-  "cited sources checked": 218299,
+  "outbound links known": 28855,
+  "links the app already labels \"Website currently down\"": 776,
+  "outbound links checked": 235,
+  "dead links on the running list": 34,
+  "outbound links OK": 174,
+  "outbound links refused bots (401/403/429, not counted as broken)": 21,
+  "cited sources checked": 218300,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 1:44 PM",
+ "appStatusLine": "Live data · checked 10:27 PM",
  "issues": [
   {
    "severity": "high",
@@ -70,8 +69,8 @@
   {
    "severity": "medium",
    "type": "Broken source link",
-   "route": "#/s/FL/local/12047/p35375",
-   "element": "https://www.jasperfl.gov/blank-2-1-1-3-2",
+   "route": "#/p/p334/positions",
+   "element": "https://ag.nv.gov/News/PR/2019/Attorney_General_Ford_Sworn_in_as_Nevada%E2%80%99s_34th_Attorney_General/",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -121,8 +120,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/AL/local/01089/p54168",
-   "element": "https://www.newhopeal.gov/",
+   "route": "#/s/DE/local/10005/p33900",
+   "element": "http://henlopenacres.delaware.gov",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -130,8 +129,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/AR/local/05031",
-   "element": "http://craigheadcounty.org",
+   "route": "#/s/MI/local/26003/p33440",
+   "element": "http://www.grandmaraismichigan.com/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -139,8 +138,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/FL/local/12049/p07775",
-   "element": "https://bowlinggreenfl.net/",
+   "route": "#/s/PA/local/42007",
+   "element": "http://www.beavercountypa.gov",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -148,8 +147,17 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/NE/local/31119/p34615",
-   "element": "https://norfolkne.gov/government/departments/administration/city-services-and-fees.html",
+   "route": "#/s/SC/local/45011/p23335",
+   "element": "https://elkosc.com/",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/UT/local/49027/p43880",
+   "element": "https://leamingtontown.gov/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -348,7 +356,7 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/PA/local/42011/t01165320",
    "element": "http://www.co.berks.pa.us/Muni/robeson/Pages/",
-   "error": "HTTP 404",
+   "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
   },
@@ -419,7 +427,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/WA/local/53033/p45005",
-   "element": "https://www.mercerisland.gov/citycouncil",
+   "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -428,7 +436,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/WA/local/53033/p45005",
-   "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
+   "element": "https://www.mercerisland.gov/citycouncil",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -473,6 +481,13 @@
    "lastSeen": "2026-12-17"
   },
   {
+   "url": "https://ag.nv.gov/News/PR/2019/Attorney_General_Ford_Sworn_in_as_Nevada%E2%80%99s_34th_Attorney_General/",
+   "status": 404,
+   "route": "#/p/p334/positions",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17"
+  },
+  {
    "url": "https://www.wyden.senate.gov/priorities/wyden-coats-tax-plan",
    "status": 404,
    "route": "#/p/W000779/positions",
@@ -491,13 +506,6 @@
    "status": 502,
    "route": "#/s/CO/local/08081/p20495",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-17"
-  },
-  {
-   "url": "https://www.jasperfl.gov/blank-2-1-1-3-2",
-   "status": 404,
-   "route": "#/s/FL/local/12047/p35375",
-   "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-17"
   },
   {
@@ -613,13 +621,6 @@
    "lastSeen": "2026-12-17"
   },
   {
-   "url": "http://www.co.berks.pa.us/Muni/robeson/Pages/",
-   "status": 404,
-   "route": "#/s/PA/local/42011/t01165320",
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-17"
-  },
-  {
    "url": "http://www.middletownbucks.org",
    "status": 404,
    "route": "#/s/PA/local/42017/t01749120",
@@ -669,17 +670,17 @@
    "lastSeen": "2026-12-17"
   },
   {
-   "url": "https://www.mercerisland.gov/citycouncil",
-   "status": 404,
-   "route": "#/s/WA/local/53033/p45005",
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-17"
-  },
-  {
    "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-17"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-17"
   },
   {
