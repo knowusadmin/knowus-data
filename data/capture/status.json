@@ -1,5 +1,5 @@
 {
- "last": "2026-12-16T20:26:06Z",
+ "last": "2026-12-17T17:20:27Z",
  "runs": [
   {
    "at": "2026-11-11T01:49:35Z",
@@ -1071,79 +1071,98 @@
     "Camden: Sample ballots page: one PDF per municipality",
     "Morris: County Clerk sample ballots: one PDF per municipality"
    ]
+  },
+  {
+   "at": "2026-12-17T17:20:27Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T30",
+   "election": "2027-01-16",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [],
+   "needsPage": [
+    "DE Dept of Elections: sample ballot per election district (RD-ED) HTML pages: its template is for general elections only"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 1,
+   "state": "DE",
+   "upload": "nothing new",
+   "walled": []
   }
  ],
- "today": "2026-12-16",
+ "today": "2026-12-17",
  "upcoming": [
   {
    "date": "2027-01-02",
-   "daysLeft": 17,
+   "daysLeft": 16,
    "name": "Ellendale Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-11",
-   "daysLeft": 26,
+   "daysLeft": 25,
    "name": "Magnolia Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-16",
-   "daysLeft": 31,
+   "daysLeft": 30,
    "name": "Greenwood Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 52,
+   "daysLeft": 51,
    "name": "Frankford Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 48,
+   "daysLeft": 47,
    "name": "City of Naples Special Election election (Collier County)",
    "state": "FL"
   },
   {
    "date": "2027-01-09",
-   "daysLeft": 24,
+   "daysLeft": 23,
    "name": "Special General — State Senate District 14",
    "state": "LA"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 52,
+   "daysLeft": 51,
    "name": "Special Legislative Primary — State Representative District 77",
    "state": "LA"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 55,
+   "daysLeft": 54,
    "name": "February Uniform Election Date",
    "state": "MN"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 48,
+   "daysLeft": 47,
    "name": "February Bond Election Date",
    "state": "MO"
   },
   {
    "date": "2027-01-26",
-   "daysLeft": 41,
+   "daysLeft": 40,
    "name": "Special School Election (January)",
    "state": "NJ"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 55,
+   "daysLeft": 54,
    "name": "Board of Education Primary + Special Elections",
    "state": "OK"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 55,
+   "daysLeft": 54,
    "name": "February Special Election",
    "state": "WA"
   }
