@@ -1,11 +1,339 @@
 {
  "jurisdiction": "IN",
  "name": "Indiana",
- "session": "2026 Regular Session",
- "generatedAt": "2026-11-21T18:00:36Z",
+ "session": "2027 Regular Session",
+ "generatedAt": "2026-12-17T16:44:08Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/in/bills/",
  "bills": [
+  {
+   "id": "IN-2027-SB57",
+   "number": "SB 57",
+   "title": "Removal from office.",
+   "status": "Authored by Senator Bray",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Rodric Bray",
+   "sponsorPid": "766cf9c2-a001-49a1-8fba-075a0510767d",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/57",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB55",
+   "number": "SB 55",
+   "title": "Interference with religious worship.",
+   "status": "First reading: referred to Committee on Corrections and Criminal Law",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Spencer Deery",
+   "sponsorPid": "5f8f629e-daed-4a92-ab9b-98c4127d8a0e",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/55",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB54",
+   "number": "SB 54",
+   "title": "Sex with a minor.",
+   "status": "First reading: referred to Committee on Corrections and Criminal Law",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Mike Bohacek",
+   "sponsorPid": "9569c3da-b86b-4b33-a9ad-8d6174323569",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/54",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB50",
+   "number": "SB 50",
+   "title": "Administrative support for the FFA.",
+   "status": "Authored by Senator Leising",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Jean Leising",
+   "sponsorPid": "40ea5143-d0ab-4b9a-a0bc-2cc04f984888",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/50",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB49",
+   "number": "SB 49",
+   "title": "School curriculum.",
+   "status": "First reading: referred to Committee on K-12 Education",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Jean Leising",
+   "sponsorPid": "40ea5143-d0ab-4b9a-a0bc-2cc04f984888",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/49",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB47",
+   "number": "SB 47",
+   "title": "Supplemental pension payment.",
+   "status": "First reading: referred to Committee on Pensions and Labor",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "David Niezgodski",
+   "sponsorPid": "1fad6d9f-7d2c-4b2e-a74f-26a2ea44f371",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/47",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB45",
+   "number": "SB 45",
+   "title": "School seizure training.",
+   "status": "First reading: referred to Committee on K-12 Education",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "David Niezgodski",
+   "sponsorPid": "1fad6d9f-7d2c-4b2e-a74f-26a2ea44f371",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/45",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB43",
+   "number": "SB 43",
+   "title": "Various health matters.",
+   "status": "First reading: referred to Committee on Health and Provider Services",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Mike Bohacek",
+   "sponsorPid": "9569c3da-b86b-4b33-a9ad-8d6174323569",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/43",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB40",
+   "number": "SB 40",
+   "title": "Death penalty witnesses.",
+   "status": "First reading: referred to Committee on Corrections and Criminal Law",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Brett Clark",
+   "sponsorPid": "08d4ca65-7f96-4df8-80cf-33b1cb156a47",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/40",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB32",
+   "number": "SB 32",
+   "title": "Restriction on noncompete agreements.",
+   "status": "First reading: referred to Committee on Pensions and Labor",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Lonnie Randolph",
+   "sponsorPid": "a48f9631-3436-4445-b8fc-87c143f373cd",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/32",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB31",
+   "number": "SB 31",
+   "title": "Schools.",
+   "status": "First reading: referred to Committee on K-12 Education",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Lonnie Randolph",
+   "sponsorPid": "a48f9631-3436-4445-b8fc-87c143f373cd",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/31",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB30",
+   "number": "SB 30",
+   "title": "Primary elections.",
+   "status": "First reading: referred to Committee on Elections",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "James Tomes",
+   "sponsorPid": "c2c98fe8-fef2-4d38-93f6-9eff4d591bed",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/30",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB26",
+   "number": "SB 26",
+   "title": "Election of Lake County superior court judges.",
+   "status": "First reading: referred to Committee on Elections",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Lonnie Randolph",
+   "sponsorPid": "a48f9631-3436-4445-b8fc-87c143f373cd",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/26",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB23",
+   "number": "SB 23",
+   "title": "Expulsion and suspension.",
+   "status": "Authored by Senator Randolph Lonnie M",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Lonnie Randolph",
+   "sponsorPid": "a48f9631-3436-4445-b8fc-87c143f373cd",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/23",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB20",
+   "number": "SB 20",
+   "title": "Decommissioning data centers.",
+   "status": "First reading: referred to Committee on Utilities",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Lonnie Randolph",
+   "sponsorPid": "a48f9631-3436-4445-b8fc-87c143f373cd",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/20",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB19",
+   "number": "SB 19",
+   "title": "Energy utility rate increases.",
+   "status": "First reading: referred to Committee on Utilities",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Lonnie Randolph",
+   "sponsorPid": "a48f9631-3436-4445-b8fc-87c143f373cd",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/19",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB18",
+   "number": "SB 18",
+   "title": "Sensory kit grant program.",
+   "status": "First reading: referred to Committee on Appropriations",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Lonnie Randolph",
+   "sponsorPid": "a48f9631-3436-4445-b8fc-87c143f373cd",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/18",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB15",
+   "number": "SB 15",
+   "title": "EG and C retirement plan.",
+   "status": "First reading: referred to Committee on Pensions and Labor",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Scott Alexander",
+   "sponsorPid": "75d45200-93a5-45b7-90c2-9b3014d7f827",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/15",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB14",
+   "number": "SB 14",
+   "title": "Qualifications for public office.",
+   "status": "First reading: referred to Committee on Corrections and Criminal Law",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Michael Young",
+   "sponsorPid": "01bb6149-aa0f-457f-b759-1338b6c8ae5f",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/14",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB13",
+   "number": "SB 13",
+   "title": "Health, sanitation, and safety of mobile homes.",
+   "status": "Authored by Senators Crider, Johnson T, Charbonneau",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Michael Crider",
+   "sponsorPid": "6ffd10c6-9fd6-4378-8841-63ce4ca88764",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/13",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
   {
    "id": "IN-2027-HCR1",
    "number": "HCR 1",
