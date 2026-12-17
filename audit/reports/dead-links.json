@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T06:33:52.981Z",
+ "updated": "2026-12-17T13:44:44.183Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 36,
+ "count": 35,
  "links": [
   {
    "url": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -99,13 +99,6 @@
    "status": 404,
    "route": "#/s/MD/local/24031",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-17"
-  },
-  {
-   "url": "http://www.oakgov.com",
-   "status": 502,
-   "route": "#/s/MI/local/26125",
-   "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-17"
   },
   {
@@ -235,17 +228,17 @@
    "lastSeen": "2026-12-17"
   },
   {
-   "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
-   "status": 404,
-   "route": "#/s/WA/local/53033/p45005",
-   "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-17"
-  },
-  {
    "url": "https://www.mercerisland.gov/citycouncil",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-17"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-17"
   },
   {
