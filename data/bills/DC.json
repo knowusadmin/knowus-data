@@ -2,10 +2,293 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-12-16T12:33:55Z",
+ "generatedAt": "2026-12-17T02:34:03Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
+  {
+   "id": "DC-2025-B260890",
+   "number": "B 26-0890",
+   "title": "Guiding Renewable Interconnection and Distribution (GRID) Emergency Amendment Act of 2026",
+   "status": "Enacted without Mayor's Signature with Act Number A26-0509, Expires on Mar 23, 2027",
+   "date": "2026-12-23",
+   "introduced": "2026-11-30",
+   "sponsor": "Allen, Charles",
+   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0890",
+   "chamber": null,
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260886",
+   "number": "B 26-0886",
+   "title": "Automated Curbside Management Enforcement System Emergency Amendment Act of 2026",
+   "status": "Enacted without Mayor's Signature with Act Number A26-0508, Expires on Mar 23, 2027",
+   "date": "2026-12-23",
+   "introduced": "2026-11-30",
+   "sponsor": "Allen, Charles",
+   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0886",
+   "chamber": null,
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260594",
+   "number": "B 26-0594",
+   "title": "Contracting and Procurement Reform Amendment Act of 2026",
+   "status": "Enacted without Mayor's Signature with Act Number A26-0507",
+   "date": "2026-12-23",
+   "introduced": "2026-02-06",
+   "sponsor": "Nadeau, Brianne K.",
+   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0594",
+   "chamber": null,
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260891",
+   "number": "B 26-0891",
+   "title": "Guiding Renewable Interconnection and Distribution (GRID) Temporary Amendment Act of 2026",
+   "status": "Final Reading",
+   "date": "2026-12-16",
+   "introduced": "2026-11-30",
+   "sponsor": "Allen, Charles",
+   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0891",
+   "chamber": null,
+   "classification": [
+    "reading-3"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260887",
+   "number": "B 26-0887",
+   "title": "Automated Curbside Management Enforcement System Temporary Amendment Act of 2026",
+   "status": "Final Reading",
+   "date": "2026-12-16",
+   "introduced": "2026-11-30",
+   "sponsor": "Allen, Charles",
+   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0887",
+   "chamber": null,
+   "classification": [
+    "reading-3"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260885",
+   "number": "B 26-0885",
+   "title": "Salary Adjustment Temporary Amendment Act of 2026",
+   "status": "Transmitted to Mayor, Response Due on Dec 31, 2026",
+   "date": "2026-12-16",
+   "introduced": "2026-11-30",
+   "sponsor": "Bonds, Anita",
+   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0885",
+   "chamber": null,
+   "classification": [
+    "executive-receipt",
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260884",
+   "number": "B 26-0884",
+   "title": "Salary Adjustment Emergency Amendment Act of 2026",
+   "status": "Returned from Mayor",
+   "date": "2026-12-16",
+   "introduced": "2026-11-30",
+   "sponsor": "Bonds, Anita",
+   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0884",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260835",
+   "number": "B 26-0835",
+   "title": "Supporting Survivors of Domestic Violence and Abuse Amendment Act of 2026 (now known as \"Supporting Survivors Omnibus Amendment Act of 2026\")",
+   "status": "Motion to Table Pinto Amendment",
+   "date": "2026-12-16",
+   "introduced": "2026-09-29",
+   "sponsor": "Pinto, Brooke",
+   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0835",
+   "chamber": null,
+   "classification": [
+    "amendment-introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260705",
+   "number": "B 26-0705",
+   "title": "William “Spence” Spencer, IV Way Designation Act of 2026",
+   "status": "Returned from Mayor",
+   "date": "2026-12-16",
+   "introduced": "2026-06-17",
+   "sponsor": "Frumin, Matthew",
+   "sponsorPid": "3451eb73-5042-4269-91b5-0287e527e72e",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0705",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260670",
+   "number": "B 26-0670",
+   "title": "District of Columbia Government Data Privacy and Protection Act of 2026",
+   "status": "Motion to Table (Pinto)",
+   "date": "2026-12-16",
+   "introduced": "2026-04-27",
+   "sponsor": "Nadeau, Brianne K.",
+   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0670",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260642",
+   "number": "B 26-0642",
+   "title": "Closing of Portions of a Public Alley in Square 571, S.O. 25-01939, Act of 2026",
+   "status": "Returned from Mayor",
+   "date": "2026-12-16",
+   "introduced": "2026-03-27",
+   "sponsor": "Allen, Charles",
+   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0642",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260626",
+   "number": "B 26-0626",
+   "title": "Dr. William Keelan Collins, Sr. Way Designation Act of 2026",
+   "status": "Returned from Mayor",
+   "date": "2026-12-16",
+   "introduced": "2026-03-11",
+   "sponsor": "Felder, Wendell",
+   "sponsorPid": null,
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0626",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260589",
+   "number": "B 26-0589",
+   "title": "William Brockenberry Way Designation Act of 2026",
+   "status": "Returned from Mayor",
+   "date": "2026-12-16",
+   "introduced": "2025-12-29",
+   "sponsor": "White, Trayon Sr.",
+   "sponsorPid": "8c48b12b-59a2-41bb-96c5-fc3b367637aa",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0589",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260533",
+   "number": "B 26-0533",
+   "title": "San Romero Plaza Designation Act of 2025",
+   "status": "Returned from Mayor",
+   "date": "2026-12-16",
+   "introduced": "2025-12-08",
+   "sponsor": "Nadeau, Brianne K.",
+   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0533",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260493",
+   "number": "B 26-0493",
+   "title": "Strengthening Tenant Receivership and Oversight for Neighborhood Growth (STRONG) Homes Amendment Act of 2025",
+   "status": "Returned from Mayor",
+   "date": "2026-12-16",
+   "introduced": "2025-11-19",
+   "sponsor": "White, Robert C. Jr.",
+   "sponsorPid": "07b9c384-a232-40d5-b445-61db9e4bb65b",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0493",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260360",
+   "number": "B 26-0360",
+   "title": "Senior Tax Aggregation Amendment Act of 2025",
+   "status": "Returned from Mayor",
+   "date": "2026-12-16",
+   "introduced": "2025-09-22",
+   "sponsor": "Lewis George, Janeese",
+   "sponsorPid": "4fc6d65b-d6d2-46d7-bdea-48b5458576ab",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0360",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260259",
+   "number": "B 26-0259",
+   "title": "Medical Cannabis Retailer Craft Preparation Endorsement Act of 2025 (\"now known as \"Medical Cannabis Omnibus Amendment Act of 2026\")",
+   "status": "Final Reading",
+   "date": "2026-12-16",
+   "introduced": "2025-05-22",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0259",
+   "chamber": null,
+   "classification": [
+    "reading-3"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260093",
+   "number": "B 26-0093",
+   "title": "Smoke Detector Safety Amendment Act of 2025",
+   "status": "Returned from Mayor",
+   "date": "2026-12-16",
+   "introduced": "2025-01-29",
+   "sponsor": "Pinto, Brooke",
+   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0093",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260038",
+   "number": "B 26-0038",
+   "title": "Clemency Board Waiver Authority Amendment Act of 2025",
+   "status": "Returned from Mayor",
+   "date": "2026-12-16",
+   "introduced": "2025-01-10",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0038",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
   {
    "id": "DC-2025-PR260869",
    "number": "PR 26-0869",
@@ -384,7 +667,7 @@
    "id": "DC-2025-B260909",
    "number": "B 26-0909",
    "title": "Modification Nos. M0003 and M0004 to Contract No. CW115280 with Unity Health Care, Inc. Approval and Payment Authorization Emergency Act of 2026",
-   "status": "Retained by the Council with comments from the Committee on Judiciary and Public Safety",
+   "status": "Final Reading, CC",
    "date": "2026-12-15",
    "introduced": "2026-12-08",
    "sponsor": "Mendelson, Phil",
@@ -392,7 +675,7 @@
    "url": "https://lims.dccouncil.gov/Legislation/B26-0909",
    "chamber": null,
    "classification": [
-    "referral-committee"
+    "reading-3"
    ],
    "passed": false
   },
@@ -804,23 +1087,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260890",
-   "number": "B 26-0890",
-   "title": "Guiding Renewable Interconnection and Distribution (GRID) Emergency Amendment Act of 2026",
-   "status": "Transmitted to Mayor, Response Due on Dec 22, 2026",
-   "date": "2026-12-08",
-   "introduced": "2026-11-30",
-   "sponsor": "Allen, Charles",
-   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0890",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
-   ],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260879",
    "number": "B 26-0879",
    "title": "Micromobility Fire Safety Standards Emergency Amendment Act of 2026",
@@ -891,23 +1157,6 @@
    "passed": true
   },
   {
-   "id": "DC-2025-B260589",
-   "number": "B 26-0589",
-   "title": "William Brockenberry Way Designation Act of 2026",
-   "status": "Transmitted to Mayor, Response Due on Dec 22, 2026",
-   "date": "2026-12-08",
-   "introduced": "2025-12-29",
-   "sponsor": "White, Trayon Sr.",
-   "sponsorPid": "8c48b12b-59a2-41bb-96c5-fc3b367637aa",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0589",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
-   ],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260588",
    "number": "B 26-0588",
    "title": "Captive Insurance Company Amendment Act of 2026",
@@ -936,23 +1185,6 @@
    "passed": true
   },
   {
-   "id": "DC-2025-B260493",
-   "number": "B 26-0493",
-   "title": "Strengthening Tenant Receivership and Oversight for Neighborhood Growth (STRONG) Homes Amendment Act of 2025",
-   "status": "Transmitted to Mayor, Response Due on Dec 22, 2026",
-   "date": "2026-12-08",
-   "introduced": "2025-11-19",
-   "sponsor": "White, Robert C. Jr.",
-   "sponsorPid": "07b9c384-a232-40d5-b445-61db9e4bb65b",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0493",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
-   ],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260254",
    "number": "B 26-0254",
    "title": "Contractor's Right to Stop Work for Nonpayment Amendment Act of 2025",
@@ -965,40 +1197,6 @@
    "chamber": null,
    "classification": [],
    "passed": true
-  },
-  {
-   "id": "DC-2025-B260093",
-   "number": "B 26-0093",
-   "title": "Smoke Detector Safety Amendment Act of 2025",
-   "status": "Transmitted to Mayor, Response Due on Dec 22, 2026",
-   "date": "2026-12-08",
-   "introduced": "2025-01-29",
-   "sponsor": "Pinto, Brooke",
-   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0093",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260038",
-   "number": "B 26-0038",
-   "title": "Clemency Board Waiver Authority Amendment Act of 2025",
-   "status": "Transmitted to Mayor, Response Due on Dec 22, 2026",
-   "date": "2026-12-08",
-   "introduced": "2025-01-10",
-   "sponsor": "Mendelson, Phil",
-   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0038",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
-   ],
-   "passed": false
   },
   {
    "id": "DC-2025-B260012",
@@ -1611,20 +1809,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260891",
-   "number": "B 26-0891",
-   "title": "Guiding Renewable Interconnection and Distribution (GRID) Temporary Amendment Act of 2026",
-   "status": "Retained by the Council",
-   "date": "2026-12-01",
-   "introduced": "2026-11-30",
-   "sponsor": "Allen, Charles",
-   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0891",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260889",
    "number": "B 26-0889",
    "title": "Income Tax Decoupling Temporary Amendment Act of 2026",
@@ -1648,62 +1832,6 @@
    "sponsor": "Nadeau, Brianne K.",
    "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0888",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260887",
-   "number": "B 26-0887",
-   "title": "Automated Curbside Management Enforcement System Temporary Amendment Act of 2026",
-   "status": "Retained by the Council",
-   "date": "2026-12-01",
-   "introduced": "2026-11-30",
-   "sponsor": "Allen, Charles",
-   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0887",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260886",
-   "number": "B 26-0886",
-   "title": "Automated Curbside Management Enforcement System Emergency Amendment Act of 2026",
-   "status": "Retained by the Council",
-   "date": "2026-12-01",
-   "introduced": "2026-11-30",
-   "sponsor": "Allen, Charles",
-   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0886",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260885",
-   "number": "B 26-0885",
-   "title": "Salary Adjustment Temporary Amendment Act of 2026",
-   "status": "Retained by the Council",
-   "date": "2026-12-01",
-   "introduced": "2026-11-30",
-   "sponsor": "Bonds, Anita",
-   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0885",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260884",
-   "number": "B 26-0884",
-   "title": "Salary Adjustment Emergency Amendment Act of 2026",
-   "status": "Retained by the Council",
-   "date": "2026-12-01",
-   "introduced": "2026-11-30",
-   "sponsor": "Bonds, Anita",
-   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0884",
    "chamber": null,
    "classification": [],
    "passed": false
@@ -1750,22 +1878,6 @@
    "sponsor": "Mendelson, Phil",
    "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0844",
-   "chamber": null,
-   "classification": [
-    "reading-1"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260835",
-   "number": "B 26-0835",
-   "title": "Supporting Survivors of Domestic Violence and Abuse Amendment Act of 2026 (now known as \"Supporting Survivors Omnibus Amendment Act of 2026\")",
-   "status": "First Reading",
-   "date": "2026-12-01",
-   "introduced": "2026-09-29",
-   "sponsor": "Pinto, Brooke",
-   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0835",
    "chamber": null,
    "classification": [
     "reading-1"
@@ -1923,22 +2035,6 @@
    "chamber": null,
    "classification": [
     "reading-1"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260642",
-   "number": "B 26-0642",
-   "title": "Closing of Portions of a Public Alley in Square 571, S.O. 25-01939, Act of 2026",
-   "status": "Final Reading, CC",
-   "date": "2026-12-01",
-   "introduced": "2026-03-27",
-   "sponsor": "Allen, Charles",
-   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0642",
-   "chamber": null,
-   "classification": [
-    "reading-3"
    ],
    "passed": false
   },
@@ -2735,20 +2831,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260670",
-   "number": "B 26-0670",
-   "title": "District of Columbia Government Data Privacy and Protection Act of 2026",
-   "status": "Committee Mark-up of B26-0670 by the Public Works and Operations Committee",
-   "date": "2026-11-19",
-   "introduced": "2026-04-27",
-   "sponsor": "Nadeau, Brianne K.",
-   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0670",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260570",
    "number": "B 26-0570",
    "title": "Office of Human Rights Rulemaking Authority Amendment Act of 2026",
@@ -2890,20 +2972,6 @@
    "sponsor": "Mendelson, Phil",
    "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0325",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260259",
-   "number": "B 26-0259",
-   "title": "Medical Cannabis Retailer Craft Preparation Endorsement Act of 2025 (\"now known as \"Medical Cannabis Omnibus Amendment Act of 2026\")",
-   "status": "Not considered at COW",
-   "date": "2026-11-17",
-   "introduced": "2025-05-22",
-   "sponsor": "Mendelson, Phil",
-   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0259",
    "chamber": null,
    "classification": [],
    "passed": false
@@ -3842,38 +3910,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260705",
-   "number": "B 26-0705",
-   "title": "William “Spence” Spencer, IV Way Designation Act of 2026",
-   "status": "First Reading, CC",
-   "date": "2026-11-10",
-   "introduced": "2026-06-17",
-   "sponsor": "Frumin, Matthew",
-   "sponsorPid": "3451eb73-5042-4269-91b5-0287e527e72e",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0705",
-   "chamber": null,
-   "classification": [
-    "reading-1"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260594",
-   "number": "B 26-0594",
-   "title": "Contracting and Procurement Reform Amendment Act of 2026",
-   "status": "Final Reading",
-   "date": "2026-11-10",
-   "introduced": "2026-02-06",
-   "sponsor": "Nadeau, Brianne K.",
-   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0594",
-   "chamber": null,
-   "classification": [
-    "reading-3"
-   ],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260556",
    "number": "B 26-0556",
    "title": "Fair Share Housing Targets Act of 2025",
@@ -3883,22 +3919,6 @@
    "sponsor": "Nadeau, Brianne K.",
    "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0556",
-   "chamber": null,
-   "classification": [
-    "reading-1"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260533",
-   "number": "B 26-0533",
-   "title": "San Romero Plaza Designation Act of 2025",
-   "status": "First Reading, CC",
-   "date": "2026-11-10",
-   "introduced": "2025-12-08",
-   "sponsor": "Nadeau, Brianne K.",
-   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0533",
    "chamber": null,
    "classification": [
     "reading-1"

@@ -1,11 +1,71 @@
 {
  "jurisdiction": "MS",
  "name": "Mississippi",
- "session": "2026 Regular Session",
- "generatedAt": "2026-11-13T00:00:58Z",
+ "session": "2026 1st Extraordinary Session",
+ "generatedAt": "2026-12-17T02:34:42Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ms/bills/",
  "bills": [
+  {
+   "id": "MS-20263E-JR201",
+   "number": "JR 201",
+   "title": "Mississippi Senate; reapportion.",
+   "status": "Enrolled Bill Signed",
+   "date": "2026-12-11",
+   "introduced": "2026-12-09",
+   "sponsor": "Kirby",
+   "sponsorPid": "d1572354-a456-47fa-aa21-58be9884a3bb",
+   "url": "https://billstatus.ls.state.ms.us/documents/20263E/pdf/JR/JR0201PS.pdf",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MS-20263E-JR1",
+   "number": "JR 1",
+   "title": "Mississippi House of Representatives; reapportion.",
+   "status": "Enrolled Bill Signed",
+   "date": "2026-12-11",
+   "introduced": "2026-12-09",
+   "sponsor": "Sanford",
+   "sponsorPid": "86dbc7dc-6cd5-4005-b076-9b1bb674e331",
+   "url": "https://billstatus.ls.state.ms.us/documents/20263E/pdf/JR/JR0001PS.pdf",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MS-20262E-SB2001",
+   "number": "SB 2001",
+   "title": "Supreme Court reapportionment; provide special election for District Number 2, Position Number 1.",
+   "status": "Approved by Governor",
+   "date": "2026-12-10",
+   "introduced": "2026-12-02",
+   "sponsor": "Wiggins",
+   "sponsorPid": "7e27e9e0-fe62-4fc0-b8b0-c2ac9c9ce28d",
+   "url": "https://billstatus.ls.state.ms.us/documents/20262E/pdf/SB/2001-2099/SB2001SG.pdf",
+   "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "MS-20262E-HB1",
+   "number": "HB 1",
+   "title": "MS Supreme Court Districts; re-apportion and bring forward certain sections.",
+   "status": "Approved by Governor",
+   "date": "2026-12-10",
+   "introduced": "2026-12-02",
+   "sponsor": "Horan",
+   "sponsorPid": "b339d980-af38-4e76-b53c-215c26191cc1",
+   "url": "https://billstatus.ls.state.ms.us/documents/20262E/pdf/HB/0001-0099/HB0001SG.pdf",
+   "chamber": "House",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
   {
    "id": "MS-20261E-SB2001",
    "number": "SB 2001",
