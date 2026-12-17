@@ -2,10 +2,58 @@
  "jurisdiction": "FL",
  "name": "Florida",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-16T12:34:01Z",
+ "generatedAt": "2026-12-17T10:06:47Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/fl/bills/",
  "bills": [
+  {
+   "id": "FL-2027-SB108",
+   "number": "SB 108",
+   "title": "Animal Cremation",
+   "status": "Filed",
+   "date": "2026-12-16",
+   "introduced": "2026-12-16",
+   "sponsor": "Harrell",
+   "sponsorPid": "cd3ba8e7-7c51-444b-bff3-e0c29de30660",
+   "url": "https://flsenate.gov/Session/Bill/2027/108/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB69",
+   "number": "HB 69",
+   "title": "Automated License Plate Recognition Systems on Private Property",
+   "status": "Filed",
+   "date": "2026-12-16",
+   "introduced": "2026-12-16",
+   "sponsor": "Boyles",
+   "sponsorPid": "7fa0c00f-c006-401c-88e7-06485e394c34",
+   "url": "https://flsenate.gov/Session/Bill/2027/69/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB67",
+   "number": "HB 67",
+   "title": "Contraband Articles in County Detention Facilities",
+   "status": "Filed",
+   "date": "2026-12-16",
+   "introduced": "2026-12-16",
+   "sponsor": "Grow",
+   "sponsorPid": "b65fb87d-0544-4058-8ad6-9cbd3622a330",
+   "url": "https://flsenate.gov/Session/Bill/2027/67/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "FL-2027-SB106",
    "number": "SB 106",
