@@ -2,10 +2,42 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-12-18T00:49:32Z",
+ "generatedAt": "2026-12-18T22:53:40Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
+  {
+   "id": "DC-2025-B260770",
+   "number": "B 26-0770",
+   "title": "Restoration of Covenanted Roads and Alleys by the District Government Clarification Amendment Act of 2026",
+   "status": "Enacted without Mayor's Signature with Act Number A26-0517",
+   "date": "2026-12-31",
+   "introduced": "2026-07-13",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0770",
+   "chamber": null,
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260697",
+   "number": "B 26-0697",
+   "title": "Department of Energy and Environment Reporting Requirements Amendment Act of 2026",
+   "status": "Enacted without Mayor's Signature with Act Number A26-0516",
+   "date": "2026-12-31",
+   "introduced": "2026-05-27",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0697",
+   "chamber": null,
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
   {
    "id": "DC-2025-B260890",
    "number": "B 26-0890",
@@ -52,6 +84,107 @@
    "classification": [
     "became-law"
    ],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260903",
+   "number": "B 26-0903",
+   "title": "Nationals Park Financing Emergency Act of 2026",
+   "status": "Transmitted to Mayor, Response Due on Jan 04, 2027",
+   "date": "2026-12-18",
+   "introduced": "2026-12-14",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0903",
+   "chamber": null,
+   "classification": [
+    "executive-receipt",
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260651",
+   "number": "B 26-0651",
+   "title": "Arena Safety Conformity Amendment Act of 2026",
+   "status": "Returned from Mayor",
+   "date": "2026-12-18",
+   "introduced": "2026-03-30",
+   "sponsor": "Pinto, Brooke",
+   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0651",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260599",
+   "number": "B 26-0599",
+   "title": "Emergency Medical Services Clarification Amendment Act of 2026",
+   "status": "Returned from Mayor",
+   "date": "2026-12-18",
+   "introduced": "2026-02-19",
+   "sponsor": "Pinto, Brooke",
+   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0599",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260441",
+   "number": "B 26-0441",
+   "title": "Let Our Vows Endure Amendment Act of 2025",
+   "status": "Returned from Mayor",
+   "date": "2026-12-18",
+   "introduced": "2025-10-20",
+   "sponsor": "Henderson, Christina",
+   "sponsorPid": "43dcb6c4-0eb1-48c7-965b-4979eb747b5b",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0441",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260428",
+   "number": "B 26-0428",
+   "title": "Youth Work Permit and Employment Protection Act of 2025",
+   "status": "Returned from Mayor",
+   "date": "2026-12-18",
+   "introduced": "2025-10-09",
+   "sponsor": "Bonds, Anita",
+   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0428",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260361",
+   "number": "B 26-0361",
+   "title": "Shine Safely Act of 2025",
+   "status": "Returned from Mayor",
+   "date": "2026-12-18",
+   "introduced": "2025-09-22",
+   "sponsor": "Lewis George, Janeese",
+   "sponsorPid": "4fc6d65b-d6d2-46d7-bdea-48b5458576ab",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0361",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260071",
+   "number": "B 26-0071",
+   "title": "Uniform Unregulated Transfer of Child Custody Act of 2025",
+   "status": "Returned from Mayor",
+   "date": "2026-12-18",
+   "introduced": "2025-01-24",
+   "sponsor": "Mendelson, Phil",
+   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0071",
+   "chamber": null,
+   "classification": [],
    "passed": true
   },
   {
@@ -814,40 +947,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260770",
-   "number": "B 26-0770",
-   "title": "Restoration of Covenanted Roads and Alleys by the District Government Clarification Amendment Act of 2026",
-   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
-   "date": "2026-12-15",
-   "introduced": "2026-07-13",
-   "sponsor": "Mendelson, Phil",
-   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0770",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260651",
-   "number": "B 26-0651",
-   "title": "Arena Safety Conformity Amendment Act of 2026",
-   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
-   "date": "2026-12-15",
-   "introduced": "2026-03-30",
-   "sponsor": "Pinto, Brooke",
-   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0651",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
-   ],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260648",
    "number": "B 26-0648",
    "title": "DC Hospitality Amendment Act of 2026",
@@ -881,23 +980,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260599",
-   "number": "B 26-0599",
-   "title": "Emergency Medical Services Clarification Amendment Act of 2026",
-   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
-   "date": "2026-12-15",
-   "introduced": "2026-02-19",
-   "sponsor": "Pinto, Brooke",
-   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0599",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
-   ],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260530",
    "number": "B 26-0530",
    "title": "St. Elizabeths East Parcel 6 Surplus Declaration and Disposition Approval Act of 2025",
@@ -910,40 +992,6 @@
    "chamber": null,
    "classification": [
     "amendment-introduction"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260441",
-   "number": "B 26-0441",
-   "title": "Let Our Vows Endure Amendment Act of 2025",
-   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
-   "date": "2026-12-15",
-   "introduced": "2025-10-20",
-   "sponsor": "Henderson, Christina",
-   "sponsorPid": "43dcb6c4-0eb1-48c7-965b-4979eb747b5b",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0441",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260428",
-   "number": "B 26-0428",
-   "title": "Youth Work Permit and Employment Protection Act of 2025",
-   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
-   "date": "2026-12-15",
-   "introduced": "2025-10-09",
-   "sponsor": "Bonds, Anita",
-   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0428",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
    ],
    "passed": false
   },
@@ -980,23 +1028,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260361",
-   "number": "B 26-0361",
-   "title": "Shine Safely Act of 2025",
-   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
-   "date": "2026-12-15",
-   "introduced": "2025-09-22",
-   "sponsor": "Lewis George, Janeese",
-   "sponsorPid": "4fc6d65b-d6d2-46d7-bdea-48b5458576ab",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0361",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
-   ],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260332",
    "number": "B 26-0332",
    "title": "Vending Modernization Amendment Act of 2025",
@@ -1022,23 +1053,6 @@
    "sponsor": "Pinto, Brooke",
    "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0100",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260071",
-   "number": "B 26-0071",
-   "title": "Uniform Unregulated Transfer of Child Custody Act of 2025",
-   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
-   "date": "2026-12-15",
-   "introduced": "2025-01-24",
-   "sponsor": "Mendelson, Phil",
-   "sponsorPid": "e3b9567d-67ff-4cc1-89eb-1ed1af646393",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0071",
    "chamber": null,
    "classification": [
     "executive-receipt",
@@ -3990,19 +4004,6 @@
    "introduced": "2025-12-15",
    "sponsor": "Lewis George, Janeese",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0549",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260697",
-   "number": "B 26-0697",
-   "title": "Department of Energy and Environment Reporting Requirements Amendment Act of 2026",
-   "status": "Committee Mark-up of B26-0697 by the Transportation and the Environment Committee",
-   "date": "2026-11-04",
-   "introduced": "2026-05-27",
-   "sponsor": "Mendelson, Phil",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0697",
    "chamber": null,
    "classification": [],
    "passed": false

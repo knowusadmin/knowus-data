@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-18T19:02:32Z",
+ "generatedAt": "2026-12-18T22:54:33Z",
  "jurisdictions": {
   "AK": {
    "name": "Alaska",
    "session": "34th Legislature (2025-2026)",
    "count": 109,
-   "generatedAt": "2026-12-18T19:01:44Z",
+   "generatedAt": "2026-12-06T11:36:25Z",
    "newest": "2026-09-30",
    "source": "Open States (Plural)",
    "sourceUrl": "https://open.pluralpolicy.com/ak/bills/"
@@ -14,7 +14,7 @@
    "name": "Alabama",
    "session": "2026 Regular Session",
    "count": 94,
-   "generatedAt": "2026-12-18T19:01:37Z",
+   "generatedAt": "2026-12-16T00:32:54Z",
    "newest": "2026-05-08",
    "source": "Open States (Plural)",
    "sourceUrl": "https://open.pluralpolicy.com/al/bills/"
@@ -50,7 +50,7 @@
    "name": "Colorado",
    "session": "2026 Regular Session",
    "count": 91,
-   "generatedAt": "2026-12-18T19:02:25Z",
+   "generatedAt": "2026-12-04T21:13:08Z",
    "newest": "2026-06-04",
    "source": "Open States (Plural)",
    "sourceUrl": "https://open.pluralpolicy.com/co/bills/"
@@ -59,7 +59,7 @@
    "name": "Connecticut",
    "session": "2026 Regular Session",
    "count": 68,
-   "generatedAt": "2026-12-18T19:02:26Z",
+   "generatedAt": "2026-12-15T03:51:06Z",
    "newest": "2026-06-04",
    "source": "Open States (Plural)",
    "sourceUrl": "https://open.pluralpolicy.com/ct/bills/"
@@ -67,9 +67,9 @@
   "DC": {
    "name": "District of Columbia",
    "session": "26th Council Period (2025-2026)",
-   "count": 292,
-   "generatedAt": "2026-12-18T00:49:32Z",
-   "newest": "2026-12-23",
+   "count": 293,
+   "generatedAt": "2026-12-18T22:53:40Z",
+   "newest": "2026-12-31",
    "source": "Open States (Plural)",
    "sourceUrl": "https://open.pluralpolicy.com/dc/bills/"
   },
@@ -185,7 +185,7 @@
    "name": "Maryland",
    "session": "2026 Regular Session",
    "count": 85,
-   "generatedAt": "2026-11-18T12:16:03Z",
+   "generatedAt": "2026-12-18T22:53:53Z",
    "newest": "2026-08-05",
    "source": "Open States (Plural)",
    "sourceUrl": "https://open.pluralpolicy.com/md/bills/"
@@ -194,7 +194,7 @@
    "name": "Maine",
    "session": "133rd Legislature (2027-2028)",
    "count": 72,
-   "generatedAt": "2026-12-17T02:34:16Z",
+   "generatedAt": "2026-12-18T22:53:47Z",
    "newest": "2026-12-02",
    "source": "Open States (Plural)",
    "sourceUrl": "https://open.pluralpolicy.com/me/bills/"
@@ -202,8 +202,8 @@
   "MI": {
    "name": "Michigan",
    "session": "2025-2026 Regular Session",
-   "count": 281,
-   "generatedAt": "2026-12-18T00:49:51Z",
+   "count": 297,
+   "generatedAt": "2026-12-18T22:54:00Z",
    "newest": "2026-12-22",
    "source": "Open States (Plural)",
    "sourceUrl": "https://open.pluralpolicy.com/mi/bills/"
@@ -212,7 +212,7 @@
    "name": "Minnesota",
    "session": "2025-2026 Regular Session",
    "count": 86,
-   "generatedAt": "2026-12-05T03:26:42Z",
+   "generatedAt": "2026-12-18T22:54:06Z",
    "newest": "2027-01-01",
    "source": "Open States (Plural)",
    "sourceUrl": "https://open.pluralpolicy.com/mn/bills/"
@@ -220,9 +220,9 @@
   "MO": {
    "name": "Missouri",
    "session": "2027 Regular Session",
-   "count": 206,
-   "generatedAt": "2026-12-18T00:50:11Z",
-   "newest": "2026-12-17",
+   "count": 218,
+   "generatedAt": "2026-12-18T22:54:19Z",
+   "newest": "2026-12-18",
    "source": "Open States (Plural)",
    "sourceUrl": "https://open.pluralpolicy.com/mo/bills/"
   },
@@ -230,7 +230,7 @@
    "name": "Mississippi",
    "session": "2026 1st Extraordinary Session",
    "count": 70,
-   "generatedAt": "2026-12-17T02:34:42Z",
+   "generatedAt": "2026-12-18T22:54:13Z",
    "newest": "2026-12-11",
    "source": "Open States (Plural)",
    "sourceUrl": "https://open.pluralpolicy.com/ms/bills/"
@@ -239,8 +239,8 @@
    "name": "Montana",
    "session": "2027 Regular Session",
    "count": 300,
-   "generatedAt": "2026-12-18T00:50:17Z",
-   "newest": "2026-12-17",
+   "generatedAt": "2026-12-18T22:54:26Z",
+   "newest": "2026-12-18",
    "source": "Open States (Plural)",
    "sourceUrl": "https://open.pluralpolicy.com/mt/bills/"
   },
@@ -266,7 +266,7 @@
    "name": "Nebraska",
    "session": "109th Legislature (2025-2026)",
    "count": 75,
-   "generatedAt": "2026-11-13T00:01:17Z",
+   "generatedAt": "2026-12-18T22:54:33Z",
    "newest": "2026-10-15",
    "source": "Open States (Plural)",
    "sourceUrl": "https://open.pluralpolicy.com/ne/bills/"
@@ -400,8 +400,8 @@
   "US": {
    "name": "Federal (U.S. Congress)",
    "session": "119th Congress",
-   "count": 949,
-   "generatedAt": "2026-12-18T19:01:30Z",
+   "count": 947,
+   "generatedAt": "2026-12-18T22:53:40Z",
    "newest": "2026-12-17",
    "source": "GovInfo (U.S. Government Publishing Office)",
    "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS"
