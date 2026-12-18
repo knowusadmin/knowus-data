@@ -1,10 +1,10 @@
-# KnowUS site audit — 2026-12-18 06:00 UTC
+# KnowUS site audit — 2026-12-18 13:25 UTC
 
-**2 high · 3 medium · 35 low** — 862 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/50235491124) (screenshots are in the run's artifacts)
+**7 high · 3 medium · 38 low** — 856 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/50303478126) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
-## High (2)
+## High (7)
 
 ### Banned source cited — 1
 
@@ -12,11 +12,21 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `data/candidates/photos.json` | jktforak.com | 1 citation(s) of jktforak.com, which data/sources-policy.json does not allow | — |  |
 
+### Dead tap — 5
+
+| Route | Element | Problem | Width | Screenshot |
+|---|---|---|---|---|
+| `#/s/AK/local/02198/p77140/leg/L/2/0` | a "Thorne Bay" | Link is covered by another element: nav.crumb.small "Alaska › Prince of Wales-Hyder Census Area › Thorne Bay" | 360 | `screenshots/B-360-005-covered.jpg` |
+| `#/s/AK/local/02198/p77140/leg/U/A/0` | a "Thorne Bay" | Link is covered by another element: nav.crumb.small "Alaska › Prince of Wales-Hyder Census Area › Thorne Bay" | 360 | `screenshots/B-360-004-covered.jpg` |
+| `#/s/AK/local/02198/p77140/o/3` | a "Thorne Bay" | Link is covered by another element: nav.crumb.small "Alaska › Prince of Wales-Hyder Census Area › Thorne Bay" | 360 | `screenshots/B-360-001-covered.jpg` |
+| `#/s/AK/local/02198/p77140/o/4` | a "Thorne Bay" | Link is covered by another element: nav.crumb.small "Alaska › Prince of Wales-Hyder Census Area › Thorne Bay" | 360 | `screenshots/B-360-003-covered.jpg` |
+| `#/s/AK/local/02198/p77140/o/5` | a "Thorne Bay" | Link is covered by another element: nav.crumb.small "Alaska › Prince of Wales-Hyder Census Area › Thorne Bay" | 360 | `screenshots/B-360-002-covered.jpg` |
+
 ### Stale data — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/` | officials-meta.json checkedAt 2026-12-16T00:31:45.784Z | The app's "Updated" time is 53 hours old (limit 48) | — |  |
+| `#/` | officials-meta.json checkedAt 2026-12-16T00:31:45.784Z | The app's "Updated" time is 61 hours old (limit 48) | — |  |
 
 ## Medium (3)
 
@@ -28,7 +38,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/MD/local/24031` | https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 | HTTP 404 | — |  |
 | `#/s/MO/local/29189/p64478` | https://www.cityofstjohn.org/government/city-council/ | HTTP 404 | — |  |
 
-## Low (35)
+## Low (38)
 
 ### Console error — 1
 
@@ -42,14 +52,16 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
 
-### Source link unreachable — 2
+### Source link unreachable — 4
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/ID/local/16055/p20350` | http://www.daltongardens.govoffice.com | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/SC/local/45019` | http://www.charlestoncounty.org | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/ID/local/16037` | http://www.co.custer.id.us/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/IL/local/17111/t11154495` | http://www.nundatownship.com/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/NY/local/36011/p03188` | https://auroranewyork.us/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/PA/local/42125/p12704` | http://www.charleroiboro.org | No answer within 20 s (may block automated checks) | — |  |
 
-### Website down (app shows "Website currently down") — 31
+### Website down (app shows "Website currently down") — 32
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
@@ -74,12 +86,12 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/OH/local/39093/p40544` | http://www.camdentwp.us/about-kipton-village | HTTP 404 | — |  |
 | `#/s/OH/local/39107/p69540` | http://www.vil.saint-henry.oh.us | HTTP 404 | — |  |
 | `#/s/OH/local/39135/p24234` | http://www.eatonoh.org/ | HTTP 404 | — |  |
+| `#/s/PA/local/42017/t01721760` | http://www.eastrockhilltownship.org | No answer within 20 s | — |  |
 | `#/s/PA/local/42017/t01749120` | http://www.middletownbucks.org | HTTP 404 | — |  |
 | `#/s/SD/local/46135/p73060` | https://www.cityofyankton.org/departments/city-commission/boards-and-committees | HTTP 404 | — |  |
 | `#/s/TN/local/47043/p09880` | http://townofburnstn.net/admin.html | HTTP 404 | — |  |
-| `#/s/TN/local/47185/p70180` | https://www.spartatn.gov/board-mayor-aldermen | HTTP 404 | — |  |
 
-…and 6 more (all in `latest.json`).
+…and 7 more (all in `latest.json`).
 
 ## Dead source links on the running list (34)
 
@@ -122,10 +134,10 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 
 ## What was covered
 
-- contact-box links checked: 212
-- source links checked: 5892
-- pages with AI text checked: 564
-- taps tested: 816
+- contact-box links checked: 234
+- source links checked: 5854
+- pages with AI text checked: 558
+- taps tested: 802
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -140,9 +152,9 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 36
+- local officials: 30
 - cities: 14
-- state legislators (from city pages): 26
+- state legislators (from city pages): 28
 - sign-in screen checked: 2
 - constitution pages: 70
 - declaration: 2
@@ -154,18 +166,17 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 328
-- officials data age (hours): 53
-- last good hourly refresh (hours ago): 5
-- bills index age (hours): 5
+- officials data age (hours): 61
+- bills index age (hours): 7
 - dead links dropped (no longer in the app): 0
-- outbound links known: 29205
-- links the app already labels "Website currently down": 885
+- outbound links known: 29036
+- links the app already labels "Website currently down": 991
 - outbound links checked: 234
 - dead links on the running list: 34
-- outbound links OK: 185
-- outbound links refused bots (401/403/429, not counted as broken): 12
+- outbound links OK: 172
+- outbound links refused bots (401/403/429, not counted as broken): 23
 - cited sources checked: 218299
 - banned citations: 1
-- app status line: "Live data · checked 5:53 AM"
+- app status line: "Live data · checked 1:19 PM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_
