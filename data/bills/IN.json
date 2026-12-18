@@ -2,7 +2,7 @@
  "jurisdiction": "IN",
  "name": "Indiana",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-17T16:44:08Z",
+ "generatedAt": "2026-12-18T14:02:46Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/in/bills/",
  "bills": [
@@ -205,6 +205,23 @@
    "passed": false
   },
   {
+   "id": "IN-2027-SB28",
+   "number": "SB 28",
+   "title": "Driver's license display of citizenship status.",
+   "status": "First reading: referred to Committee on Homeland Security and Transportation",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "James Tomes",
+   "sponsorPid": "c2c98fe8-fef2-4d38-93f6-9eff4d591bed",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/28",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "IN-2027-SB26",
    "number": "SB 26",
    "title": "Election of Lake County superior court judges.",
@@ -214,6 +231,40 @@
    "sponsor": "Lonnie Randolph",
    "sponsorPid": "a48f9631-3436-4445-b8fc-87c143f373cd",
    "url": "https://iga.in.gov/legislative/2027/bills/senate/26",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB25",
+   "number": "SB 25",
+   "title": "Tax benefits for education expenditures.",
+   "status": "First reading: referred to Committee on Tax and Fiscal Policy",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Lonnie Randolph",
+   "sponsorPid": "a48f9631-3436-4445-b8fc-87c143f373cd",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/25",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB24",
+   "number": "SB 24",
+   "title": "Voluntary family leave insurance program.",
+   "status": "First reading: referred to Committee on Family and Children Services",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Lonnie Randolph",
+   "sponsorPid": "a48f9631-3436-4445-b8fc-87c143f373cd",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/24",
    "chamber": "Senate",
    "classification": [
     "reading-1",

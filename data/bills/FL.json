@@ -2,10 +2,58 @@
  "jurisdiction": "FL",
  "name": "Florida",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-17T10:06:47Z",
+ "generatedAt": "2026-12-18T14:02:20Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/fl/bills/",
  "bills": [
+  {
+   "id": "FL-2027-HB75",
+   "number": "HB 75",
+   "title": "Designation of the State Anthem",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Rawson",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/75/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB73",
+   "number": "HB 73",
+   "title": "Exceptions to Enforcement of Federal Immigration Law",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Chambliss",
+   "sponsorPid": "313e81ee-19af-4d9d-9186-fbbca7e6d65d",
+   "url": "https://flsenate.gov/Session/Bill/2027/73/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB71",
+   "number": "HB 71",
+   "title": "Officer Employment Training Relating to Autism Spectrum Disorder",
+   "status": "Filed",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Alvarez",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/71/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "FL-2027-SB108",
    "number": "SB 108",

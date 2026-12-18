@@ -1,58 +1,4 @@
 {
- "FL": {
-  "started": "2026-12-17T16:43:42Z",
-  "pages": 1,
-  "max_page": 1259,
-  "requests": 1
- },
- "GA": {
-  "started": "2026-12-17T16:43:43Z",
-  "pages": 1,
-  "max_page": 1702,
-  "requests": 1
- },
- "HI": {
-  "started": "2026-12-17T16:43:49Z",
-  "pages": 1,
-  "max_page": 2658,
-  "requests": 1
- },
- "ID": {
-  "started": "2026-12-17T16:43:56Z",
-  "pages": 1,
-  "max_page": 342,
-  "requests": 1
- },
- "IN": {
-  "started": "2026-12-17T16:44:03Z",
-  "pages": 1,
-  "max_page": 627,
-  "requests": 1
- },
- "IA": {
-  "started": "2026-12-17T16:44:08Z",
-  "pages": 1,
-  "max_page": 923,
-  "requests": 1
- },
- "KS": {
-  "started": "2026-12-17T16:44:15Z",
-  "pages": 1,
-  "max_page": 371,
-  "requests": 1
- },
- "KY": {
-  "started": "2026-12-17T16:44:21Z",
-  "pages": 1,
-  "max_page": 754,
-  "requests": 1
- },
- "LA": {
-  "started": "2026-12-17T16:44:28Z",
-  "pages": 1,
-  "max_page": 951,
-  "requests": 1
- },
  "_sessions": {
   "started": "2026-12-17T21:21:13Z",
   "names": {
@@ -5319,5 +5265,59 @@
   "pages": 0,
   "max_page": null,
   "requests": 0
+ },
+ "FL": {
+  "started": "2026-12-18T14:02:07Z",
+  "pages": 1,
+  "max_page": 1259,
+  "requests": 1
+ },
+ "GA": {
+  "started": "2026-12-18T14:02:20Z",
+  "pages": 1,
+  "max_page": 1702,
+  "requests": 1
+ },
+ "HI": {
+  "started": "2026-12-18T14:02:33Z",
+  "pages": 1,
+  "max_page": 2658,
+  "requests": 1
+ },
+ "ID": {
+  "started": "2026-12-18T14:02:34Z",
+  "pages": 1,
+  "max_page": 342,
+  "requests": 1
+ },
+ "IN": {
+  "started": "2026-12-18T14:02:40Z",
+  "pages": 1,
+  "max_page": 630,
+  "requests": 1
+ },
+ "IA": {
+  "started": "2026-12-18T14:02:46Z",
+  "pages": 1,
+  "max_page": 923,
+  "requests": 1
+ },
+ "KS": {
+  "started": "2026-12-18T14:02:53Z",
+  "pages": 1,
+  "max_page": 371,
+  "requests": 1
+ },
+ "KY": {
+  "started": "2026-12-18T14:02:59Z",
+  "pages": 1,
+  "max_page": 754,
+  "requests": 1
+ },
+ "LA": {
+  "started": "2026-12-18T14:03:06Z",
+  "pages": 1,
+  "max_page": 951,
+  "requests": 1
  }
 }
