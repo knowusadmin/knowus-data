@@ -1,5 +1,5 @@
 {
- "last": "2026-12-17T17:20:27Z",
+ "last": "2026-12-18T16:55:44Z",
  "runs": [
   {
    "at": "2026-11-11T01:49:35Z",
@@ -1092,79 +1092,91 @@
    "walled": []
   }
  ],
- "today": "2026-12-17",
+ "today": "2026-12-18",
  "upcoming": [
   {
    "date": "2027-01-02",
-   "daysLeft": 16,
+   "daysLeft": 15,
    "name": "Ellendale Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-11",
-   "daysLeft": 25,
+   "daysLeft": 24,
    "name": "Magnolia Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-16",
-   "daysLeft": 30,
+   "daysLeft": 29,
    "name": "Greenwood Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 51,
+   "daysLeft": 50,
    "name": "Frankford Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 47,
+   "daysLeft": 46,
    "name": "City of Naples Special Election election (Collier County)",
    "state": "FL"
   },
   {
+   "date": "2027-02-16",
+   "daysLeft": 60,
+   "name": "Golden Beach General Election (Miami-Dade)",
+   "state": "FL"
+  },
+  {
    "date": "2027-01-09",
-   "daysLeft": 23,
+   "daysLeft": 22,
    "name": "Special General — State Senate District 14",
    "state": "LA"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 51,
+   "daysLeft": 50,
    "name": "Special Legislative Primary — State Representative District 77",
    "state": "LA"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 54,
+   "daysLeft": 53,
    "name": "February Uniform Election Date",
    "state": "MN"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 47,
+   "daysLeft": 46,
    "name": "February Bond Election Date",
    "state": "MO"
   },
   {
    "date": "2027-01-26",
-   "daysLeft": 40,
+   "daysLeft": 39,
    "name": "Special School Election (January)",
    "state": "NJ"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 54,
+   "daysLeft": 53,
    "name": "Board of Education Primary + Special Elections",
    "state": "OK"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 54,
+   "daysLeft": 53,
    "name": "February Special Election",
    "state": "WA"
+  },
+  {
+   "date": "2027-02-16",
+   "daysLeft": 60,
+   "name": "Spring Primary",
+   "state": "WI"
   }
  ]
 }
