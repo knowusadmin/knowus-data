@@ -12,7 +12,7 @@
    "pages_fetched": 1,
    "max_page": 670,
    "requests_used": 1,
-   "generatedAt": "2026-12-17T21:21:19Z"
+   "generatedAt": "2026-12-18T19:01:37Z"
   },
   "AK": {
    "count": 109,
@@ -26,10 +26,10 @@
    "pages_fetched": 1,
    "max_page": 192,
    "requests_used": 1,
-   "generatedAt": "2026-12-17T21:21:26Z"
+   "generatedAt": "2026-12-18T19:01:44Z"
   },
   "AZ": {
-   "count": 157,
+   "count": 158,
    "newest": "2026-12-17",
    "oldest": "2026-06-19",
    "passed": 69,
@@ -40,11 +40,11 @@
    "pages_fetched": 1,
    "max_page": 847,
    "requests_used": 1,
-   "generatedAt": "2026-12-17T21:21:32Z"
+   "generatedAt": "2026-12-18T19:01:50Z"
   },
   "AR": {
-   "count": 163,
-   "newest": "2026-12-17",
+   "count": 168,
+   "newest": "2026-12-18",
    "oldest": "2026-04-29",
    "passed": 33,
    "session": "2027 Regular Session",
@@ -52,13 +52,13 @@
     "2027": 20
    },
    "pages_fetched": 1,
-   "max_page": 448,
+   "max_page": 449,
    "requests_used": 1,
-   "generatedAt": "2026-12-17T21:21:39Z"
+   "generatedAt": "2026-12-18T19:01:58Z"
   },
   "CA": {
-   "count": 246,
-   "newest": "2026-12-16",
+   "count": 265,
+   "newest": "2026-12-17",
    "oldest": "2026-09-30",
    "passed": 103,
    "session": "2027-2028 Regular Session",
@@ -68,7 +68,7 @@
    "pages_fetched": 1,
    "max_page": 4233,
    "requests_used": 1,
-   "generatedAt": "2026-12-17T21:21:45Z"
+   "generatedAt": "2026-12-18T19:02:03Z"
   },
   "CO": {
    "count": 91,
@@ -82,7 +82,7 @@
    "pages_fetched": 1,
    "max_page": 368,
    "requests_used": 1,
-   "generatedAt": "2026-12-17T21:21:52Z"
+   "generatedAt": "2026-12-18T19:02:25Z"
   },
   "CT": {
    "count": 68,
@@ -96,21 +96,22 @@
    "pages_fetched": 1,
    "max_page": 1259,
    "requests_used": 1,
-   "generatedAt": "2026-12-17T21:21:59Z"
+   "generatedAt": "2026-12-18T19:02:26Z"
   },
   "DE": {
-   "count": 95,
-   "newest": "2026-10-30",
+   "count": 104,
+   "newest": "2026-12-17",
    "oldest": "2026-08-31",
    "passed": 85,
    "session": "153rd General Assembly (2025-2026)",
    "sessions_in_file": {
-    "153": 20
+    "154": 9,
+    "153": 11
    },
    "pages_fetched": 1,
-   "max_page": 274,
+   "max_page": 275,
    "requests_used": 1,
-   "generatedAt": "2026-12-17T21:22:05Z"
+   "generatedAt": "2026-12-18T19:02:32Z"
   },
   "DC": {
    "count": 292,
@@ -652,9 +653,9 @@
    "generatedAt": "2026-12-08T01:45:12Z"
   }
  },
- "generatedAt": "2026-12-18T14:03:12Z",
+ "generatedAt": "2026-12-18T19:02:32Z",
  "requests": {
-  "used_today": 27,
+  "used_today": 36,
   "this_run": 9,
   "daily_limit_assumed": 250,
   "limits_seen": {},

@@ -2,10 +2,26 @@
  "jurisdiction": "AZ",
  "name": "Arizona",
  "session": "58th Legislature - First Regular Session",
- "generatedAt": "2026-12-17T21:21:32Z",
+ "generatedAt": "2026-12-18T19:01:50Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/az/bills/",
  "bills": [
+  {
+   "id": "AZ-2027-HB2020",
+   "number": "HB 2020",
+   "title": "patient rights; health care services.",
+   "status": "Prefiled.",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "David Rose",
+   "sponsorPid": null,
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85885?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "AZ-2027-HB2019",
    "number": "HB 2019",
@@ -80,6 +96,22 @@
    "sponsor": "Nick Kupper",
    "sponsorPid": null,
    "url": "https://apps.azleg.gov/BillStatus/BillOverview/85880?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2014",
+   "number": "HB 2014",
+   "title": "cell-cultivated animal food products; prohibition",
+   "status": "Prefiled.",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "David Rose",
+   "sponsorPid": null,
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85879?SessionId=131",
    "chamber": "House",
    "classification": [
     "filing"
@@ -305,22 +337,6 @@
    "sponsorPid": "417c9599-7617-4b6d-ac0a-1d1b2a005f4e",
    "url": "https://apps.azleg.gov/BillStatus/BillOverview/85829?SessionId=131",
    "chamber": "Senate",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "AZ-2027-HB2014",
-   "number": "HB 2014",
-   "title": "cell-cultivated animal food products; prohibition",
-   "status": "Prefiled.",
-   "date": "2026-12-16",
-   "introduced": "2026-12-16",
-   "sponsor": "David Rose",
-   "sponsorPid": null,
-   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85879?SessionId=131",
-   "chamber": "House",
    "classification": [
     "filing"
    ],
