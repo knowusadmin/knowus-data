@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-18T13:25:55.191Z",
+ "generatedAt": "2026-12-18T22:31:55.422Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/50303478126",
- "pagesChecked": 856,
- "longestShardSeconds": 394,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/50401180880",
+ "pagesChecked": 858,
+ "longestShardSeconds": 392,
  "shardsMissing": [],
  "counts": {
-  "high": 7,
+  "high": 2,
   "medium": 3,
-  "low": 38
+  "low": 37
  },
  "coverage": {
-  "contact-box links checked": 234,
-  "source links checked": 5854,
-  "pages with AI text checked": 558,
-  "taps tested": 802,
+  "contact-box links checked": 214,
+  "source links checked": 5904,
+  "pages with AI text checked": 562,
+  "taps tested": 810,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -29,9 +29,9 @@
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 30,
+  "local officials": 34,
   "cities": 14,
-  "state legislators (from city pages)": 28,
+  "state legislators (from city pages)": 26,
   "sign-in screen checked": 2,
   "constitution pages": 70,
   "declaration": 2,
@@ -43,19 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 61,
-  "bills index age (hours)": 7,
+  "officials data age (hours)": 70,
+  "last good hourly refresh (hours ago)": 3.4,
+  "bills index age (hours)": 3,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 29036,
-  "links the app already labels \"Website currently down\"": 991,
+  "outbound links known": 29021,
+  "links the app already labels \"Website currently down\"": 1095,
   "outbound links checked": 234,
-  "dead links on the running list": 34,
-  "outbound links OK": 172,
-  "outbound links refused bots (401/403/429, not counted as broken)": 23,
+  "dead links on the running list": 35,
+  "outbound links OK": 180,
+  "outbound links refused bots (401/403/429, not counted as broken)": 17,
   "cited sources checked": 218299,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 1:19 PM",
+ "appStatusLine": "Live data · checked 10:25 PM",
  "issues": [
   {
    "severity": "high",
@@ -68,65 +69,10 @@
   },
   {
    "severity": "high",
-   "type": "Dead tap",
-   "route": "#/s/AK/local/02198/p77140/leg/L/2/0",
-   "element": "a \"Thorne Bay\"",
-   "error": "Link is covered by another element: nav.crumb.small \"Alaska › Prince of Wales-Hyder Census Area › Thorne Bay\"",
-   "viewports": [
-    360
-   ],
-   "screenshot": "screenshots/B-360-005-covered.jpg"
-  },
-  {
-   "severity": "high",
-   "type": "Dead tap",
-   "route": "#/s/AK/local/02198/p77140/leg/U/A/0",
-   "element": "a \"Thorne Bay\"",
-   "error": "Link is covered by another element: nav.crumb.small \"Alaska › Prince of Wales-Hyder Census Area › Thorne Bay\"",
-   "viewports": [
-    360
-   ],
-   "screenshot": "screenshots/B-360-004-covered.jpg"
-  },
-  {
-   "severity": "high",
-   "type": "Dead tap",
-   "route": "#/s/AK/local/02198/p77140/o/3",
-   "element": "a \"Thorne Bay\"",
-   "error": "Link is covered by another element: nav.crumb.small \"Alaska › Prince of Wales-Hyder Census Area › Thorne Bay\"",
-   "viewports": [
-    360
-   ],
-   "screenshot": "screenshots/B-360-001-covered.jpg"
-  },
-  {
-   "severity": "high",
-   "type": "Dead tap",
-   "route": "#/s/AK/local/02198/p77140/o/4",
-   "element": "a \"Thorne Bay\"",
-   "error": "Link is covered by another element: nav.crumb.small \"Alaska › Prince of Wales-Hyder Census Area › Thorne Bay\"",
-   "viewports": [
-    360
-   ],
-   "screenshot": "screenshots/B-360-003-covered.jpg"
-  },
-  {
-   "severity": "high",
-   "type": "Dead tap",
-   "route": "#/s/AK/local/02198/p77140/o/5",
-   "element": "a \"Thorne Bay\"",
-   "error": "Link is covered by another element: nav.crumb.small \"Alaska › Prince of Wales-Hyder Census Area › Thorne Bay\"",
-   "viewports": [
-    360
-   ],
-   "screenshot": "screenshots/B-360-002-covered.jpg"
-  },
-  {
-   "severity": "high",
    "type": "Stale data",
    "route": "#/",
    "element": "officials-meta.json checkedAt 2026-12-16T00:31:45.784Z",
-   "error": "The app's \"Updated\" time is 61 hours old (limit 48)",
+   "error": "The app's \"Updated\" time is 70 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
@@ -183,36 +129,20 @@
   },
   {
    "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/ID/local/16037",
-   "element": "http://www.co.custer.id.us/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
+   "type": "Failed network request",
+   "route": "#/p/A000055",
+   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
+   "error": "HTTP 403",
+   "viewports": [
+    360
+   ],
    "screenshot": null
   },
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/IL/local/17111/t11154495",
-   "element": "http://www.nundatownship.com/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/NY/local/36011/p03188",
-   "element": "https://auroranewyork.us/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/PA/local/42125/p12704",
-   "element": "http://www.charleroiboro.org",
+   "route": "#/s/PA/local/42099/t09984368",
+   "element": "http://www.wheatfieldtwp.com",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -409,18 +339,18 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/PA/local/42017/t01721760",
-   "element": "http://www.eastrockhilltownship.org",
-   "error": "No answer within 20 s",
+   "route": "#/s/PA/local/42017/t01749120",
+   "element": "http://www.middletownbucks.org",
+   "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
   },
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/PA/local/42017/t01749120",
-   "element": "http://www.middletownbucks.org",
-   "error": "HTTP 404",
+   "route": "#/s/PA/local/42079/t07909760",
+   "element": "http://bucktownship.org",
+   "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
   },
@@ -482,7 +412,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/WA/local/53033/p45005",
-   "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
+   "element": "https://www.mercerisland.gov/citycouncil",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -491,7 +421,16 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/WA/local/53033/p45005",
-   "element": "https://www.mercerisland.gov/citycouncil",
+   "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/WA/local/53049/p40070",
+   "element": "https://www.longbeachwa.gov/mayor-council",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -725,6 +664,13 @@
    "lastSeen": "2026-12-18"
   },
   {
+   "url": "https://www.mercerisland.gov/citycouncil",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-18"
+  },
+  {
    "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
@@ -732,10 +678,10 @@
    "lastSeen": "2026-12-18"
   },
   {
-   "url": "https://www.mercerisland.gov/citycouncil",
+   "url": "https://www.longbeachwa.gov/mayor-council",
    "status": 404,
-   "route": "#/s/WA/local/53033/p45005",
-   "firstSeen": "2026-12-04",
+   "route": "#/s/WA/local/53049/p40070",
+   "firstSeen": "2026-12-18",
    "lastSeen": "2026-12-18"
   },
   {

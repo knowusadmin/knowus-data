@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T13:19:45.274Z",
+ "updated": "2026-12-18T22:25:32.300Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 34,
+ "count": 35,
  "links": [
   {
    "url": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -221,6 +221,13 @@
    "lastSeen": "2026-12-18"
   },
   {
+   "url": "https://www.mercerisland.gov/citycouncil",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-18"
+  },
+  {
    "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
@@ -228,10 +235,10 @@
    "lastSeen": "2026-12-18"
   },
   {
-   "url": "https://www.mercerisland.gov/citycouncil",
+   "url": "https://www.longbeachwa.gov/mayor-council",
    "status": 404,
-   "route": "#/s/WA/local/53033/p45005",
-   "firstSeen": "2026-12-04",
+   "route": "#/s/WA/local/53049/p40070",
+   "firstSeen": "2026-12-18",
    "lastSeen": "2026-12-18"
   },
   {
