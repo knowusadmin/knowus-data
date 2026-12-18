@@ -2,7 +2,7 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-12-17T02:34:03Z",
+ "generatedAt": "2026-12-18T00:49:32Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
@@ -134,6 +134,22 @@
    "passed": false
   },
   {
+   "id": "DC-2025-B260819",
+   "number": "B 26-0819",
+   "title": "Ownership and Wealth-building for our Neighbors (OWN) Omnibus Amendment Act of 2026",
+   "status": "Final Reading",
+   "date": "2026-12-16",
+   "introduced": "2026-09-28",
+   "sponsor": "White, Robert C. Jr.",
+   "sponsorPid": "07b9c384-a232-40d5-b445-61db9e4bb65b",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0819",
+   "chamber": null,
+   "classification": [
+    "reading-3"
+   ],
+   "passed": false
+  },
+  {
    "id": "DC-2025-B260705",
    "number": "B 26-0705",
    "title": "William “Spence” Spencer, IV Way Designation Act of 2026",
@@ -230,6 +246,22 @@
    "chamber": null,
    "classification": [],
    "passed": true
+  },
+  {
+   "id": "DC-2025-B260480",
+   "number": "B 26-0480",
+   "title": "Ensuring Access and Supporting Engagement (EASE) for DOC residents Act of 2025",
+   "status": "Final Reading, CC",
+   "date": "2026-12-16",
+   "introduced": "2025-11-17",
+   "sponsor": "Pinto, Brooke",
+   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0480",
+   "chamber": null,
+   "classification": [
+    "reading-3"
+   ],
+   "passed": false
   },
   {
    "id": "DC-2025-B260360",
@@ -2212,20 +2244,6 @@
    "passed": false
   },
   {
-   "id": "DC-2025-B260819",
-   "number": "B 26-0819",
-   "title": "Ownership and Wealth-building for our Neighbors (OWN) Omnibus Amendment Act of 2026",
-   "status": "Committee Mark-up of B26-0819 by the Human Services Committee",
-   "date": "2026-11-23",
-   "introduced": "2026-09-28",
-   "sponsor": "White, Robert C. Jr.",
-   "sponsorPid": "07b9c384-a232-40d5-b445-61db9e4bb65b",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0819",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
    "id": "DC-2025-B260757",
    "number": "B 26-0757",
    "title": "Illegal Occupancy Enforcement Amendment Act of 2026",
@@ -2249,20 +2267,6 @@
    "sponsor": "Pinto, Brooke",
    "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0702",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260480",
-   "number": "B 26-0480",
-   "title": "Ensuring Access and Supporting Engagement (EASE) for DOC residents Act of 2025",
-   "status": "Committee Mark-up of B26-0480 by the Judiciary and Public Safety Committee",
-   "date": "2026-11-23",
-   "introduced": "2025-11-17",
-   "sponsor": "Pinto, Brooke",
-   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0480",
    "chamber": null,
    "classification": [],
    "passed": false
