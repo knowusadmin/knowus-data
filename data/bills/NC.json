@@ -2,10 +2,108 @@
  "jurisdiction": "NC",
  "name": "North Carolina",
  "session": "2025-2026 Session",
- "generatedAt": "2026-12-05T17:12:48Z",
+ "generatedAt": "2026-12-18T06:46:56Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nc/bills/",
  "bills": [
+  {
+   "id": "NC-2025-SB507",
+   "number": "SB 507",
+   "title": "Truth in Taxation.",
+   "status": "Special Message Received For Concurrence in H Com Sub",
+   "date": "2026-12-16",
+   "introduced": "2025-03-25",
+   "sponsor": "Lee",
+   "sponsorPid": "082079ab-53d2-43e5-be5f-cb7c6054edd3",
+   "url": "https://www.ncleg.gov/BillLookUp/2025/S507",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NC-2025-HB308",
+   "number": "HB 308",
+   "title": "2026 Criminal Law Changes.",
+   "status": "Conf Com #2 Reported",
+   "date": "2026-12-16",
+   "introduced": "2025-03-05",
+   "sponsor": "Stevens",
+   "sponsorPid": "09099128-27fc-463f-af36-28253d1e7a60",
+   "url": "https://www.ncleg.gov/BillLookUp/2025/H308",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NC-2025-SB69",
+   "number": "SB 69",
+   "title": "Various Local Provisions V.",
+   "status": "Conf Com Reported",
+   "date": "2026-12-15",
+   "introduced": "2025-02-10",
+   "sponsor": "Moffitt",
+   "sponsorPid": "20f45197-ec0c-4031-a889-2825bffb008a",
+   "url": "https://www.ncleg.gov/BillLookUp/2025/S69",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NC-2025-SB50",
+   "number": "SB 50",
+   "title": "Freedom to Carry NC.",
+   "status": "Failed to Override Veto",
+   "date": "2026-12-15",
+   "introduced": "2025-02-04",
+   "sponsor": "Britt",
+   "sponsorPid": "91f238a6-29fd-4b65-bc48-1464da11786b",
+   "url": "https://www.ncleg.gov/BillLookUp/2025/S50",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NC-2025-HB301",
+   "number": "HB 301",
+   "title": "Social Media and Artificial Intelligence (AI) Safety.",
+   "status": "Conferees Changed",
+   "date": "2026-12-15",
+   "introduced": "2025-03-05",
+   "sponsor": "Zenger",
+   "sponsorPid": "f3f10d50-4117-41f8-b2af-c9273d3c425e",
+   "url": "https://www.ncleg.gov/BillLookUp/2025/H301",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NC-2025-HB198",
+   "number": "HB 198",
+   "title": "ABC Omnibus of 2026.",
+   "status": "Conf Com Dismissed",
+   "date": "2026-12-15",
+   "introduced": "2025-02-25",
+   "sponsor": "Miller",
+   "sponsorPid": "311f0605-29d2-4608-a964-323768582198",
+   "url": "https://www.ncleg.gov/BillLookUp/2025/H198",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NC-2025-HB936",
+   "number": "HB 936",
+   "title": "Robocall Solicitation Modifications.",
+   "status": "Conf Com Dismissed",
+   "date": "2026-12-14",
+   "introduced": "2025-04-10",
+   "sponsor": "Greene",
+   "sponsorPid": "0573192d-0557-449a-9c3e-8462844a79ab",
+   "url": "https://www.ncleg.gov/BillLookUp/2025/H936",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
   {
    "id": "NC-2025-SB177",
    "number": "SB 177",
@@ -90,20 +188,6 @@
    "classification": [
     "reading-1"
    ],
-   "passed": false
-  },
-  {
-   "id": "NC-2025-HB308",
-   "number": "HB 308",
-   "title": "2026 Criminal Law Changes.",
-   "status": "Conferees Changed",
-   "date": "2026-11-16",
-   "introduced": "2025-03-05",
-   "sponsor": "Stevens",
-   "sponsorPid": "09099128-27fc-463f-af36-28253d1e7a60",
-   "url": "https://www.ncleg.gov/BillLookUp/2025/H308",
-   "chamber": "House",
-   "classification": [],
    "passed": false
   },
   {
@@ -305,20 +389,6 @@
    "chamber": "Senate",
    "classification": [],
    "passed": true
-  },
-  {
-   "id": "NC-2025-SB69",
-   "number": "SB 69",
-   "title": "Various Local Provisions V.",
-   "status": "Conf Com Appointed",
-   "date": "2026-08-06",
-   "introduced": "2025-02-10",
-   "sponsor": "Moffitt",
-   "sponsorPid": "20f45197-ec0c-4031-a889-2825bffb008a",
-   "url": "https://www.ncleg.gov/BillLookUp/2025/S69",
-   "chamber": "Senate",
-   "classification": [],
-   "passed": false
   },
   {
    "id": "NC-2025-SB488",
@@ -1218,19 +1288,6 @@
    "passed": false
   },
   {
-   "id": "NC-2025-HB198",
-   "number": "HB 198",
-   "title": "ABC Omnibus of 2026.",
-   "status": "Conf Com Appointed",
-   "date": "2026-06-30",
-   "introduced": "2025-02-25",
-   "sponsor": "Miller",
-   "url": "https://www.ncleg.gov/BillLookUp/2025/H198",
-   "chamber": "House",
-   "classification": [],
-   "passed": false
-  },
-  {
    "id": "NC-2025-HB1240",
    "number": "HB 1240",
    "title": "Constitutional Amendment/Early Voting.",
@@ -1445,32 +1502,6 @@
    "classification": [
     "introduction"
    ],
-   "passed": false
-  },
-  {
-   "id": "NC-2025-HB936",
-   "number": "HB 936",
-   "title": "Robocall Solicitation Modifications.",
-   "status": "Conf Com Appointed",
-   "date": "2026-06-24",
-   "introduced": "2025-04-10",
-   "sponsor": "Greene",
-   "url": "https://www.ncleg.gov/BillLookUp/2025/H936",
-   "chamber": "House",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "NC-2025-HB301",
-   "number": "HB 301",
-   "title": "Social Media and Artificial Intelligence (AI) Safety.",
-   "status": "Conf Com Appointed",
-   "date": "2026-06-24",
-   "introduced": "2025-03-05",
-   "sponsor": "Zenger",
-   "url": "https://www.ncleg.gov/BillLookUp/2025/H301",
-   "chamber": "House",
-   "classification": [],
    "passed": false
   },
   {

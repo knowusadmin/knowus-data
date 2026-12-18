@@ -2,10 +2,334 @@
  "jurisdiction": "NV",
  "name": "Nevada",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-04T09:37:19Z",
+ "generatedAt": "2026-12-18T06:46:24Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nv/bills/",
  "bills": [
+  {
+   "id": "NV-2027-AB111",
+   "number": "AB 111",
+   "title": "Makes appropriations to the Three Square Food Bank and the Food Bank of Northern Nevada to support and expand anti-hunger programs for senior citizens and veterans. (BDR S-426)",
+   "status": "Prefiled. Referred to Committee on Ways and Means. To printer.",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Assembly Committee on Health and Human Services",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bill/13313/Overview",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-AB110",
+   "number": "AB 110",
+   "title": "Revises provisions relating to taxation. (BDR S-213)",
+   "status": "Prefiled. Referred to Committee on Revenue. To printer.",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Gregory Hafen",
+   "sponsorPid": "33330e1e-b22d-49d7-bce8-6964b289683a",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bill/13312/Overview",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-SB103",
+   "number": "SB 103",
+   "title": "Makes an appropriation to the Nevada National Guard to pay the travel expenses of members of the Nevada National Guard. (BDR S-69)",
+   "status": "Prefiled. Referred to Committee on Finance. To printer.",
+   "date": "2026-12-14",
+   "introduced": "2026-12-14",
+   "sponsor": "Michelee \"Shelly\" Cruz-Crawford",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bill/13306/Overview",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-SB102",
+   "number": "SB 102",
+   "title": "Makes an appropriation to the Nevada Health Authority for compensating brokers who enroll persons in health plans under the Public Option. (BDR S-699)",
+   "status": "Prefiled. Referred to Committee on Finance. To printer.",
+   "date": "2026-12-14",
+   "introduced": "2026-12-14",
+   "sponsor": "Michelee \"Shelly\" Cruz-Crawford",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bill/13305/Overview",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR996",
+   "number": "BDR 996",
+   "title": "Revises provisions relating to commerce and labor.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Senate Committee on Commerce and Labor",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR990",
+   "number": "BDR 990",
+   "title": "Revises provisions relating to commerce and labor.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Senate Committee on Commerce and Labor",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR987",
+   "number": "BDR 987",
+   "title": "Revises provisions relating to animals.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Eady",
+   "sponsorPid": "b0e201c7-f973-4bae-80ce-04aa57966fe6",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR958",
+   "number": "BDR 958",
+   "title": "Revises provisions relating to government affairs.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Assembly Committee on Government Affairs",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR940",
+   "number": "BDR 940",
+   "title": "Revises provisions relating to education.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Taylor",
+   "sponsorPid": "d95b3a70-9bb4-43b8-a376-9d3151f9c44d",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR939",
+   "number": "BDR 939",
+   "title": "Revises provisions relating to housing.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Dickman",
+   "sponsorPid": "70e15282-2812-4486-9d7e-06862aa45cc3",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR908",
+   "number": "BDR 908",
+   "title": "Revises provisions relating to crimes.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Butler",
+   "sponsorPid": "9dcc125c-9565-4af5-a263-fd512c89ceb6",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR898",
+   "number": "BDR 898",
+   "title": "Revises provisions relating to commerce and labor.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Assembly Committee on Commerce and Labor",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR890",
+   "number": "BDR 890",
+   "title": "Revises provisions relating to trade practices.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Scheible",
+   "sponsorPid": "860029b3-070b-4c23-a826-51948c5d995c",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR848",
+   "number": "BDR 848",
+   "title": "Revises provisions relating to campaign finance.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Considine",
+   "sponsorPid": "00175071-948a-4814-b66e-b07b2ec7785d",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR839",
+   "number": "BDR 839",
+   "title": "Revises provisions relating to professional and occupational licensing.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Titus",
+   "sponsorPid": "6aa57859-c195-4a44-9404-b6e2bbe4ac04",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR1029",
+   "number": "BDR 1029",
+   "title": "Revises provisions relating to state financial administration.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Senate Committee on Finance",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR1024",
+   "number": "BDR 1024",
+   "title": "Revises provisions relating to state financial administration.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Senate Committee on Finance",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR1023",
+   "number": "BDR 1023",
+   "title": "Revises provisions relating to state financial administration.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Senate Committee on Finance",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR1013",
+   "number": "BDR 1013",
+   "title": "Revises provisions relating to judiciary.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Senate Committee on Judiciary",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR1009",
+   "number": "BDR 1009",
+   "title": "Revises provisions relating to growth and infrastructure.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Senate Committee on Growth and Infrastructure",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "NV-2027-BDR702",
    "number": "BDR 702",

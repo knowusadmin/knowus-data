@@ -1,11 +1,351 @@
 {
  "jurisdiction": "NH",
  "name": "New Hampshire",
- "session": "2026 Regular Session",
- "generatedAt": "2026-12-05T17:12:22Z",
+ "session": "2027 Regular Session",
+ "generatedAt": "2026-12-18T06:46:34Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nh/bills/",
  "bills": [
+  {
+   "id": "NH-2027-HR7",
+   "number": "HR 7",
+   "title": "affirming that Article IV, Section 4 of the United States Constitution guarantees a republican form of government and rejects democracy.",
+   "status": "To Be Introduced 01/06/2027 and referred to State-Federal Relations and Veterans Affairs",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Mike Belcher",
+   "sponsorPid": "75ad73cd-6591-4a64-9f6b-7558bbaf3689",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=104&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB96",
+   "number": "HB 96",
+   "title": "relative to the reissuing of special number license plates for surviving spouses of veterans.",
+   "status": "To Be Introduced 01/06/2027 and referred to Transportation",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Michael Moffett",
+   "sponsorPid": "acb20216-f193-42e1-9304-2b1d3572e61d",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=27&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB95",
+   "number": "HB 95",
+   "title": "relative to the transfer of state-owned real property to municipalities.",
+   "status": "To Be Introduced 01/06/2027 and referred to Public Works and Highways",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Nancy Murphy",
+   "sponsorPid": "0ac05fa7-143f-4ae9-8ac8-99de42d21779",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=37&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB93",
+   "number": "HB 93",
+   "title": "relative to the professional title used by a licensed chiropractor.",
+   "status": "To Be Introduced 01/06/2027 and referred to Executive Departments and Administration",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "David Lundgren",
+   "sponsorPid": "4e9bb139-f952-4fda-bce1-f1bb16c585e3",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=49&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB89",
+   "number": "HB 89",
+   "title": "relative to the planning board's authority over subdivision applications.",
+   "status": "To Be Introduced 01/06/2027 and referred to Municipal and County Government",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Michael Harrington",
+   "sponsorPid": "21e95dbc-c226-4f4a-9fa2-8f5b374d0a98",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=89&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB85",
+   "number": "HB 85",
+   "title": "allowing subdivision regulations concerning water supply.",
+   "status": "To Be Introduced 01/06/2027 and referred to Resources, Recreation and Development",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Kat McGhee",
+   "sponsorPid": "4c8bec8a-e86d-4316-8b2e-2f8c4157cae5",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=115&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB83",
+   "number": "HB 83",
+   "title": "relative to electric utility restructuring and regional transmission organization membership.",
+   "status": "To Be Introduced 01/06/2027 and referred to Science, Technology and Energy",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Thomas Cormen",
+   "sponsorPid": null,
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=126&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB79",
+   "number": "HB 79",
+   "title": "prohibiting the hunting of coyote during pup-rearing season.",
+   "status": "To Be Introduced 01/06/2027 and referred to Fish and Game and Marine Resources",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Cathryn Harvey",
+   "sponsorPid": "c15709b9-8514-4e8f-8a52-6b464eb8484d",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=144&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB74",
+   "number": "HB 74",
+   "title": "relative to price transparency and disclosure of mandatory fees.",
+   "status": "To Be Introduced 01/06/2027 and referred to Commerce and Consumer Affairs",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Philip Jones",
+   "sponsorPid": "09cfaba9-f3ee-41d6-8cf7-0c93613109cd",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=165&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB69",
+   "number": "HB 69",
+   "title": "repealing prohibitions on diversity, equity, and inclusion.",
+   "status": "To Be Introduced 01/06/2027 and referred to Executive Departments and Administration",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Wayne Burton",
+   "sponsorPid": "4c3783ee-340d-4891-abf6-c4dfa6a030e3",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=199&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB67",
+   "number": "HB 67",
+   "title": "relative to the frequency of the payment of wages.",
+   "status": "To Be Introduced 01/06/2027 and referred to Labor, Industrial and Rehabilitative Services",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Mary Murphy",
+   "sponsorPid": "bdc7b519-4849-4992-b21b-f5563d642285",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=208&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB64",
+   "number": "HB 64",
+   "title": "relative to the right to try act.",
+   "status": "To Be Introduced 01/06/2027 and referred to Health, Human Services and Elderly Affairs",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "JD Bernardy",
+   "sponsorPid": "9bae2e1c-4557-48a0-8adb-531347472614",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=230&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB51",
+   "number": "HB 51",
+   "title": "prohibiting the sale of household appliances equipped with a microphone or listening device without consumer notification.",
+   "status": "To Be Introduced 01/06/2027 and referred to Commerce and Consumer Affairs",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Philip Jones",
+   "sponsorPid": "09cfaba9-f3ee-41d6-8cf7-0c93613109cd",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=166&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB118",
+   "number": "HB 118",
+   "title": "increasing the percentage of revenue deposited in the education trust fund from the business profits tax.",
+   "status": "To Be Introduced 01/06/2027 and referred to Ways and Means",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Thomas Schamberg",
+   "sponsorPid": null,
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=4&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB117",
+   "number": "HB 117",
+   "title": "relative to cruelty to livestock.",
+   "status": "To Be Introduced 01/06/2027 and referred to Environment and Agriculture",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Barbara Comtois",
+   "sponsorPid": "3e0ee111-2332-4742-b073-a23cc37a8b51",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=20&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB114",
+   "number": "HB 114",
+   "title": "relative to paper billing fees.",
+   "status": "To Be Introduced 01/06/2027 and referred to Commerce and Consumer Affairs",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Jonah Wheeler",
+   "sponsorPid": "87b1ae9f-d7ad-4fc2-b96c-a03c1926c4b1",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=66&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB108",
+   "number": "HB 108",
+   "title": "requiring that probate court notices of acquisitions of real estate through inheritance or similar devise be recorded in a county's registry of deeds.",
+   "status": "To Be Introduced 01/06/2027 and referred to Judiciary",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Jim Maggiore",
+   "sponsorPid": "deb760cf-91f7-415c-949a-bab0c5311d6f",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=206&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB107",
+   "number": "HB 107",
+   "title": "designating a portion of local highway for off-highway recreational vehicle usage.",
+   "status": "To Be Introduced 01/06/2027 and referred to Resources, Recreation and Development",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Mike Ouellet",
+   "sponsorPid": "7c8a79bb-76d5-488c-988b-084fa40b34c7",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=211&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB106",
+   "number": "HB 106",
+   "title": "limiting conflicts of interest and concentrations of power for municipal board and committee members.",
+   "status": "To Be Introduced 01/06/2027 and referred to Municipal and County Government",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Walter Spilsbury",
+   "sponsorPid": "236f5df6-87b6-488d-86cd-a1ed3a5adb81",
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=214&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB105",
+   "number": "HB 105",
+   "title": "prohibiting commercial activity at any marine facility in Rye Harbor that does not directly support marine activity.",
+   "status": "To Be Introduced 01/06/2027 and referred to Resources, Recreation and Development",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Kenneth Weyler",
+   "sponsorPid": null,
+   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=60&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
   {
    "id": "NH-2026-SB664",
    "number": "SB 664",
