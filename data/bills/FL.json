@@ -2,10 +2,90 @@
  "jurisdiction": "FL",
  "name": "Florida",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-18T14:02:20Z",
+ "generatedAt": "2026-12-19T14:21:02Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/fl/bills/",
  "bills": [
+  {
+   "id": "FL-2027-SB112",
+   "number": "SB 112",
+   "title": "Civil Liability for the Wrongful Death of an Unborn Child",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Grall",
+   "sponsorPid": "9cf042e6-01c0-4f8e-aab5-68508a0fda66",
+   "url": "https://flsenate.gov/Session/Bill/2027/112/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB110",
+   "number": "SB 110",
+   "title": "Notice of Listing for Sale of Real Property",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Rodriguez",
+   "sponsorPid": "afd55a58-b8f6-4dd7-9d93-a2207b65e425",
+   "url": "https://flsenate.gov/Session/Bill/2027/110/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB81",
+   "number": "HB 81",
+   "title": "Issuance of Special Beverage Licenses",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Brackett",
+   "sponsorPid": "c63b8e5e-fd63-45a1-b7e9-16595039f34a",
+   "url": "https://flsenate.gov/Session/Bill/2027/81/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB79",
+   "number": "HB 79",
+   "title": "Local Government Enforcement Actions",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Brackett",
+   "sponsorPid": "c63b8e5e-fd63-45a1-b7e9-16595039f34a",
+   "url": "https://flsenate.gov/Session/Bill/2027/79/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB77",
+   "number": "HB 77",
+   "title": "Materials Harmful to Minors",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Black",
+   "sponsorPid": "c082de7e-0a73-43a6-94e7-48180a1af3d6",
+   "url": "https://flsenate.gov/Session/Bill/2027/77/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "FL-2027-HB75",
    "number": "HB 75",
@@ -14,7 +94,7 @@
    "date": "2026-12-17",
    "introduced": "2026-12-17",
    "sponsor": "Rawson",
-   "sponsorPid": null,
+   "sponsorPid": "28e47ebc-2873-49f6-8c3e-2198cd0fd9d9",
    "url": "https://flsenate.gov/Session/Bill/2027/75/ByCategory",
    "chamber": "House",
    "classification": [
@@ -46,7 +126,7 @@
    "date": "2026-12-17",
    "introduced": "2026-12-17",
    "sponsor": "Alvarez",
-   "sponsorPid": null,
+   "sponsorPid": "c3e8a214-183a-4b9c-970c-5332e83eb8e6",
    "url": "https://flsenate.gov/Session/Bill/2027/71/ByCategory",
    "chamber": "House",
    "classification": [
@@ -142,7 +222,7 @@
    "date": "2026-12-14",
    "introduced": "2026-12-14",
    "sponsor": "Hawkins",
-   "sponsorPid": null,
+   "sponsorPid": "d5f868de-cf70-4993-8745-0c97d66f8e05",
    "url": "https://flsenate.gov/Session/Bill/2027/59/ByCategory",
    "chamber": "House",
    "classification": [
@@ -190,7 +270,7 @@
    "date": "2026-12-14",
    "introduced": "2026-12-14",
    "sponsor": "Bush",
-   "sponsorPid": null,
+   "sponsorPid": "d88849cd-aa61-48e2-a5a1-8f9fcb59f49e",
    "url": "https://flsenate.gov/Session/Bill/2027/63/ByCategory",
    "chamber": "House",
    "classification": [
@@ -206,7 +286,7 @@
    "date": "2026-12-14",
    "introduced": "2026-12-14",
    "sponsor": "Hawkins",
-   "sponsorPid": null,
+   "sponsorPid": "d5f868de-cf70-4993-8745-0c97d66f8e05",
    "url": "https://flsenate.gov/Session/Bill/2027/61/ByCategory",
    "chamber": "House",
    "classification": [
@@ -222,7 +302,7 @@
    "date": "2026-12-14",
    "introduced": "2026-12-14",
    "sponsor": "Pachota",
-   "sponsorPid": null,
+   "sponsorPid": "b6d49c49-0da4-4822-81be-50ef9b372a7c",
    "url": "https://flsenate.gov/Session/Bill/2027/57/ByCategory",
    "chamber": "House",
    "classification": [
@@ -238,7 +318,7 @@
    "date": "2026-12-14",
    "introduced": "2026-12-14",
    "sponsor": "Alvarez",
-   "sponsorPid": null,
+   "sponsorPid": "c3e8a214-183a-4b9c-970c-5332e83eb8e6",
    "url": "https://flsenate.gov/Session/Bill/2027/55/ByCategory",
    "chamber": "House",
    "classification": [

@@ -2,7 +2,7 @@
  "jurisdiction": "IN",
  "name": "Indiana",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-18T14:02:46Z",
+ "generatedAt": "2026-12-19T14:21:27Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/in/bills/",
  "bills": [
@@ -137,6 +137,40 @@
    "passed": false
   },
   {
+   "id": "IN-2027-SB42",
+   "number": "SB 42",
+   "title": "Use of property as a short term rental.",
+   "status": "First reading: referred to Committee on Tax and Fiscal Policy",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Mike Bohacek",
+   "sponsorPid": "9569c3da-b86b-4b33-a9ad-8d6174323569",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/42",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB41",
+   "number": "SB 41",
+   "title": "Dissolution of human remains.",
+   "status": "First reading: referred to Committee on Health and Provider Services",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Brett Clark",
+   "sponsorPid": "08d4ca65-7f96-4df8-80cf-33b1cb156a47",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/41",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "IN-2027-SB40",
    "number": "SB 40",
    "title": "Death penalty witnesses.",
@@ -146,6 +180,71 @@
    "sponsor": "Brett Clark",
    "sponsorPid": "08d4ca65-7f96-4df8-80cf-33b1cb156a47",
    "url": "https://iga.in.gov/legislative/2027/bills/senate/40",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB37",
+   "number": "SB 37",
+   "title": "School crossing guards.",
+   "status": "First reading: referred to Committee on K-12 Education",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Brett Clark",
+   "sponsorPid": "08d4ca65-7f96-4df8-80cf-33b1cb156a47",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/37",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB36",
+   "number": "SB 36",
+   "title": "Internet crimes against children fund.",
+   "status": "Authored by Senator Crider",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Michael Crider",
+   "sponsorPid": "6ffd10c6-9fd6-4378-8841-63ce4ca88764",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/36",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB35",
+   "number": "SB 35",
+   "title": "Disregard of road closure barricades and signs.",
+   "status": "First reading: referred to Committee on Homeland Security and Transportation",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Michael Crider",
+   "sponsorPid": "6ffd10c6-9fd6-4378-8841-63ce4ca88764",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/35",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB34",
+   "number": "SB 34",
+   "title": "Statute of limitations.",
+   "status": "First reading: referred to Committee on Corrections and Criminal Law",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Scott Alexander",
+   "sponsorPid": "75d45200-93a5-45b7-90c2-9b3014d7f827",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/34",
    "chamber": "Senate",
    "classification": [
     "reading-1",
@@ -197,6 +296,23 @@
    "sponsor": "James Tomes",
    "sponsorPid": "c2c98fe8-fef2-4d38-93f6-9eff4d591bed",
    "url": "https://iga.in.gov/legislative/2027/bills/senate/30",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB29",
+   "number": "SB 29",
+   "title": "Application of foreign law.",
+   "status": "First reading: referred to Committee on Corrections and Criminal Law",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "James Tomes",
+   "sponsorPid": "c2c98fe8-fef2-4d38-93f6-9eff4d591bed",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/29",
    "chamber": "Senate",
    "classification": [
     "reading-1",
@@ -282,6 +398,20 @@
    "sponsor": "Lonnie Randolph",
    "sponsorPid": "a48f9631-3436-4445-b8fc-87c143f373cd",
    "url": "https://iga.in.gov/legislative/2027/bills/senate/23",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB21",
+   "number": "SB 21",
+   "title": "School City of East Chicago school board.",
+   "status": "Authored by Senator Randolph Lonnie M",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Lonnie Randolph",
+   "sponsorPid": "a48f9631-3436-4445-b8fc-87c143f373cd",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/21",
    "chamber": "Senate",
    "classification": [],
    "passed": false
