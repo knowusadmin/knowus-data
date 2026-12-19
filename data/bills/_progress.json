@@ -1,58 +1,4 @@
 {
- "NH": {
-  "started": "2026-12-18T06:46:24Z",
-  "pages": 1,
-  "max_page": 553,
-  "requests": 1
- },
- "NJ": {
-  "started": "2026-12-18T06:46:34Z",
-  "pages": 1,
-  "max_page": 3384,
-  "requests": 1
- },
- "NM": {
-  "started": "2026-12-18T06:46:37Z",
-  "pages": 1,
-  "max_page": 476,
-  "requests": 1
- },
- "NY": {
-  "started": "2026-12-18T06:46:43Z",
-  "pages": 1,
-  "max_page": 6171,
-  "requests": 1
- },
- "NC": {
-  "started": "2026-12-18T06:46:50Z",
-  "pages": 1,
-  "max_page": 3316,
-  "requests": 1
- },
- "ND": {
-  "started": "2026-12-18T06:46:56Z",
-  "pages": 1,
-  "max_page": 245,
-  "requests": 1
- },
- "OH": {
-  "started": "2026-12-18T06:47:03Z",
-  "pages": 1,
-  "max_page": 592,
-  "requests": 1
- },
- "OK": {
-  "started": "2026-12-18T06:47:09Z",
-  "pages": 1,
-  "max_page": 2019,
-  "requests": 1
- },
- "OR": {
-  "started": "2026-12-18T06:47:16Z",
-  "pages": 1,
-  "max_page": 802,
-  "requests": 1
- },
  "FL": {
   "started": "2026-12-18T14:02:07Z",
   "pages": 1,
@@ -5367,5 +5313,59 @@
   "pages": 0,
   "max_page": null,
   "requests": 0
+ },
+ "NH": {
+  "started": "2026-12-19T08:08:21Z",
+  "pages": 1,
+  "max_page": 553,
+  "requests": 1
+ },
+ "NJ": {
+  "started": "2026-12-19T08:08:22Z",
+  "pages": 1,
+  "max_page": 3388,
+  "requests": 1
+ },
+ "NM": {
+  "started": "2026-12-19T08:08:28Z",
+  "pages": 1,
+  "max_page": 476,
+  "requests": 1
+ },
+ "NY": {
+  "started": "2026-12-19T08:08:34Z",
+  "pages": 1,
+  "max_page": 6171,
+  "requests": 1
+ },
+ "NC": {
+  "started": "2026-12-19T08:08:41Z",
+  "pages": 1,
+  "max_page": 3316,
+  "requests": 1
+ },
+ "ND": {
+  "started": "2026-12-19T08:08:48Z",
+  "pages": 1,
+  "max_page": 245,
+  "requests": 1
+ },
+ "OH": {
+  "started": "2026-12-19T08:08:53Z",
+  "pages": 1,
+  "max_page": 592,
+  "requests": 1
+ },
+ "OK": {
+  "started": "2026-12-19T08:09:00Z",
+  "pages": 1,
+  "max_page": 2020,
+  "requests": 1
+ },
+ "OR": {
+  "started": "2026-12-19T08:09:06Z",
+  "pages": 1,
+  "max_page": 802,
+  "requests": 1
  }
 }

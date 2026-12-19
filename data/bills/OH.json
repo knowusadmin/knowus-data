@@ -2,7 +2,7 @@
  "jurisdiction": "OH",
  "name": "Ohio",
  "session": "136th Legislature (2025-2026)",
- "generatedAt": "2026-12-18T06:47:09Z",
+ "generatedAt": "2026-12-19T08:09:00Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/oh/bills/",
  "bills": [
@@ -231,6 +231,34 @@
    "passed": false
   },
   {
+   "id": "OH-2025-SB281",
+   "number": "SB 281",
+   "title": "Allow county comm to award a franchise for public transit system",
+   "status": "Failed passage",
+   "date": "2026-12-16",
+   "introduced": "2025-10-07",
+   "sponsor": "Kristina D. Roegner",
+   "sponsorPid": "936e5d50-e145-494b-a397-f56570530816",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb281",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-SB278",
+   "number": "SB 278",
+   "title": "Permit monetary damages against municipal corps with gun controls",
+   "status": "Objection of the Governor sustained",
+   "date": "2026-12-16",
+   "introduced": "2025-10-07",
+   "sponsor": "Terry Johnson",
+   "sponsorPid": "57300c34-0e2d-4e85-bdce-c4fb8c781541",
+   "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb278/",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "OH-2025-SB119",
    "number": "SB 119",
    "title": "Designate the Freedom Parkway",
@@ -243,6 +271,68 @@
    "chamber": "Senate",
    "classification": [
     "amendment-passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-SB102",
+   "number": "SB 102",
+   "title": "Enact the Gus Frangos Act",
+   "status": "Reported",
+   "date": "2026-12-16",
+   "introduced": "2025-02-11",
+   "sponsor": "Thomas F. Patton",
+   "sponsorPid": "a57f6c78-ac58-4f7d-870e-0d8052984cd9",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb102",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HR611",
+   "number": "HR 611",
+   "title": "Honoring the Tippecanoe High School football team on winning the 2026 Division III State Championship.",
+   "status": "Adopted",
+   "date": "2026-12-16",
+   "introduced": "2026-12-16",
+   "sponsor": "Johnathan Newman",
+   "sponsorPid": "9d7cc971-9ed9-4918-b93f-39d41d35e565",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr611",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HR608",
+   "number": "HR 608",
+   "title": "Honoring the Liberty Center High School football team as the 2026 Division VI State Champion.",
+   "status": "Adopted",
+   "date": "2026-12-16",
+   "introduced": "2026-12-16",
+   "sponsor": "James M. Hoops",
+   "sponsorPid": "1a598246-01e8-44c8-beca-2c41e1bafb77",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr608",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HR602",
+   "number": "HR 602",
+   "title": "Honoring the Dayton Chapter of Hadassah on its One Hundredth Anniversary.",
+   "status": "Adopted",
+   "date": "2026-12-16",
+   "introduced": "2026-12-16",
+   "sponsor": "Tom Young",
+   "sponsorPid": "d2ecec1d-db13-4a47-836b-9e75f3a31c78",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr602",
+   "chamber": "House",
+   "classification": [
+    "passage"
    ],
    "passed": false
   },
@@ -275,6 +365,22 @@
    "chamber": "House",
    "classification": [
     "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB582",
+   "number": "HB 582",
+   "title": "Regards embalmers, funeral directors, and crematories",
+   "status": "Concurred in Senate amendments",
+   "date": "2026-12-16",
+   "introduced": "2025-11-10",
+   "sponsor": "Phil Plummer",
+   "sponsorPid": "1e218942-95f6-43fe-b935-b19ab70fd5fc",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb582",
+   "chamber": "House",
+   "classification": [
+    "amendment-passage"
    ],
    "passed": false
   },
@@ -1046,22 +1152,6 @@
    "sponsor": "Al Cutrona",
    "sponsorPid": "6a1fc3b1-ebfd-47b7-adec-ddcd84d137c9",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb365",
-   "chamber": "Senate",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-SB278",
-   "number": "SB 278",
-   "title": "Permit monetary damages against municipal corps with gun controls",
-   "status": "Sent To The Governor",
-   "date": "2026-12-01",
-   "introduced": "2025-10-07",
-   "sponsor": "Terry Johnson",
-   "sponsorPid": "57300c34-0e2d-4e85-bdce-c4fb8c781541",
-   "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb278/",
    "chamber": "Senate",
    "classification": [
     "passage"

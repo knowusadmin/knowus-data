@@ -2,10 +2,42 @@
  "jurisdiction": "NJ",
  "name": "New Jersey",
  "session": "2026-2027 Regular Session",
- "generatedAt": "2026-12-18T06:46:37Z",
+ "generatedAt": "2026-12-19T08:08:28Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nj/bills/",
  "bills": [
+  {
+   "id": "NJ-2026-A5866",
+   "number": "A 5866",
+   "title": "Establishes certain mentoring programs for small businesses and disabled veterans' businesses within NJTA and NJT.",
+   "status": "Approved P.L.2026, c.116.",
+   "date": "2026-12-18",
+   "introduced": "2026-12-03",
+   "sponsor": "Reynolds-Jackson, Verlina",
+   "sponsorPid": "b432ec8c-f914-47dc-addd-740dfc95daaf",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5866",
+   "chamber": "House",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "NJ-2026-S533",
+   "number": "S 533",
+   "title": "Concerns training of employees about access to public facilities for individuals with service or guide dogs.",
+   "status": "Senate Amendment (Voice) (Ruiz)",
+   "date": "2026-12-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Beach, James",
+   "sponsorPid": "87714b2b-1868-4d3f-aa3f-a3d25db0fbc6",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S533",
+   "chamber": "Senate",
+   "classification": [
+    "amendment-passage"
+   ],
+   "passed": false
+  },
   {
    "id": "NJ-2026-S5082",
    "number": "S 5082",
@@ -65,6 +97,54 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S4785",
+   "number": "S 4785",
+   "title": "Expands certain permission to offer incentives for employee retirement or termination of employment to certain local units.*",
+   "status": "Senate Amendment (Voice) (Ruiz)",
+   "date": "2026-12-17",
+   "introduced": "2026-10-05",
+   "sponsor": "Mukherji, Raj",
+   "sponsorPid": "fe8bf5e4-85ed-423b-b2d8-301f29d3faea",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4785",
+   "chamber": "Senate",
+   "classification": [
+    "amendment-passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S4467",
+   "number": "S 4467",
+   "title": "Prohibits harassment or bullying of nonpublic school students and requires nonpublic schools to adopt anti-harassment and bullying policy.*",
+   "status": "Senate Amendment (Voice) (Ruiz)",
+   "date": "2026-12-17",
+   "introduced": "2026-06-15",
+   "sponsor": "Gopal, Vin",
+   "sponsorPid": "76afbcca-bed8-4e2e-bc3a-0fd6d53158a5",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4467",
+   "chamber": "Senate",
+   "classification": [
+    "amendment-passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S4395",
+   "number": "S 4395",
+   "title": "Revises regulation of certain health care facilities.",
+   "status": "Passed Assembly (Passed Both Houses) (55-11-4)",
+   "date": "2026-12-17",
+   "introduced": "2026-06-01",
+   "sponsor": "Mukherji, Raj",
+   "sponsorPid": "fe8bf5e4-85ed-423b-b2d8-301f29d3faea",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4395",
+   "chamber": "Senate",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S4258",
    "number": "S 4258",
    "title": "Establishes that Superintendent of State Police holds rank of Colonel of State Police; permits appointment of retirant without reenrollment in SPRS.",
@@ -111,6 +191,22 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S2250",
+   "number": "S 2250",
+   "title": "Requires licensed health care professionals providing prenatal and postnatal care to provide education and screenings to certain patients.*",
+   "status": "Passed Senate (Passed Both Houses) (37-0)",
+   "date": "2026-12-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Ruiz, M. Teresa",
+   "sponsorPid": "907aae0b-1026-405a-9429-cadd01efd79d",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S2250",
+   "chamber": "Senate",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S2243",
    "number": "S 2243",
    "title": "Requires each public institution of higher education to develop menstrual plan.*",
@@ -120,6 +216,22 @@
    "sponsor": "Ruiz, M. Teresa",
    "sponsorPid": "907aae0b-1026-405a-9429-cadd01efd79d",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S2243",
+   "chamber": "Senate",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S154",
+   "number": "S 154",
+   "title": "Concerns expenses to municipalities, including emergency appropriations and expenses for tree purchase, planting, and removal.*",
+   "status": "Passed Senate (Passed Both Houses) (38-0)",
+   "date": "2026-12-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Diegnan, Patrick J., Jr.",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S154",
    "chamber": "Senate",
    "classification": [
     "passage"
@@ -175,6 +287,34 @@
     "introduction",
     "referral-committee"
    ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5947",
+   "number": "A 5947",
+   "title": "Amends list of hazard mitigation and resilience projects approved for funding by NJ Infrastructure Bank under FY2027 Community Hazard Assistance Mitigation Program.",
+   "status": "Substituted by S5010",
+   "date": "2026-12-17",
+   "introduced": "2026-12-14",
+   "sponsor": "Rowan, Maureen",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5947",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5945",
+   "number": "A 5945",
+   "title": "Amends lists of environmental infrastructure projects approved for long-term funding by DEP under FY2027 environmental infrastructure funding program.",
+   "status": "Substituted by S5009",
+   "date": "2026-12-17",
+   "introduced": "2026-12-14",
+   "sponsor": "Bagolie, Rosaura",
+   "sponsorPid": "f152f2d6-e4ff-4958-996d-532c310ddef1",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5945",
+   "chamber": "House",
+   "classification": [],
    "passed": false
   },
   {
@@ -240,6 +380,86 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-A5603",
+   "number": "A 5603",
+   "title": "Concerns landlord responsibilities when charging for utilities consumed through shared meter.",
+   "status": "Assembly Floor Amendment Passed (Quijano) (Voice)",
+   "date": "2026-12-17",
+   "introduced": "2026-10-05",
+   "sponsor": "Brennan, Katie",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5603",
+   "chamber": "House",
+   "classification": [
+    "amendment-passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5507",
+   "number": "A 5507",
+   "title": "Requires State superintendent of NJ Office of Weights and Measures to inspect baggage scales at certain airports within State.",
+   "status": "Passed by the Assembly (75-0-0)",
+   "date": "2026-12-17",
+   "introduced": "2026-09-17",
+   "sponsor": "Calabrese, Clinton",
+   "sponsorPid": "5475b510-25ec-4354-abb5-f1f03c3ea2c3",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5507",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5441",
+   "number": "A 5441",
+   "title": "Revises certain deadlines and State funding regarding support provided by DHS, DOLWD, and Office of Volunteerism to NJ FamilyCare and SNAP recipients to meet federal eligibility requirements via volunteering.",
+   "status": "Passed Senate (Passed Both Houses) (39-0)",
+   "date": "2026-12-17",
+   "introduced": "2026-10-05",
+   "sponsor": "Coughlin, Craig J.",
+   "sponsorPid": "9d1ae08a-66b3-4d68-bafe-956d4eaeb57f",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5441",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5355",
+   "number": "A 5355",
+   "title": "Caps amount motor vehicle rental company may charge renter for per-gallon refueling of motor vehicle.*",
+   "status": "Assembly Floor Amendment Passed (Quijano) (Voice)",
+   "date": "2026-12-17",
+   "introduced": "2026-09-10",
+   "sponsor": "Stewart, Kenyatta",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5355",
+   "chamber": "House",
+   "classification": [
+    "amendment-passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5254",
+   "number": "A 5254",
+   "title": "Prohibits harassment or bullying of nonpublic school students and requires nonpublic schools to adopt anti-harassment and bullying policy.*",
+   "status": "Senate Amendment (Voice) (Ruiz)",
+   "date": "2026-12-17",
+   "introduced": "2026-06-15",
+   "sponsor": "Reynolds-Jackson, Verlina",
+   "sponsorPid": "b432ec8c-f914-47dc-addd-740dfc95daaf",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5254",
+   "chamber": "House",
+   "classification": [
+    "amendment-passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-A5209",
    "number": "A 5209",
    "title": "Requires health insurers to provide reason for denial of coverage for private duty nursing.",
@@ -254,6 +474,38 @@
     "passage"
    ],
    "passed": false
+  },
+  {
+   "id": "NJ-2026-A5207",
+   "number": "A 5207",
+   "title": "Expands duties of executive county business official; establishes processes for fiscal review of school districts by executive county superintendent and Commissioner of Education.",
+   "status": "Passed Assembly (Passed Both Houses) (56-15-1)",
+   "date": "2026-12-17",
+   "introduced": "2026-06-04",
+   "sponsor": "Bagolie, Rosaura",
+   "sponsorPid": "f152f2d6-e4ff-4958-996d-532c310ddef1",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5207",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5034",
+   "number": "A 5034",
+   "title": "Establishes that Superintendent of State Police holds rank of Colonel of State Police; permits appointment of retirant without reenrollment in SPRS.",
+   "status": "Approved P.L.2026, c.114.",
+   "date": "2026-12-17",
+   "introduced": "2026-05-07",
+   "sponsor": "DeAngelo, Wayne P.",
+   "sponsorPid": "08016f74-f5d6-4554-91b4-385fdbd558a7",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5034",
+   "chamber": "House",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
   },
   {
    "id": "NJ-2026-A4848",
@@ -286,6 +538,22 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-A3383",
+   "number": "A 3383",
+   "title": "Requires paint producers to implement or participate in paint stewardship program.",
+   "status": "Passed by the Assembly (59-10-4)",
+   "date": "2026-12-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Stanley, Sterley S.",
+   "sponsorPid": "901f85af-77c2-4cff-8626-ac510fdc425f",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3383",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-A3076",
    "number": "A 3076",
    "title": "Requires AG to study use of artificial intelligence for certain law enforcement purposes and issue report.",
@@ -313,6 +581,54 @@
    "url": "https://www.njleg.state.nj.us/bill-search/2026/A2774",
    "chamber": "House",
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A2349",
+   "number": "A 2349",
+   "title": "Requires institutions of higher education to provide on website certain information on online degree students and graduate degree students.*",
+   "status": "Assembly Floor Amendment Passed (Quijano) (Voice)",
+   "date": "2026-12-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Moen, William F., Jr.",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A2349",
+   "chamber": "House",
+   "classification": [
+    "amendment-passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A2303",
+   "number": "A 2303",
+   "title": "Clarifies consent to being photographed, filmed, or recorded in a sexual manner does not include or imply consent to disclosure of image.",
+   "status": "Assembly Floor Amendment Passed (Quijano) (Voice)",
+   "date": "2026-12-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Peterpaul, Luanne M., Esq.",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A2303",
+   "chamber": "House",
+   "classification": [
+    "amendment-passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A1894",
+   "number": "A 1894",
+   "title": "Concerns training of employees about access to public facilities for individuals with service or guide dogs.",
+   "status": "Assembly Floor Amendment Passed (Quijano) (Voice)",
+   "date": "2026-12-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Tucker, Cleopatra G.",
+   "sponsorPid": "c5469bd6-29bd-4054-9ac0-3577d17422d4",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A1894",
+   "chamber": "House",
+   "classification": [
+    "amendment-passage"
+   ],
    "passed": false
   },
   {
@@ -1007,22 +1323,6 @@
    "passed": false
   },
   {
-   "id": "NJ-2026-S4395",
-   "number": "S 4395",
-   "title": "Revises regulation of certain health care facilities.",
-   "status": "Referred to Senate Budget and Appropriations Committee",
-   "date": "2026-12-03",
-   "introduced": "2026-06-01",
-   "sponsor": "Mukherji, Raj",
-   "sponsorPid": "fe8bf5e4-85ed-423b-b2d8-301f29d3faea",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4395",
-   "chamber": "Senate",
-   "classification": [
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
    "id": "NJ-2026-S4128",
    "number": "S 4128",
    "title": "Requires county college to notify graduating high school students of acceptance into local county college.",
@@ -1100,22 +1400,6 @@
    "chamber": "Senate",
    "classification": [
     "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-S2250",
-   "number": "S 2250",
-   "title": "Requires licensed health care professionals providing prenatal and postnatal care to provide education and screenings to certain patients.*",
-   "status": "Reported out of Assembly Comm. with Amendments, 2nd Reading",
-   "date": "2026-12-03",
-   "introduced": "2026-01-13",
-   "sponsor": "Ruiz, M. Teresa",
-   "sponsorPid": "907aae0b-1026-405a-9429-cadd01efd79d",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S2250",
-   "chamber": "Senate",
-   "classification": [
-    "reading-2"
    ],
    "passed": false
   },
@@ -1688,38 +1972,6 @@
    "sponsorPid": null,
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S159",
    "chamber": "Senate",
-   "classification": [
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-S154",
-   "number": "S 154",
-   "title": "Concerns expenses to municipalities for tree purchase, planting, and removal.",
-   "status": "Reported from Senate Committee, 2nd Reading",
-   "date": "2026-11-30",
-   "introduced": "2026-01-13",
-   "sponsor": "Diegnan, Patrick J., Jr.",
-   "sponsorPid": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S154",
-   "chamber": "Senate",
-   "classification": [
-    "reading-2"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5207",
-   "number": "A 5207",
-   "title": "Expands duties of executive county business official; establishes processes for fiscal review of school districts by executive county superintendent and Commissioner of Education.",
-   "status": "Referred to Senate Budget and Appropriations Committee",
-   "date": "2026-11-30",
-   "introduced": "2026-06-04",
-   "sponsor": "Bagolie, Rosaura",
-   "sponsorPid": "f152f2d6-e4ff-4958-996d-532c310ddef1",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5207",
-   "chamber": "House",
    "classification": [
     "referral-committee"
    ],
@@ -2600,38 +2852,6 @@
    "classification": [
     "introduction",
     "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5441",
-   "number": "A 5441",
-   "title": "Revises certain deadlines and State funding regarding support provided by DHS, DOLWD, and Office of Volunteerism to NJ FamilyCare and SNAP recipients to meet federal eligibility requirements via volunteering.",
-   "status": "Received in the Senate without Reference, 2nd Reading",
-   "date": "2026-11-23",
-   "introduced": "2026-10-05",
-   "sponsor": "Coughlin, Craig J.",
-   "sponsorPid": "9d1ae08a-66b3-4d68-bafe-956d4eaeb57f",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5441",
-   "chamber": "House",
-   "classification": [
-    "reading-2"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5254",
-   "number": "A 5254",
-   "title": "\"Jack Reid Law: Protect All Students Act\"; prohibits harassment or bullying of nonpublic school students and requires nonpublic schools to adopt anti-harassment and bullying policy.",
-   "status": "Received in the Senate without Reference, 2nd Reading",
-   "date": "2026-11-23",
-   "introduced": "2026-06-15",
-   "sponsor": "Reynolds-Jackson, Verlina",
-   "sponsorPid": "b432ec8c-f914-47dc-addd-740dfc95daaf",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5254",
-   "chamber": "House",
-   "classification": [
-    "reading-2"
    ],
    "passed": false
   },
@@ -4735,82 +4955,6 @@
    "sponsor": "Speight, Shanique",
    "sponsorPid": "304c7552-b833-4b9c-b125-39030b8376ff",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/A2210",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A2163",
-   "number": "A 2163",
-   "title": "Requires Commission on Human Trafficking to post public awareness signage in additional establishments.",
-   "status": "Passed by the Assembly (77-0-0)",
-   "date": "2026-10-29",
-   "introduced": "2026-01-13",
-   "sponsor": "Speight, Shanique",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A2163",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A2007",
-   "number": "A 2007",
-   "title": "Requires certain providers to perform intimate partner violence screenings and all health care professionals to take certain actions to prevent perpetrators of intimate partner violence from obtaining copies of victim's medical record.",
-   "status": "Passed by the Assembly (79-0-0)",
-   "date": "2026-10-29",
-   "introduced": "2026-01-13",
-   "sponsor": "Haider, Shama A.",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A2007",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A1821",
-   "number": "A 1821",
-   "title": "Prohibits health insurance carriers from denying coverage of nonopioid prescription drugs in favor of opioid prescription drugs.",
-   "status": "Passed by the Assembly (75-0-1)",
-   "date": "2026-10-29",
-   "introduced": "2026-01-13",
-   "sponsor": "Verrelli, Anthony S.",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A1821",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A1408",
-   "number": "A 1408",
-   "title": "Broadens public awareness signage to include notices in Chinese and Korean.",
-   "status": "Passed by the Assembly (78-0-0)",
-   "date": "2026-10-29",
-   "introduced": "2026-01-13",
-   "sponsor": "Park, Ellen J.",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A1408",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A1315",
-   "number": "A 1315",
-   "title": "Modifies collective statewide transfer agreement and reverse transfer agreement; establishes New Jersey Transfer Ombudsperson within Office of Secretary of Higher Education.",
-   "status": "Passed by the Assembly (74-1-3)",
-   "date": "2026-10-29",
-   "introduced": "2026-01-13",
-   "sponsor": "Miller, Cody D.",
-   "sponsorPid": "fab6547d-4f37-4c02-a738-dc4fb0b707e7",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A1315",
    "chamber": "House",
    "classification": [
     "passage"

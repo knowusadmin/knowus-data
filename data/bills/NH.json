@@ -2,7 +2,7 @@
  "jurisdiction": "NH",
  "name": "New Hampshire",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-18T06:46:34Z",
+ "generatedAt": "2026-12-19T08:08:22Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nh/bills/",
  "bills": [
@@ -15,7 +15,24 @@
    "introduced": "2026-12-17",
    "sponsor": "Mike Belcher",
    "sponsorPid": "75ad73cd-6591-4a64-9f6b-7558bbaf3689",
-   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=104&inflect=2",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0104&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB99",
+   "number": "HB 99",
+   "title": "relative to the apportionment of damages in civil actions.",
+   "status": "To Be Introduced 01/06/2027 and referred to Judiciary",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Lee Nyquist",
+   "sponsorPid": null,
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0456&sy=2027&sortoption=&txtsessionyear=2027",
    "chamber": "House",
    "classification": [
     "introduction",
@@ -66,7 +83,7 @@
    "introduced": "2026-12-17",
    "sponsor": "David Lundgren",
    "sponsorPid": "4e9bb139-f952-4fda-bce1-f1bb16c585e3",
-   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=49&inflect=2",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0049&sy=2027&sortoption=&txtsessionyear=2027",
    "chamber": "House",
    "classification": [
     "introduction",
@@ -109,6 +126,23 @@
    "passed": false
   },
   {
+   "id": "NH-2027-HB84",
+   "number": "HB 84",
+   "title": "relative to the conditions for, and procedures for the adoption of, the elderly tax exemption.",
+   "status": "To Be Introduced 01/06/2027 and referred to Municipal and County Government",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Eileen Kelly",
+   "sponsorPid": "956f70c5-6a5c-455f-b17d-c25f04b25db1",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0120&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NH-2027-HB83",
    "number": "HB 83",
    "title": "relative to electric utility restructuring and regional transmission organization membership.",
@@ -143,6 +177,40 @@
    "passed": false
   },
   {
+   "id": "NH-2027-HB78",
+   "number": "HB 78",
+   "title": "requiring all flags sold in New Hampshire to be manufactured in the United States.",
+   "status": "To Be Introduced 01/06/2027 and referred to Commerce and Consumer Affairs",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Mark Pearson",
+   "sponsorPid": "6c90e0a1-d9d5-488c-a9a3-898ca5b0f9a4",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0145&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB75",
+   "number": "HB 75",
+   "title": "removing licensing requirements for certain persons engaged in assisting licensed plumbers.",
+   "status": "To Be Introduced 01/06/2027 and referred to Executive Departments and Administration",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Michael Moffett",
+   "sponsorPid": "acb20216-f193-42e1-9304-2b1d3572e61d",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0162&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NH-2027-HB74",
    "number": "HB 74",
    "title": "relative to price transparency and disclosure of mandatory fees.",
@@ -152,6 +220,23 @@
    "sponsor": "Philip Jones",
    "sponsorPid": "09cfaba9-f3ee-41d6-8cf7-0c93613109cd",
    "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=165&inflect=2",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB73",
+   "number": "HB 73",
+   "title": "establishing an affirmative defense to eviction proceedings for certain residential tenants deprived of federal assistance.",
+   "status": "To Be Introduced 01/06/2027 and referred to Housing",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Terri O'Rorke",
+   "sponsorPid": "81cb2080-0fec-4a30-8212-71fa0679e2f3",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0171&sy=2027&sortoption=&txtsessionyear=2027",
    "chamber": "House",
    "classification": [
     "introduction",
@@ -185,7 +270,7 @@
    "introduced": "2026-12-17",
    "sponsor": "Mary Murphy",
    "sponsorPid": "bdc7b519-4849-4992-b21b-f5563d642285",
-   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=208&inflect=2",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0207&sy=2027&sortoption=&txtsessionyear=2027",
    "chamber": "House",
    "classification": [
     "introduction",
@@ -211,6 +296,23 @@
    "passed": false
   },
   {
+   "id": "NH-2027-HB57",
+   "number": "HB 57",
+   "title": "prohibiting the use of negative property tax rates in certain municipalities.",
+   "status": "To Be Introduced 01/06/2027 and referred to Municipal and County Government",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Jay Markell",
+   "sponsorPid": "f96a83f9-c085-451a-9b6b-4f79e2472e90",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0437&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NH-2027-HB51",
    "number": "HB 51",
    "title": "prohibiting the sale of household appliances equipped with a microphone or listening device without consumer notification.",
@@ -219,7 +321,24 @@
    "introduced": "2026-12-17",
    "sponsor": "Philip Jones",
    "sponsorPid": "09cfaba9-f3ee-41d6-8cf7-0c93613109cd",
-   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=166&inflect=2",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0165&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB121",
+   "number": "HB 121",
+   "title": "updating the definition of the state building code to include the International Energy Conservation Code 2024.",
+   "status": "To Be Introduced 01/06/2027 and referred to Executive Departments and Administration",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Wendy Thomas",
+   "sponsorPid": "2375b05c-cf9a-4f1b-a4b0-194fac6d86bf",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0358&sy=2027&sortoption=&txtsessionyear=2027",
    "chamber": "House",
    "classification": [
     "introduction",
@@ -262,6 +381,23 @@
    "passed": false
   },
   {
+   "id": "NH-2027-HB115",
+   "number": "HB 115",
+   "title": "relative to the time to file certain appeals to the supreme court.",
+   "status": "To Be Introduced 01/06/2027 and referred to Judiciary",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Susan DeRoy",
+   "sponsorPid": "09972c73-4e4f-471a-9888-558053aace85",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0062&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NH-2027-HB114",
    "number": "HB 114",
    "title": "relative to paper billing fees.",
@@ -270,7 +406,41 @@
    "introduced": "2026-12-17",
    "sponsor": "Jonah Wheeler",
    "sponsorPid": "87b1ae9f-d7ad-4fc2-b96c-a03c1926c4b1",
-   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=66&inflect=2",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0066&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB112",
+   "number": "HB 112",
+   "title": "relative to the submission of digital evidence to the department of health and human services, administrative appeals unit.",
+   "status": "To Be Introduced 01/06/2027 and referred to Health, Human Services and Elderly Affairs",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Nancy Murphy",
+   "sponsorPid": "0ac05fa7-143f-4ae9-8ac8-99de42d21779",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0139&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB110",
+   "number": "HB 110",
+   "title": "relative to retail crime offenses and establishing an organized retail crime intelligence unit within the department of safety, division of state police.",
+   "status": "To Be Introduced 01/06/2027 and referred to Criminal Justice and Public Safety",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Terry Roy",
+   "sponsorPid": "6d43b165-fda9-4918-a2b7-ad66940062a0",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0152&sy=2027&sortoption=&txtsessionyear=2027",
    "chamber": "House",
    "classification": [
     "introduction",
@@ -321,7 +491,7 @@
    "introduced": "2026-12-17",
    "sponsor": "Walter Spilsbury",
    "sponsorPid": "236f5df6-87b6-488d-86cd-a1ed3a5adb81",
-   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=214&inflect=2",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0213&sy=2027&sortoption=&txtsessionyear=2027",
    "chamber": "House",
    "classification": [
     "introduction",
@@ -338,7 +508,58 @@
    "introduced": "2026-12-17",
    "sponsor": "Kenneth Weyler",
    "sponsorPid": null,
-   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=60&inflect=2",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0060&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB104",
+   "number": "HB 104",
+   "title": "relative to impeding, threatening, or harassing first responders.",
+   "status": "To Be Introduced 01/06/2027 and referred to Criminal Justice and Public Safety",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "John MacDonald",
+   "sponsorPid": "a22a36bb-3514-4d76-a39e-791902f41d6c",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0069&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB102",
+   "number": "HB 102",
+   "title": "establishing a health reimbursement tax credit and appropriating funds to the department of revenue administration for improvements to its internal information management system.",
+   "status": "To Be Introduced 01/06/2027 and referred to Ways and Means",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Mary Murphy",
+   "sponsorPid": "bdc7b519-4849-4992-b21b-f5563d642285",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0212&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB101",
+   "number": "HB 101",
+   "title": "relative to sexual assault offenses against persons under the influence of alcohol, drugs, or other intoxicating substances.",
+   "status": "To Be Introduced 01/06/2027 and referred to Criminal Justice and Public Safety",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Christine Seibert",
+   "sponsorPid": "a05c5eab-d5d5-475d-a66a-39b8b514b8e6",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0326&sy=2027&sortoption=&txtsessionyear=2027",
    "chamber": "House",
    "classification": [
     "introduction",

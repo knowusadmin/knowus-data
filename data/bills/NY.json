@@ -2,7 +2,7 @@
  "jurisdiction": "NY",
  "name": "New York",
  "session": "2025 Regular Session",
- "generatedAt": "2026-12-18T06:46:50Z",
+ "generatedAt": "2026-12-19T08:08:41Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ny/bills/",
  "bills": [
@@ -245,6 +245,20 @@
     "executive-signature"
    ],
    "passed": true
+  },
+  {
+   "id": "NY-2025-A2688",
+   "number": "A 2688",
+   "title": "Requires the board of elections to check all registered voter's citizenship and lawful permanent resident status and requires all voters to show government issued identification to vote",
+   "status": "ENACTING CLAUSE STRICKEN",
+   "date": "2026-12-14",
+   "introduced": "2025-01-22",
+   "sponsor": "Keith Brown",
+   "sponsorPid": "c54d76b7-c535-44f9-b534-d20d689f594e",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A2688?summary=&detail=",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
   },
   {
    "id": "NY-2025-A1392",
