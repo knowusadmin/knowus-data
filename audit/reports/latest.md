@@ -1,6 +1,6 @@
-# KnowUS site audit — 2026-12-19 12:51 UTC
+# KnowUS site audit — 2026-12-19 21:47 UTC
 
-**2 high · 4 medium · 39 low** — 854 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/50488841506) (screenshots are in the run's artifacts)
+**2 high · 4 medium · 38 low** — 864 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/50543039652) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
@@ -16,7 +16,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/` | officials-meta.json checkedAt 2026-12-16T00:31:45.784Z | The app's "Updated" time is 84 hours old (limit 48) | — |  |
+| `#/` | officials-meta.json checkedAt 2026-12-16T00:31:45.784Z | The app's "Updated" time is 93 hours old (limit 48) | — |  |
 
 ## Medium (4)
 
@@ -34,7 +34,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `#/s/PA/local/42003/p05520` | http://www.benavonheightsborough.com/ | HTTP 500 (twice) | — |  |
 
-## Low (39)
+## Low (38)
 
 ### Console error — 1
 
@@ -42,20 +42,20 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `(start)` |  | requestStorageAccess: Permission denied. | 360/390 |  |
 
-### Failed network request — 1
+### Failed network request — 2
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
+| `#/p/A000375` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360 |  |
 
-### Source link unreachable — 2
+### Source link unreachable — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/ID/local/16009/p63910` | http://www.plummerid.govoffice3.com/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/VT/local/50027/t02732425` | http://www.hartland.govoffice.com/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/NC/local/37189/p69600` | http://www.vallecrucis.com | No answer within 20 s (may block automated checks) | — |  |
 
-### Website down (app shows "Website currently down") — 35
+### Website down (app shows "Website currently down") — 34
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
@@ -72,6 +72,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/ID/local/16087/p12520` | https://www.cambridge.id.gov/mayor-city-council | HTTP 404 | — |  |
 | `#/s/KS/local/20027/p14200` | https://cityofcliftonkansas.com/city-business | HTTP 404 | — |  |
 | `#/s/KS/local/20103/p38650` | https://www.lansingks.org/m/newsflash/home/detail/100 | HTTP 404 | — |  |
+| `#/s/MA/local/25015/t01554030` | https://www.plainfield-ma.us/select-board | HTTP 404 | — |  |
 | `#/s/MO/local/29099/p17632` | https://www.crystalcitymo.gov/city-council | HTTP 404 | — |  |
 | `#/s/NJ/local/34003/p72420` | https://www.tenaflynj.gov/m/newsflash/home/detail/791 | HTTP 404 | — |  |
 | `#/s/NJ/local/34025/p66330` | https://www.seagirt-nj.gov/borough-council | HTTP 404 | — |  |
@@ -81,11 +82,10 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/NY/local/36119/p55530` | https://www.villageofossiningny.gov/environmental-advisory-council | HTTP 404 | — |  |
 | `#/s/OH/local/39093/p40544` | http://www.camdentwp.us/about-kipton-village | HTTP 404 | — |  |
 | `#/s/OH/local/39107/p69540` | http://www.vil.saint-henry.oh.us | HTTP 404 | — |  |
-| `#/s/OH/local/39135/p24234` | http://www.eatonoh.org/ | HTTP 404 | — |  |
-| `#/s/PA/local/42017/t01721760` | http://www.eastrockhilltownship.org | No answer within 20 s | — |  |
 | `#/s/PA/local/42017/t01749120` | http://www.middletownbucks.org | HTTP 404 | — |  |
+| `#/s/SD/local/46135/p73060` | https://www.cityofyankton.org/departments/city-commission/boards-and-committees | HTTP 404 | — |  |
 
-…and 10 more (all in `latest.json`).
+…and 9 more (all in `latest.json`).
 
 ## Dead source links on the running list (38)
 
@@ -105,6 +105,7 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/ID/local/16087/p12520` → https://www.cambridge.id.gov/mayor-city-council (HTTP 404, since 2026-12-04)
 - `#/s/KS/local/20027/p14200` → https://cityofcliftonkansas.com/city-business (HTTP 404, since 2026-12-07)
 - `#/s/KS/local/20103/p38650` → https://www.lansingks.org/m/newsflash/home/detail/100 (HTTP 404, since 2026-12-01)
+- `#/s/MA/local/25015/t01554030` → https://www.plainfield-ma.us/select-board (HTTP 404, since 2026-12-19)
 - `#/s/MD/local/24031` → https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 (HTTP 404, since 2026-12-01)
 - `#/s/MO/local/29099/p17632` → https://www.crystalcitymo.gov/city-council (HTTP 404, since 2026-12-05)
 - `#/s/MO/local/29189/p64478` → https://www.cityofstjohn.org/government/city-council/ (HTTP 404, since 2026-12-08)
@@ -116,7 +117,6 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/NY/local/36119/p55530` → https://www.villageofossiningny.gov/environmental-advisory-council (HTTP 404, since 2026-12-07)
 - `#/s/OH/local/39093/p40544` → http://www.camdentwp.us/about-kipton-village (HTTP 404, since 2026-11-23)
 - `#/s/OH/local/39107/p69540` → http://www.vil.saint-henry.oh.us (HTTP 404, since 2026-11-21)
-- `#/s/OH/local/39135/p24234` → http://www.eatonoh.org/ (HTTP 404, since 2026-12-10)
 - `#/s/PA/local/42003/p05520` → http://www.benavonheightsborough.com/ (HTTP 500, since 2026-12-19)
 - `#/s/PA/local/42017/t01749120` → http://www.middletownbucks.org (HTTP 404, since 2026-11-11)
 - `#/s/SD/local/46135/p73060` → https://www.cityofyankton.org/departments/city-commission/boards-and-committees (HTTP 404, since 2026-12-04)
@@ -132,10 +132,10 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 
 ## What was covered
 
-- contact-box links checked: 238
-- source links checked: 5844
-- pages with AI text checked: 562
-- taps tested: 804
+- contact-box links checked: 234
+- source links checked: 5938
+- pages with AI text checked: 566
+- taps tested: 818
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -150,7 +150,7 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 32
+- local officials: 36
 - cities: 14
 - state legislators (from city pages): 28
 - sign-in screen checked: 2
@@ -164,18 +164,18 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 328
-- officials data age (hours): 84
-- last good hourly refresh (hours ago): 4.6
-- bills index age (hours): 5
+- officials data age (hours): 93
+- last good hourly refresh (hours ago): 3
+- bills index age (hours): 3
 - dead links dropped (no longer in the app): 0
-- outbound links known: 29000
-- links the app already labels "Website currently down": 701
-- outbound links checked: 237
+- outbound links known: 29037
+- links the app already labels "Website currently down": 708
+- outbound links checked: 238
 - dead links on the running list: 38
-- outbound links OK: 175
-- outbound links refused bots (401/403/429, not counted as broken): 21
-- cited sources checked: 218299
+- outbound links OK: 187
+- outbound links refused bots (401/403/429, not counted as broken): 12
+- cited sources checked: 218300
 - banned citations: 1
-- app status line: "Live data · checked 12:44 PM"
+- app status line: "Live data · checked 9:39 PM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_

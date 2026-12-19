@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:44:32.809Z",
+ "updated": "2026-12-19T21:40:09.504Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
  "count": 38,
  "links": [
@@ -102,6 +102,13 @@
    "lastSeen": "2026-12-19"
   },
   {
+   "url": "https://www.plainfield-ma.us/select-board",
+   "status": 404,
+   "route": "#/s/MA/local/25015/t01554030",
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2026-12-19"
+  },
+  {
    "url": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397",
    "status": 404,
    "route": "#/s/MD/local/24031",
@@ -176,13 +183,6 @@
    "status": 404,
    "route": "#/s/OH/local/39107/p69540",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-19"
-  },
-  {
-   "url": "http://www.eatonoh.org/",
-   "status": 404,
-   "route": "#/s/OH/local/39135/p24234",
-   "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-19"
   },
   {

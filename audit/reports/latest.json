@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-19T12:51:19.904Z",
+ "generatedAt": "2026-12-19T21:47:01.451Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/50488841506",
- "pagesChecked": 854,
- "longestShardSeconds": 410,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/50543039652",
+ "pagesChecked": 864,
+ "longestShardSeconds": 412,
  "shardsMissing": [],
  "counts": {
   "high": 2,
   "medium": 4,
-  "low": 39
+  "low": 38
  },
  "coverage": {
-  "contact-box links checked": 238,
-  "source links checked": 5844,
-  "pages with AI text checked": 562,
-  "taps tested": 804,
+  "contact-box links checked": 234,
+  "source links checked": 5938,
+  "pages with AI text checked": 566,
+  "taps tested": 818,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -29,7 +29,7 @@
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 32,
+  "local officials": 36,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -43,20 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 84,
-  "last good hourly refresh (hours ago)": 4.6,
-  "bills index age (hours)": 5,
+  "officials data age (hours)": 93,
+  "last good hourly refresh (hours ago)": 3,
+  "bills index age (hours)": 3,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 29000,
-  "links the app already labels \"Website currently down\"": 701,
-  "outbound links checked": 237,
+  "outbound links known": 29037,
+  "links the app already labels \"Website currently down\"": 708,
+  "outbound links checked": 238,
   "dead links on the running list": 38,
-  "outbound links OK": 175,
-  "outbound links refused bots (401/403/429, not counted as broken)": 21,
-  "cited sources checked": 218299,
+  "outbound links OK": 187,
+  "outbound links refused bots (401/403/429, not counted as broken)": 12,
+  "cited sources checked": 218300,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 12:44 PM",
+ "appStatusLine": "Live data · checked 9:39 PM",
  "issues": [
   {
    "severity": "high",
@@ -72,7 +72,7 @@
    "type": "Stale data",
    "route": "#/",
    "element": "officials-meta.json checkedAt 2026-12-16T00:31:45.784Z",
-   "error": "The app's \"Updated\" time is 84 hours old (limit 48)",
+   "error": "The app's \"Updated\" time is 93 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
@@ -138,18 +138,20 @@
   },
   {
    "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/ID/local/16009/p63910",
-   "element": "http://www.plummerid.govoffice3.com/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
+   "type": "Failed network request",
+   "route": "#/p/A000375",
+   "element": "https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnterpriseToken",
+   "error": "HTTP 403",
+   "viewports": [
+    360
+   ],
    "screenshot": null
   },
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/VT/local/50027/t02732425",
-   "element": "http://www.hartland.govoffice.com/",
+   "route": "#/s/NC/local/37189/p69600",
+   "element": "http://www.vallecrucis.com",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -274,6 +276,15 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/MA/local/25015/t01554030",
+   "element": "https://www.plainfield-ma.us/select-board",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/MO/local/29099/p17632",
    "element": "https://www.crystalcitymo.gov/city-council",
    "error": "HTTP 404",
@@ -349,24 +360,6 @@
    "route": "#/s/OH/local/39107/p69540",
    "element": "http://www.vil.saint-henry.oh.us",
    "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/OH/local/39135/p24234",
-   "element": "http://www.eatonoh.org/",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/PA/local/42017/t01721760",
-   "element": "http://www.eastrockhilltownship.org",
-   "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
   },
@@ -570,6 +563,13 @@
    "lastSeen": "2026-12-19"
   },
   {
+   "url": "https://www.plainfield-ma.us/select-board",
+   "status": 404,
+   "route": "#/s/MA/local/25015/t01554030",
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2026-12-19"
+  },
+  {
    "url": "https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397",
    "status": 404,
    "route": "#/s/MD/local/24031",
@@ -644,13 +644,6 @@
    "status": 404,
    "route": "#/s/OH/local/39107/p69540",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-19"
-  },
-  {
-   "url": "http://www.eatonoh.org/",
-   "status": 404,
-   "route": "#/s/OH/local/39135/p24234",
-   "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-19"
   },
   {
