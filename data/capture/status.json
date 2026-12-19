@@ -1,5 +1,5 @@
 {
- "last": "2026-12-18T16:55:44Z",
+ "last": "2026-12-19T16:03:32Z",
  "runs": [
   {
    "at": "2026-11-11T01:49:35Z",
@@ -1090,91 +1090,158 @@
    "state": "DE",
    "upload": "nothing new",
    "walled": []
+  },
+  {
+   "at": "2026-12-19T16:03:32Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T14",
+   "election": "2027-01-02",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [],
+   "needsPage": [
+    "DE Dept of Elections: sample ballot per election district (RD-ED) HTML pages: its template is for general elections only"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 1,
+   "state": "DE",
+   "upload": "nothing new",
+   "walled": []
+  },
+  {
+   "at": "2026-12-19T16:03:32Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T45",
+   "election": "2027-02-02",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [
+    "Florida voter lookup (state)",
+    "Collier: VoterFocus sample ballot by precinct + My Sample Ballot page"
+   ],
+   "needsPage": [
+    "Miami-Dade: Countywide sample ballot + master ballot + municipal sample ballots (elections library): its template is for general elections only"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 4,
+   "state": "FL",
+   "upload": "nothing new",
+   "walled": [
+    "Miami-Dade: sample ballots (per-election pages)"
+   ]
+  },
+  {
+   "at": "2026-12-19T16:03:32Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T45",
+   "election": "2027-02-02",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [
+    "MO SOS candidate list",
+    "St. Louis County: Board of elections",
+    "St. Charles: Nov 3 2026 general election voter guide page"
+   ],
+   "needsPage": [
+    "Jackson: Jackson County Election Board sample ballot page + notice/sample poster PDF: the registered page is for another election",
+    "St. Louis City: Board of Election Commissioners: all-races sample ballot: the registered page is for another election"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 5,
+   "state": "MO",
+   "upload": "nothing new",
+   "walled": []
   }
  ],
- "today": "2026-12-18",
+ "today": "2026-12-19",
  "upcoming": [
   {
    "date": "2027-01-02",
-   "daysLeft": 15,
+   "daysLeft": 14,
    "name": "Ellendale Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-11",
-   "daysLeft": 24,
+   "daysLeft": 23,
    "name": "Magnolia Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-16",
-   "daysLeft": 29,
+   "daysLeft": 28,
    "name": "Greenwood Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 50,
+   "daysLeft": 49,
    "name": "Frankford Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 46,
+   "daysLeft": 45,
    "name": "City of Naples Special Election election (Collier County)",
    "state": "FL"
   },
   {
    "date": "2027-02-16",
-   "daysLeft": 60,
+   "daysLeft": 59,
    "name": "Golden Beach General Election (Miami-Dade)",
    "state": "FL"
   },
   {
    "date": "2027-01-09",
-   "daysLeft": 22,
+   "daysLeft": 21,
    "name": "Special General — State Senate District 14",
    "state": "LA"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 50,
+   "daysLeft": 49,
    "name": "Special Legislative Primary — State Representative District 77",
    "state": "LA"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 53,
+   "daysLeft": 52,
    "name": "February Uniform Election Date",
    "state": "MN"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 46,
+   "daysLeft": 45,
    "name": "February Bond Election Date",
    "state": "MO"
   },
   {
    "date": "2027-01-26",
-   "daysLeft": 39,
+   "daysLeft": 38,
    "name": "Special School Election (January)",
    "state": "NJ"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 53,
+   "daysLeft": 52,
    "name": "Board of Education Primary + Special Elections",
    "state": "OK"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 53,
+   "daysLeft": 52,
    "name": "February Special Election",
    "state": "WA"
   },
   {
    "date": "2027-02-16",
-   "daysLeft": 60,
+   "daysLeft": 59,
    "name": "Spring Primary",
    "state": "WI"
   }

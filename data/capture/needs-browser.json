@@ -100,5 +100,13 @@
   "state": "NJ",
   "url": "https://www.morriscountyclerk.org/Elections/Sample-Ballots",
   "why": "plain GET answered 403 (Cloudflare/challenge page)"
+ },
+ "2027-02-02|FL|miami-dade-sample-ballots-per-election-pages": {
+  "election": "2027-02-02",
+  "queued": "2026-12-19T16:03:32Z",
+  "source": "Miami-Dade: sample ballots (per-election pages)",
+  "state": "FL",
+  "url": "https://www.votemiamidade.gov/elections/index.page",
+  "why": "the election pages render their sample-ballot links only in a browser (their data API api2.miamidade.gov answers 403 to plain fetches); the PDFs themselves are plain files on www.miamidade.gov"
  }
 }
