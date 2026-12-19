@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T05:43:05.886Z",
+ "updated": "2026-12-19T12:44:32.809Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 37,
+ "count": 38,
  "links": [
   {
    "url": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -46,6 +46,13 @@
    "lastSeen": "2026-12-19"
   },
   {
+   "url": "https://www.tuskegeealabama.gov/1194/MayorCouncil",
+   "status": 404,
+   "route": "#/s/AL/local/01087/p77304",
+   "firstSeen": "2026-12-19",
+   "lastSeen": "2026-12-19"
+  },
+  {
    "url": "https://www.englewoodco.gov/government/city-council",
    "status": 404,
    "route": "#/s/CO/local/08005/p24785",
@@ -64,13 +71,6 @@
    "status": 404,
    "route": "#/s/FL/local/12086/p49450",
    "firstSeen": "2026-11-29",
-   "lastSeen": "2026-12-19"
-  },
-  {
-   "url": "https://www.newhamptonia.com/city-council",
-   "status": 503,
-   "route": "#/s/IA/local/19037/p56100",
-   "firstSeen": "2026-12-19",
    "lastSeen": "2026-12-19"
   },
   {
@@ -183,6 +183,13 @@
    "status": 404,
    "route": "#/s/OH/local/39135/p24234",
    "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-19"
+  },
+  {
+   "url": "http://www.benavonheightsborough.com/",
+   "status": 500,
+   "route": "#/s/PA/local/42003/p05520",
+   "firstSeen": "2026-12-19",
    "lastSeen": "2026-12-19"
   },
   {
