@@ -2,10 +2,42 @@
  "jurisdiction": "AR",
  "name": "Arkansas",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-18T19:01:58Z",
+ "generatedAt": "2026-12-19T18:38:19Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ar/bills/",
  "bills": [
+  {
+   "id": "AR-2027-HB1040",
+   "number": "HB 1040",
+   "title": "TO CREATE THE CRIMINAL OFFENSE OF UNAUTHORIZED OPERATION OF AN UNMANNED AIRCRAFT SYSTEM OVER OR IN CLOSE PROXIMITY TO A MILITARY INSTALLATION; AND TO DECLARE AN EMERGENCY.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Ray",
+   "sponsorPid": "4b6071ae-58c1-4400-a49f-416579c6371e",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1040&ddBienniumSession=2027%2F2027R",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AR-2027-HB1039",
+   "number": "HB 1039",
+   "title": "TO ENSURE WORK REQUIREMENTS FOR CERTAIN ELIGIBILITY POPULATIONS WITHIN THE ARKANSAS MEDICAID PROGRAM AS REQUIRED BY FEDERAL LAW.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Underwood",
+   "sponsorPid": "42e0cedc-8165-45c0-988a-d3a414a521c6",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1039&ddBienniumSession=2027%2F2027R",
+   "chamber": "House",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
   {
    "id": "AR-2027-HB1038",
    "number": "HB 1038",
