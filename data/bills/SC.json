@@ -1,11 +1,331 @@
 {
  "jurisdiction": "SC",
  "name": "South Carolina",
- "session": "2025-2026 Regular Session",
- "generatedAt": "2026-11-29T10:14:45Z",
+ "session": "2027-2028 Regular Session",
+ "generatedAt": "2026-12-19T02:20:54Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/sc/bills/",
  "bills": [
+  {
+   "id": "SC-2027-H3780",
+   "number": "H 3780",
+   "title": "Maternal Health Equity and Access Act",
+   "status": "Referred to Committee on Medical, Military, Public and Municipal Affairs",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Demery",
+   "sponsorPid": null,
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3780&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3766",
+   "number": "H 3766",
+   "title": "Redistricting",
+   "status": "Referred to Committee on Judiciary",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "J.T. Brooks",
+   "sponsorPid": null,
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3766&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3764",
+   "number": "H 3764",
+   "title": "Barbers and cosmetologists",
+   "status": "Referred to Committee on Medical, Military, Public and Municipal Affairs",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Wooten",
+   "sponsorPid": "728e5331-d2ec-4c21-a271-be37ae8843ff",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3764&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3757",
+   "number": "H 3757",
+   "title": "Annexation",
+   "status": "Referred to Committee on Judiciary",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Bowers",
+   "sponsorPid": "30bbaf18-f705-40eb-a035-be01314f1b44",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3757&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3756",
+   "number": "H 3756",
+   "title": "Voter registration, driver's license address",
+   "status": "Referred to Committee on Judiciary",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Ogletree-Satani",
+   "sponsorPid": null,
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3756&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3752",
+   "number": "H 3752",
+   "title": "Animal Control Officers",
+   "status": "Referred to Committee on Judiciary",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Luck",
+   "sponsorPid": "8c2d9f43-2498-4961-a046-bc5c3f8d7fa6",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3752&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3747",
+   "number": "H 3747",
+   "title": "Insurance Fraud Impound Act",
+   "status": "Referred to Committee on Labor, Commerce and Industry",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Beach",
+   "sponsorPid": "2ac35060-d236-438e-a3ec-6ad2be0f53c6",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3747&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3739",
+   "number": "H 3739",
+   "title": "Automated license plate readers",
+   "status": "Referred to Committee on Judiciary",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Kilmartin",
+   "sponsorPid": "5a7a2735-d539-4aa0-b1a9-2f0e3828a02b",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3739&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3734",
+   "number": "H 3734",
+   "title": "Truck assessments",
+   "status": "Referred to Committee on Ways and Means",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Moss",
+   "sponsorPid": "08cc0e0f-26e0-4117-8591-2ac463f6fbe6",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3734&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3730",
+   "number": "H 3730",
+   "title": "Income tax deduction",
+   "status": "Referred to Committee on Ways and Means",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Pace",
+   "sponsorPid": "ec3b270f-6396-440c-89c1-e42262d02477",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3730&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3723",
+   "number": "H 3723",
+   "title": "K-12 funding",
+   "status": "Referred to Committee on Ways and Means",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Martin",
+   "sponsorPid": "0187a0b8-b72e-42f1-82ea-8fdac9b9c484",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3723&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3715",
+   "number": "H 3715",
+   "title": "South Carolina Returning Citizens Voter Education and Registration Act",
+   "status": "Referred to Committee on Judiciary",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Demery",
+   "sponsorPid": null,
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3715&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3708",
+   "number": "H 3708",
+   "title": "Bond release",
+   "status": "Referred to Committee on Judiciary",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Bailey",
+   "sponsorPid": "40032da4-e72a-445f-b2df-7975724e64bb",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3708&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3705",
+   "number": "H 3705",
+   "title": "Department of Transportation",
+   "status": "Referred to Committee on Education and Public Works",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "White",
+   "sponsorPid": "e6db7b68-2d69-4585-816a-ad2c7ee9b1cc",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3705&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3696",
+   "number": "H 3696",
+   "title": "Domestic violence",
+   "status": "Referred to Committee on Judiciary",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "J.T. Brooks",
+   "sponsorPid": null,
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3696&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3692",
+   "number": "H 3692",
+   "title": "Heirs' Property",
+   "status": "Referred to Committee on Judiciary",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Landing",
+   "sponsorPid": "07274f31-3348-491d-af78-4eefad9d39c8",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3692&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3688",
+   "number": "H 3688",
+   "title": "Moratorium on data centers",
+   "status": "Referred to Committee on Labor, Commerce and Industry",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Beach",
+   "sponsorPid": "2ac35060-d236-438e-a3ec-6ad2be0f53c6",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3688&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3686",
+   "number": "H 3686",
+   "title": "Structural Inspections of Tall Coastal Properties Act",
+   "status": "Referred to Committee on Labor, Commerce and Industry",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Landing",
+   "sponsorPid": "07274f31-3348-491d-af78-4eefad9d39c8",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3686&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3683",
+   "number": "H 3683",
+   "title": "Automated License Plate Readers",
+   "status": "Referred to Committee on Judiciary",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "White",
+   "sponsorPid": "e6db7b68-2d69-4585-816a-ad2c7ee9b1cc",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3683&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "SC-2027-H3680",
+   "number": "H 3680",
+   "title": "Automated license plate readers",
+   "status": "Referred to Committee on Judiciary",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Duncan",
+   "sponsorPid": "0970c995-247f-4cc0-b0a3-8ee4a0e4ebcb",
+   "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3680&session=127&summary=B",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
+   ],
+   "passed": false
+  },
   {
    "id": "SC-2025-S1241",
    "number": "S 1241",
