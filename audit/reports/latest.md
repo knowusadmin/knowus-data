@@ -1,6 +1,6 @@
-# KnowUS site audit — 2026-12-20 12:57 UTC
+# KnowUS site audit — 2026-12-20 22:01 UTC
 
-**3 high · 4 medium · 40 low** — 866 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/50627391665) (screenshots are in the run's artifacts)
+**3 high · 4 medium · 39 low** — 846 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/50684990443) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
@@ -12,17 +12,17 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `data/candidates/photos.json` | jktforak.com | 1 citation(s) of jktforak.com, which data/sources-policy.json does not allow | — |  |
 
-### Hourly refresh failing — 1
+### Dead tap — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `(GitHub Actions)` | refresh.yml | Last successful run was 6 hours ago | — |  |
+| `#/candidate/gov_az_gertritrude-gonzalez` | a "Source ↗" | Link is covered by another element: p.small "Vote count: Arizona Secretary of State (official results portal on app.enhancedvoting.com)" | 360 | `screenshots/A-360-001-covered.jpg` |
 
 ### Stale data — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/` | officials-meta.json checkedAt 2026-12-16T00:31:45.784Z | The app's "Updated" time is 108 hours old (limit 48) | — |  |
+| `#/` | officials-meta.json checkedAt 2026-12-16T00:31:45.784Z | The app's "Updated" time is 117 hours old (limit 48) | — |  |
 
 ## Medium (4)
 
@@ -40,7 +40,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `#/s/PA/local/42003/p05520` | http://www.benavonheightsborough.com/ | HTTP 500 (twice) | — |  |
 
-## Low (40)
+## Low (39)
 
 ### Console error — 1
 
@@ -54,13 +54,12 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
 
-### Source link unreachable — 3
+### Source link unreachable — 2
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/IA/local/19105` | http://www.jonescountyiowa.org | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/KY/local/21195/p24382` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=122 | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/MN/local/27081/p66046` | http://www.tyler.govoffice.com/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/NY/local/36043/p27188` | https://www.villageoffrankfortny.gov/department/trustees/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/OH/local/39133/p51058` | http://www.mogadorevillage.org | No answer within 20 s (may block automated checks) | — |  |
 
 ### Website down (app shows "Website currently down") — 35
 
@@ -140,10 +139,10 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 
 ## What was covered
 
-- contact-box links checked: 222
-- source links checked: 6002
-- pages with AI text checked: 572
-- taps tested: 826
+- contact-box links checked: 198
+- source links checked: 5732
+- pages with AI text checked: 556
+- taps tested: 788
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -151,14 +150,14 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - state pages: 18
 - election views: 8
 - election sheets: 16
-- candidate rows: 22
-- candidate profiles: 42
+- candidate rows: 20
+- candidate profiles: 40
 - in-app links spot-checked: 240
 - house members: 120
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 42
+- local officials: 26
 - cities: 14
 - state legislators (from city pages): 28
 - sign-in screen checked: 2
@@ -168,22 +167,22 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - learn/role pages: 16
 - bills: 24
 - exec orders: 10
-- full profiles scanned: 150
+- full profiles scanned: 151
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 328
-- officials data age (hours): 108
-- last good hourly refresh (hours ago): 6.2
-- bills index age (hours): 6
+- officials data age (hours): 117
+- last good hourly refresh (hours ago): 3.3
+- bills index age (hours): 3
 - dead links dropped (no longer in the app): 0
-- outbound links known: 29084
-- links the app already labels "Website currently down": 926
+- outbound links known: 28845
+- links the app already labels "Website currently down": 733
 - outbound links checked: 239
 - dead links on the running list: 39
-- outbound links OK: 181
-- outbound links refused bots (401/403/429, not counted as broken): 16
-- cited sources checked: 218299
+- outbound links OK: 174
+- outbound links refused bots (401/403/429, not counted as broken): 24
+- cited sources checked: 218300
 - banned citations: 1
-- app status line: "Live data · checked 12:50 PM"
+- app status line: "Live data · checked 9:55 PM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_
