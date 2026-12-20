@@ -1,6 +1,168 @@
 {
+ "ME": {
+  "started": "2026-12-20T01:08:32Z",
+  "pages": 1,
+  "max_page": 588,
+  "requests": 1
+ },
+ "MD": {
+  "started": "2026-12-20T01:08:33Z",
+  "pages": 1,
+  "max_page": 1322,
+  "requests": 1
+ },
+ "MI": {
+  "started": "2026-12-20T01:08:40Z",
+  "pages": 1,
+  "max_page": 1098,
+  "requests": 1
+ },
+ "MN": {
+  "started": "2026-12-20T01:08:46Z",
+  "pages": 1,
+  "max_page": 2890,
+  "requests": 1
+ },
+ "MS": {
+  "started": "2026-12-20T01:08:52Z",
+  "pages": 1,
+  "max_page": 1600,
+  "requests": 1
+ },
+ "MO": {
+  "started": "2026-12-20T01:08:59Z",
+  "pages": 1,
+  "max_page": 1181,
+  "requests": 1
+ },
+ "MT": {
+  "started": "2026-12-20T01:09:05Z",
+  "pages": 1,
+  "max_page": 1229,
+  "requests": 1
+ },
+ "NE": {
+  "started": "2026-12-20T01:09:12Z",
+  "pages": 1,
+  "max_page": 464,
+  "requests": 1
+ },
+ "NV": {
+  "started": "2026-12-20T01:09:18Z",
+  "pages": 1,
+  "max_page": 357,
+  "requests": 1
+ },
+ "NH": {
+  "started": "2026-12-20T06:37:03Z",
+  "pages": 1,
+  "max_page": 553,
+  "requests": 1
+ },
+ "NJ": {
+  "started": "2026-12-20T06:37:09Z",
+  "pages": 1,
+  "max_page": 3388,
+  "requests": 1
+ },
+ "NM": {
+  "started": "2026-12-20T06:37:16Z",
+  "pages": 1,
+  "max_page": 476,
+  "requests": 1
+ },
+ "NY": {
+  "started": "2026-12-20T06:37:25Z",
+  "pages": 1,
+  "max_page": 6171,
+  "requests": 1
+ },
+ "NC": {
+  "started": "2026-12-20T06:37:30Z",
+  "pages": 1,
+  "max_page": 3316,
+  "requests": 1
+ },
+ "ND": {
+  "started": "2026-12-20T06:37:35Z",
+  "pages": 1,
+  "max_page": 245,
+  "requests": 1
+ },
+ "OH": {
+  "started": "2026-12-20T06:37:42Z",
+  "pages": 1,
+  "max_page": 592,
+  "requests": 1
+ },
+ "OK": {
+  "started": "2026-12-20T06:37:48Z",
+  "pages": 1,
+  "max_page": 2020,
+  "requests": 1
+ },
+ "OR": {
+  "started": "2026-12-20T06:37:55Z",
+  "pages": 1,
+  "max_page": 802,
+  "requests": 1
+ },
+ "PA": {
+  "started": "2026-12-20T13:33:22Z",
+  "pages": 1,
+  "max_page": 1308,
+  "requests": 1
+ },
+ "RI": {
+  "started": "2026-12-20T13:33:28Z",
+  "pages": 1,
+  "max_page": 1257,
+  "requests": 1
+ },
+ "SC": {
+  "started": "2026-12-20T13:33:35Z",
+  "pages": 1,
+  "max_page": 1032,
+  "requests": 1
+ },
+ "TN": {
+  "started": "2026-12-20T13:33:41Z",
+  "pages": 1,
+  "max_page": 2352,
+  "requests": 1
+ },
+ "TX": {
+  "started": "2026-12-20T13:33:48Z",
+  "pages": 1,
+  "max_page": 2603,
+  "requests": 1
+ },
+ "UT": {
+  "started": "2026-12-20T13:33:56Z",
+  "pages": 1,
+  "max_page": 457,
+  "requests": 1
+ },
+ "VT": {
+  "started": "2026-12-20T13:34:00Z",
+  "pages": 1,
+  "max_page": 415,
+  "requests": 1
+ },
+ "WV": {
+  "started": "2026-12-20T13:34:07Z",
+  "pages": 1,
+  "max_page": 1197,
+  "requests": 1
+ },
+ "WI": {
+  "started": "2026-12-20T13:34:14Z",
+  "pages": 0,
+  "max_page": null,
+  "requests": 0
+ },
  "_sessions": {
-  "started": "2026-12-19T18:37:54Z",
+  "started": "2026-12-20T18:37:08Z",
   "names": {
    "Alabama|2011rs": {
     "name": "2011 Regular Session",
@@ -5105,271 +5267,55 @@
   }
  },
  "AL": {
-  "started": "2026-12-19T18:37:54Z",
+  "started": "2026-12-20T18:37:08Z",
   "pages": 1,
   "max_page": 670,
   "requests": 1
  },
  "AK": {
-  "started": "2026-12-19T18:38:00Z",
+  "started": "2026-12-20T18:37:14Z",
   "pages": 1,
   "max_page": 192,
   "requests": 1
  },
  "AZ": {
-  "started": "2026-12-19T18:38:07Z",
+  "started": "2026-12-20T18:37:21Z",
   "pages": 1,
   "max_page": 847,
   "requests": 1
  },
  "AR": {
-  "started": "2026-12-19T18:38:13Z",
+  "started": "2026-12-20T18:37:27Z",
   "pages": 1,
   "max_page": 449,
   "requests": 1
  },
  "CA": {
-  "started": "2026-12-19T18:38:19Z",
+  "started": "2026-12-20T18:37:33Z",
   "pages": 1,
   "max_page": 4233,
   "requests": 1
  },
  "CO": {
-  "started": "2026-12-19T18:38:26Z",
+  "started": "2026-12-20T18:37:40Z",
   "pages": 1,
   "max_page": 368,
   "requests": 1
  },
  "CT": {
-  "started": "2026-12-19T18:38:33Z",
+  "started": "2026-12-20T18:37:47Z",
   "pages": 1,
   "max_page": 1259,
   "requests": 1
  },
  "DE": {
-  "started": "2026-12-19T18:38:39Z",
+  "started": "2026-12-20T18:37:53Z",
   "pages": 1,
   "max_page": 275,
   "requests": 1
  },
  "DC": {
-  "started": "2026-12-19T18:38:45Z",
-  "pages": 1,
-  "max_page": 748,
-  "requests": 1
- },
- "FL": {
-  "started": "2026-12-19T22:19:30Z",
-  "pages": 1,
-  "max_page": 1259,
-  "requests": 1
- },
- "GA": {
-  "started": "2026-12-19T22:19:36Z",
-  "pages": 1,
-  "max_page": 1702,
-  "requests": 1
- },
- "HI": {
-  "started": "2026-12-19T22:19:43Z",
-  "pages": 1,
-  "max_page": 2658,
-  "requests": 1
- },
- "ID": {
-  "started": "2026-12-19T22:19:50Z",
-  "pages": 1,
-  "max_page": 342,
-  "requests": 1
- },
- "IN": {
-  "started": "2026-12-19T22:19:56Z",
-  "pages": 1,
-  "max_page": 630,
-  "requests": 1
- },
- "IA": {
-  "started": "2026-12-19T22:20:02Z",
-  "pages": 1,
-  "max_page": 923,
-  "requests": 1
- },
- "KS": {
-  "started": "2026-12-19T22:20:09Z",
-  "pages": 1,
-  "max_page": 371,
-  "requests": 1
- },
- "KY": {
-  "started": "2026-12-19T22:20:15Z",
-  "pages": 1,
-  "max_page": 754,
-  "requests": 1
- },
- "LA": {
-  "started": "2026-12-19T22:20:22Z",
-  "pages": 1,
-  "max_page": 951,
-  "requests": 1
- },
- "ME": {
-  "started": "2026-12-20T01:08:32Z",
-  "pages": 1,
-  "max_page": 588,
-  "requests": 1
- },
- "MD": {
-  "started": "2026-12-20T01:08:33Z",
-  "pages": 1,
-  "max_page": 1322,
-  "requests": 1
- },
- "MI": {
-  "started": "2026-12-20T01:08:40Z",
-  "pages": 1,
-  "max_page": 1098,
-  "requests": 1
- },
- "MN": {
-  "started": "2026-12-20T01:08:46Z",
-  "pages": 1,
-  "max_page": 2890,
-  "requests": 1
- },
- "MS": {
-  "started": "2026-12-20T01:08:52Z",
-  "pages": 1,
-  "max_page": 1600,
-  "requests": 1
- },
- "MO": {
-  "started": "2026-12-20T01:08:59Z",
-  "pages": 1,
-  "max_page": 1181,
-  "requests": 1
- },
- "MT": {
-  "started": "2026-12-20T01:09:05Z",
-  "pages": 1,
-  "max_page": 1229,
-  "requests": 1
- },
- "NE": {
-  "started": "2026-12-20T01:09:12Z",
-  "pages": 1,
-  "max_page": 464,
-  "requests": 1
- },
- "NV": {
-  "started": "2026-12-20T01:09:18Z",
-  "pages": 1,
-  "max_page": 357,
-  "requests": 1
- },
- "NH": {
-  "started": "2026-12-20T06:37:03Z",
-  "pages": 1,
-  "max_page": 553,
-  "requests": 1
- },
- "NJ": {
-  "started": "2026-12-20T06:37:09Z",
-  "pages": 1,
-  "max_page": 3388,
-  "requests": 1
- },
- "NM": {
-  "started": "2026-12-20T06:37:16Z",
-  "pages": 1,
-  "max_page": 476,
-  "requests": 1
- },
- "NY": {
-  "started": "2026-12-20T06:37:25Z",
-  "pages": 1,
-  "max_page": 6171,
-  "requests": 1
- },
- "NC": {
-  "started": "2026-12-20T06:37:30Z",
-  "pages": 1,
-  "max_page": 3316,
-  "requests": 1
- },
- "ND": {
-  "started": "2026-12-20T06:37:35Z",
-  "pages": 1,
-  "max_page": 245,
-  "requests": 1
- },
- "OH": {
-  "started": "2026-12-20T06:37:42Z",
-  "pages": 1,
-  "max_page": 592,
-  "requests": 1
- },
- "OK": {
-  "started": "2026-12-20T06:37:48Z",
-  "pages": 1,
-  "max_page": 2020,
-  "requests": 1
- },
- "OR": {
-  "started": "2026-12-20T06:37:55Z",
-  "pages": 1,
-  "max_page": 802,
-  "requests": 1
- },
- "PA": {
-  "started": "2026-12-20T13:33:22Z",
-  "pages": 1,
-  "max_page": 1308,
-  "requests": 1
- },
- "RI": {
-  "started": "2026-12-20T13:33:28Z",
-  "pages": 1,
-  "max_page": 1257,
-  "requests": 1
- },
- "SC": {
-  "started": "2026-12-20T13:33:35Z",
-  "pages": 1,
-  "max_page": 1032,
-  "requests": 1
- },
- "TN": {
-  "started": "2026-12-20T13:33:41Z",
-  "pages": 1,
-  "max_page": 2352,
-  "requests": 1
- },
- "TX": {
-  "started": "2026-12-20T13:33:48Z",
-  "pages": 1,
-  "max_page": 2603,
-  "requests": 1
- },
- "UT": {
-  "started": "2026-12-20T13:33:56Z",
-  "pages": 1,
-  "max_page": 457,
-  "requests": 1
- },
- "VT": {
-  "started": "2026-12-20T13:34:00Z",
-  "pages": 1,
-  "max_page": 415,
-  "requests": 1
- },
- "WV": {
-  "started": "2026-12-20T13:34:07Z",
-  "pages": 1,
-  "max_page": 1197,
-  "requests": 1
- },
- "WI": {
-  "started": "2026-12-20T13:34:14Z",
+  "started": "2026-12-20T18:38:00Z",
   "pages": 0,
   "max_page": null,
   "requests": 0
