@@ -2,7 +2,7 @@
  "jurisdiction": "MI",
  "name": "Michigan",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-12-18T22:54:00Z",
+ "generatedAt": "2026-12-20T01:08:46Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/mi/bills/",
  "bills": [
@@ -61,6 +61,20 @@
    "sponsorPid": "1a809c60-e0a4-4b43-bdba-43f097021b1f",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4674",
    "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB979",
+   "number": "SB 979",
+   "title": "Retirement: other; continuing education requirements for trustees; provide for. Amends sec. 13 of 1965 PA 314 (MCL 38.1133).",
+   "status": "ORDERED ENROLLED",
+   "date": "2026-12-17",
+   "introduced": "2026-05-19",
+   "sponsor": "Veronica Klinefelt",
+   "sponsorPid": "3cef42f4-ef0b-43c2-b0b8-01f7f399af2f",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0979",
+   "chamber": "Senate",
    "classification": [],
    "passed": false
   },
@@ -170,6 +184,20 @@
    "sponsor": "John Cherry",
    "sponsorPid": "de1a4de4-aa34-4487-98f8-27b140fed784",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0770",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB728",
+   "number": "SB 728",
+   "title": "Liquor: other; consumption of alcoholic liquor purchased from licensed premises within airport terminals in unlicensed areas of airport terminals; provide for. Amends sec. 507 of 1998 PA 58 (MCL 436.1507).",
+   "status": "ORDERED ENROLLED",
+   "date": "2026-12-17",
+   "introduced": "2025-12-03",
+   "sponsor": "Roger Hauck",
+   "sponsorPid": "b6d8b86d-2975-4d07-83fe-a1841f39806b",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0728",
    "chamber": "Senate",
    "classification": [],
    "passed": false
@@ -483,6 +511,20 @@
    "passed": false
   },
   {
+   "id": "MI-2025-HB6456",
+   "number": "HB 6456",
+   "title": "Individual income tax: other; sunset and maximum account limit for first-time home buyer accounts; modify and increase. Amends secs. 5 & 11 of 2022 PA 6 (MCL 565.1005 & 565.1011).",
+   "status": "bill ordered enrolled",
+   "date": "2026-12-17",
+   "introduced": "2026-11-10",
+   "sponsor": "Cameron Cavitt",
+   "sponsorPid": "60ae519b-a739-4dc5-80bb-c0161269607a",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6456",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "MI-2025-HB6243",
    "number": "HB 6243",
    "title": "Property: land sales; prohibition of purchase of residential property by certain businesses; modify. Amends secs. 3 & 7 of 2026 PA 32 (MCL 125.853 & 1125.857).",
@@ -497,6 +539,20 @@
    "passed": false
   },
   {
+   "id": "MI-2025-HB5973",
+   "number": "HB 5973",
+   "title": "Individual income tax: deductions; sunset on deductions for contributions to a first-time home buyer savings account; extend. Amends sec. 30 of 1967 PA 281 (MCL 206.30). TIE BAR WITH: HB 5967'26",
+   "status": "bill ordered enrolled",
+   "date": "2026-12-17",
+   "introduced": "2026-05-13",
+   "sponsor": "Cameron Cavitt",
+   "sponsorPid": "60ae519b-a739-4dc5-80bb-c0161269607a",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5973",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "MI-2025-HB5234",
    "number": "HB 5234",
    "title": "Law enforcement: funds; allowable uses for fee revenue related to salvage vehicle inspection; modify. Amends sec. 217c of 1949 PA 300 (MCL 257.217c).",
@@ -506,6 +562,34 @@
    "sponsor": "Brian BeGole",
    "sponsorPid": "172b6e7c-3765-4978-bc03-3d19a92d5164",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5234",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB5207",
+   "number": "HB 5207",
+   "title": "Occupations: barbers; barber instructor licensing requirements; modify. Amends secs. 1109 & 1206 of 1980 PA 299 (MCL 339.1109 & 339.1206).",
+   "status": "bill ordered enrolled",
+   "date": "2026-12-17",
+   "introduced": "2025-11-04",
+   "sponsor": "Angela Rigas",
+   "sponsorPid": "527d59db-a346-4a91-8f98-e1b57947b58c",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5207",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB5046",
+   "number": "HB 5046",
+   "title": "Civil procedure: foreclosure; recording of deed; modify. Amends secs. 3232 & 3240 of 1961 PA 236 (MCL 600.3232 & 600.3240).",
+   "status": "laid over one day under the rules",
+   "date": "2026-12-17",
+   "introduced": "2025-09-24",
+   "sponsor": "Amos O'Neal",
+   "sponsorPid": "5f160dff-1ce1-4606-a469-fdd08125beb4",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5046",
    "chamber": "House",
    "classification": [],
    "passed": false
@@ -539,6 +623,20 @@
    "passed": false
   },
   {
+   "id": "MI-2025-HB4736",
+   "number": "HB 4736",
+   "title": "Elections: candidates; replacement of candidate for county commissioner after death; provide for and clarify. Amends secs. 194, 195 & 198 of 1954 PA 116 (MCL 168.194 et seq.).",
+   "status": "bill ordered enrolled",
+   "date": "2026-12-17",
+   "introduced": "2025-07-15",
+   "sponsor": "Rachelle Smit",
+   "sponsorPid": "6c955ba2-9448-43ae-8d7f-c3d76329ad60",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4736",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "MI-2025-HB4540",
    "number": "HB 4540",
    "title": "Housing: other; housing and community development fund; modify. Amends sec. 58c of 1966 PA 346 (MCL 125.1458c). TIE BAR WITH: HB 4539'25",
@@ -562,6 +660,34 @@
    "sponsor": "Tom Kunse",
    "sponsorPid": "462dc80a-8642-40d7-9c22-f6234da5451e",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4347",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB4276",
+   "number": "HB 4276",
+   "title": "Liquor: retail sales; restrictions on licensees owning and operating a motor fuel pump; modify. Amends sec. 541 of 1998 PA 58 (MCL 436.1541).",
+   "status": "bill ordered enrolled",
+   "date": "2026-12-17",
+   "introduced": "2025-03-20",
+   "sponsor": "Will Snyder",
+   "sponsorPid": "6f36a657-51ea-4c74-b1fd-7bc69ad222bd",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4276",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB4192",
+   "number": "HB 4192",
+   "title": "Environmental protection: permits; groundwater discharge permit requirements; modify. Amends sec. 3122 of 1994 PA 451 (MCL 324.3122).",
+   "status": "bill ordered enrolled",
+   "date": "2026-12-17",
+   "introduced": "2025-03-11",
+   "sponsor": "Greg VanWoerkom",
+   "sponsorPid": "960d6487-b202-46fa-8905-e001b6954d5a",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4192",
    "chamber": "House",
    "classification": [],
    "passed": false
@@ -1761,20 +1887,6 @@
    "passed": false
   },
   {
-   "id": "MI-2025-HB6456",
-   "number": "HB 6456",
-   "title": "Individual income tax: other; sunset and maximum account limit for first-time home buyer accounts; modify and increase. Amends secs. 5 & 11 of 2022 PA 6 (MCL 565.1005 & 565.1011).",
-   "status": "transmitted",
-   "date": "2026-12-02",
-   "introduced": "2026-11-10",
-   "sponsor": "Cameron Cavitt",
-   "sponsorPid": "60ae519b-a739-4dc5-80bb-c0161269607a",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6456",
-   "chamber": "House",
-   "classification": [],
-   "passed": false
-  },
-  {
    "id": "MI-2025-HB6231",
    "number": "HB 6231",
    "title": "Military affairs: other; Camp Grayling improvement fund; establish. Amends 1967 PA 150 (MCL 32.501 - 32.851) by adding secs. 388a, 388b, 388c, 388d, 388e & 388f.",
@@ -1868,20 +1980,6 @@
    "sponsor": "Tim Kelly",
    "sponsorPid": "679924dd-c6da-467c-9a9c-1f5a22aa1787",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6096",
-   "chamber": "House",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-HB5973",
-   "number": "HB 5973",
-   "title": "Individual income tax: deductions; sunset on deductions for contributions to a first-time home buyer savings account; extend. Amends sec. 30 of 1967 PA 281 (MCL 206.30). TIE BAR WITH: HB 5967'26",
-   "status": "transmitted",
-   "date": "2026-12-02",
-   "introduced": "2026-05-13",
-   "sponsor": "Cameron Cavitt",
-   "sponsorPid": "60ae519b-a739-4dc5-80bb-c0161269607a",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5973",
    "chamber": "House",
    "classification": [],
    "passed": false
@@ -3442,21 +3540,6 @@
    "passed": false
   },
   {
-   "id": "MI-2025-SB979",
-   "number": "SB 979",
-   "title": "Retirement: other; continuing education requirements for trustees; provide for. Amends sec. 13 of 1965 PA 314 (MCL 38.1133).",
-   "status": "referred to Committee on Economic Competitiveness",
-   "date": "2026-10-14",
-   "introduced": "2026-05-19",
-   "sponsor": "Veronica Klinefelt",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0979",
-   "chamber": "Senate",
-   "classification": [
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
    "id": "MI-2025-SB712",
    "number": "SB 712",
    "title": "Courts: district court; magistrate qualifications; modify. Amends secs. 8501 & 8507 of 1961 PA 236 (MCL 600.8501 & 600.8507).",
@@ -4250,49 +4333,6 @@
    "classification": [
     "referral-committee"
    ],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-HB6033",
-   "number": "HB 6033",
-   "title": "Civil procedure: costs and fees; fees for service of process; revise. Amends sec. 2559 of 1961 PA 236 (MCL 600.2559).",
-   "status": "REFERRED TO COMMITTEE ON CIVIL RIGHTS, JUDICIARY, AND PUBLIC SAFETY",
-   "date": "2026-10-01",
-   "introduced": "2026-06-02",
-   "sponsor": "Sarah Lightner",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6033",
-   "chamber": "House",
-   "classification": [
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-HB5121",
-   "number": "HB 5121",
-   "title": "Civil procedure: service of process; cost for service of process for personal protection orders; eliminate. Amends sec. 2950a of 1961 PA 236 (MCL 600.2950a) & adds secs. 2950d & 2950p. TIE BAR WITH: HB 5120'25, HB 6033'26",
-   "status": "REFERRED TO COMMITTEE ON CIVIL RIGHTS, JUDICIARY, AND PUBLIC SAFETY",
-   "date": "2026-10-01",
-   "introduced": "2025-10-23",
-   "sponsor": "Sarah Lightner",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5121",
-   "chamber": "House",
-   "classification": [
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-HB4011",
-   "number": "HB 4011",
-   "title": "Property: conveyance of state property; transfer of certain state-owned property in Arenac County; provide for. Creates land transfer act.",
-   "status": "PLACED ON ORDER OF GENERAL ORDERS",
-   "date": "2026-10-01",
-   "introduced": "2025-01-14",
-   "sponsor": "Mike Hoadley",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4011",
-   "chamber": "House",
-   "classification": [],
    "passed": false
   }
  ]
