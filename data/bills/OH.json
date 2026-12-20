@@ -2,7 +2,7 @@
  "jurisdiction": "OH",
  "name": "Ohio",
  "session": "136th Legislature (2025-2026)",
- "generatedAt": "2026-12-19T08:09:00Z",
+ "generatedAt": "2026-12-20T06:37:48Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/oh/bills/",
  "bills": [
@@ -418,7 +418,7 @@
    "id": "OH-2025-HB284",
    "number": "HB 284",
    "title": "Require US-produced iron, steel be used on state-funded projects",
-   "status": "Passed",
+   "status": "Concurred in Senate amendments",
    "date": "2026-12-16",
    "introduced": "2025-05-20",
    "sponsor": "Mark Hiner",
@@ -426,7 +426,83 @@
    "url": "https://www.legislature.ohio.gov/legislation/136/hb284",
    "chamber": "House",
    "classification": [
-    "passage"
+    "amendment-passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB258",
+   "number": "HB 258",
+   "title": "Require notice before driver's license expires, instead of after",
+   "status": "Reported - Substitute",
+   "date": "2026-12-16",
+   "introduced": "2025-05-07",
+   "sponsor": "Adam Mathews",
+   "sponsorPid": "b04e2962-e7c6-46b8-9a99-d7a6d3a32717",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb258",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB220",
+   "number": "HB 220",
+   "title": "Regards health insurance, Medicaid prior authorization",
+   "status": "Concurred in Senate amendments",
+   "date": "2026-12-16",
+   "introduced": "2025-04-01",
+   "sponsor": "Heidi Workman",
+   "sponsorPid": "098614cd-1972-4b98-ade6-4f5fa7cefe5b",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb220",
+   "chamber": "House",
+   "classification": [
+    "amendment-passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB188",
+   "number": "HB 188",
+   "title": "Create the Ohio Israel Trade and Innovation Partnership",
+   "status": "Concurred in Senate amendments",
+   "date": "2026-12-16",
+   "introduced": "2025-03-19",
+   "sponsor": "Thomas Hall",
+   "sponsorPid": "7948afad-ec3c-4e4c-a073-305fb8cd1b21",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb188",
+   "chamber": "House",
+   "classification": [
+    "amendment-passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB132",
+   "number": "HB 132",
+   "title": "Enact Philip Wigal's Law",
+   "status": "Reported - Substitute",
+   "date": "2026-12-16",
+   "introduced": "2025-02-24",
+   "sponsor": "Meredith Craig",
+   "sponsorPid": "75257af6-5d83-4d3b-b127-744aaa377c9f",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb132",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "OH-2025-HB1047",
+   "number": "HB 1047",
+   "title": "Require LIS to publish online all reports submitted to the GA",
+   "status": "Referred to committee",
+   "date": "2026-12-16",
+   "introduced": "2026-12-14",
+   "sponsor": "Andrea White",
+   "sponsorPid": "07c054e9-9a51-41b2-994a-8f63b0148d07",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb1047",
+   "chamber": "House",
+   "classification": [
+    "referral-committee"
    ],
    "passed": false
   },
