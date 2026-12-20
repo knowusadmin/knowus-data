@@ -2,7 +2,7 @@
  "jurisdiction": "TX",
  "name": "Texas",
  "session": "90th Legislature (2027)",
- "generatedAt": "2026-12-19T02:21:07Z",
+ "generatedAt": "2026-12-20T13:33:56Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/tx/bills/",
  "bills": [
@@ -23,6 +23,54 @@
    "passed": false
   },
   {
+   "id": "TX-2027-SB614",
+   "number": "SB 614",
+   "title": "Relating to signage requirements for automatic surveillance systems.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Hall",
+   "sponsorPid": "013d69b7-a958-490c-a4a2-7224a30efa08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB614",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-SB613",
+   "number": "SB 613",
+   "title": "Relating to the appeal of certain temporary orders in a suit affecting the parent-child relationship.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Hall",
+   "sponsorPid": "013d69b7-a958-490c-a4a2-7224a30efa08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB613",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-SB612",
+   "number": "SB 612",
+   "title": "Relating to a required provision in certain governmental entity contracts regarding the carrying of handguns by license holders; providing civil penalties.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Hall",
+   "sponsorPid": "013d69b7-a958-490c-a4a2-7224a30efa08",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB612",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
    "id": "TX-2027-SB611",
    "number": "SB 611",
    "title": "Relating to the allocation of constitutional transfers of general revenue to the economic stabilization fund, the Texas severance tax revenue and oil and natural gas (Texas STRONG) defense fund, the oil and gas regulation and cleanup fund, and the Texas emissions reduction plan fund and to the perm…",
@@ -32,6 +80,38 @@
    "sponsor": "Blanco",
    "sponsorPid": "3e0f0e51-20c0-4da4-82b5-ff81606148d0",
    "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB611",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-SB610",
+   "number": "SB 610",
+   "title": "Relating to a health care practitioner's continuing education compliance.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Blanco",
+   "sponsorPid": "3e0f0e51-20c0-4da4-82b5-ff81606148d0",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB610",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-SB609",
+   "number": "SB 609",
+   "title": "Relating to the franchise and insurance premium tax credit for the certified rehabilitation of certified historic structures located in certain counties.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Blanco",
+   "sponsorPid": "3e0f0e51-20c0-4da4-82b5-ff81606148d0",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB609",
    "chamber": "Senate",
    "classification": [
     "filing"
@@ -209,6 +289,134 @@
    "sponsorPid": "895887ba-73cd-4321-827d-bb06d4eedfdf",
    "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB594",
    "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HJR92",
+   "number": "HJR 92",
+   "title": "Proposing a constitutional amendment to limit the service of certain appointed and salaried officeholders after the expiration of the officeholder's term of office.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Howard",
+   "sponsorPid": "349071fd-3c36-43c6-aaca-6d7f9d04322d",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR92",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1561",
+   "number": "HB 1561",
+   "title": "Relating to employment restrictions for certain former county or municipal officers and employees.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Bryant",
+   "sponsorPid": "4e07d8dc-f5b5-47e7-a1de-83f36d3b734f",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1561",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1559",
+   "number": "HB 1559",
+   "title": "Relating to measures to improve employee compensation in this state, including increasing the minimum wage, expanding child-care access, and providing paid parental leave to certain employees.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Bryant",
+   "sponsorPid": "4e07d8dc-f5b5-47e7-a1de-83f36d3b734f",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1559",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1558",
+   "number": "HB 1558",
+   "title": "Relating to electronic voter registration.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Bryant",
+   "sponsorPid": "4e07d8dc-f5b5-47e7-a1de-83f36d3b734f",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1558",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1557",
+   "number": "HB 1557",
+   "title": "Relating to cost-of-living adjustments applicable to certain benefits paid by the Teacher Retirement System of Texas.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Bryant",
+   "sponsorPid": "4e07d8dc-f5b5-47e7-a1de-83f36d3b734f",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1557",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1556",
+   "number": "HB 1556",
+   "title": "Relating to increasing the criminal penalty for the offense of indecent exposure.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Howard",
+   "sponsorPid": "349071fd-3c36-43c6-aaca-6d7f9d04322d",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1556",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1554",
+   "number": "HB 1554",
+   "title": "Relating to the coverage of emergency contraceptive drugs by health benefit plans.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Howard",
+   "sponsorPid": "349071fd-3c36-43c6-aaca-6d7f9d04322d",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1554",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "TX-2027-HB1553",
+   "number": "HB 1553",
+   "title": "Relating to conduct that violates certain sexual, trafficking, or prostitution offenses including the criminal and civil limitations periods for the offenses or conduct and victim testimony occurring in the prosecution of sexual or trafficking offenses.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Howard",
+   "sponsorPid": "349071fd-3c36-43c6-aaca-6d7f9d04322d",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1553",
+   "chamber": "House",
    "classification": [
     "filing"
    ],
@@ -4593,214 +4801,6 @@
    "sponsorPid": "4fb2e1fd-fbb3-4a55-8417-761da2f6048e",
    "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1162",
    "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-HB1161",
-   "number": "HB 1161",
-   "title": "Relating to the creation of tenant legal services offices by local governments to assist low-income residential tenants in eviction cases and in cases involving discrimination based on the tenants' disabilities.",
-   "status": "Filed",
-   "date": "2026-11-16",
-   "introduced": "2026-11-16",
-   "sponsor": "Bhojani",
-   "sponsorPid": "4fb2e1fd-fbb3-4a55-8417-761da2f6048e",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1161",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-SB395",
-   "number": "SB 395",
-   "title": "Relating to the operation of a concrete crushing facility near a hospital.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Miles",
-   "sponsorPid": "3475b324-1c9b-4513-90e6-063aba5ac04e",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB395",
-   "chamber": "Senate",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-SB394",
-   "number": "SB 394",
-   "title": "Relating to the amendment of standard permits for certain concrete plants.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Miles",
-   "sponsorPid": "3475b324-1c9b-4513-90e6-063aba5ac04e",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB394",
-   "chamber": "Senate",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-SB393",
-   "number": "SB 393",
-   "title": "Relating to the location of certain cement kilns authorized by an air quality permit.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Miles",
-   "sponsorPid": "3475b324-1c9b-4513-90e6-063aba5ac04e",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB393",
-   "chamber": "Senate",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-SB392",
-   "number": "SB 392",
-   "title": "Relating to notice of and opportunity for hearing on applications for authorization to use certain permits for concrete batch plants and concrete crushing facilities.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Miles",
-   "sponsorPid": "3475b324-1c9b-4513-90e6-063aba5ac04e",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB392",
-   "chamber": "Senate",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-SB391",
-   "number": "SB 391",
-   "title": "Relating to the submission of public comments regarding air, waste, or water permits issued by the Texas Commission on Environmental Quality.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Miles",
-   "sponsorPid": "3475b324-1c9b-4513-90e6-063aba5ac04e",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB391",
-   "chamber": "Senate",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-SB390",
-   "number": "SB 390",
-   "title": "Relating to the response by the Texas Commission on Environmental Quality to certain complaints about certain concrete plants and crushing facilities.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Miles",
-   "sponsorPid": "3475b324-1c9b-4513-90e6-063aba5ac04e",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB390",
-   "chamber": "Senate",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-SB389",
-   "number": "SB 389",
-   "title": "Relating to the monitoring of the opacity of emissions from certain concrete facilities.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Miles",
-   "sponsorPid": "3475b324-1c9b-4513-90e6-063aba5ac04e",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB389",
-   "chamber": "Senate",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-SB387",
-   "number": "SB 387",
-   "title": "Relating to the authority of the Texas Commission on Environmental Quality to authorize the transfer of an authorization to use a standard permit for certain concrete facilities.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Miles",
-   "sponsorPid": "3475b324-1c9b-4513-90e6-063aba5ac04e",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB387",
-   "chamber": "Senate",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-SB386",
-   "number": "SB 386",
-   "title": "Relating to the renewal of certain air quality standard permits.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Miles",
-   "sponsorPid": "3475b324-1c9b-4513-90e6-063aba5ac04e",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB386",
-   "chamber": "Senate",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-SB385",
-   "number": "SB 385",
-   "title": "Relating to a prohibition on the crushing of contaminated concrete by certain concrete crushing facilities.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Miles",
-   "sponsorPid": "3475b324-1c9b-4513-90e6-063aba5ac04e",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB385",
-   "chamber": "Senate",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-SB383",
-   "number": "SB 383",
-   "title": "Relating to the issuance of a preconstruction air quality permit for a major stationary source located in a nonattainment area.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Miles",
-   "sponsorPid": "3475b324-1c9b-4513-90e6-063aba5ac04e",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB383",
-   "chamber": "Senate",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "TX-2027-SB381",
-   "number": "SB 381",
-   "title": "Relating to contested case hearings on the issuance, renewal, or revocation of authorizations to use certain standard air quality permits.",
-   "status": "Filed",
-   "date": "2026-11-13",
-   "introduced": "2026-11-13",
-   "sponsor": "Miles",
-   "sponsorPid": "3475b324-1c9b-4513-90e6-063aba5ac04e",
-   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB381",
-   "chamber": "Senate",
    "classification": [
     "filing"
    ],
