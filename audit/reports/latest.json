@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-21T06:22:41.271Z",
+ "generatedAt": "2026-12-21T16:16:04.260Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/50741375502",
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/50842206179",
  "pagesChecked": 858,
  "longestShardSeconds": 398,
  "shardsMissing": [],
  "counts": {
-  "high": 4,
+  "high": 3,
   "medium": 4,
-  "low": 42
+  "low": 39
  },
  "coverage": {
-  "contact-box links checked": 222,
-  "source links checked": 5720,
+  "contact-box links checked": 242,
+  "source links checked": 5746,
   "pages with AI text checked": 562,
   "taps tested": 804,
   "federal people": 48,
@@ -43,20 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 126,
-  "last good hourly refresh (hours ago)": 3.9,
-  "bills index age (hours)": 4,
+  "officials data age (hours)": 136,
+  "last good hourly refresh (hours ago)": 6.9,
+  "bills index age (hours)": 7,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28748,
-  "links the app already labels \"Website currently down\"": 870,
-  "outbound links checked": 239,
-  "dead links on the running list": 40,
-  "outbound links OK": 178,
-  "outbound links refused bots (401/403/429, not counted as broken)": 17,
+  "outbound links known": 29727,
+  "links the app already labels \"Website currently down\"": 728,
+  "outbound links checked": 240,
+  "dead links on the running list": 41,
+  "outbound links OK": 175,
+  "outbound links refused bots (401/403/429, not counted as broken)": 24,
   "cited sources checked": 218300,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 6:15 AM",
+ "appStatusLine": "Live data · checked 4:08 PM",
  "issues": [
   {
    "severity": "high",
@@ -69,32 +69,19 @@
   },
   {
    "severity": "high",
-   "type": "Dead tap",
-   "route": "#/candidate/senate_ak_gerald-heikes",
-   "element": "a \"Source ↗\"",
-   "error": "Link is covered by another element: p.small \"Vote count: State of Alaska, Division of Elections, Unofficial results — first-choice tota\"",
-   "viewports": [
-    390
-   ],
-   "screenshot": "screenshots/A-390-002-covered.jpg"
-  },
-  {
-   "severity": "high",
-   "type": "Dead tap",
-   "route": "#/candidate/senate_ak_mary-peltola",
-   "element": "a \"Source ↗\"",
-   "error": "Link is covered by another element: p.small \"Vote count: State of Alaska, Division of Elections, Unofficial results — first-choice tota\"",
-   "viewports": [
-    390
-   ],
-   "screenshot": "screenshots/A-390-001-covered.jpg"
+   "type": "Hourly refresh failing",
+   "route": "(GitHub Actions)",
+   "element": "refresh.yml",
+   "error": "Last successful run was 7 hours ago",
+   "viewports": [],
+   "screenshot": null
   },
   {
    "severity": "high",
    "type": "Stale data",
    "route": "#/",
    "element": "officials-meta.json checkedAt 2026-12-16T00:31:45.784Z",
-   "error": "The app's \"Updated\" time is 126 hours old (limit 48)",
+   "error": "The app's \"Updated\" time is 136 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
@@ -160,33 +147,6 @@
   },
   {
    "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/OH/local/39139/p05284",
-   "element": "https://villageofbellville.com/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/TN/local/47097/p63340",
-   "element": "https://www.cityofripleytn.com/mayor_aldermen.html",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/TX/local/48293/p46824",
-   "element": "http://cityofmart.org/city-council/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/p/B001301/positions",
    "element": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -235,6 +195,15 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/AL/local/01087/p77304",
    "element": "https://www.tuskegeealabama.gov/1194/MayorCouncil",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/AR/local/05131/p03640",
+   "element": "https://www.barlingar.gov/board-directors",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -413,15 +382,6 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/SC/local/45075/p68470",
-   "element": "http://www.springfieldsc.com/",
-   "error": "No answer within 20 s",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/SD/local/46135/p73060",
    "element": "https://www.cityofyankton.org/departments/city-commission/boards-and-committees",
    "error": "HTTP 404",
@@ -573,6 +533,13 @@
    "url": "http://www.guinal.org",
    "status": 404,
    "route": "#/s/AL/local/01093/p32224",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "url": "https://www.barlingar.gov/board-directors",
+   "status": 404,
+   "route": "#/s/AR/local/05131/p03640",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21"
   },

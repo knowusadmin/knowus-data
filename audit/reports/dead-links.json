@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T06:16:02.146Z",
+ "updated": "2026-12-21T16:09:10.974Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 40,
+ "count": 41,
  "links": [
   {
    "url": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -56,6 +56,13 @@
    "url": "http://www.guinal.org",
    "status": 404,
    "route": "#/s/AL/local/01093/p32224",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "url": "https://www.barlingar.gov/board-directors",
+   "status": 404,
+   "route": "#/s/AR/local/05131/p03640",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21"
   },
