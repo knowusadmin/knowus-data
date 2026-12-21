@@ -2,10 +2,322 @@
  "jurisdiction": "NY",
  "name": "New York",
  "session": "2025 Regular Session",
- "generatedAt": "2026-12-19T08:08:41Z",
+ "generatedAt": "2026-12-21T09:13:12Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ny/bills/",
  "bills": [
+  {
+   "id": "NY-2025-S9881",
+   "number": "S 9881",
+   "title": "Provides for a disability retirement for certain deputy sheriff members of a retirement system in certain cities",
+   "status": "VETOED MEMO.161",
+   "date": "2026-12-19",
+   "introduced": "2026-04-10",
+   "sponsor": "Robert Jackson",
+   "sponsorPid": "3da548b5-8a96-4dbf-9bf8-da3755d6caa3",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S9881?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [
+    "executive-veto"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NY-2025-S9378",
+   "number": "S 9378",
+   "title": "Provides for eligibility of certain participants in the New York City employees retirement system to opt into the twenty-five year retirement program for EMT members",
+   "status": "VETOED MEMO.155",
+   "date": "2026-12-19",
+   "introduced": "2026-03-06",
+   "sponsor": "Robert Jackson",
+   "sponsorPid": "3da548b5-8a96-4dbf-9bf8-da3755d6caa3",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S9378?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [
+    "executive-veto"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NY-2025-S9212",
+   "number": "S 9212",
+   "title": "Provides for certain death benefits to deputy sheriffs employed by Orange county",
+   "status": "SIGNED CHAP.588",
+   "date": "2026-12-19",
+   "introduced": "2026-02-13",
+   "sponsor": "James Skoufis",
+   "sponsorPid": "c1f048f2-6e1d-4e1b-b161-d97e2f16c1f8",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S9212?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "NY-2025-S9190",
+   "number": "S 9190",
+   "title": "Authorizes an optional 20-year retirement benefits plan for Elmira traffic officers",
+   "status": "SIGNED CHAP.587",
+   "date": "2026-12-19",
+   "introduced": "2026-02-12",
+   "sponsor": "Thomas F. O'Mara",
+   "sponsorPid": "c7aec173-278b-4fe6-9237-7c8b751cda1e",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S9190?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "NY-2025-S9069",
+   "number": "S 9069",
+   "title": "Provides for the transfer of service credit between certain retirement systems",
+   "status": "VETOED MEMO.149",
+   "date": "2026-12-19",
+   "introduced": "2026-01-28",
+   "sponsor": "Robert Jackson",
+   "sponsorPid": "3da548b5-8a96-4dbf-9bf8-da3755d6caa3",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S9069?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [
+    "executive-veto"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NY-2025-S8938",
+   "number": "S 8938",
+   "title": "Includes the county of Sullivan within the definition of a designated community",
+   "status": "SIGNED CHAP.585",
+   "date": "2026-12-19",
+   "introduced": "2026-01-16",
+   "sponsor": "Peter Oberacker",
+   "sponsorPid": "fe80b36a-56ba-49d6-a14c-05f35ba6f610",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S8938?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "NY-2025-S8837",
+   "number": "S 8837",
+   "title": "Relates to optional disability coverage for county probation officers",
+   "status": "SIGNED CHAP.583",
+   "date": "2026-12-19",
+   "introduced": "2026-01-08",
+   "sponsor": "Michelle Hinchey",
+   "sponsorPid": "0f3cecb9-87fb-48c7-96af-fd3ff8e0cd8b",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S8837?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "NY-2025-S8122",
+   "number": "S 8122",
+   "title": "Permits New York city correction and sanitation members to borrow from accumulated contributions; repealer",
+   "status": "SIGNED CHAP.580",
+   "date": "2026-12-19",
+   "introduced": "2025-05-15",
+   "sponsor": "Robert Jackson",
+   "sponsorPid": "3da548b5-8a96-4dbf-9bf8-da3755d6caa3",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S8122?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "NY-2025-S7759",
+   "number": "S 7759",
+   "title": "Authorizes Frank R. Smith to receive accidental performance of duty disability retirement benefits",
+   "status": "VETOED MEMO.140",
+   "date": "2026-12-19",
+   "introduced": "2025-05-05",
+   "sponsor": "Andrew J. Lanza",
+   "sponsorPid": "8dd98240-93c9-486a-b6c6-3a794b232090",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S7759?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [
+    "executive-veto"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NY-2025-S7411",
+   "number": "S 7411",
+   "title": "Authorizes Lt. Thomas Cleere to receive certain service credit under a twenty year retirement plan",
+   "status": "SIGNED CHAP.576",
+   "date": "2026-12-19",
+   "introduced": "2025-04-15",
+   "sponsor": "Thomas F. O'Mara",
+   "sponsorPid": "c7aec173-278b-4fe6-9237-7c8b751cda1e",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S7411?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "NY-2025-S4667",
+   "number": "S 4667",
+   "title": "Relates to service retirement benefits for uniformed sanitation members of the New York city employees' retirement system",
+   "status": "SIGNED CHAP.568",
+   "date": "2026-12-19",
+   "introduced": "2025-02-11",
+   "sponsor": "Robert Jackson",
+   "sponsorPid": "3da548b5-8a96-4dbf-9bf8-da3755d6caa3",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S4667?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "NY-2025-S4042",
+   "number": "S 4042",
+   "title": "Relates to enacting the \"traveling with dignity act\"",
+   "status": "APPROVAL MEMO.93",
+   "date": "2026-12-19",
+   "introduced": "2025-01-31",
+   "sponsor": "Pete Harckham",
+   "sponsorPid": "ee71493b-ee0d-43ac-bac5-c7dde6a0ef1c",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S4042?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "NY-2025-S267",
+   "number": "S 267",
+   "title": "Relates to reciprocity between the state and New York city for businesses that are certified as minority and women-owned business enterprises",
+   "status": "VETOED MEMO.121",
+   "date": "2026-12-19",
+   "introduced": "2025-01-08",
+   "sponsor": "James Sanders Jr.",
+   "sponsorPid": "e00ee209-a6a5-4ca1-8ac6-f403e1cbcca2",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S267?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [
+    "executive-veto"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NY-2025-S228",
+   "number": "S 228",
+   "title": "Requires manufactured home park owners to provide a written justification for rent increases in excess of three percent of the current rent",
+   "status": "APPROVAL MEMO.84",
+   "date": "2026-12-19",
+   "introduced": "2025-01-08",
+   "sponsor": "James Skoufis",
+   "sponsorPid": "c1f048f2-6e1d-4e1b-b161-d97e2f16c1f8",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S228?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "NY-2025-S2264",
+   "number": "S 2264",
+   "title": "Requires subsidiaries of certain transportation authorities and their employees to submit all unresolvable contract negotiations to binding arbitration",
+   "status": "SIGNED CHAP.559",
+   "date": "2026-12-19",
+   "introduced": "2025-01-16",
+   "sponsor": "Jeremy Cooney",
+   "sponsorPid": "6d73b968-c1db-434e-9876-de2fdff30d89",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S2264?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "NY-2025-S1327",
+   "number": "S 1327",
+   "title": "Relates to establishing minimum standards for payment plans for eligible customers",
+   "status": "VETOED MEMO.126",
+   "date": "2026-12-19",
+   "introduced": "2025-01-09",
+   "sponsor": "Kevin S. Parker",
+   "sponsorPid": "dbf73f29-d4ce-4192-b8fe-42b3ac538dda",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/S1327?summary=&detail=",
+   "chamber": "Senate",
+   "classification": [
+    "executive-veto"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NY-2025-A9570",
+   "number": "A 9570",
+   "title": "Relates to the clergy property tax exemption",
+   "status": "SIGNED CHAP.533",
+   "date": "2026-12-19",
+   "introduced": "2026-01-15",
+   "sponsor": "Grace Lee",
+   "sponsorPid": "18830756-58c1-4fd1-b1b0-d16041b10e12",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A9570?summary=&detail=",
+   "chamber": "House",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "NY-2025-A9240",
+   "number": "A 9240",
+   "title": "Relates to school tax relief exemption notification",
+   "status": "APPROVAL MEMO.66",
+   "date": "2026-12-19",
+   "introduced": "2025-11-07",
+   "sponsor": "Sam Berger",
+   "sponsorPid": "4d3e092b-0cef-41ca-89a0-e73e1f9fda01",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A9240?summary=&detail=",
+   "chamber": "House",
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "NY-2025-A8151",
+   "number": "A 8151",
+   "title": "Relates to proposed rate changes for gas and electric service",
+   "status": "APPROVAL MEMO.58",
+   "date": "2026-12-19",
+   "introduced": "2025-05-02",
+   "sponsor": "Didi Barrett",
+   "sponsorPid": "da883f7a-698b-49d6-8519-11bab87823cf",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A8151?summary=&detail=",
+   "chamber": "House",
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "NY-2025-A10351",
+   "number": "A 10351",
+   "title": "Provides that certain members of the United States Air Force Auxiliary Civil Air Patrol or the United States Coast Guard Auxiliary Pilots shall be granted leave from work with pay for air force assigned missions",
+   "status": "SIGNED CHAP.541",
+   "date": "2026-12-19",
+   "introduced": "2026-02-26",
+   "sponsor": "Donna Lupardo",
+   "sponsorPid": "d6939215-ec08-437b-beea-3b9898d0f61b",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A10351?summary=&detail=",
+   "chamber": "House",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
   {
    "id": "NY-2025-S900",
    "number": "S 900",
