@@ -2,10 +2,26 @@
  "jurisdiction": "FL",
  "name": "Florida",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-22T01:37:29Z",
+ "generatedAt": "2026-12-22T22:11:04Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/fl/bills/",
  "bills": [
+  {
+   "id": "FL-2027-SB118",
+   "number": "SB 118",
+   "title": "Sale of Tobacco Products",
+   "status": "Filed",
+   "date": "2026-12-22",
+   "introduced": "2026-12-22",
+   "sponsor": "Rodriguez",
+   "sponsorPid": "afd55a58-b8f6-4dd7-9d93-a2207b65e425",
+   "url": "https://flsenate.gov/Session/Bill/2027/118/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "FL-2027-SB116",
    "number": "SB 116",

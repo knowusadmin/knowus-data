@@ -115,9 +115,9 @@
   },
   "DC": {
    "count": 295,
-   "newest": "2026-12-31",
+   "newest": "2027-01-04",
    "oldest": "2026-10-28",
-   "passed": 139,
+   "passed": 142,
    "session": "26th Council Period (2025-2026)",
    "sessions_in_file": {
     "26": 20
@@ -125,11 +125,11 @@
    "pages_fetched": 1,
    "max_page": 748,
    "requests_used": 1,
-   "generatedAt": "2026-12-22T01:37:23Z"
+   "generatedAt": "2026-12-22T22:10:58Z"
   },
   "FL": {
-   "count": 157,
-   "newest": "2026-12-21",
+   "count": 158,
+   "newest": "2026-12-22",
    "oldest": "2026-06-17",
    "passed": 56,
    "session": "2027 Regular Session",
@@ -139,7 +139,7 @@
    "pages_fetched": 1,
    "max_page": 1259,
    "requests_used": 1,
-   "generatedAt": "2026-12-22T01:37:29Z"
+   "generatedAt": "2026-12-22T22:11:04Z"
   },
   "GA": {
    "count": 106,
@@ -153,7 +153,7 @@
    "pages_fetched": 1,
    "max_page": 1702,
    "requests_used": 1,
-   "generatedAt": "2026-12-22T01:37:36Z"
+   "generatedAt": "2026-12-22T22:11:12Z"
   },
   "HI": {
    "count": 90,
@@ -167,7 +167,7 @@
    "pages_fetched": 1,
    "max_page": 2658,
    "requests_used": 1,
-   "generatedAt": "2026-12-22T01:37:43Z"
+   "generatedAt": "2026-12-22T22:11:18Z"
   },
   "ID": {
    "count": 46,
@@ -181,7 +181,7 @@
    "pages_fetched": 1,
    "max_page": 342,
    "requests_used": 1,
-   "generatedAt": "2026-12-22T01:37:49Z"
+   "generatedAt": "2026-12-22T22:11:24Z"
   },
   "IN": {
    "count": 113,
@@ -195,7 +195,7 @@
    "pages_fetched": 1,
    "max_page": 630,
    "requests_used": 1,
-   "generatedAt": "2026-12-22T01:37:55Z"
+   "generatedAt": "2026-12-22T22:11:30Z"
   },
   "IA": {
    "count": 82,
@@ -209,7 +209,7 @@
    "pages_fetched": 1,
    "max_page": 923,
    "requests_used": 1,
-   "generatedAt": "2026-12-22T01:38:02Z"
+   "generatedAt": "2026-12-22T22:11:37Z"
   },
   "KS": {
    "count": 87,
@@ -223,7 +223,7 @@
    "pages_fetched": 1,
    "max_page": 371,
    "requests_used": 1,
-   "generatedAt": "2026-12-22T01:38:08Z"
+   "generatedAt": "2026-12-22T22:11:43Z"
   },
   "KY": {
    "count": 67,
@@ -237,7 +237,7 @@
    "pages_fetched": 1,
    "max_page": 754,
    "requests_used": 1,
-   "generatedAt": "2026-12-22T01:38:15Z"
+   "generatedAt": "2026-12-22T22:11:50Z"
   },
   "LA": {
    "count": 76,
@@ -654,9 +654,9 @@
    "generatedAt": "2026-12-08T01:45:12Z"
   }
  },
- "generatedAt": "2026-12-22T16:59:05Z",
+ "generatedAt": "2026-12-22T22:11:50Z",
  "requests": {
-  "used_today": 27,
+  "used_today": 36,
   "this_run": 9,
   "daily_limit_assumed": 250,
   "limits_seen": {},

@@ -2,10 +2,42 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-12-22T01:37:23Z",
+ "generatedAt": "2026-12-22T22:10:58Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
+  {
+   "id": "DC-2025-B260885",
+   "number": "B 26-0885",
+   "title": "Salary Adjustment Temporary Amendment Act of 2026",
+   "status": "Enacted without Mayor's Signature with Act Number A26-0520",
+   "date": "2027-01-04",
+   "introduced": "2026-11-30",
+   "sponsor": "Bonds, Anita",
+   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0885",
+   "chamber": null,
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260882",
+   "number": "B 26-0882",
+   "title": "Budget Support Act Implementation Facilitation Temporary Amendment Act of 2026",
+   "status": "Enacted without Mayor's Signature with Act Number A26-0519",
+   "date": "2026-12-31",
+   "introduced": "2026-11-09",
+   "sponsor": "Nadeau, Brianne K.",
+   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0882",
+   "chamber": null,
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
   {
    "id": "DC-2025-B260770",
    "number": "B 26-0770",
@@ -84,6 +116,20 @@
    "classification": [
     "became-law"
    ],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260100",
+   "number": "B 26-0100",
+   "title": "Deferred Retirement Option Program Amendment Act of 2025",
+   "status": "Returned from Mayor",
+   "date": "2026-12-22",
+   "introduced": "2025-01-30",
+   "sponsor": "Pinto, Brooke",
+   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0100",
+   "chamber": null,
+   "classification": [],
    "passed": true
   },
   {
@@ -292,23 +338,6 @@
    "chamber": null,
    "classification": [
     "reading-3"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260885",
-   "number": "B 26-0885",
-   "title": "Salary Adjustment Temporary Amendment Act of 2026",
-   "status": "Transmitted to Mayor, Response Due on Dec 31, 2026",
-   "date": "2026-12-16",
-   "introduced": "2026-11-30",
-   "sponsor": "Bonds, Anita",
-   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0885",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
    ],
    "passed": false
   },
@@ -1100,23 +1129,6 @@
    "chamber": null,
    "classification": [
     "amendment-introduction"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260100",
-   "number": "B 26-0100",
-   "title": "Deferred Retirement Option Program Amendment Act of 2025",
-   "status": "Transmitted to Mayor, Response Due on Dec 30, 2026",
-   "date": "2026-12-15",
-   "introduced": "2025-01-30",
-   "sponsor": "Pinto, Brooke",
-   "sponsorPid": "bf329860-076e-4d14-bed2-969d0d13dfec",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0100",
-   "chamber": null,
-   "classification": [
-    "executive-receipt",
-    "receipt"
    ],
    "passed": false
   },
@@ -3908,22 +3920,6 @@
    "url": "https://lims.dccouncil.gov/Legislation/CER26-0231",
    "chamber": null,
    "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260882",
-   "number": "B 26-0882",
-   "title": "Budget Support Act Implementation Facilitation Temporary Amendment Act of 2026",
-   "status": "First Reading",
-   "date": "2026-11-10",
-   "introduced": "2026-11-09",
-   "sponsor": "Nadeau, Brianne K.",
-   "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0882",
-   "chamber": null,
-   "classification": [
-    "reading-1"
-   ],
    "passed": false
   },
   {

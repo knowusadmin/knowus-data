@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-16T00:31:45.784Z",
+ "checkedAt": "2026-12-22T22:10:03.255Z",
  "sources": {
   "congress": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
   "everyoneElse": "baked data.js (official government sites; no live source)"
@@ -18,6 +18,16 @@
    "k": "new",
    "who": "Sherrod Brown",
    "role": "Junior U.S. Senator from Ohio"
+  },
+  {
+   "k": "left",
+   "who": "Jimmy Gomez",
+   "role": "U.S. Representative, California's 34th district"
+  },
+  {
+   "k": "left",
+   "who": "Lauren Boebert",
+   "role": "U.S. Representative, Colorado's 4th district"
   },
   {
    "k": "left",
@@ -41,7 +51,7 @@
  },
  "counts": {
   "senators": 100,
-  "representatives": 433,
+  "representatives": 431,
   "stateExecutives": 193,
   "governors": 50,
   "cabinet": 22,
