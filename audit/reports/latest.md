@@ -1,10 +1,10 @@
-# KnowUS site audit — 2026-12-21 16:16 UTC
+# KnowUS site audit — 2026-12-22 01:06 UTC
 
-**3 high · 4 medium · 39 low** — 858 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/50842206179) (screenshots are in the run's artifacts)
+**2 high · 3 medium · 47 low** — 850 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/50940202507) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
-## High (3)
+## High (2)
 
 ### Banned source cited — 1
 
@@ -12,30 +12,23 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `data/candidates/photos.json` | jktforak.com | 1 citation(s) of jktforak.com, which data/sources-policy.json does not allow | — |  |
 
-### Hourly refresh failing — 1
-
-| Route | Element | Problem | Width | Screenshot |
-|---|---|---|---|---|
-| `(GitHub Actions)` | refresh.yml | Last successful run was 7 hours ago | — |  |
-
 ### Stale data — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/` | officials-meta.json checkedAt 2026-12-16T00:31:45.784Z | The app's "Updated" time is 136 hours old (limit 48) | — |  |
+| `#/` | officials-meta.json checkedAt 2026-12-16T00:31:45.784Z | The app's "Updated" time is 144 hours old (limit 48) | — |  |
 
-## Medium (4)
+## Medium (3)
 
-### Broken source link — 4
+### Broken source link — 3
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `#/p/p334/positions` | https://ag.nv.gov/News/PR/2019/Attorney_General_Ford_Sworn_in_as_Nevada%E2%80%99s_34th_Attorney_General/ | HTTP 404 | — |  |
-| `#/s/AL/local/01093/p32224` | http://www.guinal.org | HTTP 404 | — |  |
 | `#/s/MD/local/24031` | https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 | HTTP 404 | — |  |
 | `#/s/MO/local/29189/p64478` | https://www.cityofstjohn.org/government/city-council/ | HTTP 404 | — |  |
 
-## Low (39)
+## Low (47)
 
 ### Console error — 1
 
@@ -48,6 +41,19 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
+
+### Source link unreachable — 8
+
+| Route | Element | Problem | Width | Screenshot |
+|---|---|---|---|---|
+| `#/s/AL/local/01041/p09016` | http://www.townofbrantley.com/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/DE/local/10001/p81350` | http://wyoming.delaware.gov | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/DE/local/10005/p31560` | https://greenwood.delaware.gov/council-members/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/GA/local/13321/p75188` | http://www.cityofsylvester.com/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/MN/local/27025/p62320` | http://www.stacymn.org/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/PA/local/42019/t01985784` | http://winfieldtownship.net | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/PA/local/42079/p20424` | https://dupontpa.us/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/TN/local/47029` | http://cockecounty.net | No answer within 20 s (may block automated checks) | — |  |
 
 ### Website down (app shows "Website currently down") — 37
 
@@ -81,7 +87,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 
 …and 12 more (all in `latest.json`).
 
-## Dead source links on the running list (41)
+## Dead source links on the running list (40)
 
 Every link here answered 404/410 or a server error; each run re-checks them and drops the ones that work again. Full list: `audit/reports/dead-links.json`.
 
@@ -92,7 +98,6 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/p/p334/positions` → https://ag.nv.gov/News/PR/2019/Attorney_General_Ford_Sworn_in_as_Nevada%E2%80%99s_34th_Attorney_General/ (HTTP 404, since 2026-12-17)
 - `#/p/W000779/positions` → https://www.wyden.senate.gov/priorities/wyden-coats-tax-plan (HTTP 404, since 2026-12-17)
 - `#/s/AL/local/01087/p77304` → https://www.tuskegeealabama.gov/1194/MayorCouncil (HTTP 404, since 2026-12-19)
-- `#/s/AL/local/01093/p32224` → http://www.guinal.org (HTTP 404, since 2026-12-21)
 - `#/s/AR/local/05131/p03640` → https://www.barlingar.gov/board-directors (HTTP 404, since 2026-12-21)
 - `#/s/CO/local/08005/p24785` → https://www.englewoodco.gov/government/city-council (HTTP 404, since 2026-12-02)
 - `#/s/CO/local/08081/p20495` → https://townofdinosaur.colorado.gov/divisions/town-council (HTTP 502, since 2026-12-05)
@@ -129,10 +134,10 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 
 ## What was covered
 
-- contact-box links checked: 242
-- source links checked: 5746
+- contact-box links checked: 234
+- source links checked: 5864
 - pages with AI text checked: 562
-- taps tested: 804
+- taps tested: 796
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -140,8 +145,8 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - state pages: 18
 - election views: 8
 - election sheets: 16
-- candidate rows: 22
-- candidate profiles: 44
+- candidate rows: 18
+- candidate profiles: 36
 - in-app links spot-checked: 240
 - house members: 120
 - governors: 100
@@ -161,18 +166,18 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 328
-- officials data age (hours): 136
-- last good hourly refresh (hours ago): 6.9
-- bills index age (hours): 7
+- officials data age (hours): 144
+- last good hourly refresh (hours ago): 5.7
+- bills index age (hours): 6
 - dead links dropped (no longer in the app): 0
-- outbound links known: 29727
-- links the app already labels "Website currently down": 728
-- outbound links checked: 240
-- dead links on the running list: 41
-- outbound links OK: 175
+- outbound links known: 28767
+- links the app already labels "Website currently down": 816
+- outbound links checked: 241
+- dead links on the running list: 40
+- outbound links OK: 169
 - outbound links refused bots (401/403/429, not counted as broken): 24
-- cited sources checked: 218300
+- cited sources checked: 218299
 - banned citations: 1
-- app status line: "Live data · checked 4:08 PM"
+- app status line: "Live data · checked 12:59 AM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_
