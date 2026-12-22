@@ -2,10 +2,42 @@
  "jurisdiction": "AR",
  "name": "Arkansas",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-19T18:38:19Z",
+ "generatedAt": "2026-12-22T16:58:39Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ar/bills/",
  "bills": [
+  {
+   "id": "AR-2027-SB15",
+   "number": "SB 15",
+   "title": "TO AMEND THE DUTIES AND OPERATIONS OF THE INDEPENDENT CITIZENS COMMISSION ESTABLISHED UNDER ARKANSAS CONSTITUTION, ARTICLE 19, § 31 AND AMENDING ARKANSAS CONSTITUTION, ARTICLE 19, § 31, UNDER THE AUTHORITY OF THAT SECTION.",
+   "status": "Filed",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "B. King",
+   "sponsorPid": null,
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=SB15&ddBienniumSession=2027%2F2027R",
+   "chamber": "Senate",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AR-2027-SB14",
+   "number": "SB 14",
+   "title": "TO AMEND ARKANSAS LAW CONCERNING THE INDEPENDENT CITIZENS COMMISSION ON SALARIES; AND AMENDING ARKANSAS CONSTITUTION, ARTICLE 19, § 31, UNDER THE AUTHORITY OF THAT SECTION.",
+   "status": "Filed",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "B. King",
+   "sponsorPid": null,
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=SB14&ddBienniumSession=2027%2F2027R",
+   "chamber": "Senate",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
   {
    "id": "AR-2027-HB1040",
    "number": "HB 1040",

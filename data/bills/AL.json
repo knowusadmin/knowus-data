@@ -2,7 +2,7 @@
  "jurisdiction": "AL",
  "name": "Alabama",
  "session": "2026 Regular Session",
- "generatedAt": "2026-12-16T00:32:54Z",
+ "generatedAt": "2026-12-22T16:58:19Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/al/bills/",
  "bills": [
@@ -15,7 +15,7 @@
    "introduced": "2025-11-17",
    "sponsor": "Jamie Kiel",
    "sponsorPid": "390ee0ed-0b5e-4f45-a740-63511c4fa3fd",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/HB67-2026RS",
    "chamber": "House",
    "classification": [],
    "passed": true
@@ -29,7 +29,7 @@
    "introduced": "2026-03-10",
    "sponsor": "Jamie Kiel",
    "sponsorPid": "390ee0ed-0b5e-4f45-a740-63511c4fa3fd",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/HB605-2026RS",
    "chamber": "House",
    "classification": [],
    "passed": true
@@ -43,7 +43,7 @@
    "introduced": "2026-01-14",
    "sponsor": "Greg Albritton",
    "sponsorPid": "7b9adc85-fd70-470a-b1bf-44ed412f3ba0",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/SB154-2026RS",
    "chamber": "Senate",
    "classification": [
     "became-law"
@@ -59,7 +59,7 @@
    "introduced": "2026-01-13",
    "sponsor": "Tom Butler",
    "sponsorPid": "32e10f9c-d38c-472f-8fb0-03450c4b538a",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/SB106-2026RS",
    "chamber": "Senate",
    "classification": [
     "became-law"
@@ -75,7 +75,7 @@
    "introduced": "2026-02-12",
    "sponsor": "Jerry Starnes",
    "sponsorPid": "8394a967-dcf1-4901-a8d5-9ca120da382e",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/HJR121-2026RS",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -91,7 +91,7 @@
    "introduced": "2026-03-05",
    "sponsor": "Tom Butler",
    "sponsorPid": "32e10f9c-d38c-472f-8fb0-03450c4b538a",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/SJR74-2026RS",
    "chamber": "Senate",
    "classification": [
     "became-law"
@@ -107,7 +107,7 @@
    "introduced": "2026-03-19",
    "sponsor": "Jennifer Fidler",
    "sponsorPid": "48d9f4e1-ec8b-4353-9207-a70db34449a9",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/HJR279-2026RS",
    "chamber": "House",
    "classification": [],
    "passed": false
@@ -121,7 +121,7 @@
    "introduced": "2026-03-12",
    "sponsor": "Ben Harrison",
    "sponsorPid": "a2413268-fe7d-4a14-839c-14e9723da23a",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/HJR242-2026RS",
    "chamber": "House",
    "classification": [],
    "passed": false
@@ -135,7 +135,7 @@
    "introduced": "2026-01-13",
    "sponsor": "Paul W. Lee",
    "sponsorPid": "37a5dfa8-e69f-4567-b8c0-3ea35a69f181",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/HB156-2026RS",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -184,6 +184,22 @@
    "sponsor": "Orr",
    "sponsorPid": "b38546ec-f8fb-4e99-8e0c-46715b2e8578",
    "url": "https://alison.legislature.state.al.us/bill-search",
+   "chamber": "Senate",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "AL-2026-SB62",
+   "number": "SB 62",
+   "title": "Alabama Charter School Finance Authority, bonding authority established, legislative findings, board membership, powers, contracts, investments",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Arthur Orr",
+   "sponsorPid": "b38546ec-f8fb-4e99-8e0c-46715b2e8578",
+   "url": "https://alaleg.gov/legislation/SB62-2026RS",
    "chamber": "Senate",
    "classification": [
     "became-law"
@@ -327,7 +343,7 @@
    "introduced": "2026-01-29",
    "sponsor": "Greg Albritton",
    "sponsorPid": "7b9adc85-fd70-470a-b1bf-44ed412f3ba0",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/SB226-2026RS",
    "chamber": "Senate",
    "classification": [
     "became-law"
@@ -437,9 +453,9 @@
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2026-01-14",
-   "sponsor": "Jones (A)",
-   "sponsorPid": null,
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "sponsor": "Andrew Jones",
+   "sponsorPid": "84d43460-8578-4b85-b2ee-7f6849e270d8",
+   "url": "https://alaleg.gov/legislation/SB165-2026RS",
    "chamber": "Senate",
    "classification": [
     "became-law"
@@ -479,6 +495,22 @@
    "passed": true
   },
   {
+   "id": "AL-2026-SB138",
+   "number": "SB 138",
+   "title": "Franchises; prohibit franchisor from requiring franchisee to operate on a religious day, exceptions provided",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2026-01-14",
+   "sponsor": "Dan Roberts",
+   "sponsorPid": "c58c02cd-0f5c-4454-b5d9-6eb0e604ea25",
+   "url": "https://alaleg.gov/legislation/SB138-2026RS",
+   "chamber": "Senate",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
    "id": "AL-2026-SB137",
    "number": "SB 137",
    "title": "Alabama Resilience Council established, membership, responsibilities, and duties of council as an advisory group within the executive branch provided; appointment of Chief Resilience Officer; statewide resilience plan required",
@@ -503,7 +535,7 @@
    "introduced": "2026-01-13",
    "sponsor": "Vivian Davis Figures",
    "sponsorPid": "63d0a35f-ec68-48e2-be94-d5e3cb60b3c3",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/SB107-2026RS",
    "chamber": "Senate",
    "classification": [
     "became-law"
@@ -568,6 +600,22 @@
    "sponsor": "Mack Butler",
    "sponsorPid": "5071243c-3e2d-4acb-ac8d-0d3a8af3eb8a",
    "url": "https://alaleg.gov/legislation?session=current",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "AL-2026-HB632",
+   "number": "HB 632",
+   "title": "Etowah County, privilege and license tax on lodging, time of continuous supply for tax exemption increased",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2026-03-17",
+   "sponsor": "Mack Butler",
+   "sponsorPid": "5071243c-3e2d-4acb-ac8d-0d3a8af3eb8a",
+   "url": "https://alaleg.gov/legislation/HB632-2026RS",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -663,7 +711,7 @@
    "introduced": "2026-02-26",
    "sponsor": "James Lomax",
    "sponsorPid": "d54b8dfc-7921-4f35-ad22-ad2efdaad100",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/HB527-2026RS",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -693,9 +741,9 @@
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2026-02-26",
-   "sponsor": "Lomax",
+   "sponsor": "James Lomax",
    "sponsorPid": "d54b8dfc-7921-4f35-ad22-ad2efdaad100",
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "url": "https://alaleg.gov/legislation/HB517-2026RS",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -743,7 +791,7 @@
    "introduced": "2026-02-10",
    "sponsor": "Susan DuBose",
    "sponsorPid": "03612130-d61e-43dd-9768-ddca8f27d4ea",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/HB407-2026RS",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -853,9 +901,9 @@
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2026-01-22",
-   "sponsor": "Travis",
+   "sponsor": "Curtis Travis",
    "sponsorPid": "583c130d-a97a-48c9-9a18-03e94aa93930",
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "url": "https://alaleg.gov/legislation/HB317-2026RS",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -885,9 +933,9 @@
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2026-01-14",
-   "sponsor": "Garrett",
+   "sponsor": "Danny Garrett",
    "sponsorPid": "4aab5f96-d36a-4274-9591-9922a353c10b",
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "url": "https://alaleg.gov/legislation/HB236-2026RS",
    "chamber": "House",
    "classification": [
     "became-law"

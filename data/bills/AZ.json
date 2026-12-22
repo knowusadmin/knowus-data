@@ -2,10 +2,202 @@
  "jurisdiction": "AZ",
  "name": "Arizona",
  "session": "58th Legislature - First Regular Session",
- "generatedAt": "2026-12-19T18:38:13Z",
+ "generatedAt": "2026-12-22T16:58:32Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/az/bills/",
  "bills": [
+  {
+   "id": "AZ-2027-SB1073",
+   "number": "SB 1073",
+   "title": "municipalities; emergency measures; referendum",
+   "status": "Prefiled.",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Wendy Rogers",
+   "sponsorPid": "417c9599-7617-4b6d-ac0a-1d1b2a005f4e",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85891?SessionId=131",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-SB1072",
+   "number": "SB 1072",
+   "title": "appropriation; search and rescue",
+   "status": "Prefiled.",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Wendy Rogers",
+   "sponsorPid": "417c9599-7617-4b6d-ac0a-1d1b2a005f4e",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85890?SessionId=131",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HR2002",
+   "number": "HR 2002",
+   "title": "national blood donor month",
+   "status": "Prefiled.",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Selina Bliss",
+   "sponsorPid": "bdcadc0a-7e86-4e6a-8e27-4896dbb094ce",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85901?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2033",
+   "number": "HB 2033",
+   "title": "special plate; red rock trails",
+   "status": "Prefiled.",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Selina Bliss",
+   "sponsorPid": "bdcadc0a-7e86-4e6a-8e27-4896dbb094ce",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85900?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2032",
+   "number": "HB 2032",
+   "title": "memorial; Don Bolles; fallen journalists",
+   "status": "Prefiled.",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Selina Bliss",
+   "sponsorPid": "bdcadc0a-7e86-4e6a-8e27-4896dbb094ce",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85899?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2031",
+   "number": "HB 2031",
+   "title": "fiduciaries; business sale; notice; consent",
+   "status": "Prefiled.",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Selina Bliss",
+   "sponsorPid": "bdcadc0a-7e86-4e6a-8e27-4896dbb094ce",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85898?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2030",
+   "number": "HB 2030",
+   "title": "foster parent licensure; SIDS training",
+   "status": "Prefiled.",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Selina Bliss",
+   "sponsorPid": "bdcadc0a-7e86-4e6a-8e27-4896dbb094ce",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85897?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2029",
+   "number": "HB 2029",
+   "title": "child welfare investigations; disclosure",
+   "status": "Prefiled.",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Selina Bliss",
+   "sponsorPid": "bdcadc0a-7e86-4e6a-8e27-4896dbb094ce",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85896?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2028",
+   "number": "HB 2028",
+   "title": "DCS; group homes; neglect; investigations",
+   "status": "Prefiled.",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Selina Bliss",
+   "sponsorPid": "bdcadc0a-7e86-4e6a-8e27-4896dbb094ce",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85895?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2027",
+   "number": "HB 2027",
+   "title": "wildfire; aviation capabilities; planning",
+   "status": "Prefiled.",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Selina Bliss",
+   "sponsorPid": "bdcadc0a-7e86-4e6a-8e27-4896dbb094ce",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85894?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2026",
+   "number": "HB 2026",
+   "title": "prescribed fires; voluntary certification program",
+   "status": "Prefiled.",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Selina Bliss",
+   "sponsorPid": "bdcadc0a-7e86-4e6a-8e27-4896dbb094ce",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85893?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2025",
+   "number": "HB 2025",
+   "title": "military education; training; experience",
+   "status": "Prefiled.",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Selina Bliss",
+   "sponsorPid": "bdcadc0a-7e86-4e6a-8e27-4896dbb094ce",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85892?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "AZ-2027-HB2024",
    "number": "HB 2024",
