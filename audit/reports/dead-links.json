@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T01:00:11.278Z",
+ "updated": "2026-12-22T14:35:33.240Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 40,
+ "count": 41,
  "links": [
   {
    "url": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -78,6 +78,13 @@
    "status": 404,
    "route": "#/s/FL/local/12086/p49450",
    "firstSeen": "2026-11-29",
+   "lastSeen": "2026-12-22"
+  },
+  {
+   "url": "https://www.grangeriowa.org/city-hall",
+   "status": 404,
+   "route": "#/s/IA/local/19049/p32160",
+   "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22"
   },
   {

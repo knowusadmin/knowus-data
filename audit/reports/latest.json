@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-22T01:06:11.342Z",
+ "generatedAt": "2026-12-22T14:44:43.721Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/50940202507",
- "pagesChecked": 850,
- "longestShardSeconds": 380,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/51083791200",
+ "pagesChecked": 866,
+ "longestShardSeconds": 411,
  "shardsMissing": [],
  "counts": {
   "high": 2,
   "medium": 3,
-  "low": 47
+  "low": 41
  },
  "coverage": {
-  "contact-box links checked": 234,
-  "source links checked": 5864,
-  "pages with AI text checked": 562,
-  "taps tested": 796,
+  "contact-box links checked": 226,
+  "source links checked": 5966,
+  "pages with AI text checked": 568,
+  "taps tested": 820,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -22,16 +22,16 @@
   "state pages": 18,
   "election views": 8,
   "election sheets": 16,
-  "candidate rows": 18,
-  "candidate profiles": 36,
+  "candidate rows": 22,
+  "candidate profiles": 44,
   "in-app links spot-checked": 240,
   "house members": 120,
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 32,
+  "local officials": 40,
   "cities": 14,
-  "state legislators (from city pages)": 28,
+  "state legislators (from city pages)": 26,
   "sign-in screen checked": 2,
   "constitution pages": 70,
   "declaration": 2,
@@ -43,20 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 144,
-  "last good hourly refresh (hours ago)": 5.7,
-  "bills index age (hours)": 6,
+  "officials data age (hours)": 158,
+  "last good hourly refresh (hours ago)": 5.4,
+  "bills index age (hours)": 5,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28767,
-  "links the app already labels \"Website currently down\"": 816,
-  "outbound links checked": 241,
-  "dead links on the running list": 40,
-  "outbound links OK": 169,
-  "outbound links refused bots (401/403/429, not counted as broken)": 24,
-  "cited sources checked": 218299,
+  "outbound links known": 29735,
+  "links the app already labels \"Website currently down\"": 926,
+  "outbound links checked": 240,
+  "dead links on the running list": 41,
+  "outbound links OK": 183,
+  "outbound links refused bots (401/403/429, not counted as broken)": 14,
+  "cited sources checked": 218300,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 12:59 AM",
+ "appStatusLine": "Live data · checked 2:35 PM",
  "issues": [
   {
    "severity": "high",
@@ -72,7 +72,7 @@
    "type": "Stale data",
    "route": "#/",
    "element": "officials-meta.json checkedAt 2026-12-16T00:31:45.784Z",
-   "error": "The app's \"Updated\" time is 144 hours old (limit 48)",
+   "error": "The app's \"Updated\" time is 158 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
@@ -130,71 +130,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/AL/local/01041/p09016",
-   "element": "http://www.townofbrantley.com/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/DE/local/10001/p81350",
-   "element": "http://wyoming.delaware.gov",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/DE/local/10005/p31560",
-   "element": "https://greenwood.delaware.gov/council-members/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/GA/local/13321/p75188",
-   "element": "http://www.cityofsylvester.com/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/MN/local/27025/p62320",
-   "element": "http://www.stacymn.org/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/PA/local/42019/t01985784",
-   "element": "http://winfieldtownship.net",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/PA/local/42079/p20424",
-   "element": "https://dupontpa.us/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/TN/local/47029",
-   "element": "http://cockecounty.net",
+   "route": "#/s/FL/local/12075/p78925",
+   "element": "http://www.yankeetownfl.govoffice2.com",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -285,6 +222,15 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/FL/local/12086/p49450",
    "element": "https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/IA/local/19049/p32160",
+   "element": "https://www.grangeriowa.org/city-hall",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -609,6 +555,13 @@
    "status": 404,
    "route": "#/s/FL/local/12086/p49450",
    "firstSeen": "2026-11-29",
+   "lastSeen": "2026-12-22"
+  },
+  {
+   "url": "https://www.grangeriowa.org/city-hall",
+   "status": 404,
+   "route": "#/s/IA/local/19049/p32160",
+   "firstSeen": "2026-12-22",
    "lastSeen": "2026-12-22"
   },
   {
