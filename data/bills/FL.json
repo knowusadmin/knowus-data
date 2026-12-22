@@ -2,10 +2,42 @@
  "jurisdiction": "FL",
  "name": "Florida",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-19T14:21:02Z",
+ "generatedAt": "2026-12-22T01:37:29Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/fl/bills/",
  "bills": [
+  {
+   "id": "FL-2027-SB116",
+   "number": "SB 116",
+   "title": "Contracts for Public Works Projects",
+   "status": "Filed",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Grall",
+   "sponsorPid": "9cf042e6-01c0-4f8e-aab5-68508a0fda66",
+   "url": "https://flsenate.gov/Session/Bill/2027/116/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-SB114",
+   "number": "SB 114",
+   "title": "Parental Rights",
+   "status": "Filed",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Grall",
+   "sponsorPid": "9cf042e6-01c0-4f8e-aab5-68508a0fda66",
+   "url": "https://flsenate.gov/Session/Bill/2027/114/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "FL-2027-SB112",
    "number": "SB 112",

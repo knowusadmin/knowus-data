@@ -2,7 +2,7 @@
  "jurisdiction": "IN",
  "name": "Indiana",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-19T14:21:27Z",
+ "generatedAt": "2026-12-22T01:37:55Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/in/bills/",
  "bills": [
@@ -83,6 +83,20 @@
     "reading-1",
     "referral-committee"
    ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB48",
+   "number": "SB 48",
+   "title": "Midwest continental divide commission.",
+   "status": "Authored by Senator Niezgodski",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "David Niezgodski",
+   "sponsorPid": "1fad6d9f-7d2c-4b2e-a74f-26a2ea44f371",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/48",
+   "chamber": "Senate",
+   "classification": [],
    "passed": false
   },
   {
