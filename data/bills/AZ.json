@@ -2,10 +2,42 @@
  "jurisdiction": "AZ",
  "name": "Arizona",
  "session": "58th Legislature - First Regular Session",
- "generatedAt": "2026-12-22T16:58:32Z",
+ "generatedAt": "2026-12-23T17:59:02Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/az/bills/",
  "bills": [
+  {
+   "id": "AZ-2027-SB1018",
+   "number": "SB 1018",
+   "title": "homeowner's associations; address lights",
+   "status": "Prefiled.",
+   "date": "2026-12-22",
+   "introduced": "2026-12-22",
+   "sponsor": "John Kavanagh",
+   "sponsorPid": "b6144266-5383-491f-8c87-df8fd11805ea",
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85820?SessionId=131",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2034",
+   "number": "HB 2034",
+   "title": "driver license; expedited delivery",
+   "status": "Prefiled.",
+   "date": "2026-12-22",
+   "introduced": "2026-12-22",
+   "sponsor": "David Rose",
+   "sponsorPid": null,
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85902?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "AZ-2027-SB1073",
    "number": "SB 1073",
@@ -656,22 +688,6 @@
    "sponsor": "John Kavanagh",
    "sponsorPid": "b6144266-5383-491f-8c87-df8fd11805ea",
    "url": "https://apps.azleg.gov/BillStatus/BillOverview/85821?SessionId=131",
-   "chamber": "Senate",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "AZ-2027-SB1018",
-   "number": "SB 1018",
-   "title": "homeowner's associations; address lights",
-   "status": "Prefiled.",
-   "date": "2026-12-15",
-   "introduced": "2026-12-15",
-   "sponsor": "John Kavanagh",
-   "sponsorPid": "b6144266-5383-491f-8c87-df8fd11805ea",
-   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85820?SessionId=131",
    "chamber": "Senate",
    "classification": [
     "filing"
