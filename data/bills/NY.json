@@ -2,10 +2,26 @@
  "jurisdiction": "NY",
  "name": "New York",
  "session": "2025 Regular Session",
- "generatedAt": "2026-12-21T09:13:12Z",
+ "generatedAt": "2026-12-23T02:36:18Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ny/bills/",
  "bills": [
+  {
+   "id": "NY-2025-A7633",
+   "number": "A 7633",
+   "title": "Relates to electric charging station fee transparency",
+   "status": "TABLED",
+   "date": "2026-12-21",
+   "introduced": "2025-04-02",
+   "sponsor": "Didi Barrett",
+   "sponsorPid": "da883f7a-698b-49d6-8519-11bab87823cf",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A7633?summary=&detail=",
+   "chamber": "House",
+   "classification": [
+    "amendment-deferral"
+   ],
+   "passed": false
+  },
   {
    "id": "NY-2025-S9881",
    "number": "S 9881",

@@ -2,10 +2,350 @@
  "jurisdiction": "NH",
  "name": "New Hampshire",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-19T08:08:22Z",
+ "generatedAt": "2026-12-23T02:35:58Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nh/bills/",
  "bills": [
+  {
+   "id": "NH-2027-SB87",
+   "number": "SB 87",
+   "title": "designating the hoary bat, Lasiurus cinereus, as the state bat.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Executive Departments and Administration; SJ 2",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "David Watters",
+   "sponsorPid": "cf24defe-6df3-49f3-88ca-c6774b144f19",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0752&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB86",
+   "number": "SB 86",
+   "title": "establishing regional climate reports.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Energy and Natural Resources; SJ 2",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "David Watters",
+   "sponsorPid": "cf24defe-6df3-49f3-88ca-c6774b144f19",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0729&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB82",
+   "number": "SB 82",
+   "title": "transferring operational, maintenance, and financial responsibilities of a portion of land in Newington, New Hampshire, to the department of fish and game.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Energy and Natural Resources; SJ 2",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "David Watters",
+   "sponsorPid": "cf24defe-6df3-49f3-88ca-c6774b144f19",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0650&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB81",
+   "number": "SB 81",
+   "title": "relative to military recruiter access in schools.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Education; SJ 2",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Regina Birdsell",
+   "sponsorPid": "461c9024-c8c3-44a5-91d6-015a6587db5f",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0647&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB79",
+   "number": "SB 79",
+   "title": "relative to the processing of cattle, swine, sheep, and goats at facilities not certified by the United States Department of Agriculture.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Commerce; SJ 2",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Howard Pearl",
+   "sponsorPid": "c4122c6a-ed23-492e-b813-59a0fed1ec86",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0642&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB77",
+   "number": "SB 77",
+   "title": "imposing criminal penalties for mechanical licensing violations and enabling electronic appearances and signatures for administrative warrants.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Judiciary; SJ 2",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Howard Pearl",
+   "sponsorPid": "c4122c6a-ed23-492e-b813-59a0fed1ec86",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0627&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB76",
+   "number": "SB 76",
+   "title": "relative to the adoption of amendments to the state building code.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Executive Departments and Administration; SJ 2",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Howard Pearl",
+   "sponsorPid": "c4122c6a-ed23-492e-b813-59a0fed1ec86",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0596&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB75",
+   "number": "SB 75",
+   "title": "establishing a statutory commission to study possible improvements to the university system of New Hampshire.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Education; SJ 2",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Debra Altschiller",
+   "sponsorPid": "925608b2-8d23-4186-85f6-4c50f334374d",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0590&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB66",
+   "number": "SB 66",
+   "title": "increasing the death benefit for law enforcement, emergency medical, and public works employees killed in the line of duty.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Executive Departments and Administration; SJ 2",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Donovan Fenton",
+   "sponsorPid": "8e013e93-3dd2-4530-a42f-d9ba62ea5f04",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0476&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB65",
+   "number": "SB 65",
+   "title": "increasing the minimum wage for tipped employees.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Commerce; SJ 2",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Pat Long",
+   "sponsorPid": "14d0ff58-3340-4344-bb79-c6acd5f8ba6c",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0354&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB145",
+   "number": "HB 145",
+   "title": "establishing a committee to study the growth of assistive technology businesses and adoption of assistive technologies in New Hampshire.",
+   "status": "To Be Introduced 01/06/2027 and referred to Commerce and Consumer Affairs",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Lucius Parshall",
+   "sponsorPid": "4854b313-26e5-49a3-8095-76298f96ced3",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0916&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB138",
+   "number": "HB 138",
+   "title": "establishing a veterans' emergency adaptive equipment fund and making an appropriation therefor.",
+   "status": "To Be Introduced 01/06/2027 and referred to State-Federal Relations and Veterans Affairs",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Michael Moffett",
+   "sponsorPid": "acb20216-f193-42e1-9304-2b1d3572e61d",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0121&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB137",
+   "number": "HB 137",
+   "title": "repealing the education trust fund targeted aid cap.",
+   "status": "To Be Introduced 01/06/2027 and referred to Education Funding",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Erin Kerwin",
+   "sponsorPid": "b30166c7-822f-4680-9aa0-0b62e3caf9bd",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0102&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB135",
+   "number": "HB 135",
+   "title": "relative to the renewal of free-to-pay or paid subscription services and business practices related thereto.",
+   "status": "To Be Introduced 01/06/2027 and referred to Commerce and Consumer Affairs",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Eleana Colby",
+   "sponsorPid": "3b5abb0c-bfa9-4dfb-a84d-a60f7d3f8bc7",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0087&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB133",
+   "number": "HB 133",
+   "title": "prohibiting the use of scented products in public areas of state buildings.",
+   "status": "To Be Introduced 01/06/2027 and referred to Executive Departments and Administration",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Jonah Wheeler",
+   "sponsorPid": "87b1ae9f-d7ad-4fc2-b96c-a03c1926c4b1",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=1197&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB131",
+   "number": "HB 131",
+   "title": "relative to reinstatement of employees who sustain compensable workplace injuries.",
+   "status": "To Be Introduced 01/06/2027 and referred to Labor, Industrial and Rehabilitative Services",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Susan Porcelli",
+   "sponsorPid": "64a835c6-0e89-411f-bc32-331e246b10f0",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0604&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB127",
+   "number": "HB 127",
+   "title": "permitting qualifying patients and designated caregivers to cultivate cannabis for therapeutic use.",
+   "status": "To Be Introduced 01/06/2027 and referred to Health, Human Services and Elderly Affairs",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Wendy Thomas",
+   "sponsorPid": "2375b05c-cf9a-4f1b-a4b0-194fac6d86bf",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0461&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB125",
+   "number": "HB 125",
+   "title": "amending the penalties for the possession and use of psilocybin for persons 18 years of age or older.",
+   "status": "To Be Introduced 01/06/2027 and referred to Criminal Justice and Public Safety",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Tom Mannion",
+   "sponsorPid": "6bf9fba1-96e4-46af-843d-5e006d357acd",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0419&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB123",
+   "number": "HB 123",
+   "title": "relative to directed blood product transfusion.",
+   "status": "To Be Introduced 01/06/2027 and referred to Health, Human Services and Elderly Affairs",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Susan DeRoy",
+   "sponsorPid": "09972c73-4e4f-471a-9888-558053aace85",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0407&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB122",
+   "number": "HB 122",
+   "title": "relative to posting anticipated salary ranges on public job listings for certain companies.",
+   "status": "To Be Introduced 01/06/2027 and referred to Labor, Industrial and Rehabilitative Services",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Valerie McDonnell",
+   "sponsorPid": "8c0d6811-045b-46ca-91c6-86e360249246",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0359&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
   {
    "id": "NH-2027-HR7",
    "number": "HR 7",

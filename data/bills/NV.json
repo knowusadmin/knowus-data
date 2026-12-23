@@ -2,10 +2,27 @@
  "jurisdiction": "NV",
  "name": "Nevada",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-18T06:46:24Z",
+ "generatedAt": "2026-12-23T02:35:52Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nv/bills/",
  "bills": [
+  {
+   "id": "NV-2027-SB107",
+   "number": "SB 107",
+   "title": "Makes an appropriation to the Interim Finance Committee for allocation to the Nevada Health Authority for carrying out a program to award grants for providing education and enrollment assistance related to Nevada Medicaid and the Public Option. (BDR S-698)",
+   "status": "Prefiled. Referred to Committee on Finance. To printer.",
+   "date": "2026-12-17",
+   "introduced": "2026-12-17",
+   "sponsor": "Michelee \"Shelly\" Cruz-Crawford",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bill/13315/Overview",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
   {
    "id": "NV-2027-AB111",
    "number": "AB 111",
@@ -71,6 +88,22 @@
    "classification": [
     "introduction",
     "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDRS1018",
+   "number": "BDR S -1018",
+   "title": "Revises the Windsor Park Environmental Justice Act.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Senate Committee on Revenue and Economic Development",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
    ],
    "passed": false
   },
@@ -171,6 +204,38 @@
    "passed": false
   },
   {
+   "id": "NV-2027-BDR914",
+   "number": "BDR 914",
+   "title": "Revises provisions relating to education.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Jordan",
+   "sponsorPid": "500c178e-cbc0-4486-bf61-4624a069f456",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR909",
+   "number": "BDR 909",
+   "title": "Revises provisions relating to immigration.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Jordan",
+   "sponsorPid": "500c178e-cbc0-4486-bf61-4624a069f456",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
    "id": "NV-2027-BDR908",
    "number": "BDR 908",
    "title": "Revises provisions relating to crimes.",
@@ -243,6 +308,198 @@
    "introduced": "2026-12-10",
    "sponsor": "Titus",
    "sponsorPid": "6aa57859-c195-4a44-9404-b6e2bbe4ac04",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR54913",
+   "number": "BDR 54-913",
+   "title": "Revises provisions relating to health care.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Jordan",
+   "sponsorPid": "500c178e-cbc0-4486-bf61-4624a069f456",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR54836",
+   "number": "BDR 54-836",
+   "title": "Revises provisions relating to security guards.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Lange",
+   "sponsorPid": "05dee0b4-bfea-4473-b253-739895818b0d",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR50987",
+   "number": "BDR 50-987",
+   "title": "Revises provisions relating to animals.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Eady",
+   "sponsorPid": "b0e201c7-f973-4bae-80ce-04aa57966fe6",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR43956",
+   "number": "BDR 43-956",
+   "title": "Revises provisions relating to electronic signatures.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Karris",
+   "sponsorPid": "c1af6bc9-bae5-4174-a2f1-6b4d3c5fc496",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR40904",
+   "number": "BDR 40-904",
+   "title": "Revises provisions relating to services for persons with disabilities.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Ohrenschall",
+   "sponsorPid": "75d6c9b4-d0ee-49bb-aa17-ec20bb33e9eb",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR34986",
+   "number": "BDR 34-986",
+   "title": "Revises provisions relating to education.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Eady",
+   "sponsorPid": "b0e201c7-f973-4bae-80ce-04aa57966fe6",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR34935",
+   "number": "BDR 34-935",
+   "title": "Revises provisions relating to education.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Cruz-Crawford",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR24848",
+   "number": "BDR 24-848",
+   "title": "Revises provisions relating to campaign finance.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Considine",
+   "sponsorPid": "00175071-948a-4814-b66e-b07b2ec7785d",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR20871",
+   "number": "BDR 20-871",
+   "title": "Revises provisions relating to pedestrian infrastructure.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Dávila",
+   "sponsorPid": "ab711af6-6ff7-4965-a7b0-da11fcb883c5",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR16884",
+   "number": "BDR 16-884",
+   "title": "Revises provisions related to criminal procedure.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Scheible",
+   "sponsorPid": "860029b3-070b-4c23-a826-51948c5d995c",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR14912",
+   "number": "BDR 14-912",
+   "title": "Revises provisions relating to providers of health care.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Jordan",
+   "sponsorPid": "500c178e-cbc0-4486-bf61-4624a069f456",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR10907",
+   "number": "BDR 10-907",
+   "title": "Revises provisions relating to criminal law.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Ohrenschall",
+   "sponsorPid": "75d6c9b4-d0ee-49bb-aa17-ec20bb33e9eb",
    "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
    "chamber": null,
    "classification": [

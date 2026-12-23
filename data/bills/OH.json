@@ -2,7 +2,7 @@
  "jurisdiction": "OH",
  "name": "Ohio",
  "session": "136th Legislature (2025-2026)",
- "generatedAt": "2026-12-20T06:37:48Z",
+ "generatedAt": "2026-12-23T02:36:38Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/oh/bills/",
  "bills": [
@@ -23,6 +23,86 @@
    "passed": true
   },
   {
+   "id": "OH-2025-HB503",
+   "number": "HB 503",
+   "title": "Regards voter approval of municipal income tax reciprocity credit",
+   "status": "Effective 3/17/27",
+   "date": "2027-03-17",
+   "introduced": "2025-10-07",
+   "sponsor": "Bill Roemer",
+   "sponsorPid": "4cece9f3-e252-438b-8255-a2150a4ed599",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb503",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OH-2025-SB328",
+   "number": "SB 328",
+   "title": "Regards Education and Workforce Return on Investment Initiative",
+   "status": "Effective 3/16/27",
+   "date": "2027-03-16",
+   "introduced": "2025-11-18",
+   "sponsor": "Kyle Koehler",
+   "sponsorPid": "f2e79c7c-7e3a-496d-8f87-d43b62eb54a5",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb328",
+   "chamber": "Senate",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OH-2025-SB306",
+   "number": "SB 306",
+   "title": "Regards insurance transactions, plans, and policies",
+   "status": "Effective 3/16/27",
+   "date": "2027-03-16",
+   "introduced": "2025-10-28",
+   "sponsor": "George F. Lang",
+   "sponsorPid": "445d3fc7-d9a5-48d8-8869-f023aa274ae7",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb306",
+   "chamber": "Senate",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OH-2025-SB202",
+   "number": "SB 202",
+   "title": "Enact the Chief Steven DiSario Act",
+   "status": "Effective 3/16/27",
+   "date": "2027-03-16",
+   "introduced": "2025-05-14",
+   "sponsor": "Tim Schaffer",
+   "sponsorPid": "01a80305-a667-4dda-9676-1e678bddde12",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb202",
+   "chamber": "Senate",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OH-2025-SB181",
+   "number": "SB 181",
+   "title": "Regards limestone, dolomite mining; increase severance taxes",
+   "status": "Effective 3/16/27",
+   "date": "2027-03-16",
+   "introduced": "2025-04-23",
+   "sponsor": "Shane Wilkin",
+   "sponsorPid": "bb1ae016-cdfe-48aa-8bc5-9e3636e430f3",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb181",
+   "chamber": "Senate",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
    "id": "OH-2025-HB852",
    "number": "HB 852",
    "title": "Require appointed police chief to complete officer basic training",
@@ -32,6 +112,70 @@
    "sponsor": "Kevin D. Miller",
    "sponsorPid": "cefb7a31-f46c-4145-9f38-901be3b70e60",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb852",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OH-2025-HB532",
+   "number": "HB 532",
+   "title": "Regards custody of children who cannot be released to a parent",
+   "status": "Effective 3/16/27",
+   "date": "2027-03-16",
+   "introduced": "2025-10-21",
+   "sponsor": "Kevin D. Miller",
+   "sponsorPid": "cefb7a31-f46c-4145-9f38-901be3b70e60",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb532",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OH-2025-HB486",
+   "number": "HB 486",
+   "title": "Enact the Charlie Kirk American Heritage Act",
+   "status": "Effective 3/16/27",
+   "date": "2027-03-16",
+   "introduced": "2025-09-29",
+   "sponsor": "Gary Click",
+   "sponsorPid": "04e3c98a-4ede-4501-b914-4fa13fbad194",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb486",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OH-2025-HB485",
+   "number": "HB 485",
+   "title": "Enact the Baby Olivia Act",
+   "status": "Effective 3/16/27",
+   "date": "2027-03-16",
+   "introduced": "2025-09-29",
+   "sponsor": "Melanie Miller",
+   "sponsorPid": "fb957ddc-f41c-400d-ae32-47f7e729555b",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb485",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OH-2025-HB478",
+   "number": "HB 478",
+   "title": "Create jury tampering offense; revise court intimidation offenses",
+   "status": "Effective 3/16/27",
+   "date": "2027-03-16",
+   "introduced": "2025-09-29",
+   "sponsor": "David Thomas",
+   "sponsorPid": "170299dd-f2e4-463e-8b8b-ea3b75946120",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb478",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -55,6 +199,22 @@
    "passed": true
   },
   {
+   "id": "OH-2025-HB252",
+   "number": "HB 252",
+   "title": "Modify offenses of burglary, breaking and entering, and trespass",
+   "status": "Effective 3/16/27",
+   "date": "2027-03-16",
+   "introduced": "2025-04-30",
+   "sponsor": "Gary Click",
+   "sponsorPid": "04e3c98a-4ede-4501-b914-4fa13fbad194",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb252",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
    "id": "OH-2025-HB249",
    "number": "HB 249",
    "title": "Enact the Indecent Exposure Modernization Act",
@@ -64,6 +224,22 @@
    "sponsor": "Angela N. King",
    "sponsorPid": "4ed8184a-01ff-4bdc-a06c-cbf8b4c73fd6",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb249",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OH-2025-HB162",
+   "number": "HB 162",
+   "title": "Enact the My Child-My Chart Act",
+   "status": "Effective 3/16/27",
+   "date": "2027-03-16",
+   "introduced": "2025-03-12",
+   "sponsor": "Gary Click",
+   "sponsorPid": "04e3c98a-4ede-4501-b914-4fa13fbad194",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb162",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -81,6 +257,22 @@
    "sponsorPid": "7948afad-ec3c-4e4c-a073-305fb8cd1b21",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb125",
    "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OH-2025-SB365",
+   "number": "SB 365",
+   "title": "Designate Trooper Nicholas P. Cayton Memorial Highway",
+   "status": "Effective 3/12/27",
+   "date": "2027-03-12",
+   "introduced": "2026-02-17",
+   "sponsor": "Al Cutrona",
+   "sponsorPid": "6a1fc3b1-ebfd-47b7-adec-ddcd84d137c9",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb365",
+   "chamber": "Senate",
    "classification": [
     "became-law"
    ],
@@ -144,6 +336,22 @@
    "sponsor": "Adam Mathews",
    "sponsorPid": "b04e2962-e7c6-46b8-9a99-d7a6d3a32717",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb324",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "OH-2025-HB168",
+   "number": "HB 168",
+   "title": "Regards motivation or purpose to commit criminal child enticement",
+   "status": "Effective 3/12/27",
+   "date": "2027-03-12",
+   "introduced": "2025-03-12",
+   "sponsor": "Josh Williams",
+   "sponsorPid": "1e52d1da-3e5c-442e-a460-d63b62709edf",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb168",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -385,22 +593,6 @@
    "passed": false
   },
   {
-   "id": "OH-2025-HB503",
-   "number": "HB 503",
-   "title": "Regards voter approval of municipal income tax reciprocity credit",
-   "status": "Signed By The Governor",
-   "date": "2026-12-16",
-   "introduced": "2025-10-07",
-   "sponsor": "Bill Roemer",
-   "sponsorPid": "4cece9f3-e252-438b-8255-a2150a4ed599",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb503",
-   "chamber": "House",
-   "classification": [
-    "became-law"
-   ],
-   "passed": true
-  },
-  {
    "id": "OH-2025-HB428",
    "number": "HB 428",
    "title": "Remove residency requirements for certain city director positions",
@@ -523,54 +715,6 @@
    "passed": false
   },
   {
-   "id": "OH-2025-SB181",
-   "number": "SB 181",
-   "title": "Regards limestone, dolomite mining; increase severance taxes",
-   "status": "Sent To The Governor",
-   "date": "2026-12-03",
-   "introduced": "2025-04-23",
-   "sponsor": "Shane Wilkin",
-   "sponsorPid": "bb1ae016-cdfe-48aa-8bc5-9e3636e430f3",
-   "url": "https://www.legislature.ohio.gov/legislation/136/sb181",
-   "chamber": "Senate",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-HB486",
-   "number": "HB 486",
-   "title": "Enact the Charlie Kirk American Heritage Act",
-   "status": "Sent To The Governor",
-   "date": "2026-12-03",
-   "introduced": "2025-09-29",
-   "sponsor": "Gary Click",
-   "sponsorPid": "04e3c98a-4ede-4501-b914-4fa13fbad194",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb486",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-HB485",
-   "number": "HB 485",
-   "title": "Enact the Baby Olivia Act",
-   "status": "Sent To The Governor",
-   "date": "2026-12-03",
-   "introduced": "2025-09-29",
-   "sponsor": "Melanie Miller",
-   "sponsorPid": "fb957ddc-f41c-400d-ae32-47f7e729555b",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb485",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
    "id": "OH-2025-HB260",
    "number": "HB 260",
    "title": "Regards courts and court procedures",
@@ -644,52 +788,6 @@
    "url": "https://www.legislature.ohio.gov/legislation/136/sb366",
    "chamber": "Senate",
    "classification": [],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-SB328",
-   "number": "SB 328",
-   "title": "Regards Education and Workforce Return on Investment Initiative",
-   "status": "Reported - Substitute",
-   "date": "2026-12-02",
-   "introduced": "2025-11-18",
-   "sponsor": "Kyle Koehler",
-   "sponsorPid": "f2e79c7c-7e3a-496d-8f87-d43b62eb54a5",
-   "url": "https://www.legislature.ohio.gov/legislation/136/sb328",
-   "chamber": "Senate",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-SB306",
-   "number": "SB 306",
-   "title": "Regards insurance transactions, plans, and policies",
-   "status": "Passed",
-   "date": "2026-12-02",
-   "introduced": "2025-10-28",
-   "sponsor": "George F. Lang",
-   "sponsorPid": "445d3fc7-d9a5-48d8-8869-f023aa274ae7",
-   "url": "https://www.legislature.ohio.gov/legislation/136/sb306",
-   "chamber": "Senate",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-SB202",
-   "number": "SB 202",
-   "title": "Enact the Chief Steven DiSario Act",
-   "status": "Passed",
-   "date": "2026-12-02",
-   "introduced": "2025-05-14",
-   "sponsor": "Tim Schaffer",
-   "sponsorPid": "01a80305-a667-4dda-9676-1e678bddde12",
-   "url": "https://www.legislature.ohio.gov/legislation/136/sb202",
-   "chamber": "Senate",
-   "classification": [
-    "passage"
-   ],
    "passed": false
   },
   {
@@ -1013,38 +1111,6 @@
    "passed": false
   },
   {
-   "id": "OH-2025-HB532",
-   "number": "HB 532",
-   "title": "Regards custody of children who cannot be released to a parent",
-   "status": "Passed",
-   "date": "2026-12-02",
-   "introduced": "2025-10-21",
-   "sponsor": "Kevin D. Miller",
-   "sponsorPid": "cefb7a31-f46c-4145-9f38-901be3b70e60",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb532",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-HB478",
-   "number": "HB 478",
-   "title": "Create jury tampering offense; revise court intimidation offenses",
-   "status": "Passed",
-   "date": "2026-12-02",
-   "introduced": "2025-09-29",
-   "sponsor": "David Thomas",
-   "sponsorPid": "170299dd-f2e4-463e-8b8b-ea3b75946120",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb478",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
    "id": "OH-2025-HB463",
    "number": "HB 463",
    "title": "Revise driver education requirements",
@@ -1107,22 +1173,6 @@
    "passed": false
   },
   {
-   "id": "OH-2025-HB252",
-   "number": "HB 252",
-   "title": "Modify offenses of burglary, breaking and entering, and trespass",
-   "status": "Concurred in Senate amendments",
-   "date": "2026-12-02",
-   "introduced": "2025-04-30",
-   "sponsor": "Gary Click",
-   "sponsorPid": "04e3c98a-4ede-4501-b914-4fa13fbad194",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb252",
-   "chamber": "House",
-   "classification": [
-    "amendment-passage"
-   ],
-   "passed": false
-  },
-  {
    "id": "OH-2025-HB180",
    "number": "HB 180",
    "title": "Bar adverse employment action against precinct election officials",
@@ -1132,22 +1182,6 @@
    "sponsor": "Roy Klopfenstein",
    "sponsorPid": "73e72147-0d40-4478-bbf6-3419f0e00b46",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb180",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-HB162",
-   "number": "HB 162",
-   "title": "Enact the My Child-My Chart Act",
-   "status": "Passed",
-   "date": "2026-12-02",
-   "introduced": "2025-03-12",
-   "sponsor": "Gary Click",
-   "sponsorPid": "04e3c98a-4ede-4501-b914-4fa13fbad194",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb162",
    "chamber": "House",
    "classification": [
     "passage"
@@ -1219,22 +1253,6 @@
    "passed": false
   },
   {
-   "id": "OH-2025-SB365",
-   "number": "SB 365",
-   "title": "Designate Trooper Nicholas P. Cayton Memorial Highway",
-   "status": "Sent To The Governor",
-   "date": "2026-12-01",
-   "introduced": "2026-02-17",
-   "sponsor": "Al Cutrona",
-   "sponsorPid": "6a1fc3b1-ebfd-47b7-adec-ddcd84d137c9",
-   "url": "https://www.legislature.ohio.gov/legislation/136/sb365",
-   "chamber": "Senate",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
    "id": "OH-2025-HCR19",
    "number": "HCR 19",
    "title": "Urge congressional delegation to uphold federalism re: elections",
@@ -1274,22 +1292,6 @@
    "url": "https://www.legislature.ohio.gov/legislation/136/hb496",
    "chamber": "House",
    "classification": [],
-   "passed": false
-  },
-  {
-   "id": "OH-2025-HB168",
-   "number": "HB 168",
-   "title": "Regards motivation or purpose to commit criminal child enticement",
-   "status": "Sent To The Governor",
-   "date": "2026-12-01",
-   "introduced": "2025-03-12",
-   "sponsor": "Josh Williams",
-   "sponsorPid": "1e52d1da-3e5c-442e-a460-d63b62709edf",
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb168",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
    "passed": false
   },
   {

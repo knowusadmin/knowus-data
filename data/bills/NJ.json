@@ -2,7 +2,7 @@
  "jurisdiction": "NJ",
  "name": "New Jersey",
  "session": "2026-2027 Regular Session",
- "generatedAt": "2026-12-19T08:08:28Z",
+ "generatedAt": "2026-12-23T02:36:05Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nj/bills/",
  "bills": [
@@ -21,6 +21,20 @@
     "executive-signature"
    ],
    "passed": true
+  },
+  {
+   "id": "NJ-2026-S740",
+   "number": "S 740",
+   "title": "Expands responsibilities of Child Advocacy Center-Multidisciplinary Team Advisory Board and establishes Problematic Sexual Behavior Program.",
+   "status": "Substituted by A2232 (3R)",
+   "date": "2026-12-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Burzichelli, John J.",
+   "sponsorPid": "1b726d76-851a-487b-a6e6-42ee4fa5c050",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S740",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
   },
   {
    "id": "NJ-2026-S533",
@@ -48,6 +62,34 @@
    "sponsor": "McKnight, Angela V.",
    "sponsorPid": "d8c826c4-95c7-465b-8448-1f05495bfc45",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5082",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5066",
+   "number": "S 5066",
+   "title": "Establishes certain mentoring programs for small businesses and disabled veterans' businesses within NJTA and NJT.",
+   "status": "Substituted by A5866 (1R)",
+   "date": "2026-12-17",
+   "introduced": "2026-12-07",
+   "sponsor": "Turner, Shirley K.",
+   "sponsorPid": "26eb8b3c-59a5-49ca-841c-13a569444994",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5066",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5045",
+   "number": "S 5045",
+   "title": "Modifies laws on data brokers and disclosure of personal information.*",
+   "status": "Substituted by A5828 (ACS)",
+   "date": "2026-12-17",
+   "introduced": "2026-12-03",
+   "sponsor": "McKeon, John F.",
+   "sponsorPid": "1fec06e0-00df-4d84-8c9a-18e80a6f29e2",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5045",
    "chamber": "Senate",
    "classification": [],
    "passed": false
@@ -113,6 +155,20 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S4717",
+   "number": "S 4717",
+   "title": "Establishes additional procedures for financial oversight and reporting to ensure fiscal stability of school districts.",
+   "status": "Substituted by A5206 (4R)",
+   "date": "2026-12-17",
+   "introduced": "2026-10-05",
+   "sponsor": "Gopal, Vin",
+   "sponsorPid": "76afbcca-bed8-4e2e-bc3a-0fd6d53158a5",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4717",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S4467",
    "number": "S 4467",
    "title": "Prohibits harassment or bullying of nonpublic school students and requires nonpublic schools to adopt anti-harassment and bullying policy.*",
@@ -126,6 +182,20 @@
    "classification": [
     "amendment-passage"
    ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S4443",
+   "number": "S 4443",
+   "title": "Clarifies overtime compensation requirements for certain public employees engaged in law enforcement and fire protection activities.",
+   "status": "Substituted by A5276 (2R)",
+   "date": "2026-12-17",
+   "introduced": "2026-06-11",
+   "sponsor": "Stack, Brian P.",
+   "sponsorPid": "6f616307-dafe-44ca-a6b3-5f9516d21f89",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4443",
+   "chamber": "Senate",
+   "classification": [],
    "passed": false
   },
   {
@@ -171,6 +241,22 @@
    "chamber": "Senate",
    "classification": [
     "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S3234",
+   "number": "S 3234",
+   "title": "Requires maintenance of certain roadways surrounding State capitol complex.*",
+   "status": "Received in the Assembly, Referred to Assembly Transportation and Independent Authorities Committee",
+   "date": "2026-12-17",
+   "introduced": "2026-02-02",
+   "sponsor": "Turner, Shirley K.",
+   "sponsorPid": "26eb8b3c-59a5-49ca-841c-13a569444994",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S3234",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
    ],
    "passed": false
   },
@@ -334,6 +420,22 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-A5740",
+   "number": "A 5740",
+   "title": "Increases amount of certain grant funds available to local governments and non-profit organizations for recreation and conservation purposes.",
+   "status": "Passed by the Assembly (74-0-1)",
+   "date": "2026-12-17",
+   "introduced": "2026-11-16",
+   "sponsor": "Collazos-Gill, Alixon",
+   "sponsorPid": "b5f9d8c9-0f98-4d89-8a5f-82152f41687d",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5740",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-A5733",
    "number": "A 5733",
    "title": "Requires Office of Eviction Prevention to publish eviction-related data.",
@@ -366,6 +468,22 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-A5658",
+   "number": "A 5658",
+   "title": "\"Feed to Succeed Act\"; requires public schools and certain private schools to serve free school breakfasts.*",
+   "status": "Passed by the Assembly (66-3-6)",
+   "date": "2026-12-17",
+   "introduced": "2026-10-19",
+   "sponsor": "Coughlin, Craig J.",
+   "sponsorPid": "9d1ae08a-66b3-4d68-bafe-956d4eaeb57f",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5658",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-A5641",
    "number": "A 5641",
    "title": "Concerns deployment of State and federal military or law enforcement officers at polling places in NJ.*",
@@ -377,6 +495,22 @@
    "url": "https://www.njleg.state.nj.us/bill-search/2026/A5641",
    "chamber": "House",
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5607",
+   "number": "A 5607",
+   "title": "Establishes content and data privacy requirements for chatbot providers.",
+   "status": "Passed by the Assembly (55-18-2)",
+   "date": "2026-12-17",
+   "introduced": "2026-10-05",
+   "sponsor": "Miller, Cody D.",
+   "sponsorPid": "fab6547d-4f37-4c02-a738-dc4fb0b707e7",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5607",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
    "passed": false
   },
   {
@@ -442,6 +576,22 @@
     "amendment-passage"
    ],
    "passed": false
+  },
+  {
+   "id": "NJ-2026-A5276",
+   "number": "A 5276",
+   "title": "Clarifies overtime compensation requirements for certain public employees engaged in law enforcement and fire protection activities.",
+   "status": "Approved P.L.2026, c.115.",
+   "date": "2026-12-17",
+   "introduced": "2026-06-15",
+   "sponsor": "Tully, Chris",
+   "sponsorPid": "934c3022-709b-4768-b2df-635d25579128",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5276",
+   "chamber": "House",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
   },
   {
    "id": "NJ-2026-A5254",
@@ -524,6 +674,54 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-A4732",
+   "number": "A 4732",
+   "title": "Requires artificial intelligence companion operators to provide notifications that users are not communicating with human and prohibits children's toys that include artificial intelligence companions.*",
+   "status": "Passed by the Assembly (69-1-5)",
+   "date": "2026-12-17",
+   "introduced": "2026-03-10",
+   "sponsor": "Sweeney, Marisa",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4732",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A4730",
+   "number": "A 4730",
+   "title": "Requires person or entity to notify certain consumers when communicating with generative artificial intelligence to engage in trade or commerce.",
+   "status": "Passed by the Assembly (67-4-2)",
+   "date": "2026-12-17",
+   "introduced": "2026-03-10",
+   "sponsor": "Tully, Chris",
+   "sponsorPid": "934c3022-709b-4768-b2df-635d25579128",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4730",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A4532",
+   "number": "A 4532",
+   "title": "Prohibits sharing automated license plate recognition information with out-of-State law enforcement agency for purposes of criminal investigation involving certain reproductive health care services.*",
+   "status": "Passed by the Assembly (53-21-0)",
+   "date": "2026-12-17",
+   "introduced": "2026-03-09",
+   "sponsor": "Drulis, Mitchelle",
+   "sponsorPid": "97251dd4-e275-4347-a757-a05366fa5013",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4532",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-A3549",
    "number": "A 3549",
    "title": "Concerns eligibility for unemployment benefits.",
@@ -535,6 +733,22 @@
    "url": "https://www.njleg.state.nj.us/bill-search/2026/A3549",
    "chamber": "House",
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A3407",
+   "number": "A 3407",
+   "title": "Prohibits institutions of higher education from requiring students who have children to purchase meal plans, live in on-campus housing, or pay gym fees.",
+   "status": "Passed by the Assembly (70-0-5)",
+   "date": "2026-12-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Simmons, Heather",
+   "sponsorPid": "5d619c98-5127-433c-99c6-adb888ab407b",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3407",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
    "passed": false
   },
   {
@@ -629,6 +843,20 @@
    "classification": [
     "amendment-passage"
    ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A1511",
+   "number": "A 1511",
+   "title": "Clarifies choice of independent contractor status for certain licensed or regulated professionals.",
+   "status": "Substituted by S2782 (3R)",
+   "date": "2026-12-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Freiman, Roy",
+   "sponsorPid": "77b80e3f-bfdd-4c81-b92e-866c17abd398",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A1511",
+   "chamber": "House",
+   "classification": [],
    "passed": false
   },
   {
@@ -810,23 +1038,6 @@
    "sponsor": "McKnight, Angela V.",
    "sponsorPid": "d8c826c4-95c7-465b-8448-1f05495bfc45",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S5046",
-   "chamber": "Senate",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-S5045",
-   "number": "S 5045",
-   "title": "Revises law on data brokers and disclosure of personal information.",
-   "status": "Introduced in the Senate, Referred to Senate Commerce Committee",
-   "date": "2026-12-03",
-   "introduced": "2026-12-03",
-   "sponsor": "McKeon, John F.",
-   "sponsorPid": "1fec06e0-00df-4d84-8c9a-18e80a6f29e2",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5045",
    "chamber": "Senate",
    "classification": [
     "introduction",
@@ -4735,229 +4946,6 @@
    "classification": [
     "introduction",
     "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5716",
-   "number": "A 5716",
-   "title": "Requires DOT to study and report on pedestrian safety on South Lakeshore Drive in Township of Pemberton.",
-   "status": "Introduced, Referred to Assembly Transportation and Independent Authorities Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Angelozzi, Anthony",
-   "sponsorPid": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5716",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5715",
-   "number": "A 5715",
-   "title": "Requires DVA to conduct study of Statewide Veterans Diversion Program.",
-   "status": "Introduced, Referred to Assembly Military and Veterans' Affairs Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Angelozzi, Anthony",
-   "sponsorPid": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5715",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5714",
-   "number": "A 5714",
-   "title": "Authorizes licensed third-party permit professionals to issue certain permits at discretion of DOT.",
-   "status": "Introduced, Referred to Assembly Transportation and Independent Authorities Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Spearman, William W.",
-   "sponsorPid": "3d5d3c07-70ed-481a-91ba-a19fce581561",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5714",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5713",
-   "number": "A 5713",
-   "title": "Permits establishment of hookah lounges under certain conditions; establishes municipal application deadlines.",
-   "status": "Introduced, Referred to Assembly Oversight, Reform and Federal Relations Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Stewart, Kenyatta",
-   "sponsorPid": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5713",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5166",
-   "number": "A 5166",
-   "title": "Prohibits municipalities from requiring certain plan approval related to addition of up to five van accessible parking spaces to existing parking facilities.",
-   "status": "Assembly Floor Amendment Passed (Quijano) (Voice)",
-   "date": "2026-10-29",
-   "introduced": "2026-06-01",
-   "sponsor": "Karabinchak, Robert J.",
-   "sponsorPid": "d6732f77-1c72-4ee6-8d52-5c9b79987976",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5166",
-   "chamber": "House",
-   "classification": [
-    "amendment-passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5040",
-   "number": "A 5040",
-   "title": "Establishes Hope Card Program to provide victims of domestic violence with restraining order quick reference wallet card; makes appropriation.",
-   "status": "Passed by the Assembly (79-0-0)",
-   "date": "2026-10-29",
-   "introduced": "2026-05-11",
-   "sponsor": "Brennan, Katie",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5040",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A4796",
-   "number": "A 4796",
-   "title": "Expands criminal and civil penalties for human trafficking, and expands human trafficking training requirements for law enforcement.*",
-   "status": "Substituted by S3946 (3R)",
-   "date": "2026-10-29",
-   "introduced": "2026-03-23",
-   "sponsor": "Reynolds-Jackson, Verlina",
-   "sponsorPid": "b432ec8c-f914-47dc-addd-740dfc95daaf",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4796",
-   "chamber": "House",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A4740",
-   "number": "A 4740",
-   "title": "\"Safe Commercial Routes Act - Commercial Driver Human Trafficking Awareness Training\"; requires applicants for commercial driver licenses and drivers renewing commercial driver licenses to complete human trafficking awareness training.",
-   "status": "Passed by the Assembly (79-0-0)",
-   "date": "2026-10-29",
-   "introduced": "2026-03-16",
-   "sponsor": "Calabrese, Clinton",
-   "sponsorPid": "5475b510-25ec-4354-abb5-f1f03c3ea2c3",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4740",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A3424",
-   "number": "A 3424",
-   "title": "Grants priority course registration to certain student parents attending institutions of higher education.",
-   "status": "Assembly Floor Amendment Passed (Quijano) (Voice)",
-   "date": "2026-10-29",
-   "introduced": "2026-01-13",
-   "sponsor": "Simmons, Heather",
-   "sponsorPid": "5d619c98-5127-433c-99c6-adb888ab407b",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3424",
-   "chamber": "House",
-   "classification": [
-    "amendment-passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A3407",
-   "number": "A 3407",
-   "title": "Prohibits institutions of higher education from requiring students who have children to purchase meal plans, live in on-campus housing, or pay gym fees.",
-   "status": "Assembly Floor Amendment Passed (Quijano) (Voice)",
-   "date": "2026-10-29",
-   "introduced": "2026-01-13",
-   "sponsor": "Simmons, Heather",
-   "sponsorPid": "5d619c98-5127-433c-99c6-adb888ab407b",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3407",
-   "chamber": "House",
-   "classification": [
-    "amendment-passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A3121",
-   "number": "A 3121",
-   "title": "Requires notification of rent leveling controls at time of closing of real estate transaction.",
-   "status": "Assembly Floor Amendment Passed (Quijano) (Voice)",
-   "date": "2026-10-29",
-   "introduced": "2026-01-13",
-   "sponsor": "Swain, Lisa",
-   "sponsorPid": "28b4c7d2-d1c3-4735-b321-0f348ec27299",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3121",
-   "chamber": "House",
-   "classification": [
-    "amendment-passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A2772",
-   "number": "A 2772",
-   "title": "Requires Division of Child Protection and Permanency to develop suicide screening and crisis response training for caseworkers.",
-   "status": "Passed by the Assembly (78-0-0)",
-   "date": "2026-10-29",
-   "introduced": "2026-01-13",
-   "sponsor": "Katz, Andrea",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A2772",
-   "chamber": "House",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A2762",
-   "number": "A 2762",
-   "title": "Directs Department of Agriculture to advertise and promote New Jersey liquors, beers, and wines.*",
-   "status": "Assembly Floor Amendment Passed (Quijano) (Voice)",
-   "date": "2026-10-29",
-   "introduced": "2026-01-13",
-   "sponsor": "Katz, Andrea",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A2762",
-   "chamber": "House",
-   "classification": [
-    "amendment-passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A2210",
-   "number": "A 2210",
-   "title": "Requires homemaker-home health aide and nursing assistant certification examinations to be translated into multiple languages.",
-   "status": "Passed by the Assembly (62-16-0)",
-   "date": "2026-10-29",
-   "introduced": "2026-01-13",
-   "sponsor": "Speight, Shanique",
-   "sponsorPid": "304c7552-b833-4b9c-b125-39030b8376ff",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A2210",
-   "chamber": "House",
-   "classification": [
-    "passage"
    ],
    "passed": false
   }
