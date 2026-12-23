@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-23T14:39:59.373Z",
+ "generatedAt": "2026-12-23T23:36:22.164Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/51353959642",
- "pagesChecked": 860,
- "longestShardSeconds": 395,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/51463742011",
+ "pagesChecked": 832,
+ "longestShardSeconds": 391,
  "shardsMissing": [],
  "counts": {
-  "high": 2,
+  "high": 1,
   "medium": 3,
-  "low": 44
+  "low": 42
  },
  "coverage": {
-  "contact-box links checked": 258,
-  "source links checked": 5740,
-  "pages with AI text checked": 560,
-  "taps tested": 796,
+  "contact-box links checked": 176,
+  "source links checked": 5674,
+  "pages with AI text checked": 552,
+  "taps tested": 772,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -23,13 +23,13 @@
   "election views": 8,
   "election sheets": 16,
   "candidate rows": 22,
-  "candidate profiles": 44,
+  "candidate profiles": 42,
   "in-app links spot-checked": 240,
   "house members": 120,
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 30,
+  "local officials": 22,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -43,20 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 16,
-  "last good hourly refresh (hours ago)": 3.8,
-  "bills index age (hours)": 4,
+  "officials data age (hours)": 25,
+  "last good hourly refresh (hours ago)": 0.2,
+  "bills index age (hours)": 0,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 29224,
-  "links the app already labels \"Website currently down\"": 738,
-  "outbound links checked": 241,
+  "outbound links known": 29527,
+  "links the app already labels \"Website currently down\"": 737,
+  "outbound links checked": 242,
   "dead links on the running list": 42,
-  "outbound links OK": 178,
-  "outbound links refused bots (401/403/429, not counted as broken)": 18,
+  "outbound links OK": 179,
+  "outbound links refused bots (401/403/429, not counted as broken)": 20,
   "cited sources checked": 218299,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 2:18 PM",
+ "appStatusLine": "Live data · checked 11:29 PM",
  "issues": [
   {
    "severity": "high",
@@ -66,17 +66,6 @@
    "error": "1 citation(s) of jktforak.com, which data/sources-policy.json does not allow",
    "viewports": [],
    "screenshot": null
-  },
-  {
-   "severity": "high",
-   "type": "Dead tap",
-   "route": "#/candidate/gov_az_unofficial-in",
-   "element": "a \"Source ↗\"",
-   "error": "Link is covered by another element: p.small \"Vote count: Arizona Secretary of State (official results portal on app.enhancedvoting.com)\"",
-   "viewports": [
-    360
-   ],
-   "screenshot": "screenshots/A-360-001-covered.jpg"
   },
   {
    "severity": "medium",
@@ -132,17 +121,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/AR/local/05083/p07720",
-   "element": "https://www.cityofbooneville.com/mayor",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/WI/local/55117/p00450",
-   "element": "http://www.adellwi.govoffice2.com",
+   "route": "#/s/VA/local/51059/p29008",
+   "element": "https://home.army.mil/belvoir/index.php",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -232,7 +212,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/CO/local/08081/p20495",
-   "element": "https://townofdinosaur.colorado.gov/",
+   "element": "https://townofdinosaur.colorado.gov/divisions/town-council",
    "error": "HTTP 502",
    "viewports": [],
    "screenshot": null
@@ -241,7 +221,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/CO/local/08081/p20495",
-   "element": "https://townofdinosaur.colorado.gov/divisions/town-council",
+   "element": "https://townofdinosaur.colorado.gov/",
    "error": "HTTP 502",
    "viewports": [],
    "screenshot": null
@@ -367,7 +347,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/NY/local/36119/p55530",
-   "element": "https://www.villageofossiningny.gov/environmental-advisory-council",
+   "element": "https://www.villageofossiningny.gov/board-trustees/pages/mayor-rika-levin",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -376,7 +356,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/NY/local/36119/p55530",
-   "element": "https://www.villageofossiningny.gov/board-trustees/pages/mayor-rika-levin",
+   "element": "https://www.villageofossiningny.gov/environmental-advisory-council",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -396,15 +376,6 @@
    "route": "#/s/OH/local/39107/p69540",
    "element": "http://www.vil.saint-henry.oh.us",
    "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/PA/local/42017/t01754688",
-   "element": "http://www.northamptontownship.com",
-   "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
   },
@@ -475,7 +446,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/WA/local/53033/p45005",
-   "element": "https://www.mercerisland.gov/citycouncil",
+   "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -484,7 +455,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/WA/local/53033/p45005",
-   "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
+   "element": "https://www.mercerisland.gov/citycouncil",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -580,17 +551,17 @@
    "lastSeen": "2026-12-23"
   },
   {
-   "url": "https://townofdinosaur.colorado.gov/",
-   "status": 502,
-   "route": "#/s/CO/local/08081/p20495",
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23"
-  },
-  {
    "url": "https://townofdinosaur.colorado.gov/divisions/town-council",
    "status": 502,
    "route": "#/s/CO/local/08081/p20495",
    "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-23"
+  },
+  {
+   "url": "https://townofdinosaur.colorado.gov/",
+   "status": 502,
+   "route": "#/s/CO/local/08081/p20495",
+   "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-23"
   },
   {
@@ -699,17 +670,17 @@
    "lastSeen": "2026-12-23"
   },
   {
-   "url": "https://www.villageofossiningny.gov/environmental-advisory-council",
-   "status": 404,
-   "route": "#/s/NY/local/36119/p55530",
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-23"
-  },
-  {
    "url": "https://www.villageofossiningny.gov/board-trustees/pages/mayor-rika-levin",
    "status": 404,
    "route": "#/s/NY/local/36119/p55530",
    "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-23"
+  },
+  {
+   "url": "https://www.villageofossiningny.gov/environmental-advisory-council",
+   "status": 404,
+   "route": "#/s/NY/local/36119/p55530",
+   "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-23"
   },
   {
@@ -776,17 +747,17 @@
    "lastSeen": "2026-12-23"
   },
   {
-   "url": "https://www.mercerisland.gov/citycouncil",
-   "status": 404,
-   "route": "#/s/WA/local/53033/p45005",
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-23"
-  },
-  {
    "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-23"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-23"
   },
   {

@@ -1,22 +1,16 @@
-# KnowUS site audit — 2026-12-23 14:39 UTC
+# KnowUS site audit — 2026-12-23 23:36 UTC
 
-**2 high · 3 medium · 44 low** — 860 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/51353959642) (screenshots are in the run's artifacts)
+**1 high · 3 medium · 42 low** — 832 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/51463742011) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
-## High (2)
+## High (1)
 
 ### Banned source cited — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `data/candidates/photos.json` | jktforak.com | 1 citation(s) of jktforak.com, which data/sources-policy.json does not allow | — |  |
-
-### Dead tap — 1
-
-| Route | Element | Problem | Width | Screenshot |
-|---|---|---|---|---|
-| `#/candidate/gov_az_unofficial-in` | a "Source ↗" | Link is covered by another element: p.small "Vote count: Arizona Secretary of State (official results portal on app.enhancedvoting.com)" | 360 | `screenshots/A-360-001-covered.jpg` |
 
 ## Medium (3)
 
@@ -28,7 +22,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/MD/local/24031` | https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 | HTTP 404 | — |  |
 | `#/s/MO/local/29189/p64478` | https://www.cityofstjohn.org/government/city-council/ | HTTP 404 | — |  |
 
-## Low (44)
+## Low (42)
 
 ### Console error — 1
 
@@ -42,14 +36,13 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
 
-### Source link unreachable — 2
+### Source link unreachable — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/AR/local/05083/p07720` | https://www.cityofbooneville.com/mayor | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/WI/local/55117/p00450` | http://www.adellwi.govoffice2.com | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/VA/local/51059/p29008` | https://home.army.mil/belvoir/index.php | No answer within 20 s (may block automated checks) | — |  |
 
-### Website down (app shows "Website currently down") — 40
+### Website down (app shows "Website currently down") — 39
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
@@ -62,8 +55,8 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/AL/local/01087/p77304` | https://www.tuskegeealabama.gov/1194/MayorCouncil | HTTP 404 | — |  |
 | `#/s/AR/local/05131/p03640` | https://www.barlingar.gov/board-directors | HTTP 404 | — |  |
 | `#/s/CO/local/08005/p24785` | https://www.englewoodco.gov/government/city-council | HTTP 404 | — |  |
-| `#/s/CO/local/08081/p20495` | https://townofdinosaur.colorado.gov/ | HTTP 502 | — |  |
 | `#/s/CO/local/08081/p20495` | https://townofdinosaur.colorado.gov/divisions/town-council | HTTP 502 | — |  |
+| `#/s/CO/local/08081/p20495` | https://townofdinosaur.colorado.gov/ | HTTP 502 | — |  |
 | `#/s/FL/local/12086/p49450` | https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials | HTTP 404 | — |  |
 | `#/s/IA/local/19049/p32160` | https://www.grangeriowa.org/city-hall | HTTP 404 | — |  |
 | `#/s/IA/local/19049/p62355` | https://www.perryia.org/mayor--council.html | HTTP 404 | — |  |
@@ -77,9 +70,9 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/NJ/local/34027/t02749080` | https://www.mountolivetwpnj.org/township-council | HTTP 404 | — |  |
 | `#/s/NY/local/36101/t10160653` | https://www.townofrathbone.com/officials/ | HTTP 404 | — |  |
 | `#/s/NY/local/36103/p02044` | https://www.amityville.gov/m/newsflash/home/detail/323 | HTTP 404 | — |  |
-| `#/s/NY/local/36119/p55530` | https://www.villageofossiningny.gov/environmental-advisory-council | HTTP 404 | — |  |
+| `#/s/NY/local/36119/p55530` | https://www.villageofossiningny.gov/board-trustees/pages/mayor-rika-levin | HTTP 404 | — |  |
 
-…and 15 more (all in `latest.json`).
+…and 14 more (all in `latest.json`).
 
 ## Dead source links on the running list (42)
 
@@ -95,8 +88,8 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/AR/local/05131/p03640` → https://www.barlingar.gov/board-directors (HTTP 404, since 2026-12-21)
 - `#/s/CA/local/06059/p69000` → https://santa-ana.gov/valerie-amezcua/ (HTTP 404, since 2026-12-23)
 - `#/s/CO/local/08005/p24785` → https://www.englewoodco.gov/government/city-council (HTTP 404, since 2026-12-02)
-- `#/s/CO/local/08081/p20495` → https://townofdinosaur.colorado.gov/ (HTTP 502, since 2026-12-23)
 - `#/s/CO/local/08081/p20495` → https://townofdinosaur.colorado.gov/divisions/town-council (HTTP 502, since 2026-12-05)
+- `#/s/CO/local/08081/p20495` → https://townofdinosaur.colorado.gov/ (HTTP 502, since 2026-12-23)
 - `#/s/FL/local/12086/p49450` → https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials (HTTP 404, since 2026-11-29)
 - `#/s/IA/local/19049/p32160` → https://www.grangeriowa.org/city-hall (HTTP 404, since 2026-12-22)
 - `#/s/IA/local/19049/p62355` → https://www.perryia.org/mayor--council.html (HTTP 404, since 2026-12-10)
@@ -112,8 +105,8 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/NJ/local/34027/t02749080` → https://www.mountolivetwpnj.org/township-council (HTTP 404, since 2026-12-19)
 - `#/s/NY/local/36101/t10160653` → https://www.townofrathbone.com/officials/ (HTTP 404, since 2026-12-14)
 - `#/s/NY/local/36103/p02044` → https://www.amityville.gov/m/newsflash/home/detail/323 (HTTP 404, since 2026-11-29)
-- `#/s/NY/local/36119/p55530` → https://www.villageofossiningny.gov/environmental-advisory-council (HTTP 404, since 2026-12-07)
 - `#/s/NY/local/36119/p55530` → https://www.villageofossiningny.gov/board-trustees/pages/mayor-rika-levin (HTTP 404, since 2026-12-20)
+- `#/s/NY/local/36119/p55530` → https://www.villageofossiningny.gov/environmental-advisory-council (HTTP 404, since 2026-12-07)
 - `#/s/OH/local/39093/p40544` → http://www.camdentwp.us/about-kipton-village (HTTP 404, since 2026-11-23)
 - `#/s/OH/local/39107/p69540` → http://www.vil.saint-henry.oh.us (HTTP 404, since 2026-11-21)
 - `#/s/SD/local/46135/p73060` → https://www.cityofyankton.org/departments/city-commission/boards-and-committees (HTTP 404, since 2026-12-04)
@@ -123,17 +116,17 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/TX/local/48209/p49600` → https://www.mountaincitytx.gov/contact_0 (HTTP 404, since 2026-12-01)
 - `#/s/TX/local/48485/p22984` → http://www.electratexas.org/ (HTTP 404, since 2026-11-16)
 - `#/s/VA/local/51067/p08584` → https://www.boonesmillva.gov/council-and-staff (HTTP 404, since 2026-12-16)
-- `#/s/WA/local/53033/p45005` → https://www.mercerisland.gov/citycouncil (HTTP 404, since 2026-12-04)
 - `#/s/WA/local/53033/p45005` → https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit (HTTP 404, since 2026-12-02)
+- `#/s/WA/local/53033/p45005` → https://www.mercerisland.gov/citycouncil (HTTP 404, since 2026-12-04)
 - `#/s/WA/local/53049/p40070` → https://www.longbeachwa.gov/mayor-council (HTTP 404, since 2026-12-18)
 - `#/s/WV/local/54047/p43780` → https://kimball.wv.gov/local-gov/Pages/Meet-the-Town-Council.aspx (HTTP 404, since 2026-12-13)
 
 ## What was covered
 
-- contact-box links checked: 258
-- source links checked: 5740
-- pages with AI text checked: 560
-- taps tested: 796
+- contact-box links checked: 176
+- source links checked: 5674
+- pages with AI text checked: 552
+- taps tested: 772
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -142,13 +135,13 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - election views: 8
 - election sheets: 16
 - candidate rows: 22
-- candidate profiles: 44
+- candidate profiles: 42
 - in-app links spot-checked: 240
 - house members: 120
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 30
+- local officials: 22
 - cities: 14
 - state legislators (from city pages): 28
 - sign-in screen checked: 2
@@ -162,18 +155,18 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 328
-- officials data age (hours): 16
-- last good hourly refresh (hours ago): 3.8
-- bills index age (hours): 4
+- officials data age (hours): 25
+- last good hourly refresh (hours ago): 0.2
+- bills index age (hours): 0
 - dead links dropped (no longer in the app): 0
-- outbound links known: 29224
-- links the app already labels "Website currently down": 738
-- outbound links checked: 241
+- outbound links known: 29527
+- links the app already labels "Website currently down": 737
+- outbound links checked: 242
 - dead links on the running list: 42
-- outbound links OK: 178
-- outbound links refused bots (401/403/429, not counted as broken): 18
+- outbound links OK: 179
+- outbound links refused bots (401/403/429, not counted as broken): 20
 - cited sources checked: 218299
 - banned citations: 1
-- app status line: "Live data · checked 2:18 PM"
+- app status line: "Live data · checked 11:29 PM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_

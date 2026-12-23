@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:19:34.237Z",
+ "updated": "2026-12-23T23:29:45.264Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
  "count": 42,
  "links": [
@@ -74,17 +74,17 @@
    "lastSeen": "2026-12-23"
   },
   {
-   "url": "https://townofdinosaur.colorado.gov/",
-   "status": 502,
-   "route": "#/s/CO/local/08081/p20495",
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-23"
-  },
-  {
    "url": "https://townofdinosaur.colorado.gov/divisions/town-council",
    "status": 502,
    "route": "#/s/CO/local/08081/p20495",
    "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-23"
+  },
+  {
+   "url": "https://townofdinosaur.colorado.gov/",
+   "status": 502,
+   "route": "#/s/CO/local/08081/p20495",
+   "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-23"
   },
   {
@@ -193,17 +193,17 @@
    "lastSeen": "2026-12-23"
   },
   {
-   "url": "https://www.villageofossiningny.gov/environmental-advisory-council",
-   "status": 404,
-   "route": "#/s/NY/local/36119/p55530",
-   "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-23"
-  },
-  {
    "url": "https://www.villageofossiningny.gov/board-trustees/pages/mayor-rika-levin",
    "status": 404,
    "route": "#/s/NY/local/36119/p55530",
    "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-23"
+  },
+  {
+   "url": "https://www.villageofossiningny.gov/environmental-advisory-council",
+   "status": 404,
+   "route": "#/s/NY/local/36119/p55530",
+   "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-23"
   },
   {
@@ -270,17 +270,17 @@
    "lastSeen": "2026-12-23"
   },
   {
-   "url": "https://www.mercerisland.gov/citycouncil",
-   "status": 404,
-   "route": "#/s/WA/local/53033/p45005",
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-23"
-  },
-  {
    "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-23"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-23"
   },
   {
