@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T06:31:00.929Z",
+ "updated": "2026-12-23T14:19:34.237Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 41,
+ "count": 42,
  "links": [
   {
    "url": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -71,6 +71,13 @@
    "status": 404,
    "route": "#/s/CO/local/08005/p24785",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-23"
+  },
+  {
+   "url": "https://townofdinosaur.colorado.gov/",
+   "status": 502,
+   "route": "#/s/CO/local/08081/p20495",
+   "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-23"
   },
   {

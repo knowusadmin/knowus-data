@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-23T06:37:29.447Z",
+ "generatedAt": "2026-12-23T14:39:59.373Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/51266355032",
- "pagesChecked": 856,
- "longestShardSeconds": 393,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/51353959642",
+ "pagesChecked": 860,
+ "longestShardSeconds": 395,
  "shardsMissing": [],
  "counts": {
   "high": 2,
   "medium": 3,
-  "low": 42
+  "low": 44
  },
  "coverage": {
-  "contact-box links checked": 204,
-  "source links checked": 5843,
-  "pages with AI text checked": 562,
-  "taps tested": 812,
+  "contact-box links checked": 258,
+  "source links checked": 5740,
+  "pages with AI text checked": 560,
+  "taps tested": 796,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -29,7 +29,7 @@
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 34,
+  "local officials": 30,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -43,20 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 8,
-  "last good hourly refresh (hours ago)": 3.9,
+  "officials data age (hours)": 16,
+  "last good hourly refresh (hours ago)": 3.8,
   "bills index age (hours)": 4,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28967,
-  "links the app already labels \"Website currently down\"": 1142,
-  "outbound links checked": 240,
-  "dead links on the running list": 41,
+  "outbound links known": 29224,
+  "links the app already labels \"Website currently down\"": 738,
+  "outbound links checked": 241,
+  "dead links on the running list": 42,
   "outbound links OK": 178,
-  "outbound links refused bots (401/403/429, not counted as broken)": 19,
+  "outbound links refused bots (401/403/429, not counted as broken)": 18,
   "cited sources checked": 218299,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 6:30 AM",
+ "appStatusLine": "Live data · checked 2:18 PM",
  "issues": [
   {
    "severity": "high",
@@ -70,13 +70,13 @@
   {
    "severity": "high",
    "type": "Dead tap",
-   "route": "#/candidate/senate_ak_write-in",
+   "route": "#/candidate/gov_az_unofficial-in",
    "element": "a \"Source ↗\"",
-   "error": "Link is covered by another element: p.small \"Vote count: State of Alaska, Division of Elections, Unofficial results — first-choice tota\"",
+   "error": "Link is covered by another element: p.small \"Vote count: Arizona Secretary of State (official results portal on app.enhancedvoting.com)\"",
    "viewports": [
-    390
+    360
    ],
-   "screenshot": "screenshots/A-390-001-covered.jpg"
+   "screenshot": "screenshots/A-360-001-covered.jpg"
   },
   {
    "severity": "medium",
@@ -132,8 +132,17 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/KY/local/21111/p48648",
-   "element": "https://cityoflynnview.com",
+   "route": "#/s/AR/local/05083/p07720",
+   "element": "https://www.cityofbooneville.com/mayor",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/WI/local/55117/p00450",
+   "element": "http://www.adellwi.govoffice2.com",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -223,6 +232,15 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/CO/local/08081/p20495",
+   "element": "https://townofdinosaur.colorado.gov/",
+   "error": "HTTP 502",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/CO/local/08081/p20495",
    "element": "https://townofdinosaur.colorado.gov/divisions/town-council",
    "error": "HTTP 502",
    "viewports": [],
@@ -288,15 +306,6 @@
    "route": "#/s/MA/local/25015/t01554030",
    "element": "https://www.plainfield-ma.us/select-board",
    "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/MN/local/27003/p56950",
-   "element": "http://www.stfrancismn.org/",
-   "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
   },
@@ -387,6 +396,15 @@
    "route": "#/s/OH/local/39107/p69540",
    "element": "http://www.vil.saint-henry.oh.us",
    "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/PA/local/42017/t01754688",
+   "element": "http://www.northamptontownship.com",
+   "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
   },
@@ -559,6 +577,13 @@
    "status": 404,
    "route": "#/s/CO/local/08005/p24785",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-23"
+  },
+  {
+   "url": "https://townofdinosaur.colorado.gov/",
+   "status": 502,
+   "route": "#/s/CO/local/08081/p20495",
+   "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-23"
   },
   {
