@@ -2,10 +2,88 @@
  "jurisdiction": "MI",
  "name": "Michigan",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-12-22T09:10:45Z",
+ "generatedAt": "2026-12-23T10:27:11Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/mi/bills/",
  "bills": [
+  {
+   "id": "MI-2025-HB6595",
+   "number": "HB 6595",
+   "title": "Retirement: public school employees; unfunded actuarial accrued liability contribution rate; modify. Amends sec. 41 of 1980 PA 300 (MCL 38.1341).",
+   "status": "bill electronically reproduced 12/22/2026",
+   "date": "2026-12-31",
+   "introduced": "2026-12-22",
+   "sponsor": "Regina Weiss",
+   "sponsorPid": "ae5a3a48-9948-4c6c-95c2-c2d0915fd866",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6595",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB330",
+   "number": "SB 330",
+   "title": "Courts: juries; exemption from jury service; expand. Amends sec. 1307a of 1961 PA 236 (MCL 600.1307a).",
+   "status": "PRESENTED TO GOVERNOR 12/22/2026 12:14 PM",
+   "date": "2026-12-23",
+   "introduced": "2025-05-29",
+   "sponsor": "Mallory McMorrow",
+   "sponsorPid": "dc6ff9c0-f2b1-433d-a96b-292cf05bcb50",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0330",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB2",
+   "number": "SB 2",
+   "title": "Civil rights: public records; applicability of the freedom of information act to the legislature and governor's office; provide for. Amends secs. 6, 10 & 13 of 1976 PA 442 (MCL 15.236 et seq.) & adds sec. 14a. TIE BAR WITH: SB 0001'25",
+   "status": "PRESENTED TO GOVERNOR 12/22/2026 12:12 PM",
+   "date": "2026-12-23",
+   "introduced": "2025-01-08",
+   "sponsor": "Edward W. McBroom",
+   "sponsorPid": "4fc7e235-2446-405d-9a56-5e010017f617",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0002",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB1199",
+   "number": "SB 1199",
+   "title": "Campaign finance: public disclosure; disclosure of payments for social media posts; require, and require certain information be included in social media posts. Amends secs. 12 & 43 of 1976 PA 388 (MCL 169.212 & 169.243) & adds sec. 59a.",
+   "status": "PRESENTED TO GOVERNOR 12/22/2026 12:16 PM",
+   "date": "2026-12-23",
+   "introduced": "2026-10-01",
+   "sponsor": "Jeremy Moss",
+   "sponsorPid": "d1c4631b-145d-4418-8a29-24683b83ae44",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1199",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB1",
+   "number": "SB 1",
+   "title": "Civil rights: public records; applicability of the freedom of information act to the legislature and governor's office; provide for. Amends sec. 2 of 1976 PA 442 (MCL 15.232). TIE BAR WITH: SB 0002'25",
+   "status": "PRESENTED TO GOVERNOR 12/22/2026 12:10 PM",
+   "date": "2026-12-23",
+   "introduced": "2025-01-08",
+   "sponsor": "Jeremy Moss",
+   "sponsorPid": "d1c4631b-145d-4418-8a29-24683b83ae44",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0001",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
   {
    "id": "MI-2025-SCR17",
    "number": "SCR 17",
@@ -18,6 +96,22 @@
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SCR-0017",
    "chamber": "Senate",
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB988",
+   "number": "SB 988",
+   "title": "Property tax: tax tribunal; number of days to appeal a claim for poverty exemption; modify. Amends sec. 53c of 1893 PA 206 (MCL 211.53c).",
+   "status": "PRESENTED TO GOVERNOR 12/21/2026 9:30 AM",
+   "date": "2026-12-22",
+   "introduced": "2026-05-20",
+   "sponsor": "Sylvia A. Santana",
+   "sponsorPid": "8e302b97-4868-4575-a56f-3881e91ae0f8",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0988",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
    "passed": false
   },
   {
@@ -37,6 +131,22 @@
    "passed": false
   },
   {
+   "id": "MI-2025-SB793",
+   "number": "SB 793",
+   "title": "Economic development: plant rehabilitation; industrial facility tax; modify. Amends secs. 3, 6, 7 & 9 of 1974 PA 198 (MCL 207.553 et seq.).",
+   "status": "PRESENTED TO GOVERNOR 12/21/2026 9:26 AM",
+   "date": "2026-12-22",
+   "introduced": "2026-02-19",
+   "sponsor": "Paul Wojno",
+   "sponsorPid": "1d71200f-5f95-46e8-ac9b-a35c6c0178d8",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0793",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
    "id": "MI-2025-SB728",
    "number": "SB 728",
    "title": "Liquor: other; consumption of alcoholic liquor purchased from licensed premises within airport terminals in unlicensed areas of airport terminals; provide for. Amends sec. 507 of 1998 PA 58 (MCL 436.1507).",
@@ -46,6 +156,22 @@
    "sponsor": "Roger Hauck",
    "sponsorPid": "b6d8b86d-2975-4d07-83fe-a1841f39806b",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0728",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB696",
+   "number": "SB 696",
+   "title": "Elections: scheduling; reference to August election date in 1846 PA 16; revise to May election date. Amends sec. 2a of 1846 RS 16 (MCL 41.2a). TIE BAR WITH: SB 0691'25",
+   "status": "PRESENTED TO GOVERNOR 12/21/2026 8:44 AM",
+   "date": "2026-12-22",
+   "introduced": "2025-10-30",
+   "sponsor": "Veronica Klinefelt",
+   "sponsorPid": "3cef42f4-ef0b-43c2-b0b8-01f7f399af2f",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0696",
    "chamber": "Senate",
    "classification": [
     "executive-receipt"
@@ -78,6 +204,86 @@
    "sponsor": "Edward W. McBroom",
    "sponsorPid": "4fc7e235-2446-405d-9a56-5e010017f617",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0693",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB691",
+   "number": "SB 691",
+   "title": "Elections: scheduling; August primary election date; eliminate, move primary election date to May, and add the February regular election date. Amends (See bill).",
+   "status": "PRESENTED TO GOVERNOR 12/21/2026 8:34 AM",
+   "date": "2026-12-22",
+   "introduced": "2025-10-30",
+   "sponsor": "Sam Singh",
+   "sponsorPid": "9271c2c7-01d8-44f1-95a4-1496b8716268",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0691",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB583",
+   "number": "SB 583",
+   "title": "Taxation: administration; electronic notice; allow. Amends sec. 28 of 1941 PA 122 (MCL 205.28) & adds sec. 28a.",
+   "status": "PRESENTED TO GOVERNOR 12/21/2026 9:14 AM",
+   "date": "2026-12-22",
+   "introduced": "2025-09-25",
+   "sponsor": "Mary Cavanagh",
+   "sponsorPid": "a9e6b2e4-016d-481e-9f34-1f1b33d857ca",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0583",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB507",
+   "number": "SB 507",
+   "title": "Vehicles: registration plates; next of kin special registration plate; create. Amends sec. 803e of 1949 PA 300 (MCL 257.803e).",
+   "status": "PRESENTED TO GOVERNOR 12/21/2026 9:00 AM",
+   "date": "2026-12-22",
+   "introduced": "2025-08-26",
+   "sponsor": "Dan Lauwers",
+   "sponsorPid": "30afc35e-fa35-448c-b303-e0f6cc456c77",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0507",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB492",
+   "number": "SB 492",
+   "title": "Education: students; guidelines for unenrolling students; provide for. Amends sec. 1135 of 1976 PA 451 (MCL 380.1135).",
+   "status": "PRESENTED TO GOVERNOR 12/21/2026 9:12 AM",
+   "date": "2026-12-22",
+   "introduced": "2025-07-29",
+   "sponsor": "Jeremy Moss",
+   "sponsorPid": "d1c4631b-145d-4418-8a29-24683b83ae44",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0492",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB46",
+   "number": "SB 46",
+   "title": "Water supply: systems; mobile home park water delivery systems; regulate. Amends secs. 2, 3 & 15 of 1976 PA 399 (MCL 325.1002, et seq.).",
+   "status": "PRESENTED TO GOVERNOR 12/21/2026 9:06 AM",
+   "date": "2026-12-22",
+   "introduced": "2025-02-04",
+   "sponsor": "Jeff Irwin",
+   "sponsorPid": "a1c1163d-af8d-4b88-9365-07717d4a45c3",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0046",
    "chamber": "Senate",
    "classification": [
     "executive-receipt"
@@ -301,6 +507,22 @@
    "passed": false
   },
   {
+   "id": "MI-2025-HB6033",
+   "number": "HB 6033",
+   "title": "Civil procedure: costs and fees; fees for service of process; revise. Amends sec. 2559 of 1961 PA 236 (MCL 600.2559).",
+   "status": "presented to the Governor 12/21/2026 10:34 AM",
+   "date": "2026-12-22",
+   "introduced": "2026-06-02",
+   "sponsor": "Sarah Lightner",
+   "sponsorPid": "ef5b60a6-d301-4433-8e85-6c14ba254011",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6033",
+   "chamber": "House",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
    "id": "MI-2025-HB6007",
    "number": "HB 6007",
    "title": "Food: service establishments; delegation of certain duties and exemption of certain persons from licensure; modify. Amends secs. 3105, 3113, 3129, 3139, 4101, 4105, 5101 & 6103 of 2000 PA 92 (MCL 289.3105 et seq.).",
@@ -312,6 +534,38 @@
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6007",
    "chamber": "House",
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB5121",
+   "number": "HB 5121",
+   "title": "Civil procedure: service of process; cost for service of process for personal protection orders; eliminate. Amends sec. 2950a of 1961 PA 236 (MCL 600.2950a) & adds secs. 2950d & 2950p. TIE BAR WITH: HB 5120'25, HB 6033'26",
+   "status": "presented to the Governor 12/21/2026 10:32 AM",
+   "date": "2026-12-22",
+   "introduced": "2025-10-23",
+   "sponsor": "Sarah Lightner",
+   "sponsorPid": "ef5b60a6-d301-4433-8e85-6c14ba254011",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5121",
+   "chamber": "House",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB5120",
+   "number": "HB 5120",
+   "title": "Civil procedure: service of process; cost for service of process for personal protection orders; eliminate. Amends secs. 2559 & 2950 of 1961 PA 236 (MCL 600.2559 & 600.2950). TIE BAR WITH: HB 5121'25, HB 6033'26",
+   "status": "presented to the Governor 12/21/2026 10:30 AM",
+   "date": "2026-12-22",
+   "introduced": "2025-10-23",
+   "sponsor": "Helena Scott",
+   "sponsorPid": "6751fa70-04e4-45e1-b3c5-6e0a5a397f8f",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-5120",
+   "chamber": "House",
+   "classification": [
+    "executive-receipt"
+   ],
    "passed": false
   },
   {
@@ -347,6 +601,22 @@
    "passed": false
   },
   {
+   "id": "MI-2025-HB4697",
+   "number": "HB 4697",
+   "title": "Children: guardians; eligibility for guardianship assistance payments; modify. Amends sec. 4 of 2008 PA 260 (MCL 722.874). TIE BAR WITH: HB 4696'25",
+   "status": "presented to the Governor 12/21/2026 11:20 AM",
+   "date": "2026-12-22",
+   "introduced": "2025-06-26",
+   "sponsor": "Stephanie Young",
+   "sponsorPid": "ea254169-e403-4e29-ab06-8f40fb869ac2",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4697",
+   "chamber": "House",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
    "id": "MI-2025-HB4674",
    "number": "HB 4674",
    "title": "Vehicles: registration; vehicle registration of deceased vehicle owner; allow next of kin to renew under certain circumstances, and modify procedures regarding deceased lessees. Amends sec. 236 of 1949 PA 300 (MCL 257.236).",
@@ -358,6 +628,22 @@
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4674",
    "chamber": "House",
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB4347",
+   "number": "HB 4347",
+   "title": "Gaming: horse racing; Michigan agriculture and equine industry development fund; modify. Amends secs. 2 & 20 of 1995 PA 279 (MCL 431.302 & 431.320). TIE BAR WITH: HB 4346'25",
+   "status": "presented to the Governor 12/21/2026 11:14 AM",
+   "date": "2026-12-22",
+   "introduced": "2025-04-17",
+   "sponsor": "Tom Kunse",
+   "sponsorPid": "462dc80a-8642-40d7-9c22-f6234da5451e",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4347",
+   "chamber": "House",
+   "classification": [
+    "executive-receipt"
+   ],
    "passed": false
   },
   {
@@ -485,20 +771,6 @@
    "passed": false
   },
   {
-   "id": "MI-2025-SB330",
-   "number": "SB 330",
-   "title": "Courts: juries; exemption from jury service; expand. Amends sec. 1307a of 1961 PA 236 (MCL 600.1307a).",
-   "status": "returned to Senate",
-   "date": "2026-12-17",
-   "introduced": "2025-05-29",
-   "sponsor": "Mallory McMorrow",
-   "sponsorPid": "dc6ff9c0-f2b1-433d-a96b-292cf05bcb50",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0330",
-   "chamber": "Senate",
-   "classification": [],
-   "passed": false
-  },
-  {
    "id": "MI-2025-SB229",
    "number": "SB 229",
    "title": "Sales tax: other; deduction or exclusion and audit of qualified delivery network sales; provide for. Amends sec. 2d of 1933 PA 167 (MCL 205.52d).",
@@ -508,34 +780,6 @@
    "sponsor": "Jeremy Moss",
    "sponsorPid": "d1c4631b-145d-4418-8a29-24683b83ae44",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0229",
-   "chamber": "Senate",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SB2",
-   "number": "SB 2",
-   "title": "Civil rights: public records; applicability of the freedom of information act to the legislature and governor's office; provide for. Amends secs. 6, 10 & 13 of 1976 PA 442 (MCL 15.236 et seq.) & adds sec. 14a. TIE BAR WITH: SB 0001'25",
-   "status": "returned to Senate",
-   "date": "2026-12-17",
-   "introduced": "2025-01-08",
-   "sponsor": "Edward W. McBroom",
-   "sponsorPid": "4fc7e235-2446-405d-9a56-5e010017f617",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0002",
-   "chamber": "Senate",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SB1",
-   "number": "SB 1",
-   "title": "Civil rights: public records; applicability of the freedom of information act to the legislature and governor's office; provide for. Amends sec. 2 of 1976 PA 442 (MCL 15.232). TIE BAR WITH: SB 0002'25",
-   "status": "returned to Senate",
-   "date": "2026-12-17",
-   "introduced": "2025-01-08",
-   "sponsor": "Jeremy Moss",
-   "sponsorPid": "d1c4631b-145d-4418-8a29-24683b83ae44",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0001",
    "chamber": "Senate",
    "classification": [],
    "passed": false
@@ -760,20 +1004,6 @@
    "sponsor": "Luke Meerman",
    "sponsorPid": "187a5c10-ccc0-4c94-a4c9-4c208ace4776",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4540",
-   "chamber": "House",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-HB4347",
-   "number": "HB 4347",
-   "title": "Gaming: horse racing; Michigan agriculture and equine industry development fund; modify. Amends secs. 2 & 20 of 1995 PA 279 (MCL 431.302 & 431.320). TIE BAR WITH: HB 4346'25",
-   "status": "bill ordered enrolled",
-   "date": "2026-12-17",
-   "introduced": "2025-04-17",
-   "sponsor": "Tom Kunse",
-   "sponsorPid": "462dc80a-8642-40d7-9c22-f6234da5451e",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4347",
    "chamber": "House",
    "classification": [],
    "passed": false
@@ -3951,19 +4181,6 @@
    "passed": false
   },
   {
-   "id": "MI-2025-SB1199",
-   "number": "SB 1199",
-   "title": "Campaign finance: public disclosure; disclosure of payments for social media posts; require, and require certain information be included in social media posts. Amends secs. 12 & 43 of 1976 PA 388 (MCL 169.212 & 169.243) & adds sec. 59a.",
-   "status": "SENATE CO-SPONSOR(S) NAMED: SUE SHINK",
-   "date": "2026-10-06",
-   "introduced": "2026-10-01",
-   "sponsor": "Jeremy Moss",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1199",
-   "chamber": "Senate",
-   "classification": [],
-   "passed": false
-  },
-  {
    "id": "MI-2025-SB1198",
    "number": "SB 1198",
    "title": "Criminal procedure: sentencing guidelines; sentencing guidelines for certain Michigan election law violations dealing with the unauthorized presence or conduct by military officers at an election; provide for. Amends sec. 11d, ch. XVII of 1927 PA 175 (MCL 777.11d). TIE BAR WITH: SB 1197'26",
@@ -4152,195 +4369,6 @@
    "chamber": "Senate",
    "classification": [
     "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SR144",
-   "number": "SR 144",
-   "title": "A resolution to designate September 15-October 15, 2026, as Hispanic Heritage Month.",
-   "status": "ADOPTED",
-   "date": "2026-10-01",
-   "introduced": "2026-10-01",
-   "sponsor": "Mary Cavanagh",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SR-0144",
-   "chamber": "Senate",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SR143",
-   "number": "SR 143",
-   "title": "A resolution to commemorate October 4-10, 2026, as Fire Prevention Week.",
-   "status": "ADOPTED",
-   "date": "2026-10-01",
-   "introduced": "2026-10-01",
-   "sponsor": "Chedrick Greene",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SR-0143",
-   "chamber": "Senate",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SR142",
-   "number": "SR 142",
-   "title": "A resolution to recognize October 13, 2026, as Homeschool Day.",
-   "status": "ADOPTED",
-   "date": "2026-10-01",
-   "introduced": "2026-10-01",
-   "sponsor": "Jonathan Lindsey",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SR-0142",
-   "chamber": "Senate",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SR141",
-   "number": "SR 141",
-   "title": "A resolution to urge the federal government to report on the abduction of Ukrainian children by the Russian Federation and assist in their return.",
-   "status": "ADOPTED",
-   "date": "2026-10-01",
-   "introduced": "2026-09-30",
-   "sponsor": "Stephanie Chang",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SR-0141",
-   "chamber": "Senate",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SB1196",
-   "number": "SB 1196",
-   "title": "Counties: employees and officers; appointment of vacant county office; modify. Amends secs. 205 & 209 of 1954 PA 116 (MCL 168.205 & 168.209). TIE BAR WITH: SB 1195'26",
-   "status": "REFERRED TO COMMITTEE ON LOCAL GOVERNMENT",
-   "date": "2026-10-01",
-   "introduced": "2026-10-01",
-   "sponsor": "Darrin Camilleri",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1196",
-   "chamber": "Senate",
-   "classification": [
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SB1194",
-   "number": "SB 1194",
-   "title": "Traffic control: traffic regulation; passengers riding in the open bed or cargo area of a pickup truck; allow. Repeals sec. 682b of 1949 PA 300 (MCL 257.682b).",
-   "status": "REFERRED TO COMMITTEE ON TRANSPORTATION AND INFRASTRUCTURE",
-   "date": "2026-10-01",
-   "introduced": "2026-10-01",
-   "sponsor": "Edward W. McBroom",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1194",
-   "chamber": "Senate",
-   "classification": [
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SB1192",
-   "number": "SB 1192",
-   "title": "Corrections: prisoners; certain uses of segregation by department; establish regulations. Amends secs. 51 & 52 of 1953 PA 232 (MCL 791.251 & 791.252) & adds secs. 64a, 64b, 64c & 64d. TIE BAR WITH: SB 1193'26",
-   "status": "REFERRED TO COMMITTEE ON CIVIL RIGHTS, JUDICIARY, AND PUBLIC SAFETY",
-   "date": "2026-10-01",
-   "introduced": "2026-10-01",
-   "sponsor": "Stephanie Chang",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1192",
-   "chamber": "Senate",
-   "classification": [
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-HB6427",
-   "number": "HB 6427",
-   "title": "Businesses: other; Michigan zoning enabling act; make subject to the data center local decision protection act. Amends secs. 205 & 606 of 2006 PA 110 (MCL 125.3205 & 125.3606). TIE BAR WITH: HB 6426'26",
-   "status": "bill electronically reproduced 09/30/2026",
-   "date": "2026-10-01",
-   "introduced": "2026-09-30",
-   "sponsor": "Reggie Miller",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6427",
-   "chamber": "House",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-HB6426",
-   "number": "HB 6426",
-   "title": "Businesses: other; data center local decision protection act; create. Creates new act. TIE BAR WITH: HB 6427'26",
-   "status": "bill electronically reproduced 09/30/2026",
-   "date": "2026-10-01",
-   "introduced": "2026-09-30",
-   "sponsor": "Reggie Miller",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6426",
-   "chamber": "House",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-HB6425",
-   "number": "HB 6425",
-   "title": "Elections: petitions; petition circulator to include village or postal city on the certificate of circulator; allow. Amends sec. 544c of 1954 PA 116 (MCL 168.544c).",
-   "status": "bill electronically reproduced 09/30/2026",
-   "date": "2026-10-01",
-   "introduced": "2026-09-30",
-   "sponsor": "Reggie Miller",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6425",
-   "chamber": "House",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-HB6309",
-   "number": "HB 6309",
-   "title": "Highways: memorial; portion of M-86; designate as the \"Casey Rice Memorial Highway\". Amends 2001 PA 142 (MCL 250.1001 - 250.2092) by adding sec. 116.",
-   "status": "REFERRED TO COMMITTEE ON LOCAL GOVERNMENT",
-   "date": "2026-10-01",
-   "introduced": "2026-08-27",
-   "sponsor": "Jennifer Wortz",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6309",
-   "chamber": "House",
-   "classification": [
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-HB6302",
-   "number": "HB 6302",
-   "title": "Education: school districts; requirement to display an American flag in classrooms; provide for. Amends sec. 1347 of 1976 PA 451 (MCL 380.1347).",
-   "status": "REFERRED TO COMMITTEE ON EDUCATION",
-   "date": "2026-10-01",
-   "introduced": "2026-08-27",
-   "sponsor": "Matt Maddock",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6302",
-   "chamber": "House",
-   "classification": [
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-HB6282",
-   "number": "HB 6282",
-   "title": "Public employees and officers: ethics; moratorium on former legislators accepting employment with an entity that receives a grant from the utility consumer participation board; provide for. Creates new act.",
-   "status": "REFERRED TO COMMITTEE ON GOVERNMENT OPERATIONS",
-   "date": "2026-10-01",
-   "introduced": "2026-08-27",
-   "sponsor": "Parker Fairbairn",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6282",
-   "chamber": "House",
-   "classification": [
-    "referral-committee"
    ],
    "passed": false
   }

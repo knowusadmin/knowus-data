@@ -2,7 +2,7 @@
  "jurisdiction": "NV",
  "name": "Nevada",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-23T02:35:52Z",
+ "generatedAt": "2026-12-23T10:27:50Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nv/bills/",
  "bills": [
@@ -100,6 +100,22 @@
    "introduced": "2026-12-10",
    "sponsor": "Senate Committee on Revenue and Economic Development",
    "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDRC917",
+   "number": "BDR C -917",
+   "title": "Revises provisions relating to taxation.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Ellison",
+   "sponsorPid": "87e878e2-fd19-4b55-a7b5-b76adf520e84",
    "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
    "chamber": null,
    "classification": [
@@ -207,6 +223,22 @@
    "id": "NV-2027-BDR914",
    "number": "BDR 914",
    "title": "Revises provisions relating to education.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Jordan",
+   "sponsorPid": "500c178e-cbc0-4486-bf61-4624a069f456",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR911",
+   "number": "BDR 911",
+   "title": "Revises provisions relating to employment.",
    "status": "Filed",
    "date": "2026-12-10",
    "introduced": "2026-12-10",
@@ -415,6 +447,22 @@
    "id": "NV-2027-BDR34935",
    "number": "BDR 34-935",
    "title": "Revises provisions relating to education.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Cruz-Crawford",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR2926",
+   "number": "BDR 2-926",
+   "title": "Revises provisions relating to debt collection.",
    "status": "Filed",
    "date": "2026-12-10",
    "introduced": "2026-12-10",
@@ -4892,22 +4940,6 @@
    "date": "2026-09-24",
    "introduced": "2026-09-24",
    "sponsor": "La Rue Hatch",
-   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
-   "chamber": null,
-   "classification": [
-    "filing"
-   ],
-   "passed": false,
-   "urlGeneric": true
-  },
-  {
-   "id": "NV-2027-BDR599",
-   "number": "BDR 599",
-   "title": "Revises provisions relating to searches of private property by law enforcement officers.",
-   "status": "Filed",
-   "date": "2026-09-23",
-   "introduced": "2026-09-23",
-   "sponsor": "Hansen",
    "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
    "chamber": null,
    "classification": [
