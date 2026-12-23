@@ -2,10 +2,233 @@
  "jurisdiction": "IN",
  "name": "Indiana",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-22T01:37:55Z",
+ "generatedAt": "2026-12-23T23:17:12Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/in/bills/",
  "bills": [
+  {
+   "id": "IN-2027-SJR9",
+   "number": "SJR 9",
+   "title": "Vehicle joint resolution.",
+   "status": "First reading: referred to Committee on Rules and Legislative Procedure",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Chris Garten",
+   "sponsorPid": "dc07e0d2-7372-46c2-967c-878ec522879d",
+   "url": "https://iga.in.gov/legislative/2027/resolutions/senate/joint/9",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SJR8",
+   "number": "SJR 8",
+   "title": "Vehicle joint resolution.",
+   "status": "First reading: referred to Committee on Rules and Legislative Procedure",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Chris Garten",
+   "sponsorPid": "dc07e0d2-7372-46c2-967c-878ec522879d",
+   "url": "https://iga.in.gov/legislative/2027/resolutions/senate/joint/8",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SJR7",
+   "number": "SJR 7",
+   "title": "Vehicle joint resolution.",
+   "status": "Authored by Senator Garten",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Chris Garten",
+   "sponsorPid": "dc07e0d2-7372-46c2-967c-878ec522879d",
+   "url": "https://iga.in.gov/legislative/2027/resolutions/senate/joint/7",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SJR14",
+   "number": "SJR 14",
+   "title": "Vehicle joint resolution.",
+   "status": "First reading: referred to Committee on Rules and Legislative Procedure",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Shelli Yoder",
+   "sponsorPid": "872447dd-3b06-421e-af8c-25ea68aa5ae4",
+   "url": "https://iga.in.gov/legislative/2027/resolutions/senate/joint/14",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SJR10",
+   "number": "SJR 10",
+   "title": "Vehicle joint resolution.",
+   "status": "First reading: referred to Committee on Rules and Legislative Procedure",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Chris Garten",
+   "sponsorPid": "dc07e0d2-7372-46c2-967c-878ec522879d",
+   "url": "https://iga.in.gov/legislative/2027/resolutions/senate/joint/10",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB95",
+   "number": "SB 95",
+   "title": "Vehicle Bill.",
+   "status": "First reading: referred to Committee on Rules and Legislative Procedure",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Chris Garten",
+   "sponsorPid": "dc07e0d2-7372-46c2-967c-878ec522879d",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/95",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB84",
+   "number": "SB 84",
+   "title": "Energy utility rates and transparency.",
+   "status": "Authored by Senator Pol",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Rodney Pol",
+   "sponsorPid": "4058ba4c-30a9-46a7-80a1-1f3de1e44a2f",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/84",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB81",
+   "number": "SB 81",
+   "title": "Insulin price cap.",
+   "status": "Authored by Senator Pol",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Rodney Pol",
+   "sponsorPid": "4058ba4c-30a9-46a7-80a1-1f3de1e44a2f",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/81",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB73",
+   "number": "SB 73",
+   "title": "Advanced practice registered nurses.",
+   "status": "First reading: referred to Committee on Health and Provider Services",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "La Keisha Jackson",
+   "sponsorPid": "6c8d86c3-4157-4673-a7d9-524c9d49f859",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/73",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB72",
+   "number": "SB 72",
+   "title": "Postpartum care for new mothers on Medicaid.",
+   "status": "First reading: referred to Committee on Health and Provider Services",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "La Keisha Jackson",
+   "sponsorPid": "6c8d86c3-4157-4673-a7d9-524c9d49f859",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/72",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB71",
+   "number": "SB 71",
+   "title": "Doula program.",
+   "status": "Authored by Senator Jackson L",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "La Keisha Jackson",
+   "sponsorPid": "6c8d86c3-4157-4673-a7d9-524c9d49f859",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/71",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB65",
+   "number": "SB 65",
+   "title": "Human immunodeficiency virus.",
+   "status": "First reading: referred to Committee on Corrections and Criminal Law",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Brett Clark",
+   "sponsorPid": "08d4ca65-7f96-4df8-80cf-33b1cb156a47",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/65",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB64",
+   "number": "SB 64",
+   "title": "Health care shopping and decision support program.",
+   "status": "First reading: referred to Committee on Health and Provider Services",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Ed Charbonneau",
+   "sponsorPid": "ce2c81c3-e2d6-4394-b960-8787d896bfe5",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/64",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB62",
+   "number": "SB 62",
+   "title": "Firefighter cancer screening and coverage.",
+   "status": "Authored by Senator Crider",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Michael Crider",
+   "sponsorPid": "6ffd10c6-9fd6-4378-8841-63ce4ca88764",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/62",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
   {
    "id": "IN-2027-SB57",
    "number": "SB 57",
@@ -516,6 +739,23 @@
    "passed": false
   },
   {
+   "id": "IN-2027-SB130",
+   "number": "SB 130",
+   "title": "Vehicle Bill.",
+   "status": "First reading: referred to Committee on Rules and Legislative Procedure",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Shelli Yoder",
+   "sponsorPid": "872447dd-3b06-421e-af8c-25ea68aa5ae4",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/130",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "IN-2027-SB13",
    "number": "SB 13",
    "title": "Health, sanitation, and safety of mobile homes.",
@@ -527,6 +767,88 @@
    "url": "https://iga.in.gov/legislative/2027/bills/senate/13",
    "chamber": "Senate",
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB129",
+   "number": "SB 129",
+   "title": "Vehicle Bill.",
+   "status": "First reading: referred to Committee on Rules and Legislative Procedure",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Shelli Yoder",
+   "sponsorPid": "872447dd-3b06-421e-af8c-25ea68aa5ae4",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/129",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB128",
+   "number": "SB 128",
+   "title": "Vehicle Bill.",
+   "status": "Authored by Senator Yoder",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Shelli Yoder",
+   "sponsorPid": "872447dd-3b06-421e-af8c-25ea68aa5ae4",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/128",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB120",
+   "number": "SB 120",
+   "title": "Vehicle Bill.",
+   "status": "First reading: referred to Committee on Rules and Legislative Procedure",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Shelli Yoder",
+   "sponsorPid": "872447dd-3b06-421e-af8c-25ea68aa5ae4",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/120",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB106",
+   "number": "SB 106",
+   "title": "Vehicle Bill.",
+   "status": "First reading: referred to Committee on Rules and Legislative Procedure",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Chris Garten",
+   "sponsorPid": "dc07e0d2-7372-46c2-967c-878ec522879d",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/106",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB103",
+   "number": "SB 103",
+   "title": "Vehicle Bill.",
+   "status": "First reading: referred to Committee on Rules and Legislative Procedure",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Chris Garten",
+   "sponsorPid": "dc07e0d2-7372-46c2-967c-878ec522879d",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/103",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
    "passed": false
   },
   {

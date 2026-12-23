@@ -2,10 +2,42 @@
  "jurisdiction": "KS",
  "name": "Kansas",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-11-17T23:14:40Z",
+ "generatedAt": "2026-12-23T23:17:25Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ks/bills/",
  "bills": [
+  {
+   "id": "KS-2025-SCR1610",
+   "number": "SCR 1610",
+   "title": "Proposing a constitutional amendment to amend section 4 of the Kansas bill of rights to recognize the right to bear arms as a fundamental right that includes the possession and use of ammunition, firearm accessories and firearm components, and that any restrictions on such right are subject to the…",
+   "status": "Died in Committee",
+   "date": "2026-04-10",
+   "introduced": "2025-02-05",
+   "sponsor": "J.R. Claeys",
+   "sponsorPid": "2bbf4d79-672b-46f7-8745-ee91db3169e3",
+   "url": "https://www.kslegislature.gov/b2025_26/resolutions/SCR1610/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "KS-2025-SCR1608",
+   "number": "SCR 1608",
+   "title": "Proposing an amendment to section 1 of article 5 of the constitution of the state of Kansas to require individuals to be citizens of the United States, at least 18 years of age and a resident of the voting area in which such person seeks to vote in order to vote in this state.",
+   "status": "Died in Committee",
+   "date": "2026-04-10",
+   "introduced": "2025-01-29",
+   "sponsor": "J.R. Claeys",
+   "sponsorPid": "2bbf4d79-672b-46f7-8745-ee91db3169e3",
+   "url": "https://www.kslegislature.gov/b2025_26/resolutions/SCR1608/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
   {
    "id": "KS-2025-SB74",
    "number": "SB 74",
@@ -48,6 +80,22 @@
    "sponsor": "Committee on Judiciary",
    "sponsorPid": null,
    "url": "https://www.kslegislature.gov/b2025_26/bills/SB482/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "KS-2025-SB478",
+   "number": "SB 478",
+   "title": "Creating a maximum length of time for an agreement between a utility and law enforcement to install law enforcement equipment on a utility pole or structure and increasing the criminal penalties for assault or battery of a utility or communications employee.",
+   "status": "Died on Calendar",
+   "date": "2026-04-10",
+   "introduced": "2026-02-04",
+   "sponsor": "Ethan Corson",
+   "sponsorPid": "76d729c5-1b4d-4966-8c99-5ac8b74d8719",
+   "url": "https://www.kslegislature.gov/b2025_26/bills/SB478/",
    "chamber": "Senate",
    "classification": [
     "failure"
@@ -338,6 +386,38 @@
    "passed": false
   },
   {
+   "id": "KS-2025-SB202",
+   "number": "SB 202",
+   "title": "Transferring teachers from the KPERS 3 cash balance plan to the KPERS 2 plan and defining teachers for purposes of KPERS.",
+   "status": "Died in Committee",
+   "date": "2026-04-10",
+   "introduced": "2025-02-05",
+   "sponsor": "Doug Shane",
+   "sponsorPid": "d0ae10e6-5c26-4be4-af00-036b23664127",
+   "url": "https://www.kslegislature.gov/b2025_26/bills/SB202/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "KS-2025-SB200",
+   "number": "SB 200",
+   "title": "Designating Kansas as a purple heart state, requiring the governor to proclaim August 7 of each year as purple heart day and urging veterans organizations to plan special activities in observance thereof.",
+   "status": "Died in Committee",
+   "date": "2026-04-10",
+   "introduced": "2025-02-05",
+   "sponsor": "Larry Alley",
+   "sponsorPid": "4c340817-c498-4df6-afe4-d3251ce6594b",
+   "url": "https://www.kslegislature.gov/b2025_26/bills/SB200/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
    "id": "KS-2025-SB197",
    "number": "SB 197",
    "title": "House Substitute for Substitute for SB 197 by Committee on Commerce, Labor and Economic Development - Setting visitor origin requirements for STAR bond projects and providing for enforcement of such requirements, expanding transparency of such projects, authorizing the Kansas development finance au…",
@@ -443,6 +523,22 @@
    "sponsor": "J.R. Claeys",
    "sponsorPid": "2bbf4d79-672b-46f7-8745-ee91db3169e3",
    "url": "https://www.kslegislature.gov/b2025_26/bills/SB101/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "KS-2025-SB10",
+   "number": "SB 10",
+   "title": "Providing property tax exemptions for certain personal property including watercraft, marine equipment, off-road vehicles, motorized bicycles and certain trailers.",
+   "status": "Died on House Calendar",
+   "date": "2026-04-10",
+   "introduced": "2025-01-15",
+   "sponsor": "Caryn Tyson",
+   "sponsorPid": "cc84252c-b7c6-484d-a036-dd38a90b1b04",
+   "url": "https://www.kslegislature.gov/b2025_26/bills/SB10/",
    "chamber": "Senate",
    "classification": [
     "failure"
