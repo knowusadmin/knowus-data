@@ -2,7 +2,7 @@
  "jurisdiction": "NH",
  "name": "New Hampshire",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-23T02:35:58Z",
+ "generatedAt": "2026-12-24T03:28:28Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nh/bills/",
  "bills": [
@@ -67,6 +67,23 @@
    "sponsor": "Regina Birdsell",
    "sponsorPid": "461c9024-c8c3-44a5-91d6-015a6587db5f",
    "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0647&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB80",
+   "number": "SB 80",
+   "title": "establishing a committee to study options for family members of intentional homicide victims where the department of justice does not file charges in a case.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Judiciary; SJ 2",
+   "date": "2026-12-21",
+   "introduced": "2026-12-21",
+   "sponsor": "Regina Birdsell",
+   "sponsorPid": "461c9024-c8c3-44a5-91d6-015a6587db5f",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0644&sy=2027&sortoption=&txtsessionyear=2027",
    "chamber": "Senate",
    "classification": [
     "introduction",

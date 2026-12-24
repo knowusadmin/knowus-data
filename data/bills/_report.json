@@ -251,7 +251,7 @@
    "pages_fetched": 1,
    "max_page": 951,
    "requests_used": 1,
-   "generatedAt": "2026-12-23T02:35:46Z"
+   "generatedAt": "2026-12-24T03:28:22Z"
   },
   "ME": {
    "count": 72,
@@ -385,7 +385,7 @@
    "generatedAt": "2026-12-23T10:27:50Z"
   },
   "NH": {
-   "count": 179,
+   "count": 180,
    "newest": "2026-12-21",
    "oldest": "2026-09-14",
    "passed": 0,
@@ -396,13 +396,13 @@
    "pages_fetched": 1,
    "max_page": 556,
    "requests_used": 1,
-   "generatedAt": "2026-12-23T02:35:58Z"
+   "generatedAt": "2026-12-24T03:28:28Z"
   },
   "NJ": {
    "count": 300,
-   "newest": "2026-12-18",
+   "newest": "2026-12-22",
    "oldest": "2026-10-29",
-   "passed": 12,
+   "passed": 18,
    "session": "2026-2027 Regular Session",
    "sessions_in_file": {
     "222": 20
@@ -410,7 +410,7 @@
    "pages_fetched": 1,
    "max_page": 3388,
    "requests_used": 1,
-   "generatedAt": "2026-12-23T02:36:05Z"
+   "generatedAt": "2026-12-24T03:28:35Z"
   },
   "NM": {
    "count": 49,
@@ -424,7 +424,7 @@
    "pages_fetched": 1,
    "max_page": 476,
    "requests_used": 1,
-   "generatedAt": "2026-12-23T02:36:11Z"
+   "generatedAt": "2026-12-24T03:28:41Z"
   },
   "NY": {
    "count": 227,
@@ -438,7 +438,7 @@
    "pages_fetched": 1,
    "max_page": 6171,
    "requests_used": 1,
-   "generatedAt": "2026-12-23T02:36:18Z"
+   "generatedAt": "2026-12-24T03:28:49Z"
   },
   "NC": {
    "count": 106,
@@ -453,7 +453,7 @@
    "pages_fetched": 1,
    "max_page": 3316,
    "requests_used": 1,
-   "generatedAt": "2026-12-23T02:36:25Z"
+   "generatedAt": "2026-12-24T03:28:55Z"
   },
   "ND": {
    "count": 72,
@@ -467,7 +467,7 @@
    "pages_fetched": 1,
    "max_page": 245,
    "requests_used": 1,
-   "generatedAt": "2026-12-23T02:36:31Z"
+   "generatedAt": "2026-12-24T03:29:01Z"
   },
   "OH": {
    "count": 264,
@@ -481,10 +481,10 @@
    "pages_fetched": 1,
    "max_page": 592,
    "requests_used": 1,
-   "generatedAt": "2026-12-23T02:36:38Z"
+   "generatedAt": "2026-12-24T03:29:08Z"
   },
   "OK": {
-   "count": 155,
+   "count": 172,
    "newest": "2027-02-01",
    "oldest": "2026-05-13",
    "passed": 63,
@@ -493,9 +493,9 @@
     "2027": 20
    },
    "pages_fetched": 1,
-   "max_page": 2020,
+   "max_page": 2022,
    "requests_used": 1,
-   "generatedAt": "2026-12-21T09:13:39Z"
+   "generatedAt": "2026-12-24T03:29:14Z"
   },
   "OR": {
    "count": 80,
@@ -654,9 +654,9 @@
    "generatedAt": "2026-12-08T01:45:12Z"
   }
  },
- "generatedAt": "2026-12-23T23:17:32Z",
+ "generatedAt": "2026-12-24T03:29:14Z",
  "requests": {
-  "used_today": 36,
+  "used_today": 9,
   "this_run": 9,
   "daily_limit_assumed": 250,
   "limits_seen": {},

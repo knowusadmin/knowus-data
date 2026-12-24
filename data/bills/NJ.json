@@ -2,10 +2,90 @@
  "jurisdiction": "NJ",
  "name": "New Jersey",
  "session": "2026-2027 Regular Session",
- "generatedAt": "2026-12-23T02:36:05Z",
+ "generatedAt": "2026-12-24T03:28:35Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nj/bills/",
  "bills": [
+  {
+   "id": "NJ-2026-S4477",
+   "number": "S 4477",
+   "title": "Authorizes creation of pilot program to offer residential mental health treatment services under specified hospital affiliation and clinical support criteria.*",
+   "status": "Approved P.L.2026, c.118.",
+   "date": "2026-12-22",
+   "introduced": "2026-06-18",
+   "sponsor": "Beach, James",
+   "sponsorPid": "87714b2b-1868-4d3f-aa3f-a3d25db0fbc6",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4477",
+   "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "NJ-2026-S2782",
+   "number": "S 2782",
+   "title": "Clarifies choice of independent contractor status for certain licensed or regulated professionals.",
+   "status": "Approved P.L.2026, c.117.",
+   "date": "2026-12-22",
+   "introduced": "2026-01-13",
+   "sponsor": "Johnson, Gordon M.",
+   "sponsorPid": "53fe6716-2bdb-4926-993f-4a2cf002ad51",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S2782",
+   "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "NJ-2026-A794",
+   "number": "A 794",
+   "title": "Modifies procedures for determination and payment of fair market value in distressed municipalities; concerns real property that is abandoned, vacant, or subject to unpaid taxes.",
+   "status": "Approved P.L.2026, c.119.",
+   "date": "2026-12-22",
+   "introduced": "2026-01-13",
+   "sponsor": "Bailey, David, Jr.",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A794",
+   "chamber": "House",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "NJ-2026-A5916",
+   "number": "A 5916",
+   "title": "Extends and revises property tax exemption and payment in lieu of tax obligations for casino gaming properties in Atlantic City; modifies allocation of investment alternative tax revenue.*",
+   "status": "Approved P.L.2026, c.121.",
+   "date": "2026-12-22",
+   "introduced": "2026-12-07",
+   "sponsor": "Rowan, Maureen",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5916",
+   "chamber": "House",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
+  {
+   "id": "NJ-2026-A4641",
+   "number": "A 4641",
+   "title": "Concerns authority of municipal governing body to notify insurance company if there is substantiated activity at rental property which is suspected to violate general terms of rental property liability insurance policy.",
+   "status": "Approved P.L.2026, c.120.",
+   "date": "2026-12-22",
+   "introduced": "2026-03-10",
+   "sponsor": "Simmons, Heather",
+   "sponsorPid": "5d619c98-5127-433c-99c6-adb888ab407b",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4641",
+   "chamber": "House",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
+  },
   {
    "id": "NJ-2026-A5866",
    "number": "A 5866",
@@ -65,6 +145,36 @@
    "chamber": "Senate",
    "classification": [],
    "passed": false
+  },
+  {
+   "id": "NJ-2026-S5081",
+   "number": "S 5081",
+   "title": "Extends and revises property tax exemption and payment in lieu of tax obligations for casino gaming properties in Atlantic City; modifies allocation of investment alternative tax revenue.",
+   "status": "Substituted by A5916 (ACS/1R)",
+   "date": "2026-12-17",
+   "introduced": "2026-12-10",
+   "sponsor": "Burzichelli, John J.",
+   "sponsorPid": "1b726d76-851a-487b-a6e6-42ee4fa5c050",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5081",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S5076",
+   "number": "S 5076",
+   "title": "Concerns Cannabis Regulatory Commission member appointments, cannabis sales and product handling, and cannabis industry employment practices; establishes credit compliance system for licensed cannabis businesses.**",
+   "status": "Approved P.L.2026, c.113.",
+   "date": "2026-12-17",
+   "introduced": "2026-12-07",
+   "sponsor": "Scutari, Nicholas P.",
+   "sponsorPid": "4d47b297-b5f4-4d83-94e6-bb95eb91ecd7",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5076",
+   "chamber": "Senate",
+   "classification": [
+    "executive-signature"
+   ],
+   "passed": true
   },
   {
    "id": "NJ-2026-S5066",
@@ -139,6 +249,22 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-S4822",
+   "number": "S 4822",
+   "title": "Modifies certain requirements of corporation business tax benefit certificate transfer program.",
+   "status": "Passed Assembly (Passed Both Houses) (52-19-2)",
+   "date": "2026-12-17",
+   "introduced": "2026-10-15",
+   "sponsor": "Zwicker, Andrew",
+   "sponsorPid": "7782ffcd-73df-41b5-9857-fd7b10953bf3",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4822",
+   "chamber": "Senate",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-S4785",
    "number": "S 4785",
    "title": "Expands certain permission to offer incentives for employee retirement or termination of employment to certain local units.*",
@@ -166,6 +292,22 @@
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S4717",
    "chamber": "Senate",
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S4640",
+   "number": "S 4640",
+   "title": "Concerns licensing and license renewal of certain aeronautical facilities.*",
+   "status": "Received in the Assembly, Referred to Assembly Transportation and Independent Authorities Committee",
+   "date": "2026-12-17",
+   "introduced": "2026-09-28",
+   "sponsor": "Mukherji, Raj",
+   "sponsorPid": "fe8bf5e4-85ed-423b-b2d8-301f29d3faea",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4640",
+   "chamber": "Senate",
+   "classification": [
+    "referral-committee"
+   ],
    "passed": false
   },
   {
@@ -257,22 +399,6 @@
    "chamber": "Senate",
    "classification": [
     "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-S2782",
-   "number": "S 2782",
-   "title": "Clarifies choice of independent contractor status for certain licensed or regulated professionals.",
-   "status": "Passed Senate (Passed Both Houses) (39-0)",
-   "date": "2026-12-17",
-   "introduced": "2026-01-13",
-   "sponsor": "Johnson, Gordon M.",
-   "sponsorPid": "53fe6716-2bdb-4926-993f-4a2cf002ad51",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S2782",
-   "chamber": "Senate",
-   "classification": [
-    "passage"
    ],
    "passed": false
   },
@@ -420,6 +546,34 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-A5940",
+   "number": "A 5940",
+   "title": "Directs EDA to disburse grants to farmers affected by April 2026 crop freeze; appropriates $10 million.",
+   "status": "Substituted by S5095 (1R)",
+   "date": "2026-12-17",
+   "introduced": "2026-12-14",
+   "sponsor": "Katz, Andrea",
+   "sponsorPid": "acf3b54e-9725-4867-aaa5-9275ada21b37",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5940",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5829",
+   "number": "A 5829",
+   "title": "Concerns Cannabis Regulatory Commission member appointments, cannabis sales and product handling, and cannabis industry employment practices; establishes credit compliance system for licensed cannabis businesses.*",
+   "status": "Substituted by S5076 (2R)",
+   "date": "2026-12-17",
+   "introduced": "2026-12-07",
+   "sponsor": "Quijano, Annette",
+   "sponsorPid": "ec370db8-c51e-4022-9868-5cad9c38e97d",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5829",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-A5740",
    "number": "A 5740",
    "title": "Increases amount of certain grant funds available to local governments and non-profit organizations for recreation and conservation purposes.",
@@ -449,6 +603,20 @@
    "classification": [
     "passage"
    ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A5693",
+   "number": "A 5693",
+   "title": "Modifies certain requirements of corporation business tax benefit certificate transfer program.",
+   "status": "Substituted by S4822 (1R)",
+   "date": "2026-12-17",
+   "introduced": "2026-10-19",
+   "sponsor": "Drulis, Mitchelle",
+   "sponsorPid": "97251dd4-e275-4347-a757-a05366fa5013",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5693",
+   "chamber": "House",
+   "classification": [],
    "passed": false
   },
   {
@@ -706,6 +874,22 @@
    "passed": false
   },
   {
+   "id": "NJ-2026-A4729",
+   "number": "A 4729",
+   "title": "Requires disclosure to be made when generative artificial intelligence is used to operate chatbots that provide election related information.",
+   "status": "Passed by the Assembly (70-4-0)",
+   "date": "2026-12-17",
+   "introduced": "2026-03-10",
+   "sponsor": "Karabinchak, Robert J.",
+   "sponsorPid": "d6732f77-1c72-4ee6-8d52-5c9b79987976",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4729",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
    "id": "NJ-2026-A4532",
    "number": "A 4532",
    "title": "Prohibits sharing automated license plate recognition information with out-of-State law enforcement agency for purposes of criminal investigation involving certain reproductive health care services.*",
@@ -715,6 +899,22 @@
    "sponsor": "Drulis, Mitchelle",
    "sponsorPid": "97251dd4-e275-4347-a757-a05366fa5013",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/A4532",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A3887",
+   "number": "A 3887",
+   "title": "Authorizes use of school bus monitoring systems; establishes certain enforcement procedures for violations captured by school bus monitoring systems.*",
+   "status": "Passed by the Assembly (75-0-0)",
+   "date": "2026-12-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Karabinchak, Robert J.",
+   "sponsorPid": "d6732f77-1c72-4ee6-8d52-5c9b79987976",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3887",
    "chamber": "House",
    "classification": [
     "passage"
@@ -842,6 +1042,22 @@
    "chamber": "House",
    "classification": [
     "amendment-passage"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A1730",
+   "number": "A 1730",
+   "title": "\"Everyone Counts in New Jersey Act\"; establishes \"New Jersey Census Complete Count Commission,\" \"New Jersey Office of Census,\" and \"New Jersey Census Complete Count Trust Fund.\"*",
+   "status": "Passed by the Assembly (55-20-1)",
+   "date": "2026-12-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Reynolds-Jackson, Verlina",
+   "sponsorPid": "b432ec8c-f914-47dc-addd-740dfc95daaf",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A1730",
+   "chamber": "House",
+   "classification": [
+    "passage"
    ],
    "passed": false
   },
@@ -2006,22 +2222,6 @@
    "sponsor": "Testa, Michael L., Jr.",
    "sponsorPid": null,
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S4694",
-   "chamber": "Senate",
-   "classification": [
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-S4640",
-   "number": "S 4640",
-   "title": "Concerns licensing and license renewal of certain aeronautical facilities.*",
-   "status": "Referred to Senate Budget and Appropriations Committee",
-   "date": "2026-11-30",
-   "introduced": "2026-09-28",
-   "sponsor": "Mukherji, Raj",
-   "sponsorPid": "fe8bf5e4-85ed-423b-b2d8-301f29d3faea",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4640",
    "chamber": "Senate",
    "classification": [
     "referral-committee"
@@ -4724,224 +4924,6 @@
    "sponsor": "Simmons, Heather",
    "sponsorPid": "5d619c98-5127-433c-99c6-adb888ab407b",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/A5730",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5729",
-   "number": "A 5729",
-   "title": "Requires certain State agencies to establish expedited approval and permitting procedures for artificial intelligence data centers that bring their own power.",
-   "status": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Myhre, Gregory E.",
-   "sponsorPid": "85863833-b5e6-40f2-aafc-5a0fc5f790d0",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5729",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5728",
-   "number": "A 5728",
-   "title": "Requires automatic voter registration processes when applying for concealed carry gun permits.",
-   "status": "Introduced, Referred to Assembly Judiciary Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Myhre, Gregory E.",
-   "sponsorPid": "85863833-b5e6-40f2-aafc-5a0fc5f790d0",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5728",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5727",
-   "number": "A 5727",
-   "title": "Directs BPU to authorize construction and operation of micro-reactors.",
-   "status": "Introduced, Referred to Assembly Telecommunications and Utilities Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Myhre, Gregory E.",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5727",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5726",
-   "number": "A 5726",
-   "title": "\"Micro-Reactor Incentive Act\"; directs BPU to request proposals to construct micro nuclear reactors in State.",
-   "status": "Introduced, Referred to Assembly Telecommunications and Utilities Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Myhre, Gregory E.",
-   "sponsorPid": "85863833-b5e6-40f2-aafc-5a0fc5f790d0",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5726",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5725",
-   "number": "A 5725",
-   "title": "Lifts ban on State and local law enforcement cooperation with federal civil immigration authorities and creates fund to support cooperation; makes an appropriation; repeals section 3 of P.L.2026, c.5.",
-   "status": "Introduced, Referred to Assembly Public Safety and Preparedness Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Myhre, Gregory E.",
-   "sponsorPid": "85863833-b5e6-40f2-aafc-5a0fc5f790d0",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5725",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5724",
-   "number": "A 5724",
-   "title": "Provides gross income tax credit for portion of employment-related dependent care expenses incurred by certain resident taxpayers.",
-   "status": "Introduced, Referred to Assembly Children, Families and Food Security Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Scharfenberger, Gerry",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5724",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5723",
-   "number": "A 5723",
-   "title": "Directs Department of Treasury to transfer to DEP as surplus property certain land and improvements thereon in Township of Wall, County of Monmouth.",
-   "status": "Introduced, Referred to Assembly State and Local Government Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Kean, Sean T.",
-   "sponsorPid": "ac95c4e3-057b-43bc-8bee-752137bb2d12",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5723",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5722",
-   "number": "A 5722",
-   "title": "Requires hotels and harm reduction service providers to cooperate in providing opioid antidotes and harm reduction supplies at hotels.",
-   "status": "Introduced, Referred to Assembly Tourism, Gaming and the Arts Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Dunn, Aura K.",
-   "sponsorPid": "03aa8bec-9d7e-41e7-ad20-b5ba1991cab6",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5722",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5721",
-   "number": "A 5721",
-   "title": "Requires State Board of Education to promulgate certain regulations concerning special education complaint investigations and corrective action plans.",
-   "status": "Introduced, Referred to Assembly Education Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Reynolds-Jackson, Verlina",
-   "sponsorPid": "b432ec8c-f914-47dc-addd-740dfc95daaf",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5721",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5720",
-   "number": "A 5720",
-   "title": "Requires additional monitoring and enforcement of certain orders of compliance and corrective action plans issued during special education disputes.",
-   "status": "Introduced, Referred to Assembly Education Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Reynolds-Jackson, Verlina",
-   "sponsorPid": "b432ec8c-f914-47dc-addd-740dfc95daaf",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5720",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5719",
-   "number": "A 5719",
-   "title": "Requires Office of Special Education in DOE to determine compensatory education services in certain circumstances.",
-   "status": "Introduced, Referred to Assembly Education Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Reynolds-Jackson, Verlina",
-   "sponsorPid": "b432ec8c-f914-47dc-addd-740dfc95daaf",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5719",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5718",
-   "number": "A 5718",
-   "title": "Requires Commissioner of Education to appoint independent investigators for complaints against DOE regarding special education.",
-   "status": "Introduced, Referred to Assembly Education Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Reynolds-Jackson, Verlina",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5718",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5717",
-   "number": "A 5717",
-   "title": "Requires DOE to publish special education complaint investigation reports and provide links to certain relevant court decisions.",
-   "status": "Introduced, Referred to Assembly Education Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Reynolds-Jackson, Verlina",
-   "sponsorPid": "b432ec8c-f914-47dc-addd-740dfc95daaf",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5717",
    "chamber": "House",
    "classification": [
     "introduction",
