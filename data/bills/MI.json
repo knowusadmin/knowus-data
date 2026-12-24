@@ -2,7 +2,7 @@
  "jurisdiction": "MI",
  "name": "Michigan",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-12-23T10:27:11Z",
+ "generatedAt": "2026-12-24T11:43:11Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/mi/bills/",
  "bills": [
@@ -227,6 +227,22 @@
    "passed": false
   },
   {
+   "id": "MI-2025-SB611",
+   "number": "SB 611",
+   "title": "Civil procedure: service of process; cost for service of process for personal protection orders; eliminate. Amends secs. 2559 & 2950 of 1961 PA 236 (MCL 600.2559 & 600.2950). TIE BAR WITH: SB 0612'25, HB 5121'25, HB 6033'26",
+   "status": "PRESENTED TO GOVERNOR 12/21/2026 8:30 AM",
+   "date": "2026-12-22",
+   "introduced": "2025-10-16",
+   "sponsor": "Stephanie Chang",
+   "sponsorPid": "1d297b7e-2e51-4e1a-a208-2f5505e9f1f7",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0611",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
    "id": "MI-2025-SB583",
    "number": "SB 583",
    "title": "Taxation: administration; electronic notice; allow. Amends sec. 28 of 1941 PA 122 (MCL 205.28) & adds sec. 28a.",
@@ -291,6 +307,22 @@
    "passed": false
   },
   {
+   "id": "MI-2025-SB272",
+   "number": "SB 272",
+   "title": "Housing: condominium; definition of undeveloped land; modify. Amends sec. 67 of 1978 PA 59 (MCL 559.167).",
+   "status": "PRESENTED TO GOVERNOR 12/21/2026 8:58 AM",
+   "date": "2026-12-22",
+   "introduced": "2025-04-30",
+   "sponsor": "Roger Hauck",
+   "sponsorPid": "b6d8b86d-2975-4d07-83fe-a1841f39806b",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0272",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
    "id": "MI-2025-SB1224",
    "number": "SB 1224",
    "title": "Courts: reorganization; reorganization of courts and number of judgeships; modify. Amends sec. 8123 of 1961 PA 236 (MCL 600.8123).",
@@ -307,6 +339,22 @@
    "passed": false
   },
   {
+   "id": "MI-2025-SB1132",
+   "number": "SB 1132",
+   "title": "Military affairs: other; Camp Grayling improvement fund; establish. Amends 1967 PA 150 (MCL 32.501 - 32.851) by adding secs. 388a, 388b, 388c, 388d, 388e & 388f.",
+   "status": "PRESENTED TO GOVERNOR 12/21/2026 9:42 AM",
+   "date": "2026-12-22",
+   "introduced": "2026-07-29",
+   "sponsor": "Kevin Hertel",
+   "sponsorPid": "cbfd5eae-d312-4498-a988-bcb52883f637",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1132",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
    "id": "MI-2025-SB1030",
    "number": "SB 1030",
    "title": "Financial institutions: credit unions; notices to credit union members of certain mergers; modify requirements for. Amends sec. 371 of 2003 PA 215 (MCL 490.371).",
@@ -316,6 +364,54 @@
    "sponsor": "Michele Hoitenga",
    "sponsorPid": "0c9a2c44-5a9a-44cd-8470-5dad5c7b2c53",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1030",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB1029",
+   "number": "SB 1029",
+   "title": "Financial institutions: credit unions; notice requirements for certain closures by credit unions; modify. Amends sec. 221 of 2003 PA 215 (MCL 490.221).",
+   "status": "PRESENTED TO GOVERNOR 12/21/2026 9:36 AM",
+   "date": "2026-12-22",
+   "introduced": "2026-06-10",
+   "sponsor": "Kevin Daley",
+   "sponsorPid": "cf7ed8de-2df4-41ff-9dcb-489980b031a0",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1029",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB1027",
+   "number": "SB 1027",
+   "title": "Financial institutions: credit unions; requirements for amending the bylaws of credit unions; modify. Amends sec. 303 of 2003 PA 215 (MCL 490.303).",
+   "status": "PRESENTED TO GOVERNOR 12/21/2026 9:34 AM",
+   "date": "2026-12-22",
+   "introduced": "2026-06-10",
+   "sponsor": "Mary Cavanagh",
+   "sponsorPid": "a9e6b2e4-016d-481e-9f34-1f1b33d857ca",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1027",
+   "chamber": "Senate",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-SB1026",
+   "number": "SB 1026",
+   "title": "Financial institutions: credit unions; requirements for use of assumed names by credit unions; modify. Amends sec. 304 of 2003 PA 215 (MCL 490.304).",
+   "status": "PRESENTED TO GOVERNOR 12/21/2026 9:32 AM",
+   "date": "2026-12-22",
+   "introduced": "2026-06-10",
+   "sponsor": "Veronica Klinefelt",
+   "sponsorPid": "3cef42f4-ef0b-43c2-b0b8-01f7f399af2f",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1026",
    "chamber": "Senate",
    "classification": [
     "executive-receipt"
@@ -509,7 +605,7 @@
   {
    "id": "MI-2025-HB6033",
    "number": "HB 6033",
-   "title": "Civil procedure: costs and fees; fees for service of process; revise. Amends sec. 2559 of 1961 PA 236 (MCL 600.2559).",
+   "title": "Civil procedure: costs and fees; fees for service of process; revise. Amends sec. 2559 of 1961 PA 236 (MCL 600.2559). TIE BAR WITH: SB 0611'25, SB 0612'25, HB 5120'25",
    "status": "presented to the Governor 12/21/2026 10:34 AM",
    "date": "2026-12-22",
    "introduced": "2026-06-02",
@@ -539,7 +635,7 @@
   {
    "id": "MI-2025-HB5121",
    "number": "HB 5121",
-   "title": "Civil procedure: service of process; cost for service of process for personal protection orders; eliminate. Amends sec. 2950a of 1961 PA 236 (MCL 600.2950a) & adds secs. 2950d & 2950p. TIE BAR WITH: HB 5120'25, HB 6033'26",
+   "title": "Civil procedure: service of process; cost for service of process for personal protection orders; eliminate. Amends sec. 2950a of 1961 PA 236 (MCL 600.2950a) & adds secs. 2950d & 2950p. TIE BAR WITH: SB 0611'25, SB 0612'25, HB 5120'25, HB 6033'26",
    "status": "presented to the Governor 12/21/2026 10:32 AM",
    "date": "2026-12-22",
    "introduced": "2025-10-23",
@@ -640,6 +736,22 @@
    "sponsor": "Tom Kunse",
    "sponsorPid": "462dc80a-8642-40d7-9c22-f6234da5451e",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4347",
+   "chamber": "House",
+   "classification": [
+    "executive-receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "MI-2025-HB4221",
+   "number": "HB 4221",
+   "title": "Health occupations: veterinarians; veterinarian-client-patient relationship; require. Amends secs. 16287 & 18811 of 1978 PA 368 (MCL 333.16287 & 333.18811). TIE BAR WITH: HB 4220'25, SB 0193'25",
+   "status": "presented to the Governor 12/21/2026 11:10 AM",
+   "date": "2026-12-22",
+   "introduced": "2025-03-12",
+   "sponsor": "Laurie Pohutsky",
+   "sponsorPid": "64f12acb-0356-4726-ab8e-0c9c1945d5b0",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4221",
    "chamber": "House",
    "classification": [
     "executive-receipt"
@@ -2441,48 +2553,6 @@
    "passed": false
   },
   {
-   "id": "MI-2025-SB1029",
-   "number": "SB 1029",
-   "title": "Financial institutions: credit unions; notice requirements for certain closures by credit unions; modify. Amends sec. 221 of 2003 PA 215 (MCL 490.221).",
-   "status": "recommendation concurred in",
-   "date": "2026-12-01",
-   "introduced": "2026-06-10",
-   "sponsor": "Kevin Daley",
-   "sponsorPid": "cf7ed8de-2df4-41ff-9dcb-489980b031a0",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1029",
-   "chamber": "Senate",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SB1027",
-   "number": "SB 1027",
-   "title": "Financial institutions: credit unions; requirements for amending the bylaws of credit unions; modify. Amends sec. 303 of 2003 PA 215 (MCL 490.303).",
-   "status": "recommendation concurred in",
-   "date": "2026-12-01",
-   "introduced": "2026-06-10",
-   "sponsor": "Mary Cavanagh",
-   "sponsorPid": "a9e6b2e4-016d-481e-9f34-1f1b33d857ca",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1027",
-   "chamber": "Senate",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "MI-2025-SB1026",
-   "number": "SB 1026",
-   "title": "Financial institutions: credit unions; requirements for use of assumed names by credit unions; modify. Amends sec. 304 of 2003 PA 215 (MCL 490.304).",
-   "status": "referred to second reading",
-   "date": "2026-12-01",
-   "introduced": "2026-06-10",
-   "sponsor": "Veronica Klinefelt",
-   "sponsorPid": "3cef42f4-ef0b-43c2-b0b8-01f7f399af2f",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1026",
-   "chamber": "Senate",
-   "classification": [],
-   "passed": false
-  },
-  {
    "id": "MI-2025-HR383",
    "number": "HR 383",
    "title": "A resolution of tribute for the Honorable Matthew Bierlein.",
@@ -4207,21 +4277,6 @@
    "passed": false
   },
   {
-   "id": "MI-2025-SB1132",
-   "number": "SB 1132",
-   "title": "Military affairs: other; Camp Grayling improvement fund; establish. Amends 1967 PA 150 (MCL 32.501 - 32.851) by adding secs. 388a, 388b, 388c, 388d, 388e & 388f.",
-   "status": "referred to Committee on Appropriations",
-   "date": "2026-10-06",
-   "introduced": "2026-07-29",
-   "sponsor": "Kevin Hertel",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1132",
-   "chamber": "Senate",
-   "classification": [
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
    "id": "MI-2025-HB5514",
    "number": "HB 5514",
    "title": "Children: other; prohibition of use of certain restraint while transporting youths to certain youth residential treatment programs; provide for. Creates new act.",
@@ -4330,47 +4385,6 @@
    "chamber": "House",
    "classification": [],
    "passed": true
-  },
-  {
-   "id": "MI-2025-HB4301",
-   "number": "HB 4301",
-   "title": "Vehicles: emergency vehicles; definition of authorized emergency vehicle; expand. Amends secs. 2 & 698 of 1949 PA 300 (MCL 257.2 & 257.698). TIE BAR WITH: HB 4302'25",
-   "status": "assigned PA 107'26 with immediate effect",
-   "date": "2026-10-06",
-   "introduced": "2025-03-25",
-   "sponsor": "Brian BeGole",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4301",
-   "chamber": "House",
-   "classification": [],
-   "passed": true
-  },
-  {
-   "id": "MI-2025-HB4135",
-   "number": "HB 4135",
-   "title": "Property: conveyance of state property; conveyance of certain state-owned property in Jackson County; provide for. Creates land transfer act.",
-   "status": "assigned PA 106'26",
-   "date": "2026-10-06",
-   "introduced": "2025-02-26",
-   "sponsor": "Sarah Lightner",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4135",
-   "chamber": "House",
-   "classification": [],
-   "passed": true
-  },
-  {
-   "id": "MI-2025-SR145",
-   "number": "SR 145",
-   "title": "A resolution to recognize October 1, 2026, as Auto Heritage Day.",
-   "status": "ADOPTED",
-   "date": "2026-10-01",
-   "introduced": "2026-10-01",
-   "sponsor": "Darrin Camilleri",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SR-0145",
-   "chamber": "Senate",
-   "classification": [
-    "passage"
-   ],
-   "passed": false
   }
  ]
 }
