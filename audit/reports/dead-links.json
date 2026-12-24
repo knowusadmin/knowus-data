@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T06:41:37.512Z",
+ "updated": "2026-12-24T14:23:18.322Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 42,
+ "count": 44,
  "links": [
   {
    "url": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -64,6 +64,13 @@
    "status": 404,
    "route": "#/s/CA/local/06059/p69000",
    "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-24"
+  },
+  {
+   "url": "https://Eastvaleca.gov/home",
+   "status": 404,
+   "route": "#/s/CA/local/06065/p21230",
+   "firstSeen": "2026-12-24",
    "lastSeen": "2026-12-24"
   },
   {
@@ -190,6 +197,13 @@
    "status": 404,
    "route": "#/s/NY/local/36103/p02044",
    "firstSeen": "2026-11-29",
+   "lastSeen": "2026-12-24"
+  },
+  {
+   "url": "https://www.villageofnewarkny.gov/mayor-village-board",
+   "status": 404,
+   "route": "#/s/NY/local/36117/p49891",
+   "firstSeen": "2026-12-24",
    "lastSeen": "2026-12-24"
   },
   {
