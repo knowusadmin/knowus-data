@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T14:23:18.322Z",
+ "updated": "2026-12-24T23:14:37.489Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 44,
+ "count": 45,
  "links": [
   {
    "url": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -67,13 +67,6 @@
    "lastSeen": "2026-12-24"
   },
   {
-   "url": "https://Eastvaleca.gov/home",
-   "status": 404,
-   "route": "#/s/CA/local/06065/p21230",
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
-  },
-  {
    "url": "https://www.englewoodco.gov/government/city-council",
    "status": 404,
    "route": "#/s/CO/local/08005/p24785",
@@ -81,17 +74,17 @@
    "lastSeen": "2026-12-24"
   },
   {
-   "url": "https://townofdinosaur.colorado.gov/",
-   "status": 502,
-   "route": "#/s/CO/local/08081/p20495",
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
-  },
-  {
    "url": "https://townofdinosaur.colorado.gov/divisions/town-council",
    "status": 502,
    "route": "#/s/CO/local/08081/p20495",
    "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-24"
+  },
+  {
+   "url": "https://townofdinosaur.colorado.gov/",
+   "status": 502,
+   "route": "#/s/CO/local/08081/p20495",
+   "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-24"
   },
   {
@@ -165,6 +158,13 @@
    "lastSeen": "2026-12-24"
   },
   {
+   "url": "https://www.cityofdeerlodgemt.gov/council",
+   "status": 404,
+   "route": "#/s/MT/local/30077/p19825",
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24"
+  },
+  {
    "url": "https://www.tenaflynj.gov/m/newsflash/home/detail/791",
    "status": 404,
    "route": "#/s/NJ/local/34003/p72420",
@@ -183,6 +183,13 @@
    "status": 404,
    "route": "#/s/NJ/local/34027/t02749080",
    "firstSeen": "2026-12-19",
+   "lastSeen": "2026-12-24"
+  },
+  {
+   "url": "https://www.villageoflacona.com/mayor--trustees.html",
+   "status": 404,
+   "route": "#/s/NY/local/36075/p40200",
+   "firstSeen": "2026-12-24",
    "lastSeen": "2026-12-24"
   },
   {

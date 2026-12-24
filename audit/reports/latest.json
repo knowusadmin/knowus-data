@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-24T14:30:11.522Z",
+ "generatedAt": "2026-12-24T23:20:52.136Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/51603735692",
- "pagesChecked": 858,
- "longestShardSeconds": 413,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/51684420919",
+ "pagesChecked": 862,
+ "longestShardSeconds": 390,
  "shardsMissing": [],
  "counts": {
-  "high": 1,
-  "medium": 3,
-  "low": 46
+  "high": 2,
+  "medium": 4,
+  "low": 49
  },
  "coverage": {
-  "contact-box links checked": 238,
-  "source links checked": 5854,
-  "pages with AI text checked": 562,
-  "taps tested": 812,
+  "contact-box links checked": 206,
+  "source links checked": 5872,
+  "pages with AI text checked": 568,
+  "taps tested": 814,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -22,14 +22,14 @@
   "state pages": 18,
   "election views": 8,
   "election sheets": 16,
-  "candidate rows": 22,
-  "candidate profiles": 44,
+  "candidate rows": 20,
+  "candidate profiles": 40,
   "in-app links spot-checked": 240,
   "house members": 120,
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 34,
+  "local officials": 38,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -39,24 +39,24 @@
   "learn/role pages": 16,
   "bills": 24,
   "exec orders": 10,
-  "full profiles scanned": 150,
+  "full profiles scanned": 151,
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 40,
-  "last good hourly refresh (hours ago)": 2.6,
-  "bills index age (hours)": 3,
+  "officials data age (hours)": 49,
+  "last good hourly refresh (hours ago)": 4.2,
+  "bills index age (hours)": 4,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28775,
-  "links the app already labels \"Website currently down\"": 934,
-  "outbound links checked": 242,
-  "dead links on the running list": 44,
-  "outbound links OK": 179,
-  "outbound links refused bots (401/403/429, not counted as broken)": 16,
-  "cited sources checked": 218298,
+  "outbound links known": 29153,
+  "links the app already labels \"Website currently down\"": 1042,
+  "outbound links checked": 244,
+  "dead links on the running list": 45,
+  "outbound links OK": 169,
+  "outbound links refused bots (401/403/429, not counted as broken)": 24,
+  "cited sources checked": 218299,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 2:22 PM",
+ "appStatusLine": "Live data · checked 11:14 PM",
  "issues": [
   {
    "severity": "high",
@@ -64,6 +64,15 @@
    "route": "data/candidates/photos.json",
    "element": "jktforak.com",
    "error": "1 citation(s) of jktforak.com, which data/sources-policy.json does not allow",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "high",
+   "type": "Stale data",
+   "route": "#/",
+   "element": "officials-meta.json checkedAt 2026-12-22T22:10:03.255Z",
+   "error": "The app's \"Updated\" time is 49 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
@@ -95,6 +104,15 @@
    "screenshot": null
   },
   {
+   "severity": "medium",
+   "type": "Broken source link",
+   "route": "#/s/NY/local/36075/p40200",
+   "element": "https://www.villageoflacona.com/mayor--trustees.html",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
    "severity": "low",
    "type": "Console error",
    "route": "(start)",
@@ -121,8 +139,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/AL/local/01095/p21328",
-   "element": "https://www.douglasal.com/town-government/town-council/",
+   "route": "#/s/AL/local/01069/p18088",
+   "element": "https://www.cowartsal.com/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -130,8 +148,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/IA/local/19001",
-   "element": "http://www.adaircountyiowa.org",
+   "route": "#/s/IL/local/17057",
+   "element": "http://www.fultonco.org",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -139,8 +157,26 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/MN/local/27163/t16369520",
-   "element": "http://www.westlakeland.govoffice2.com",
+   "route": "#/s/NH/local/33017/t01719700",
+   "element": "http://www.ci.durham.nh.us/",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/NJ/local/34029/t02940560",
+   "element": "http://www.leht.com/",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/NY/local/36099/t09976958",
+   "element": "http://varicknewyork.com/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -222,7 +258,7 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/CA/local/06065/p21230",
    "element": "https://Eastvaleca.gov/home",
-   "error": "HTTP 404",
+   "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
   },
@@ -239,7 +275,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/CO/local/08081/p20495",
-   "element": "https://townofdinosaur.colorado.gov/",
+   "element": "https://townofdinosaur.colorado.gov/divisions/town-council",
    "error": "HTTP 502",
    "viewports": [],
    "screenshot": null
@@ -248,7 +284,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/CO/local/08081/p20495",
-   "element": "https://townofdinosaur.colorado.gov/divisions/town-council",
+   "element": "https://townofdinosaur.colorado.gov/",
    "error": "HTTP 502",
    "viewports": [],
    "screenshot": null
@@ -321,6 +357,15 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/MO/local/29099/p17632",
    "element": "https://www.crystalcitymo.gov/city-council",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/MT/local/30077/p19825",
+   "element": "https://www.cityofdeerlodgemt.gov/council",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -580,13 +625,6 @@
    "lastSeen": "2026-12-24"
   },
   {
-   "url": "https://Eastvaleca.gov/home",
-   "status": 404,
-   "route": "#/s/CA/local/06065/p21230",
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24"
-  },
-  {
    "url": "https://www.englewoodco.gov/government/city-council",
    "status": 404,
    "route": "#/s/CO/local/08005/p24785",
@@ -594,17 +632,17 @@
    "lastSeen": "2026-12-24"
   },
   {
-   "url": "https://townofdinosaur.colorado.gov/",
-   "status": 502,
-   "route": "#/s/CO/local/08081/p20495",
-   "firstSeen": "2026-12-23",
-   "lastSeen": "2026-12-24"
-  },
-  {
    "url": "https://townofdinosaur.colorado.gov/divisions/town-council",
    "status": 502,
    "route": "#/s/CO/local/08081/p20495",
    "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-24"
+  },
+  {
+   "url": "https://townofdinosaur.colorado.gov/",
+   "status": 502,
+   "route": "#/s/CO/local/08081/p20495",
+   "firstSeen": "2026-12-23",
    "lastSeen": "2026-12-24"
   },
   {
@@ -678,6 +716,13 @@
    "lastSeen": "2026-12-24"
   },
   {
+   "url": "https://www.cityofdeerlodgemt.gov/council",
+   "status": 404,
+   "route": "#/s/MT/local/30077/p19825",
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24"
+  },
+  {
    "url": "https://www.tenaflynj.gov/m/newsflash/home/detail/791",
    "status": 404,
    "route": "#/s/NJ/local/34003/p72420",
@@ -696,6 +741,13 @@
    "status": 404,
    "route": "#/s/NJ/local/34027/t02749080",
    "firstSeen": "2026-12-19",
+   "lastSeen": "2026-12-24"
+  },
+  {
+   "url": "https://www.villageoflacona.com/mayor--trustees.html",
+   "status": 404,
+   "route": "#/s/NY/local/36075/p40200",
+   "firstSeen": "2026-12-24",
    "lastSeen": "2026-12-24"
   },
   {
