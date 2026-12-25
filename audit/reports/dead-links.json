@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T06:56:25.321Z",
+ "updated": "2026-12-25T18:58:59.196Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 47,
+ "count": 48,
  "links": [
   {
    "url": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -60,6 +60,13 @@
    "lastSeen": "2026-12-25"
   },
   {
+   "url": "https://cityofoakgroveheightsar.com/city-council/",
+   "status": 503,
+   "route": "#/s/AR/local/05055/p51060",
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25"
+  },
+  {
    "url": "https://www.barlingar.gov/board-directors",
    "status": 404,
    "route": "#/s/AR/local/05131/p03640",
@@ -81,17 +88,17 @@
    "lastSeen": "2026-12-25"
   },
   {
-   "url": "https://townofdinosaur.colorado.gov/divisions/town-council",
-   "status": 502,
-   "route": "#/s/CO/local/08081/p20495",
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-25"
-  },
-  {
    "url": "https://townofdinosaur.colorado.gov/",
    "status": 502,
    "route": "#/s/CO/local/08081/p20495",
    "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-25"
+  },
+  {
+   "url": "https://townofdinosaur.colorado.gov/divisions/town-council",
+   "status": 502,
+   "route": "#/s/CO/local/08081/p20495",
+   "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-25"
   },
   {

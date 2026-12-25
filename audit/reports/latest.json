@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-25T07:02:43.603Z",
+ "generatedAt": "2026-12-25T19:05:32.639Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/51743177770",
- "pagesChecked": 862,
- "longestShardSeconds": 395,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/51832836635",
+ "pagesChecked": 858,
+ "longestShardSeconds": 396,
  "shardsMissing": [],
  "counts": {
   "high": 2,
-  "medium": 4,
-  "low": 47
+  "medium": 5,
+  "low": 52
  },
  "coverage": {
-  "contact-box links checked": 226,
-  "source links checked": 5850,
-  "pages with AI text checked": 568,
-  "taps tested": 820,
+  "contact-box links checked": 260,
+  "source links checked": 5774,
+  "pages with AI text checked": 562,
+  "taps tested": 808,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -29,9 +29,9 @@
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 38,
+  "local officials": 34,
   "cities": 14,
-  "state legislators (from city pages)": 28,
+  "state legislators (from city pages)": 26,
   "sign-in screen checked": 2,
   "constitution pages": 70,
   "declaration": 2,
@@ -43,20 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "officials data age (hours)": 57,
-  "last good hourly refresh (hours ago)": 0.5,
-  "bills index age (hours)": 0,
+  "officials data age (hours)": 69,
+  "last good hourly refresh (hours ago)": 4.1,
+  "bills index age (hours)": 4,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 29209,
-  "links the app already labels \"Website currently down\"": 1045,
-  "outbound links checked": 245,
-  "dead links on the running list": 47,
-  "outbound links OK": 177,
-  "outbound links refused bots (401/403/429, not counted as broken)": 19,
+  "outbound links known": 29094,
+  "links the app already labels \"Website currently down\"": 1047,
+  "outbound links checked": 247,
+  "dead links on the running list": 48,
+  "outbound links OK": 173,
+  "outbound links refused bots (401/403/429, not counted as broken)": 21,
   "cited sources checked": 218299,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 6:55 AM",
+ "appStatusLine": "Live data · checked 6:58 PM",
  "issues": [
   {
    "severity": "high",
@@ -72,7 +72,7 @@
    "type": "Stale data",
    "route": "#/",
    "element": "officials-meta.json checkedAt 2026-12-22T22:10:03.255Z",
-   "error": "The app's \"Updated\" time is 57 hours old (limit 48)",
+   "error": "The app's \"Updated\" time is 69 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
@@ -113,6 +113,15 @@
    "screenshot": null
   },
   {
+   "severity": "medium",
+   "type": "Source link server error",
+   "route": "#/s/AR/local/05055/p51060",
+   "element": "https://cityofoakgroveheightsar.com/city-council/",
+   "error": "HTTP 503 (twice)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
    "severity": "low",
    "type": "Console error",
    "route": "(start)",
@@ -120,6 +129,17 @@
    "error": "requestStorageAccess: Permission denied.",
    "viewports": [
     360,
+    390
+   ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Console error",
+   "route": "(start)",
+   "element": "",
+   "error": "Framing 'https://www.google.com/' violates the following report-only Content Security Policy directive: \"frame-ancestors 'self'\". The violation has been logged, but no further action has been taken.",
+   "viewports": [
     390
    ],
    "screenshot": null
@@ -138,9 +158,20 @@
   },
   {
    "severity": "low",
+   "type": "Failed network request",
+   "route": "(start)",
+   "element": "https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d",
+   "error": "net::ERR_BLOCKED_BY_ORB",
+   "viewports": [
+    390
+   ],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/MN/local/27021/p17630",
-   "element": "http://www.eastgulllake.govoffice.com/",
+   "route": "#/s/AZ/local/04021/p23760",
+   "element": "http://www.florenceaz.gov",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -148,8 +179,26 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/TX/local/48213/p14224",
-   "element": "http://www.chandlertx.com",
+   "route": "#/s/NE/local/31059/p36015",
+   "element": "http://www.ci.ohiowa.ne.us",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/NE/local/31067/p05630",
+   "element": "http://www.wymorebluesprings.com",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/OR/local/41001",
+   "element": "http://www.bakercounty.org",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -248,7 +297,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/CO/local/08081/p20495",
-   "element": "https://townofdinosaur.colorado.gov/divisions/town-council",
+   "element": "https://townofdinosaur.colorado.gov/",
    "error": "HTTP 502",
    "viewports": [],
    "screenshot": null
@@ -257,7 +306,7 @@
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/CO/local/08081/p20495",
-   "element": "https://townofdinosaur.colorado.gov/",
+   "element": "https://townofdinosaur.colorado.gov/divisions/town-council",
    "error": "HTTP 502",
    "viewports": [],
    "screenshot": null
@@ -322,6 +371,15 @@
    "route": "#/s/MA/local/25015/t01554030",
    "element": "https://www.plainfield-ma.us/select-board",
    "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/MN/local/27003/p56950",
+   "element": "http://www.stfrancismn.org/",
+   "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
   },
@@ -600,6 +658,13 @@
    "lastSeen": "2026-12-25"
   },
   {
+   "url": "https://cityofoakgroveheightsar.com/city-council/",
+   "status": 503,
+   "route": "#/s/AR/local/05055/p51060",
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25"
+  },
+  {
    "url": "https://www.barlingar.gov/board-directors",
    "status": 404,
    "route": "#/s/AR/local/05131/p03640",
@@ -621,17 +686,17 @@
    "lastSeen": "2026-12-25"
   },
   {
-   "url": "https://townofdinosaur.colorado.gov/divisions/town-council",
-   "status": 502,
-   "route": "#/s/CO/local/08081/p20495",
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-25"
-  },
-  {
    "url": "https://townofdinosaur.colorado.gov/",
    "status": 502,
    "route": "#/s/CO/local/08081/p20495",
    "firstSeen": "2026-12-23",
+   "lastSeen": "2026-12-25"
+  },
+  {
+   "url": "https://townofdinosaur.colorado.gov/divisions/town-council",
+   "status": 502,
+   "route": "#/s/CO/local/08081/p20495",
+   "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-25"
   },
   {
