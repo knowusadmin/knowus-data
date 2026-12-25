@@ -382,11 +382,11 @@
    "pages_fetched": 1,
    "max_page": 364,
    "requests_used": 1,
-   "generatedAt": "2026-12-24T11:43:50Z"
+   "generatedAt": "2026-12-25T14:54:20Z"
   },
   "NH": {
-   "count": 180,
-   "newest": "2026-12-21",
+   "count": 200,
+   "newest": "2026-12-24",
    "oldest": "2026-09-14",
    "passed": 0,
    "session": "2027 Regular Session",
@@ -394,9 +394,9 @@
     "2027": 20
    },
    "pages_fetched": 1,
-   "max_page": 556,
+   "max_page": 564,
    "requests_used": 1,
-   "generatedAt": "2026-12-24T03:28:28Z"
+   "generatedAt": "2026-12-25T14:54:26Z"
   },
   "NJ": {
    "count": 300,
@@ -410,7 +410,7 @@
    "pages_fetched": 1,
    "max_page": 3388,
    "requests_used": 1,
-   "generatedAt": "2026-12-24T03:28:35Z"
+   "generatedAt": "2026-12-25T14:54:33Z"
   },
   "NM": {
    "count": 49,
@@ -424,7 +424,7 @@
    "pages_fetched": 1,
    "max_page": 476,
    "requests_used": 1,
-   "generatedAt": "2026-12-24T03:28:41Z"
+   "generatedAt": "2026-12-25T14:54:39Z"
   },
   "NY": {
    "count": 227,
@@ -438,7 +438,7 @@
    "pages_fetched": 1,
    "max_page": 6171,
    "requests_used": 1,
-   "generatedAt": "2026-12-24T03:28:49Z"
+   "generatedAt": "2026-12-25T14:54:46Z"
   },
   "NC": {
    "count": 106,
@@ -453,7 +453,7 @@
    "pages_fetched": 1,
    "max_page": 3316,
    "requests_used": 1,
-   "generatedAt": "2026-12-24T03:28:55Z"
+   "generatedAt": "2026-12-25T14:54:53Z"
   },
   "ND": {
    "count": 72,
@@ -467,7 +467,7 @@
    "pages_fetched": 1,
    "max_page": 245,
    "requests_used": 1,
-   "generatedAt": "2026-12-24T03:29:01Z"
+   "generatedAt": "2026-12-25T14:54:59Z"
   },
   "OH": {
    "count": 264,
@@ -481,7 +481,7 @@
    "pages_fetched": 1,
    "max_page": 592,
    "requests_used": 1,
-   "generatedAt": "2026-12-24T03:29:08Z"
+   "generatedAt": "2026-12-25T14:55:05Z"
   },
   "OK": {
    "count": 172,
@@ -495,7 +495,7 @@
    "pages_fetched": 1,
    "max_page": 2022,
    "requests_used": 1,
-   "generatedAt": "2026-12-24T03:29:14Z"
+   "generatedAt": "2026-12-25T14:55:12Z"
   },
   "OR": {
    "count": 80,
@@ -654,9 +654,9 @@
    "generatedAt": "2026-12-08T01:45:12Z"
   }
  },
- "generatedAt": "2026-12-25T06:28:38Z",
+ "generatedAt": "2026-12-25T14:55:12Z",
  "requests": {
-  "used_today": 9,
+  "used_today": 18,
   "this_run": 9,
   "daily_limit_assumed": 250,
   "limits_seen": {},

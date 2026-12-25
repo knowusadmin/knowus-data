@@ -2,7 +2,7 @@
  "jurisdiction": "NJ",
  "name": "New Jersey",
  "session": "2026-2027 Regular Session",
- "generatedAt": "2026-12-24T03:28:35Z",
+ "generatedAt": "2026-12-25T14:54:33Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nj/bills/",
  "bills": [
@@ -399,6 +399,22 @@
    "chamber": "Senate",
    "classification": [
     "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-S2777",
+   "number": "S 2777",
+   "title": "Modifies process to credential licensed health care professionals in carrier provider network.*",
+   "status": "Senate Amendment (Voice) (Ruiz)",
+   "date": "2026-12-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Johnson, Gordon M.",
+   "sponsorPid": "53fe6716-2bdb-4926-993f-4a2cf002ad51",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S2777",
+   "chamber": "Senate",
+   "classification": [
+    "amendment-passage"
    ],
    "passed": false
   },
@@ -995,6 +1011,22 @@
    "url": "https://www.njleg.state.nj.us/bill-search/2026/A2774",
    "chamber": "House",
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "NJ-2026-A2409",
+   "number": "A 2409",
+   "title": "Expands permitted uses of parking fee revenues and other funds by CRDA.**",
+   "status": "Passed by the Assembly (74-0-0)",
+   "date": "2026-12-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Moen, William F., Jr.",
+   "sponsorPid": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A2409",
+   "chamber": "House",
+   "classification": [
+    "passage"
+   ],
    "passed": false
   },
   {
@@ -4890,40 +4922,6 @@
    "introduced": "2026-10-29",
    "sponsor": "Simmons, Heather",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/A5732",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5731",
-   "number": "A 5731",
-   "title": "Establishes two-year pilot program to recognize certain noncredit programs in county college operational aid; appropriates $5 million.",
-   "status": "Introduced, Referred to Assembly Higher Education Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Simmons, Heather",
-   "sponsorPid": "5d619c98-5127-433c-99c6-adb888ab407b",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5731",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "NJ-2026-A5730",
-   "number": "A 5730",
-   "title": "Requires pharmacies to provide emergency 30-day supply of insulin in certain circumstances.",
-   "status": "Introduced, Referred to Assembly Financial Institutions and Insurance Committee",
-   "date": "2026-10-29",
-   "introduced": "2026-10-29",
-   "sponsor": "Simmons, Heather",
-   "sponsorPid": "5d619c98-5127-433c-99c6-adb888ab407b",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5730",
    "chamber": "House",
    "classification": [
     "introduction",
