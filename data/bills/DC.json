@@ -2,10 +2,66 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-12-23T23:15:44Z",
+ "generatedAt": "2026-12-26T01:24:19Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
+  {
+   "id": "DC-2025-PR260873",
+   "number": "PR 26-0873",
+   "title": "Proposed Contract No. 2025-53 with Flats at South Capitol LLC Disapproval Resolution of 2026",
+   "status": "Retained by the Council",
+   "date": "2027-01-05",
+   "introduced": "2026-12-23",
+   "sponsor": "Parker, Zachary",
+   "sponsorPid": "30cb555a-f684-418e-8b63-8101e7a34552",
+   "url": "https://lims.dccouncil.gov/Legislation/PR26-0873",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-PR260872",
+   "number": "PR 26-0872",
+   "title": "Proposed Contract No. 2027-05 with P42 Community Partners LLC Disapproval Resolution of 2026",
+   "status": "Retained by the Council",
+   "date": "2027-01-05",
+   "introduced": "2026-12-23",
+   "sponsor": "Parker, Zachary",
+   "sponsorPid": "30cb555a-f684-418e-8b63-8101e7a34552",
+   "url": "https://lims.dccouncil.gov/Legislation/PR26-0872",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-PR260871",
+   "number": "PR 26-0871",
+   "title": "Proposed Contract No. 2022-31(a) with Cascade Park Community Partners II LLC Disapproval Resolution of 2026",
+   "status": "Retained by the Council",
+   "date": "2027-01-05",
+   "introduced": "2026-12-23",
+   "sponsor": "Parker, Zachary",
+   "sponsorPid": "30cb555a-f684-418e-8b63-8101e7a34552",
+   "url": "https://lims.dccouncil.gov/Legislation/PR26-0871",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-PR260870",
+   "number": "PR 26-0870",
+   "title": "Proposed Contract No. 2027-06 with Cascade Park Community Partners II LLC Disapproval Resolution of 2026",
+   "status": "Retained by the Council",
+   "date": "2027-01-05",
+   "introduced": "2026-12-23",
+   "sponsor": "Parker, Zachary",
+   "sponsorPid": "30cb555a-f684-418e-8b63-8101e7a34552",
+   "url": "https://lims.dccouncil.gov/Legislation/PR26-0870",
+   "chamber": null,
+   "classification": [],
+   "passed": false
+  },
   {
    "id": "DC-2025-B260885",
    "number": "B 26-0885",
@@ -230,6 +286,23 @@
    "sponsor": "Frumin, Matthew",
    "sponsorPid": "3451eb73-5042-4269-91b5-0287e527e72e",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0901",
+   "chamber": null,
+   "classification": [
+    "executive-receipt",
+    "receipt"
+   ],
+   "passed": false
+  },
+  {
+   "id": "DC-2025-B260896",
+   "number": "B 26-0896",
+   "title": "Healthcare Facility Continued Operations Emergency Amendment Act of 2026",
+   "status": "Transmitted to Mayor, Response Due on Jan 07, 2027",
+   "date": "2026-12-22",
+   "introduced": "2026-12-10",
+   "sponsor": "Henderson, Christina",
+   "sponsorPid": "43dcb6c4-0eb1-48c7-965b-4979eb747b5b",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0896",
    "chamber": null,
    "classification": [
     "executive-receipt",
@@ -1126,20 +1199,6 @@
    "sponsor": "Nadeau, Brianne K.",
    "sponsorPid": "4e806a33-bba3-4484-95f8-d723769b99f1",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0900",
-   "chamber": null,
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "DC-2025-B260896",
-   "number": "B 26-0896",
-   "title": "Healthcare Facility Continued Operations Emergency Amendment Act of 2026",
-   "status": "Retained by the Council",
-   "date": "2026-12-15",
-   "introduced": "2026-12-10",
-   "sponsor": "Henderson, Christina",
-   "sponsorPid": "43dcb6c4-0eb1-48c7-965b-4979eb747b5b",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0896",
    "chamber": null,
    "classification": [],
    "passed": false
@@ -4336,45 +4395,6 @@
    "chamber": null,
    "classification": [],
    "passed": true
-  },
-  {
-   "id": "DC-2025-B260733",
-   "number": "B 26-0733",
-   "title": "Prearrest Diversion Task Force Recommendations Temporary Amendment Act of 2026",
-   "status": "Act A26-0446 Published in DC Register Vol 73 and Page 013699",
-   "date": "2026-10-30",
-   "introduced": "2026-07-09",
-   "sponsor": "Pinto, Brooke",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0733",
-   "chamber": null,
-   "classification": [],
-   "passed": true
-  },
-  {
-   "id": "DC-2025-B260427",
-   "number": "B 26-0427",
-   "title": "Cybersecurity and Accountability Act of 2025",
-   "status": "Returned from Mayor",
-   "date": "2026-10-30",
-   "introduced": "2025-10-08",
-   "sponsor": "Mendelson, Phil",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0427",
-   "chamber": null,
-   "classification": [],
-   "passed": true
-  },
-  {
-   "id": "DC-2025-B260110",
-   "number": "B 26-0110",
-   "title": "Government Recruitment and Retention Act of 2025",
-   "status": "Public Hearing on B26-0110",
-   "date": "2026-10-28",
-   "introduced": "2025-01-31",
-   "sponsor": "Pinto, Brooke",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0110",
-   "chamber": null,
-   "classification": [],
-   "passed": false
   }
  ]
 }

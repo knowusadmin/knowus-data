@@ -2,10 +2,26 @@
  "jurisdiction": "KS",
  "name": "Kansas",
  "session": "2025-2026 Regular Session",
- "generatedAt": "2026-12-23T23:17:25Z",
+ "generatedAt": "2026-12-26T01:25:05Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ks/bills/",
  "bills": [
+  {
+   "id": "KS-2025-SCR1612",
+   "number": "SCR 1612",
+   "title": "Proposing to amend the constitution of the state of Kansas by allowing the legislature to contract public debt and pledges to the payment thereof the full faith, credit and taxing power of the state and giving the legislature authority over all matters concerning the contracting of public debt.",
+   "status": "Died in Committee",
+   "date": "2026-04-10",
+   "introduced": "2025-02-11",
+   "sponsor": "Committee on Ways and Means",
+   "sponsorPid": null,
+   "url": "https://www.kslegislature.gov/b2025_26/resolutions/SCR1612/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
   {
    "id": "KS-2025-SCR1610",
    "number": "SCR 1610",
@@ -32,6 +48,38 @@
    "sponsor": "J.R. Claeys",
    "sponsorPid": "2bbf4d79-672b-46f7-8745-ee91db3169e3",
    "url": "https://www.kslegislature.gov/b2025_26/resolutions/SCR1608/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "KS-2025-SCR1606",
+   "number": "SCR 1606",
+   "title": "Approving the creation of a port authority in Wyandotte County Kansas.",
+   "status": "Died on Calendar",
+   "date": "2026-04-10",
+   "introduced": "2025-01-28",
+   "sponsor": "David Haley",
+   "sponsorPid": "0a700e33-0ae7-4627-936c-982317c26b9d",
+   "url": "https://www.kslegislature.gov/b2025_26/resolutions/SCR1606/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "KS-2025-SB83",
+   "number": "SB 83",
+   "title": "Extending voter franchise in city elections to qualified electors living in areas subject to extraterritorial zoning or subdivision regulations.",
+   "status": "Died in Committee",
+   "date": "2026-04-10",
+   "introduced": "2025-01-27",
+   "sponsor": "Committee on Federal and State Affairs",
+   "sponsorPid": null,
+   "url": "https://www.kslegislature.gov/b2025_26/bills/SB83/",
    "chamber": "Senate",
    "classification": [
     "failure"
@@ -103,6 +151,38 @@
    "passed": false
   },
   {
+   "id": "KS-2025-SB451",
+   "number": "SB 451",
+   "title": "House Substitute for SB451 by House Committee on Elections - Clarifying when contributions may be accepted for the primary and general elections, prohibiting the use of public assets by government officers and employees to advocate for proposed amendments to the constitution of the state of Kansas…",
+   "status": "Died on House Calendar",
+   "date": "2026-04-10",
+   "introduced": "2026-02-03",
+   "sponsor": "Committee on Federal and State Affairs",
+   "sponsorPid": null,
+   "url": "https://www.kslegislature.gov/b2025_26/bills/SB451/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "KS-2025-SB450",
+   "number": "SB 450",
+   "title": "Authorizing the secretary of administration to grant a monetary award to a state employee who reports activity that constitutes fraud, waste or abuse of funds in any program administered by a state agency.",
+   "status": "Died in House Committee",
+   "date": "2026-04-10",
+   "introduced": "2026-02-03",
+   "sponsor": "Committee on Federal and State Affairs",
+   "sponsorPid": null,
+   "url": "https://www.kslegislature.gov/b2025_26/bills/SB450/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
    "id": "KS-2025-SB437",
    "number": "SB 437",
    "title": "Establishing the technical college funding task force to design and make recommendations for a pilot outcomes-based funding model for Kansas technical colleges.",
@@ -112,6 +192,22 @@
    "sponsor": "Committee on Education",
    "sponsorPid": null,
    "url": "https://www.kslegislature.gov/b2025_26/bills/SB437/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "KS-2025-SB394",
+   "number": "SB 394",
+   "title": "House Substitute for SB 394 by Committee on Elections - Relating to signature verification for advance voting ballots, concerning court orders that invalidate or enjoin signature verification triggering a return to allowing advance voting only if certain conditions exist, establishing venue in the…",
+   "status": "Died on House Calendar",
+   "date": "2026-04-10",
+   "introduced": "2026-01-27",
+   "sponsor": "Committee on Federal and State Affairs",
+   "sponsorPid": null,
+   "url": "https://www.kslegislature.gov/b2025_26/bills/SB394/",
    "chamber": "Senate",
    "classification": [
     "failure"
@@ -130,6 +226,38 @@
    "url": "https://www.kslegislature.gov/b2025_26/bills/SB391/",
    "chamber": "Senate",
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "KS-2025-SB378",
+   "number": "SB 378",
+   "title": "Providing a one-time, nonrefundable vehicle registration property tax credit for eligible vehicles.",
+   "status": "Died in Committee",
+   "date": "2026-04-10",
+   "introduced": "2026-01-26",
+   "sponsor": "Ethan Corson",
+   "sponsorPid": "76d729c5-1b4d-4966-8c99-5ac8b74d8719",
+   "url": "https://www.kslegislature.gov/b2025_26/bills/SB378/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "KS-2025-SB363",
+   "number": "SB 363",
+   "title": "Requiring the department of health and environment (KDHE) to seek federal approval for continuous medicaid eligibility for certain individuals with intellectual or developmental disabilities receiving services through a home and community based services waiver, directing state agencies to report to…",
+   "status": "Died on House Calendar",
+   "date": "2026-04-10",
+   "introduced": "2026-01-22",
+   "sponsor": "Committee on Government Efficiency",
+   "sponsorPid": null,
+   "url": "https://www.kslegislature.gov/b2025_26/bills/SB363/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
    "passed": false
   },
   {
@@ -158,6 +286,22 @@
    "sponsor": "Cindy Holscher",
    "sponsorPid": "9c36b31f-b9e7-43cd-8aab-6148c8f6cac8",
    "url": "https://www.kslegislature.gov/b2025_26/bills/SB347/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "KS-2025-SB322",
+   "number": "SB 322",
+   "title": "Removing the authority of the state board of pharmacy to authorize individuals to access the prescription monitoring program database by rules and regulations.",
+   "status": "Died in House Committee",
+   "date": "2026-04-10",
+   "introduced": "2026-01-14",
+   "sponsor": "Joint Committee on Administrative Rules and Regulations",
+   "sponsorPid": null,
+   "url": "https://www.kslegislature.gov/b2025_26/bills/SB322/",
    "chamber": "Senate",
    "classification": [
     "failure"
@@ -259,6 +403,22 @@
    "passed": false
   },
   {
+   "id": "KS-2025-SB28",
+   "number": "SB 28",
+   "title": "Updating public adjuster and insurance agent statutes pertaining to suspension, revocation, denial of licensure and licensure renewal.",
+   "status": "Died in Conference",
+   "date": "2026-04-10",
+   "introduced": "2025-01-16",
+   "sponsor": "Committee on Financial Institutions and Insurance",
+   "sponsorPid": null,
+   "url": "https://www.kslegislature.gov/b2025_26/bills/SB28/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
    "id": "KS-2025-SB27",
    "number": "SB 27",
    "title": "Eliminating the requirement that the commissioner submit certain reports to the governor and removing certain specific entities from the definition of person for the purpose of enforcing insurance law.",
@@ -284,6 +444,22 @@
    "sponsor": "Committee on Federal and State Affairs",
    "sponsorPid": null,
    "url": "https://www.kslegislature.gov/b2025_26/bills/SB265/",
+   "chamber": "Senate",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "KS-2025-SB261",
+   "number": "SB 261",
+   "title": "Authorizing the director of alcoholic beverage control to issue certain licenses to persons convicted of certain felonies if such conviction is more than 10 years old.",
+   "status": "Died in Committee",
+   "date": "2026-04-10",
+   "introduced": "2025-02-11",
+   "sponsor": "Committee on Federal and State Affairs",
+   "sponsorPid": null,
+   "url": "https://www.kslegislature.gov/b2025_26/bills/SB261/",
    "chamber": "Senate",
    "classification": [
     "failure"
@@ -760,6 +936,22 @@
    "passed": false
   },
   {
+   "id": "KS-2025-HB2619",
+   "number": "HB 2619",
+   "title": "Providing a sales tax exemption for sales of manufactured homes mobile homes and modular homes and materials and services used by a contractor when constructing or remodeling affordable housing for certain organizations.",
+   "status": "Died in Committee",
+   "date": "2026-04-10",
+   "introduced": "2026-02-02",
+   "sponsor": "Committee on Taxation",
+   "sponsorPid": null,
+   "url": "https://www.kslegislature.gov/b2025_26/bills/HB2619/",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
    "id": "KS-2025-HB2610",
    "number": "HB 2610",
    "title": "Limiting the use of a summons instead of a warrant for the arrest of a defendant to misdemeanor crimes and requiring that any bond set on a warrant issued after a failure to appear in response to a summons shall not allow release on the defendant's own recognizance.",
@@ -851,6 +1043,22 @@
    "url": "https://www.kslegislature.gov/b2025_26/bills/HB2569/",
    "chamber": "House",
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "KS-2025-HB2502",
+   "number": "HB 2502",
+   "title": "Requiring the Kansas department of wildlife and parks to offer discounted resident senior combination hunting and fishing passes to residents of this state who are 65 years of age or older and removing the expiration date for Kansas kids lifetime combination hunting and fishing licenses.",
+   "status": "Died in Senate Committee",
+   "date": "2026-04-10",
+   "introduced": "2026-01-21",
+   "sponsor": "Committee on Federal and State Affairs",
+   "sponsorPid": null,
+   "url": "https://www.kslegislature.gov/b2025_26/bills/HB2502/",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
    "passed": false
   },
   {
@@ -1119,6 +1327,22 @@
    "passed": false
   },
   {
+   "id": "KS-2025-HB2266",
+   "number": "HB 2266",
+   "title": "Enacting the advanced practice registered nurse licensure compact to provide interstate practice privileges for advanced practice registered nurses.",
+   "status": "Died in Committee",
+   "date": "2026-04-10",
+   "introduced": "2025-02-04",
+   "sponsor": "Committee on Health and Human Services",
+   "sponsorPid": null,
+   "url": "https://www.kslegislature.gov/b2025_26/bills/HB2266/",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
    "id": "KS-2025-HB2251",
    "number": "HB 2251",
    "title": "Requiring the state board of healing arts to grant provisional licensure to certain international physicians with offers of employment at healthcare providers operating in Kansas.",
@@ -1144,6 +1368,22 @@
    "sponsor": "Committee on Transportation",
    "sponsorPid": null,
    "url": "https://www.kslegislature.gov/b2025_26/bills/HB2220/",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
+   "passed": false
+  },
+  {
+   "id": "KS-2025-HB2213",
+   "number": "HB 2213",
+   "title": "Prohibiting certain conduct and improper collection of veterans benefits fees.",
+   "status": "Died in Committee",
+   "date": "2026-04-10",
+   "introduced": "2025-02-03",
+   "sponsor": "Committee on Veterans and Military",
+   "sponsorPid": null,
+   "url": "https://www.kslegislature.gov/b2025_26/bills/HB2213/",
    "chamber": "House",
    "classification": [
     "failure"
@@ -1289,6 +1529,22 @@
    "url": "https://www.kslegislature.gov/b2025_26/bills/HB2111/",
    "chamber": "House",
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "KS-2025-HB2104",
+   "number": "HB 2104",
+   "title": "Standardizing firearm safety programs in school districts.",
+   "status": "Died in Committee",
+   "date": "2026-04-10",
+   "introduced": "2025-01-28",
+   "sponsor": "Patrick Penn",
+   "sponsorPid": "d7d7bc12-659e-454e-8c26-0f02ba0d5f84",
+   "url": "https://www.kslegislature.gov/b2025_26/bills/HB2104/",
+   "chamber": "House",
+   "classification": [
+    "failure"
+   ],
    "passed": false
   },
   {
