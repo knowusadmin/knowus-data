@@ -1,5 +1,5 @@
 {
- "last": "2026-12-25T17:56:19Z",
+ "last": "2026-12-26T16:59:17Z",
  "runs": [
   {
    "at": "2026-11-11T01:49:35Z",
@@ -1194,109 +1194,198 @@
    "state": "LA",
    "upload": "nothing new",
    "walled": []
+  },
+  {
+   "at": "2026-12-26T16:59:14Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T14",
+   "election": "2027-01-09",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [
+    "LA SOS Voter Portal sample ballot (statewide, by voter or by parish/precinct)"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 1,
+   "state": "LA",
+   "upload": "nothing new",
+   "walled": []
+  },
+  {
+   "at": "2026-12-26T16:59:14Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T45",
+   "election": "2027-02-09",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [
+    "MN SOS What's on my ballot (MyBallotMN; PDF per ballot by GUID)",
+    "Hennepin: Offices on the ballot",
+    "Ramsey: Elections & voting"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 3,
+   "state": "MN",
+   "upload": "nothing new",
+   "walled": []
+  },
+  {
+   "at": "2026-12-26T16:59:14Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T45",
+   "election": "2027-02-09",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [
+    "Oklahoma State Election Board: next election page",
+    "Oklahoma: County election board page",
+    "Tulsa: County election board next-election page",
+    "Cleveland: Sample ballots Nov 3 2026 page"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 4,
+   "state": "OK",
+   "upload": "nothing new",
+   "walled": []
+  },
+  {
+   "at": "2026-12-26T16:59:14Z",
+   "bytesNew": 479937,
+   "captured": [
+    "King: Sample ballot PDF (current election, by year/month path): 0 files (0 new), 1 listed but not served (404)",
+    "Kitsap: Auditor sample ballot PDF (fixed name, overwritten each election): 1 files (1 new)"
+   ],
+   "checkpoint": "T45",
+   "election": "2027-02-09",
+   "errors": [],
+   "files": 1,
+   "lookupOnly": [
+    "Snohomish: Candidates and measures on the ballot page"
+   ],
+   "needsPage": [
+    "WA SOS voters pamphlet PDFs by edition (each county/region edition lists every contest and candidate): the registered page is for another election",
+    "Pierce: Elections page; DocumentCenter sample ballot: the registered page is for another election",
+    "Spokane: November 3 2026 general election sample ballot (DocumentCenter): the registered page is for another election",
+    "Clark: General election page: sample ballot PDF: the registered page is for another election",
+    "Thurston: November 3 General Election page (S3-hosted sample ballot PDFs): the registered page is for another election",
+    "Yakima: Sample ballot 2026 general (DocumentCenter): the registered page is for another election",
+    "Whatcom: 11/03/2026 sample ballot (DocumentCenter): the registered page is for another election"
+   ],
+   "new": 1,
+   "notPosted": [],
+   "sources": 10,
+   "state": "WA",
+   "upload": "1 asset(s) to release capture-2027-02-09-WA",
+   "walled": []
   }
  ],
- "today": "2026-12-25",
+ "today": "2026-12-26",
  "upcoming": [
   {
    "date": "2027-01-02",
-   "daysLeft": 8,
+   "daysLeft": 7,
    "name": "Ellendale Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-11",
-   "daysLeft": 17,
+   "daysLeft": 16,
    "name": "Magnolia Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-16",
-   "daysLeft": 22,
+   "daysLeft": 21,
    "name": "Greenwood Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 43,
+   "daysLeft": 42,
    "name": "Frankford Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-20",
-   "daysLeft": 57,
+   "daysLeft": 56,
    "name": "Bethel Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 39,
+   "daysLeft": 38,
    "name": "City of Naples Special Election election (Collier County)",
    "state": "FL"
   },
   {
    "date": "2027-02-16",
-   "daysLeft": 53,
+   "daysLeft": 52,
    "name": "Golden Beach General Election (Miami-Dade)",
    "state": "FL"
   },
   {
    "date": "2027-02-23",
-   "daysLeft": 60,
+   "daysLeft": 59,
    "name": "Consolidated Primary",
    "state": "IL"
   },
   {
    "date": "2027-02-23",
-   "daysLeft": 60,
+   "daysLeft": 59,
    "name": "Chicago Municipal General Election",
    "state": "IL"
   },
   {
    "date": "2027-01-09",
-   "daysLeft": 15,
+   "daysLeft": 14,
    "name": "Special General — State Senate District 14",
    "state": "LA"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 43,
+   "daysLeft": 42,
    "name": "Special Legislative Primary — State Representative District 77",
    "state": "LA"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 46,
+   "daysLeft": 45,
    "name": "February Uniform Election Date",
    "state": "MN"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 39,
+   "daysLeft": 38,
    "name": "February Bond Election Date",
    "state": "MO"
   },
   {
    "date": "2027-01-26",
-   "daysLeft": 32,
+   "daysLeft": 31,
    "name": "Special School Election (January)",
    "state": "NJ"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 46,
+   "daysLeft": 45,
    "name": "Board of Education Primary + Special Elections",
    "state": "OK"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 46,
+   "daysLeft": 45,
    "name": "February Special Election",
    "state": "WA"
   },
   {
    "date": "2027-02-16",
-   "daysLeft": 53,
+   "daysLeft": 52,
    "name": "Spring Primary",
    "state": "WI"
   }
