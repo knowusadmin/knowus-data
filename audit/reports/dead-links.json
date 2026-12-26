@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T06:37:03.137Z",
+ "updated": "2026-12-26T13:41:32.520Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 47,
+ "count": 48,
  "links": [
   {
    "url": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -22,6 +22,13 @@
    "status": 404,
    "route": "#/p/p120/positions",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-26"
+  },
+  {
+   "url": "https://gov.alaska.gov/governor-dunleavy-issues-disaster-declaration-for-wildfires/",
+   "status": 404,
+   "route": "#/p/p14/positions",
+   "firstSeen": "2026-12-26",
    "lastSeen": "2026-12-26"
   },
   {
@@ -305,17 +312,17 @@
    "lastSeen": "2026-12-26"
   },
   {
-   "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
-   "status": 404,
-   "route": "#/s/WA/local/53033/p45005",
-   "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-26"
-  },
-  {
    "url": "https://www.mercerisland.gov/citycouncil",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-26"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-26"
   },
   {
