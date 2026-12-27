@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-27T06:36:50.668Z",
+ "generatedAt": "2026-12-27T14:02:59.721Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/52069025101",
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/52118860109",
  "pagesChecked": 852,
  "longestShardSeconds": 386,
  "shardsMissing": [],
  "counts": {
-  "high": 3,
-  "medium": 59,
-  "low": 4
+  "high": 2,
+  "medium": 4,
+  "low": 53
  },
  "coverage": {
-  "contact-box links checked": 200,
-  "source links checked": 5805,
-  "pages with AI text checked": 560,
-  "taps tested": 794,
+  "contact-box links checked": 218,
+  "source links checked": 5682,
+  "pages with AI text checked": 554,
+  "taps tested": 782,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -29,9 +29,9 @@
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 30,
+  "local officials": 26,
   "cities": 14,
-  "state legislators (from city pages)": 28,
+  "state legislators (from city pages)": 26,
   "sign-in screen checked": 2,
   "constitution pages": 70,
   "declaration": 2,
@@ -43,18 +43,19 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 328,
-  "last good hourly refresh (hours ago)": 0.5,
+  "officials data age (hours)": 112,
+  "bills index age (hours)": 0,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28726,
-  "links the app already labels \"Website currently down\"": 0,
+  "outbound links known": 29878,
+  "links the app already labels \"Website currently down\"": 1174,
   "outbound links checked": 248,
-  "dead links on the running list": 48,
-  "outbound links OK": 183,
-  "outbound links refused bots (401/403/429, not counted as broken)": 15,
+  "dead links on the running list": 50,
+  "outbound links OK": 170,
+  "outbound links refused bots (401/403/429, not counted as broken)": 23,
   "cited sources checked": 218299,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 6:29 AM",
+ "appStatusLine": "Live data · checked 1:56 PM",
  "issues": [
   {
    "severity": "high",
@@ -69,109 +70,8 @@
    "severity": "high",
    "type": "Stale data",
    "route": "#/",
-   "element": "Live data · checked 6:29 AM",
-   "error": "\"Updated\" time is 104 hours old (limit 48)",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "high",
-   "type": "Stale data",
-   "route": "#/",
-   "element": "",
-   "error": "officials-meta.json unreadable (HTTP 503)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/p/B001301/positions",
-   "element": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/p/p117/positions",
-   "element": "https://www.janjonesforgeorgia.com/",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/p/p120/positions",
-   "element": "https://www.gasupreme.us/02-27-2025-nels-peterson-to-become-new-chief-justice/",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/p/p14/positions",
-   "element": "https://gov.alaska.gov/governor-dunleavy-issues-disaster-declaration-for-wildfires/",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/p/p229/positions",
-   "element": "https://www.maine.gov/housedems/node/4087",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/p/p334/positions",
-   "element": "https://ag.nv.gov/News/PR/2019/Attorney_General_Ford_Sworn_in_as_Nevada%E2%80%99s_34th_Attorney_General/",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/p/S001217/positions",
-   "element": "https://www.rickscott.senate.gov/2024/3/sen-rick-scott-issues-statement-ahead-of-vp-harris-visit-to-parkland",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/p/W000779/positions",
-   "element": "https://www.wyden.senate.gov/priorities/wyden-coats-tax-plan",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/AL/local/01087/p77304",
-   "element": "https://www.tuskegeealabama.gov/1194/MayorCouncil",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/AR/local/05131/p03640",
-   "element": "https://www.barlingar.gov/board-directors",
-   "error": "HTTP 404",
+   "element": "officials-meta.json checkedAt 2026-12-22T22:10:03.255Z",
+   "error": "The app's \"Updated\" time is 112 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
@@ -180,78 +80,6 @@
    "type": "Broken source link",
    "route": "#/s/CA/local/06059/p69000",
    "element": "https://santa-ana.gov/valerie-amezcua/",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/CO/local/08005/p24785",
-   "element": "https://www.englewoodco.gov/government/city-council",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/FL/local/12086/p49450",
-   "element": "https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/IA/local/19049/p32160",
-   "element": "https://www.grangeriowa.org/city-hall",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/IA/local/19049/p62355",
-   "element": "https://www.perryia.org/mayor--council.html",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/ID/local/16087/p12520",
-   "element": "https://www.cambridge.id.gov/mayor-city-council",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/KS/local/20027/p14200",
-   "element": "https://cityofcliftonkansas.com/city-business",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/KS/local/20103/p38650",
-   "element": "https://www.lansingks.org/m/newsflash/home/detail/100",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/MA/local/25015/t01554030",
-   "element": "https://www.plainfield-ma.us/select-board",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -268,53 +96,8 @@
   {
    "severity": "medium",
    "type": "Broken source link",
-   "route": "#/s/MO/local/29099/p17632",
-   "element": "https://www.crystalcitymo.gov/city-council",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
    "route": "#/s/MO/local/29189/p64478",
    "element": "https://www.cityofstjohn.org/government/city-council/",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/MT/local/30077/p19825",
-   "element": "https://www.cityofdeerlodgemt.gov/council",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/NJ/local/34003/p72420",
-   "element": "https://www.tenaflynj.gov/m/newsflash/home/detail/791",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/NJ/local/34025/p66330",
-   "element": "https://www.seagirt-nj.gov/borough-council",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/NJ/local/34027/t02749080",
-   "element": "https://www.mountolivetwpnj.org/township-council",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -325,316 +108,6 @@
    "route": "#/s/NY/local/36075/p40200",
    "element": "https://www.villageoflacona.com/mayor--trustees.html",
    "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/NY/local/36101/t10160653",
-   "element": "https://www.townofrathbone.com/officials/",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/NY/local/36103/p02044",
-   "element": "https://www.amityville.gov/m/newsflash/home/detail/323",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/NY/local/36117/p49891",
-   "element": "https://www.villageofnewarkny.gov/mayor-village-board",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/NY/local/36119/p55530",
-   "element": "https://www.villageofossiningny.gov/environmental-advisory-council",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/NY/local/36119/p55530",
-   "element": "https://www.villageofossiningny.gov/board-trustees/pages/mayor-rika-levin",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/OH/local/39093/p40544",
-   "element": "http://www.camdentwp.us/about-kipton-village",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/OH/local/39107/p69540",
-   "element": "http://www.vil.saint-henry.oh.us",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/SD/local/46135/p73060",
-   "element": "https://www.cityofyankton.org/departments/city-commission/boards-and-committees",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/TN/local/47043/p09880",
-   "element": "http://townofburnstn.net/admin.html",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/TN/local/47185/p70180",
-   "element": "https://www.spartatn.gov/board-mayor-aldermen",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/TX/local/48157/p48804",
-   "element": "https://www.missouricitytx.gov/m/newsflash/home/detail/1650",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/TX/local/48209/p49600",
-   "element": "https://www.mountaincitytx.gov/contact_0",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/TX/local/48485/p22984",
-   "element": "http://www.electratexas.org/",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/VA/local/51067/p08584",
-   "element": "https://www.boonesmillva.gov/council-and-staff",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/WA/local/53011/p79975",
-   "element": "https://www.townofyacolt.com/general/page/town-government",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/WA/local/53033/p45005",
-   "element": "https://www.mercerisland.gov/citycouncil",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/WA/local/53033/p45005",
-   "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/WA/local/53049/p40070",
-   "element": "https://www.longbeachwa.gov/mayor-council",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/WV/local/54047/p43780",
-   "element": "https://kimball.wv.gov/local-gov/Pages/Meet-the-Town-Council.aspx",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Failed network request",
-   "route": "(start)",
-   "element": "https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/sources-policy.json",
-   "error": "HTTP 503",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Failed network request",
-   "route": "(start)",
-   "element": "https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/candidates/index.json",
-   "error": "HTTP 503",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Failed network request",
-   "route": "(start)",
-   "element": "https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/links-down.json",
-   "error": "HTTP 503",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Failed network request",
-   "route": "(start)",
-   "element": "https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/last-check.json",
-   "error": "HTTP 503",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Failed network request",
-   "route": "#/",
-   "element": "https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/elections/election-official.json",
-   "error": "HTTP 503",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Failed network request",
-   "route": "#/bills",
-   "element": "https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/bills/sponsor-ids.json",
-   "error": "HTTP 503",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Failed network request",
-   "route": "#/candidate/gov_al_doug-jones",
-   "element": "https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/candidates/c/gov_al_doug-jones.json",
-   "error": "HTTP 503",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Failed network request",
-   "route": "#/candidate/gov_ny_bruce-blakeman",
-   "element": "https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/candidates/c/gov_ny_bruce-blakeman.json",
-   "error": "HTTP 503",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Failed network request",
-   "route": "#/candidate/house_in_5_ford",
-   "element": "https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/candidates/c/house_in_5_ford.json",
-   "error": "HTTP 503",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Failed network request",
-   "route": "#/candidate/mayor_lexington-ky_linda-gorton",
-   "element": "https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/candidates/c/mayor_lexington-ky_linda-gorton.json",
-   "error": "HTTP 503",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Failed network request",
-   "route": "#/candidate/senate_oh_sherrod-brown",
-   "element": "https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/candidates/c/senate_oh_sherrod-brown.json",
-   "error": "HTTP 503",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Source link server error",
-   "route": "#/s/CO/local/08081/p20495",
-   "element": "https://townofdinosaur.colorado.gov/divisions/town-council",
-   "error": "HTTP 502 (twice)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Source link server error",
-   "route": "#/s/CO/local/08081/p20495",
-   "element": "https://townofdinosaur.colorado.gov/",
-   "error": "HTTP 502 (twice)",
    "viewports": [],
    "screenshot": null
   },
@@ -665,8 +138,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/ID/local/16037/p49240",
-   "element": "http://mackayidaho-city.com",
+   "route": "#/s/IA/local/19001",
+   "element": "http://www.adaircountyiowa.org",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -674,9 +147,450 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/MN/local/27163/t16369520",
-   "element": "http://www.westlakeland.govoffice2.com",
+   "route": "#/s/MI/local/26063/p13760",
+   "element": "https://casevillecity.com/city-charter-commission/",
    "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/TX/local/48157/p25068",
+   "element": "https://fairchildstx.gov/",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/TX/local/48353/p71540",
+   "element": "http://www.cityofsweetwatertx.com/",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/p/B001301/positions",
+   "element": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/p/p117/positions",
+   "element": "https://www.janjonesforgeorgia.com/",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/p/p120/positions",
+   "element": "https://www.gasupreme.us/02-27-2025-nels-peterson-to-become-new-chief-justice/",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/p/p14/positions",
+   "element": "https://gov.alaska.gov/governor-dunleavy-issues-disaster-declaration-for-wildfires/",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/p/p229/positions",
+   "element": "https://www.maine.gov/housedems/node/4087",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/p/p334/positions",
+   "element": "https://ag.nv.gov/News/PR/2019/Attorney_General_Ford_Sworn_in_as_Nevada%E2%80%99s_34th_Attorney_General/",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/p/S001217/positions",
+   "element": "https://www.rickscott.senate.gov/2024/3/sen-rick-scott-issues-statement-ahead-of-vp-harris-visit-to-parkland",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/p/W000779/positions",
+   "element": "https://www.wyden.senate.gov/priorities/wyden-coats-tax-plan",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/AL/local/01087/p77304",
+   "element": "https://www.tuskegeealabama.gov/1194/MayorCouncil",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/AR/local/05131/p03640",
+   "element": "https://www.barlingar.gov/board-directors",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/CO/local/08005/p24785",
+   "element": "https://www.englewoodco.gov/government/city-council",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/CO/local/08081/p20495",
+   "element": "https://townofdinosaur.colorado.gov/divisions/town-council",
+   "error": "HTTP 502",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/CO/local/08081/p20495",
+   "element": "https://townofdinosaur.colorado.gov/",
+   "error": "HTTP 502",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/FL/local/12086/p49450",
+   "element": "https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/IA/local/19049/p32160",
+   "element": "https://www.grangeriowa.org/city-hall",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/IA/local/19049/p62355",
+   "element": "https://www.perryia.org/mayor--council.html",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/ID/local/16087/p12520",
+   "element": "https://www.cambridge.id.gov/mayor-city-council",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/KS/local/20027/p14200",
+   "element": "https://cityofcliftonkansas.com/city-business",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/KS/local/20103/p38650",
+   "element": "https://www.lansingks.org/m/newsflash/home/detail/100",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/MA/local/25015/t01554030",
+   "element": "https://www.plainfield-ma.us/select-board",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/MO/local/29047/p27190",
+   "element": "https://www.gladstone.mo.us/CityGovernment/",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/MO/local/29099/p17632",
+   "element": "https://www.crystalcitymo.gov/city-council",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/MT/local/30077/p19825",
+   "element": "https://www.cityofdeerlodgemt.gov/council",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/NE/local/31047/p26910",
+   "element": "https://cityoflex.com/administration/",
+   "error": "No answer within 20 s",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/NJ/local/34003/p72420",
+   "element": "https://www.tenaflynj.gov/m/newsflash/home/detail/791",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/NJ/local/34025/p66330",
+   "element": "https://www.seagirt-nj.gov/borough-council",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/NJ/local/34027/t02749080",
+   "element": "https://www.mountolivetwpnj.org/township-council",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/NY/local/36069/p49429",
+   "element": "https://naplesny.us/village-board-of-trustees/",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/NY/local/36101/t10160653",
+   "element": "https://www.townofrathbone.com/officials/",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/NY/local/36103/p02044",
+   "element": "https://www.amityville.gov/m/newsflash/home/detail/323",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/NY/local/36117/p49891",
+   "element": "https://www.villageofnewarkny.gov/mayor-village-board",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/NY/local/36119/p55530",
+   "element": "https://www.villageofossiningny.gov/environmental-advisory-council",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/NY/local/36119/p55530",
+   "element": "https://www.villageofossiningny.gov/board-trustees/pages/mayor-rika-levin",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/OH/local/39093/p40544",
+   "element": "http://www.camdentwp.us/about-kipton-village",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/OH/local/39107/p69540",
+   "element": "http://www.vil.saint-henry.oh.us",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/SD/local/46135/p73060",
+   "element": "https://www.cityofyankton.org/departments/city-commission/boards-and-committees",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/TN/local/47043/p09880",
+   "element": "http://townofburnstn.net/admin.html",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/TN/local/47185/p70180",
+   "element": "https://www.spartatn.gov/board-mayor-aldermen",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/TX/local/48157/p48804",
+   "element": "https://www.missouricitytx.gov/m/newsflash/home/detail/1650",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/TX/local/48209/p49600",
+   "element": "https://www.mountaincitytx.gov/contact_0",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/TX/local/48485/p22984",
+   "element": "http://www.electratexas.org/",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/VA/local/51067/p08584",
+   "element": "https://www.boonesmillva.gov/council-and-staff",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/WA/local/53011/p79975",
+   "element": "https://www.townofyacolt.com/general/page/town-government",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/WA/local/53033/p45005",
+   "element": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/WA/local/53033/p45005",
+   "element": "https://www.mercerisland.gov/citycouncil",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/WA/local/53049/p40070",
+   "element": "https://www.longbeachwa.gov/mayor-council",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/WV/local/54047/p43780",
+   "element": "https://kimball.wv.gov/local-gov/Pages/Meet-the-Town-Council.aspx",
+   "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
   }
@@ -837,6 +751,13 @@
    "lastSeen": "2026-12-27"
   },
   {
+   "url": "https://www.gladstone.mo.us/CityGovernment/",
+   "status": 404,
+   "route": "#/s/MO/local/29047/p27190",
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27"
+  },
+  {
    "url": "https://www.crystalcitymo.gov/city-council",
    "status": 404,
    "route": "#/s/MO/local/29099/p17632",
@@ -876,6 +797,13 @@
    "status": 404,
    "route": "#/s/NJ/local/34027/t02749080",
    "firstSeen": "2026-12-19",
+   "lastSeen": "2026-12-27"
+  },
+  {
+   "url": "https://naplesny.us/village-board-of-trustees/",
+   "status": 404,
+   "route": "#/s/NY/local/36069/p49429",
+   "firstSeen": "2026-12-27",
    "lastSeen": "2026-12-27"
   },
   {
@@ -991,17 +919,17 @@
    "lastSeen": "2026-12-27"
   },
   {
-   "url": "https://www.mercerisland.gov/citycouncil",
-   "status": 404,
-   "route": "#/s/WA/local/53033/p45005",
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-27"
-  },
-  {
    "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-27"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-27"
   },
   {

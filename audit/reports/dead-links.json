@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T06:30:37.535Z",
+ "updated": "2026-12-27T13:56:51.553Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 48,
+ "count": 50,
  "links": [
   {
    "url": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -158,6 +158,13 @@
    "lastSeen": "2026-12-27"
   },
   {
+   "url": "https://www.gladstone.mo.us/CityGovernment/",
+   "status": 404,
+   "route": "#/s/MO/local/29047/p27190",
+   "firstSeen": "2026-12-27",
+   "lastSeen": "2026-12-27"
+  },
+  {
    "url": "https://www.crystalcitymo.gov/city-council",
    "status": 404,
    "route": "#/s/MO/local/29099/p17632",
@@ -197,6 +204,13 @@
    "status": 404,
    "route": "#/s/NJ/local/34027/t02749080",
    "firstSeen": "2026-12-19",
+   "lastSeen": "2026-12-27"
+  },
+  {
+   "url": "https://naplesny.us/village-board-of-trustees/",
+   "status": 404,
+   "route": "#/s/NY/local/36069/p49429",
+   "firstSeen": "2026-12-27",
    "lastSeen": "2026-12-27"
   },
   {
@@ -312,17 +326,17 @@
    "lastSeen": "2026-12-27"
   },
   {
-   "url": "https://www.mercerisland.gov/citycouncil",
-   "status": 404,
-   "route": "#/s/WA/local/53033/p45005",
-   "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-27"
-  },
-  {
    "url": "https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit",
    "status": 404,
    "route": "#/s/WA/local/53033/p45005",
    "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-27"
+  },
+  {
+   "url": "https://www.mercerisland.gov/citycouncil",
+   "status": 404,
+   "route": "#/s/WA/local/53033/p45005",
+   "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-27"
   },
   {
