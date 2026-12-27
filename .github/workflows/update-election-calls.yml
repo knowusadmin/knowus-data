@@ -1,0 +1,46 @@
+# KnowUS automatic race-call & official tally updater (free public-repo GitHub Actions).
+# Checks Fox News election feeds first (owner policy Dec 27, 2026) + official state boards (no Wikipedia/DDHQ).
+# Safely merges ONLY new calls or non-decreasing vote counts and commits if changed.
+name: Update election race calls
+
+on:
+  schedule:
+    - cron: "41 */3 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: election-calls-update
+  cancel-in-progress: false
+
+jobs:
+  update-calls:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install --quiet requests
+
+      - name: Update & validate election calls
+        run: python3 scripts/update_election_calls.py --validate
+
+      - name: Commit and push if updated
+        run: |
+          if git diff --quiet -- data/elections/election-official.json data/election-official.json; then
+            echo "No election updates to commit."
+            exit 0
+          fi
+          git config user.name "knowus-bot"
+          git config user.email "knowusadmin@gmail.com"
+          git add data/elections/election-official.json data/election-official.json
+          git commit -m "election calls auto-update $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin main
+          git push origin main
