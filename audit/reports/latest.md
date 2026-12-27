@@ -1,10 +1,10 @@
-# KnowUS site audit — 2026-12-27 14:02 UTC
+# KnowUS site audit — 2026-12-27 22:45 UTC
 
-**2 high · 4 medium · 53 low** — 852 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/52118860109) (screenshots are in the run's artifacts)
+**4 high · 19 medium · 49 low** — 856 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/52182353320) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
-## High (2)
+## High (4)
 
 ### Banned source cited — 1
 
@@ -12,24 +12,51 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `data/candidates/photos.json` | jktforak.com | 1 citation(s) of jktforak.com, which data/sources-policy.json does not allow | — |  |
 
+### Dead tap — 2
+
+| Route | Element | Problem | Width | Screenshot |
+|---|---|---|---|---|
+| `#/candidate/house_ma_1_nadia-milleron` | a "Source ↗" | Link is covered by another element: p.small "Vote count: Massachusetts Secretary of the Commonwealth (PD43+), Official certified result" | 390 | `screenshots/A-390-001-covered.jpg` |
+| `#/candidate/house_ma_5_katherine-clark` | a "Source ↗" | Link is covered by another element: p.small "Vote count: Massachusetts Secretary of the Commonwealth (PD43+), Official certified result" | 390 | `screenshots/A-390-002-covered.jpg` |
+
 ### Stale data — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/` | officials-meta.json checkedAt 2026-12-22T22:10:03.255Z | The app's "Updated" time is 112 hours old (limit 48) | — |  |
+| `#/` | officials-meta.json checkedAt 2026-12-22T22:10:03.255Z | The app's "Updated" time is 120 hours old (limit 48) | — |  |
 
-## Medium (4)
+## Medium (19)
 
-### Broken source link — 4
+### Broken source link — 3
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `#/s/CA/local/06059/p69000` | https://santa-ana.gov/valerie-amezcua/ | HTTP 404 | — |  |
 | `#/s/MD/local/24031` | https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 | HTTP 404 | — |  |
 | `#/s/MO/local/29189/p64478` | https://www.cityofstjohn.org/government/city-council/ | HTTP 404 | — |  |
-| `#/s/NY/local/36075/p40200` | https://www.villageoflacona.com/mayor--trustees.html | HTTP 404 | — |  |
 
-## Low (53)
+### Failed network request — 16
+
+| Route | Element | Problem | Width | Screenshot |
+|---|---|---|---|---|
+| `(start)` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/links-down.json | HTTP 503 | 390 |  |
+| `(start)` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/last-check.json | HTTP 503 | 390 |  |
+| `(start)` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/officials-meta.json | HTTP 503 | 390 |  |
+| `(start)` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/officials-overlay.json | HTTP 503 | 390 |  |
+| `#/candidate/gov_ks_ty-masterson` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/candidates/c/gov_ks_ty-masterson.json | HTTP 503 | 390 |  |
+| `#/candidate/gov_ks_ty-masterson` | https://knowus.sites.tab.bot/data/candidates/c/gov_ks_ty-masterson.json | HTTP 404 | 390 |  |
+| `#/candidate/house_ma_1_nadia-milleron` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/candidates/c/house_ma_1_nadia-milleron.json | HTTP 503 | 390 |  |
+| `#/candidate/house_ma_1_nadia-milleron` | https://knowus.sites.tab.bot/data/candidates/c/house_ma_1_nadia-milleron.json | HTTP 404 | 390 |  |
+| `#/candidate/house_nc_1_laurie-buckhout` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/elections/districts/NC.json | HTTP 503 | 390 |  |
+| `#/candidate/house_nc_1_laurie-buckhout` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/candidates/c/house_nc_1_laurie-buckhout.json | HTTP 503 | 390 |  |
+| `#/candidate/house_nc_13_paul-barringer` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/candidates/c/house_nc_13_paul-barringer.json | HTTP 503 | 390 |  |
+| `#/candidate/house_tx_23_ben-mendoza` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/elections/districts/TX.json | HTTP 503 | 390 |  |
+| `#/candidate/mayor_los-angeles-ca_karen-bass` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/candidates/c/mayor_los-angeles-ca_karen-bass.json | HTTP 503 | 390 |  |
+| `#/candidate/mayor_los-angeles-ca_nithya-raman` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/candidates/c/mayor_los-angeles-ca_nithya-raman.json | HTTP 503 | 390 |  |
+| `#/candidate/mayor_raleigh-nc_janet-cowell` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/candidates/c/mayor_raleigh-nc_janet-cowell.json | HTTP 503 | 390 |  |
+| `#/candidate/senate_wv_marshall-wilson` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/candidates/c/senate_wv_marshall-wilson.json | HTTP 503 | 390 |  |
+
+## Low (49)
 
 ### Console error — 1
 
@@ -42,15 +69,6 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
-
-### Source link unreachable — 4
-
-| Route | Element | Problem | Width | Screenshot |
-|---|---|---|---|---|
-| `#/s/IA/local/19001` | http://www.adaircountyiowa.org | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/MI/local/26063/p13760` | https://casevillecity.com/city-charter-commission/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/TX/local/48157/p25068` | https://fairchildstx.gov/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/TX/local/48353/p71540` | http://www.cityofsweetwatertx.com/ | No answer within 20 s (may block automated checks) | — |  |
 
 ### Website down (app shows "Website currently down") — 47
 
@@ -79,8 +97,8 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/MO/local/29047/p27190` | https://www.gladstone.mo.us/CityGovernment/ | HTTP 404 | — |  |
 | `#/s/MO/local/29099/p17632` | https://www.crystalcitymo.gov/city-council | HTTP 404 | — |  |
 | `#/s/MT/local/30077/p19825` | https://www.cityofdeerlodgemt.gov/council | HTTP 404 | — |  |
-| `#/s/NE/local/31047/p26910` | https://cityoflex.com/administration/ | No answer within 20 s | — |  |
 | `#/s/NJ/local/34003/p72420` | https://www.tenaflynj.gov/m/newsflash/home/detail/791 | HTTP 404 | — |  |
+| `#/s/NJ/local/34025/p66330` | https://www.seagirt-nj.gov/borough-council | HTTP 404 | — |  |
 
 …and 22 more (all in `latest.json`).
 
@@ -122,8 +140,8 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/NY/local/36101/t10160653` → https://www.townofrathbone.com/officials/ (HTTP 404, since 2026-12-14)
 - `#/s/NY/local/36103/p02044` → https://www.amityville.gov/m/newsflash/home/detail/323 (HTTP 404, since 2026-11-29)
 - `#/s/NY/local/36117/p49891` → https://www.villageofnewarkny.gov/mayor-village-board (HTTP 404, since 2026-12-24)
-- `#/s/NY/local/36119/p55530` → https://www.villageofossiningny.gov/environmental-advisory-council (HTTP 404, since 2026-12-07)
 - `#/s/NY/local/36119/p55530` → https://www.villageofossiningny.gov/board-trustees/pages/mayor-rika-levin (HTTP 404, since 2026-12-20)
+- `#/s/NY/local/36119/p55530` → https://www.villageofossiningny.gov/environmental-advisory-council (HTTP 404, since 2026-12-07)
 - `#/s/OH/local/39093/p40544` → http://www.camdentwp.us/about-kipton-village (HTTP 404, since 2026-11-23)
 - `#/s/OH/local/39107/p69540` → http://www.vil.saint-henry.oh.us (HTTP 404, since 2026-11-21)
 - `#/s/SD/local/46135/p73060` → https://www.cityofyankton.org/departments/city-commission/boards-and-committees (HTTP 404, since 2026-12-04)
@@ -141,10 +159,10 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 
 ## What was covered
 
-- contact-box links checked: 218
-- source links checked: 5682
-- pages with AI text checked: 554
-- taps tested: 782
+- contact-box links checked: 256
+- source links checked: 5785
+- pages with AI text checked: 558
+- taps tested: 804
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -152,14 +170,14 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - state pages: 18
 - election views: 8
 - election sheets: 16
-- candidate rows: 20
-- candidate profiles: 40
+- candidate rows: 22
+- candidate profiles: 44
 - in-app links spot-checked: 240
 - house members: 120
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 26
+- local officials: 30
 - cities: 14
 - state legislators (from city pages): 26
 - sign-in screen checked: 2
@@ -172,18 +190,19 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - full profiles scanned: 151
 - local states scanned: 50
 - local AI profiles scanned: 322
-- vote totals checked: 328
-- officials data age (hours): 112
-- bills index age (hours): 0
+- vote totals checked: 767
+- officials data age (hours): 120
+- last good hourly refresh (hours ago): 3.7
+- bills index age (hours): 9
 - dead links dropped (no longer in the app): 0
-- outbound links known: 29878
-- links the app already labels "Website currently down": 1174
-- outbound links checked: 248
+- outbound links known: 29111
+- links the app already labels "Website currently down": 1263
+- outbound links checked: 250
 - dead links on the running list: 50
-- outbound links OK: 170
-- outbound links refused bots (401/403/429, not counted as broken): 23
-- cited sources checked: 218299
+- outbound links OK: 184
+- outbound links refused bots (401/403/429, not counted as broken): 16
+- cited sources checked: 219242
 - banned citations: 1
-- app status line: "Live data · checked 1:56 PM"
+- app status line: "Live data · checked 10:38 PM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_
