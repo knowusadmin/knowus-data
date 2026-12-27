@@ -2,7 +2,7 @@
  "jurisdiction": "NH",
  "name": "New Hampshire",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-25T14:54:26Z",
+ "generatedAt": "2026-12-27T13:38:57Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nh/bills/",
  "bills": [
@@ -24,6 +24,23 @@
    "passed": false
   },
   {
+   "id": "NH-2027-SB94",
+   "number": "SB 94",
+   "title": "allowing compentency-validated LPNs to determine and pronounce deaths under certain circumstances.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Health and Human Services; SJ 2",
+   "date": "2026-12-24",
+   "introduced": "2026-12-24",
+   "sponsor": "David Rochefort",
+   "sponsorPid": "e849b9fb-0e1d-4ed5-b684-2a6b3520be6a",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0503&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NH-2027-SB92",
    "number": "SB 92",
    "title": "relative to the regulation and taxation of agrivoltaics.",
@@ -33,6 +50,74 @@
    "sponsor": "David Watters",
    "sponsorPid": "cf24defe-6df3-49f3-88ca-c6774b144f19",
    "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0253&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB194",
+   "number": "SB 194",
+   "title": "relative to establishing a small business stabilization fund.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Commerce; SJ 2",
+   "date": "2026-12-24",
+   "introduced": "2026-12-24",
+   "sponsor": "Matthew McLaughlin",
+   "sponsorPid": null,
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0972&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB168",
+   "number": "SB 168",
+   "title": "authorizing the department of insurance to participate in a cooperative procurement group via an intergovernmental agreement for a prescription drug discount program.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Health and Human Services; SJ 2",
+   "date": "2026-12-24",
+   "introduced": "2026-12-24",
+   "sponsor": "David Rochefort",
+   "sponsorPid": "e849b9fb-0e1d-4ed5-b684-2a6b3520be6a",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=1423&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB166",
+   "number": "SB 166",
+   "title": "relative to hemp-derived products containing THC.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Judiciary; SJ 2",
+   "date": "2026-12-24",
+   "introduced": "2026-12-24",
+   "sponsor": "Bill Gannon",
+   "sponsorPid": "d3c437bd-532d-458b-961f-4f6dccec1e4b",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=1358&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB164",
+   "number": "SB 164",
+   "title": "adopting the dentist and dental hygienist compact.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Executive Departments and Administration; SJ 2",
+   "date": "2026-12-24",
+   "introduced": "2026-12-24",
+   "sponsor": "Sharon Carson",
+   "sponsorPid": "00964fc0-dd57-44c3-87bf-b6d5bbc34560",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=1006&sy=2027&sortoption=&txtsessionyear=2027",
    "chamber": "Senate",
    "classification": [
     "introduction",
@@ -92,6 +177,23 @@
    "passed": false
   },
   {
+   "id": "NH-2027-SB129",
+   "number": "SB 129",
+   "title": "relative to aquaculture in New Hampshire coastal waters and making an appropriation therefor.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Energy and Natural Resources; SJ 2",
+   "date": "2026-12-24",
+   "introduced": "2026-12-24",
+   "sponsor": "David Watters",
+   "sponsorPid": "cf24defe-6df3-49f3-88ca-c6774b144f19",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0506&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NH-2027-SB128",
    "number": "SB 128",
    "title": "allowing the department of environmental services to sell lots around Lake Francis to leaseholders.",
@@ -126,6 +228,40 @@
    "passed": false
   },
   {
+   "id": "NH-2027-SB124",
+   "number": "SB 124",
+   "title": "renaming the investor education fund to the securities administration and investor education fund.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Commerce; SJ 2",
+   "date": "2026-12-24",
+   "introduced": "2026-12-24",
+   "sponsor": "James Gray",
+   "sponsorPid": "e6443187-eb51-42eb-8bd7-349ed0ba9641",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=1480&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB122",
+   "number": "SB 122",
+   "title": "extending the Coos county job creation tax credit.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Ways and Means; SJ 2",
+   "date": "2026-12-24",
+   "introduced": "2026-12-24",
+   "sponsor": "David Rochefort",
+   "sponsorPid": "e849b9fb-0e1d-4ed5-b684-2a6b3520be6a",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=1475&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NH-2027-SB116",
    "number": "SB 116",
    "title": "enabling municipalities to receive reimbursements for housing homeless persons.",
@@ -152,6 +288,23 @@
    "sponsor": "Howard Pearl",
    "sponsorPid": "c4122c6a-ed23-492e-b813-59a0fed1ec86",
    "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0294&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "Senate",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-SB110",
+   "number": "SB 110",
+   "title": "relative to the energy efficiency fund and solar grants for public schools and making an appropriation therefor.",
+   "status": "To Be Introduced 01/06/2027 and Referred to Energy and Natural Resources; SJ 2",
+   "date": "2026-12-24",
+   "introduced": "2026-12-24",
+   "sponsor": "David Watters",
+   "sponsorPid": "cf24defe-6df3-49f3-88ca-c6774b144f19",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0244&sy=2027&sortoption=&txtsessionyear=2027",
    "chamber": "Senate",
    "classification": [
     "introduction",
@@ -211,6 +364,23 @@
    "passed": false
   },
   {
+   "id": "NH-2027-HB199",
+   "number": "HB 199",
+   "title": "requiring that one poll worker at each polling location be trained on all available accessible voting devices.",
+   "status": "To Be Introduced 01/06/2027 and referred to Election Law",
+   "date": "2026-12-24",
+   "introduced": "2026-12-24",
+   "sponsor": "Lisa Beaudoin",
+   "sponsorPid": "4d3b5a5c-d48f-4061-a08b-94fdcace7899",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0882&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NH-2027-HB197",
    "number": "HB 197",
    "title": "making certain technical changes to the insurance statutes.",
@@ -220,6 +390,40 @@
    "sponsor": "John Hunt",
    "sponsorPid": "35c51630-9b9c-411a-9b98-0842cb6093df",
    "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0877&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB196",
+   "number": "HB 196",
+   "title": "renaming the bureau of special education.",
+   "status": "To Be Introduced 01/06/2027 and referred to Education Policy and Administration",
+   "date": "2026-12-24",
+   "introduced": "2026-12-24",
+   "sponsor": "Lisa Beaudoin",
+   "sponsorPid": "4d3b5a5c-d48f-4061-a08b-94fdcace7899",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0870&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB195",
+   "number": "HB 195",
+   "title": "relative to school district collection development and reconsideration policies.",
+   "status": "To Be Introduced 01/06/2027 and referred to Education Policy and Administration",
+   "date": "2026-12-24",
+   "introduced": "2026-12-24",
+   "sponsor": "Nicholas Germana",
+   "sponsorPid": "170e4582-46d4-480d-9bca-b49b2ba8baf3",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0865&sy=2027&sortoption=&txtsessionyear=2027",
    "chamber": "House",
    "classification": [
     "introduction",
@@ -262,6 +466,23 @@
    "passed": false
   },
   {
+   "id": "NH-2027-HB184",
+   "number": "HB 184",
+   "title": "amending the candidate nomination and filing deadlines to adhere to the new state primary schedule.",
+   "status": "To Be Introduced 01/06/2027 and referred to Election Law",
+   "date": "2026-12-24",
+   "introduced": "2026-12-24",
+   "sponsor": "Clayton Wood",
+   "sponsorPid": "2bf4a05c-14f0-4916-964b-48bdb20f4fdd",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0573&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
    "id": "NH-2027-HB176",
    "number": "HB 176",
    "title": "modifying or repealing certain dedicated funds.",
@@ -271,6 +492,23 @@
    "sponsor": "John Janigian",
    "sponsorPid": "4c4f4974-0202-43a0-9aba-f41d0f99603a",
    "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0484&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB170",
+   "number": "HB 170",
+   "title": "relative to judicial performance evaluations.",
+   "status": "To Be Introduced 01/06/2027 and referred to Judiciary",
+   "date": "2026-12-24",
+   "introduced": "2026-12-24",
+   "sponsor": "Bob Lynn",
+   "sponsorPid": "ce46c52e-8598-4888-8a1f-d16b283a7238",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0385&sy=2027&sortoption=&txtsessionyear=2027",
    "chamber": "House",
    "classification": [
     "introduction",
@@ -322,6 +560,23 @@
    "sponsor": "Carrie Sorensen",
    "sponsorPid": "810aefbf-2c1d-448d-824a-a848d5d05910",
    "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0197&sy=2027&sortoption=&txtsessionyear=2027",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NH-2027-HB148",
+   "number": "HB 148",
+   "title": "relative to the disclosure of deceptive digital media in political advertising.",
+   "status": "To Be Introduced 01/06/2027 and referred to Election Law",
+   "date": "2026-12-24",
+   "introduced": "2026-12-24",
+   "sponsor": "Thomas Cormen",
+   "sponsorPid": null,
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=1363&sy=2027&sortoption=&txtsessionyear=2027",
    "chamber": "House",
    "classification": [
     "introduction",
