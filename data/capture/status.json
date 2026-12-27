@@ -1,5 +1,5 @@
 {
- "last": "2026-12-26T16:59:17Z",
+ "last": "2026-12-27T17:30:30Z",
  "runs": [
   {
    "at": "2026-11-11T01:49:35Z",
@@ -1283,109 +1283,145 @@
    "state": "WA",
    "upload": "1 asset(s) to release capture-2027-02-09-WA",
    "walled": []
+  },
+  {
+   "at": "2026-12-27T17:30:14Z",
+   "bytesNew": 0,
+   "captured": [
+    "Burlington: Sample ballots page (DocumentCenter): all-county samples PDF: 1 files (0 new)",
+    "Ocean: County Clerk election services: sample ballot PDFs (opaque names): 20 files (0 new)"
+   ],
+   "checkpoint": "T30",
+   "election": "2027-01-26",
+   "errors": [],
+   "files": 21,
+   "lookupOnly": [
+    "NJ Division of Elections voter information page",
+    "Middlesex: Board of elections sample ballot page",
+    "Passaic: Sample ballots page",
+    "Mercer: Election sample ballots page",
+    "Somerset: County clerk election division"
+   ],
+   "needsPage": [
+    "Hudson: County Clerk 2026 general election sample ballots: one PDF per municipality: the registered page is for another election",
+    "Union: Sample ballots for Nov 3 2026: one PDF per municipality (FORM-n): the registered page is for another election"
+   ],
+   "new": 0,
+   "notPosted": [
+    "Essex: County Clerk: one countywide sample ballots PDF: page HTTP 404"
+   ],
+   "sources": 14,
+   "state": "NJ",
+   "upload": "nothing new",
+   "walled": [
+    "Bergen: County Clerk sample ballots: one PDF per municipality",
+    "Monmouth: Sample ballots page: one PDF per municipality on Clarity Connect assets",
+    "Camden: Sample ballots page: one PDF per municipality",
+    "Morris: County Clerk sample ballots: one PDF per municipality"
+   ]
   }
  ],
- "today": "2026-12-26",
+ "today": "2026-12-27",
  "upcoming": [
   {
    "date": "2027-01-02",
-   "daysLeft": 7,
+   "daysLeft": 6,
    "name": "Ellendale Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-11",
-   "daysLeft": 16,
+   "daysLeft": 15,
    "name": "Magnolia Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-16",
-   "daysLeft": 21,
+   "daysLeft": 20,
    "name": "Greenwood Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 42,
+   "daysLeft": 41,
    "name": "Frankford Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-20",
-   "daysLeft": 56,
+   "daysLeft": 55,
    "name": "Bethel Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 38,
+   "daysLeft": 37,
    "name": "City of Naples Special Election election (Collier County)",
    "state": "FL"
   },
   {
    "date": "2027-02-16",
-   "daysLeft": 52,
+   "daysLeft": 51,
    "name": "Golden Beach General Election (Miami-Dade)",
    "state": "FL"
   },
   {
    "date": "2027-02-23",
-   "daysLeft": 59,
+   "daysLeft": 58,
    "name": "Consolidated Primary",
    "state": "IL"
   },
   {
    "date": "2027-02-23",
-   "daysLeft": 59,
+   "daysLeft": 58,
    "name": "Chicago Municipal General Election",
    "state": "IL"
   },
   {
    "date": "2027-01-09",
-   "daysLeft": 14,
+   "daysLeft": 13,
    "name": "Special General — State Senate District 14",
    "state": "LA"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 42,
+   "daysLeft": 41,
    "name": "Special Legislative Primary — State Representative District 77",
    "state": "LA"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 45,
+   "daysLeft": 44,
    "name": "February Uniform Election Date",
    "state": "MN"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 38,
+   "daysLeft": 37,
    "name": "February Bond Election Date",
    "state": "MO"
   },
   {
    "date": "2027-01-26",
-   "daysLeft": 31,
+   "daysLeft": 30,
    "name": "Special School Election (January)",
    "state": "NJ"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 45,
+   "daysLeft": 44,
    "name": "Board of Education Primary + Special Elections",
    "state": "OK"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 45,
+   "daysLeft": 44,
    "name": "February Special Election",
    "state": "WA"
   },
   {
    "date": "2027-02-16",
-   "daysLeft": 52,
+   "daysLeft": 51,
    "name": "Spring Primary",
    "state": "WI"
   }
