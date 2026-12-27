@@ -1,0 +1,734 @@
+{
+  "law": "5 U.S.C. § 6103",
+  "updated": "2026-12-27",
+  "weekendRule": {
+    "title": "How weekend observances work",
+    "text": "Under 5 U.S.C. § 6103(b) and Executive Order 11582 (February 11, 1971), when a fixed-date federal holiday falls on a Saturday, most federal employees observe it on the preceding Friday. When a holiday falls on a Sunday, most federal employees observe it on the following Monday."
+  },
+  "generalSources": [
+    [
+      "5 U.S.C. § 6103 – Holidays (U.S. House Office of the Law Revision Counsel)",
+      "https://uscode.house.gov/us/usc/t5/s6103/"
+    ],
+    [
+      "5 U.S.C. § 6103 – Holidays (GovInfo)",
+      "https://www.govinfo.gov/content/pkg/USCODE-2023-title5/html/USCODE-2023-title5-partIII-subpartE-chap61-subchapI-sec6103.htm"
+    ],
+    [
+      "OPM – Federal Holidays Schedule (2024–2030)",
+      "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+    ],
+    [
+      "OPM – \"In Lieu Of\" Weekend Observance Fact Sheet",
+      "https://www.opm.gov/policy-data-oversight/pay-leave/work-schedules/fact-sheets/Federal-Holidays-In-Lieu-Of-Determination"
+    ],
+    [
+      "National Archives – Federal Holidays",
+      "https://www.archives.gov/news/federal-holidays"
+    ],
+    [
+      "USA.gov – American Holidays",
+      "https://www.usa.gov/holidays"
+    ]
+  ],
+  "holidays": [
+    {
+      "id": "new-years-day",
+      "num": 1,
+      "name": "New Year's Day",
+      "rule": "January 1",
+      "shortRule": "Jan 1",
+      "obs2026": "Thursday, January 1, 2026",
+      "obs2027": "Friday, January 1, 2027",
+      "obs2026Short": "Jan 1",
+      "obs2027Short": "Jan 1",
+      "enacted": "June 28, 1870 (16 Stat. 168); extended nationwide Jan. 6, 1885 (23 Stat. 516)",
+      "summary": "First day of the calendar year; one of the original four federal holidays",
+      "origin": [
+        "January 1 became the start of the civil calendar year across Great Britain and the American colonies when the Gregorian calendar took effect in 1752. In the early Republic, Presidents marked the day with open public receptions at the presidential residence, beginning with George Washington and continuing at the White House under John Adams on January 1, 1801.",
+        "New Year's Day also carries historic civic significance: on January 1, 1863, President Abraham Lincoln signed and issued the final Emancipation Proclamation, declaring enslaved people in Confederate-held territory to be free.",
+        "On June 28, 1870, Congress enacted the first federal holiday law for employees in the District of Columbia—making New Year's Day one of the original four federal holidays alongside Independence Day, Thanksgiving Day, and Christmas Day. Congress extended holiday coverage to per diem federal workers nationwide on January 6, 1885, and kept New Year's Day fixed on January 1 when passing the Uniform Monday Holiday Act of 1968."
+      ],
+      "milestones": [
+        [
+          "Jan. 1, 1801",
+          "President John Adams hosts the first White House New Year's Day open reception."
+        ],
+        [
+          "Jan. 1, 1863",
+          "President Abraham Lincoln issues the final Emancipation Proclamation."
+        ],
+        [
+          "June 28, 1870",
+          "Congress creates the first four federal holidays in D.C., including New Year's Day (16 Stat. 168)."
+        ],
+        [
+          "Jan. 6, 1885",
+          "Congress extends federal holiday pay to per diem federal workers nationwide (23 Stat. 516)."
+        ]
+      ],
+      "con": [
+        [
+          "#/constitution/am13",
+          "13th Amendment — Abolition of slavery"
+        ]
+      ],
+      "src": [
+        [
+          "5 U.S.C. § 6103 – Holidays (House.gov)",
+          "https://uscode.house.gov/us/usc/t5/s6103/"
+        ],
+        [
+          "OPM – Federal Holidays Schedule",
+          "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+        ],
+        [
+          "Statutes at Large – Act of June 28, 1870 (16 Stat. 168)",
+          "https://uscode.house.gov/statviewer.html?volume=16&page=168"
+        ],
+        [
+          "National Archives – Emancipation Proclamation (Jan. 1, 1863)",
+          "https://www.archives.gov/milestone-documents/emancipation-proclamation"
+        ]
+      ]
+    },
+    {
+      "id": "martin-luther-king-jr-day",
+      "num": 2,
+      "name": "Birthday of Martin Luther King, Jr.",
+      "rule": "Third Monday in January",
+      "shortRule": "3rd Mon in Jan",
+      "obs2026": "Monday, January 19, 2026",
+      "obs2027": "Monday, January 18, 2027",
+      "obs2026Short": "Jan 19",
+      "obs2027Short": "Jan 18",
+      "enacted": "November 2, 1983 (Pub. L. 98-144, 97 Stat. 917); first observed Jan. 20, 1986",
+      "summary": "Honoring civil rights leader Dr. Martin Luther King, Jr., and national service",
+      "origin": [
+        "Born January 15, 1929, in Atlanta, Georgia, the Reverend Dr. Martin Luther King, Jr., led the modern American civil rights movement through peaceful protest, the Montgomery Bus Boycott (1955–1956), and the 1963 March on Washington, helping secure the Civil Rights Act of 1964 and the Voting Rights Act of 1965.",
+        "Four days after Dr. King's assassination on April 4, 1968, Representative John Conyers introduced the first bill in Congress to establish a federal holiday in his honor. Following a 15-year campaign led by Coretta Scott King and supported by millions of petition signatures, Congress approved the holiday in 1983.",
+        "President Ronald Reagan signed Public Law 98-144 on November 2, 1983, setting the observance on the third Monday in January—near Dr. King's January 15 birthday—with the first federal observance held on January 20, 1986. In 1994, the King Holiday and Service Act designated the day as a national day of volunteer community service."
+      ],
+      "milestones": [
+        [
+          "Jan. 15, 1929",
+          "Martin Luther King, Jr. is born in Atlanta, Georgia."
+        ],
+        [
+          "Aug. 28, 1963",
+          "Dr. King delivers his \"I Have a Dream\" speech at the March on Washington."
+        ],
+        [
+          "Apr. 8, 1968",
+          "First federal holiday bill is introduced in the House of Representatives."
+        ],
+        [
+          "Nov. 2, 1983",
+          "President Ronald Reagan signs Public Law 98-144 establishing the holiday (97 Stat. 917)."
+        ],
+        [
+          "Jan. 20, 1986",
+          "First nationwide federal observance takes place."
+        ]
+      ],
+      "con": [
+        [
+          "#/constitution/am14",
+          "14th Amendment — Equal protection and civil rights"
+        ],
+        [
+          "#/constitution/am15",
+          "15th Amendment — Right to vote"
+        ]
+      ],
+      "src": [
+        [
+          "National Archives – Martin Luther King Jr.'s Birthday",
+          "https://www.archives.gov/news/topics/martin-luther-king-jr-birthday"
+        ],
+        [
+          "National Park Service – Birthday of Martin Luther King, Jr.",
+          "https://www.nps.gov/subjects/npscelebrates/mlk-day.htm"
+        ],
+        [
+          "Statutes at Large – Pub. L. 98-144 (97 Stat. 917)",
+          "https://uscode.house.gov/statviewer.html?volume=97&page=917"
+        ],
+        [
+          "OPM – Federal Holidays Schedule",
+          "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+        ]
+      ]
+    },
+    {
+      "id": "washingtons-birthday",
+      "num": 3,
+      "name": "Washington's Birthday",
+      "aka": "Commonly called Presidents' Day",
+      "rule": "Third Monday in February",
+      "shortRule": "3rd Mon in Feb",
+      "obs2026": "Monday, February 16, 2026",
+      "obs2027": "Monday, February 15, 2027",
+      "obs2026Short": "Feb 16",
+      "obs2027Short": "Feb 15",
+      "enacted": "Jan. 31, 1879 (20 Stat. 277, D.C.); extended nationwide 1885 (23 Stat. 516); Monday shift 1968 (Pub. L. 90-363)",
+      "summary": "First federal holiday honoring an individual American; statutory name remains Washington's Birthday",
+      "origin": [
+        "George Washington—Commander in Chief of the Continental Army and first President of the United States—was born February 22, 1732 (under the modern Gregorian calendar; February 11 under the Julian calendar in use at his birth). Public commemorations of his birthday began during his lifetime and grew nationwide after the centennial of his birth in 1832.",
+        "On January 31, 1879, Congress established February 22 as a bank and legal holiday in the District of Columbia—making Washington's Birthday the first federal holiday dedicated to an individual citizen—and extended holiday pay to federal workers across the country in 1885.",
+        "Under the Uniform Monday Holiday Act of June 28, 1968 (effective January 1, 1971), Congress moved Washington's Birthday from February 22 to the third Monday in February, which always falls between February 15 and February 21. Because Abraham Lincoln's birthday is February 12, many states and calendars refer to the day as \"Presidents' Day,\" though federal statute (5 U.S.C. § 6103(a)) and OPM continue to designate it strictly as \"Washington's Birthday.\""
+      ],
+      "milestones": [
+        [
+          "Feb. 22, 1732",
+          "George Washington is born in Westmoreland County, Virginia (New Style date)."
+        ],
+        [
+          "Jan. 31, 1879",
+          "Congress makes Feb. 22 a legal holiday in Washington, D.C. (20 Stat. 277)."
+        ],
+        [
+          "Jan. 6, 1885",
+          "Extended to per diem federal employees nationwide (23 Stat. 516)."
+        ],
+        [
+          "June 28, 1968",
+          "Uniform Monday Holiday Act moves observance to the third Monday in February, effective 1971 (82 Stat. 250)."
+        ]
+      ],
+      "con": [
+        [
+          "#/constitution/art2",
+          "Article II — The President"
+        ]
+      ],
+      "src": [
+        [
+          "National Archives Prologue – By George, IT IS Washington's Birthday!",
+          "https://www.archives.gov/publications/prologue/2004/winter/gw-birthday-1.html"
+        ],
+        [
+          "National Archives – Washington's Birthday",
+          "https://www.archives.gov/news/topics/washingtons-birthday"
+        ],
+        [
+          "Statutes at Large – Act of Jan. 31, 1879 (20 Stat. 277)",
+          "https://uscode.house.gov/statviewer.html?volume=20&page=277"
+        ],
+        [
+          "Statutes at Large – Uniform Monday Holiday Act (82 Stat. 250)",
+          "https://uscode.house.gov/statviewer.html?volume=82&page=250"
+        ]
+      ]
+    },
+    {
+      "id": "memorial-day",
+      "num": 4,
+      "name": "Memorial Day",
+      "rule": "Last Monday in May",
+      "shortRule": "Last Mon in May",
+      "obs2026": "Monday, May 25, 2026",
+      "obs2027": "Monday, May 31, 2027",
+      "obs2026Short": "May 25",
+      "obs2027Short": "May 31",
+      "enacted": "August 1, 1888 (25 Stat. 353, May 30); moved to last Monday in May 1968 (Pub. L. 90-363, eff. 1971)",
+      "summary": "Solemn day honoring U.S. military service members who gave their lives in service",
+      "origin": [
+        "Memorial Day—originally called Decoration Day—emerged from springtime tributes to fallen soldiers during and immediately after the Civil War, including notable observances in Charleston, South Carolina (May 1865), Columbus, Georgia and Columbus, Mississippi (April 1866), and Waterloo, New York (May 5, 1866, recognized by Congress in 1966 as a birthplace of Memorial Day).",
+        "On May 5, 1868, Major General John A. Logan, Commander-in-Chief of the Grand Army of the Republic, issued General Orders No. 11 calling for a nationwide Decoration Day on May 30 to strew flowers on the graves of Civil War dead. Over subsequent decades, the observance expanded to honor all Americans who died while serving in the U.S. Armed Forces.",
+        "Congress made May 30 a federal holiday in 1888 (25 Stat. 353). Under the Uniform Monday Holiday Act of 1968 (effective 1971), Congress moved Memorial Day to the last Monday in May, creating a three-day weekend while preserving the solemn remembrance (including the National Moment of Remembrance at 3:00 p.m. local time)."
+      ],
+      "milestones": [
+        [
+          "1865–1866",
+          "Early community tributes held in Charleston, SC; Columbus, GA; and Waterloo, NY."
+        ],
+        [
+          "May 5, 1868",
+          "Gen. John A. Logan issues General Orders No. 11 designating May 30 as Decoration Day."
+        ],
+        [
+          "Aug. 1, 1888",
+          "Congress establishes May 30 as a federal holiday (25 Stat. 353)."
+        ],
+        [
+          "June 28, 1968",
+          "Uniform Monday Holiday Act moves Memorial Day to the last Monday in May, effective 1971 (82 Stat. 250)."
+        ]
+      ],
+      "src": [
+        [
+          "VA National Cemetery Administration – Memorial Day History",
+          "https://www.cem.va.gov/history/Memorial-Day-history.asp"
+        ],
+        [
+          "National Archives – Memorial Day",
+          "https://www.archives.gov/news/topics/memorial-day"
+        ],
+        [
+          "National Park Service – Memorial Day",
+          "https://www.nps.gov/subjects/npscelebrates/memorial-day.htm"
+        ],
+        [
+          "Statutes at Large – Act of Aug. 1, 1888 (25 Stat. 353)",
+          "https://uscode.house.gov/statviewer.html?volume=25&page=353"
+        ]
+      ]
+    },
+    {
+      "id": "juneteenth",
+      "num": 5,
+      "name": "Juneteenth National Independence Day",
+      "rule": "June 19",
+      "shortRule": "June 19",
+      "obs2026": "Friday, June 19, 2026",
+      "obs2027": "Friday, June 18, 2027 (observed; June 19 falls on Saturday)",
+      "obs2026Short": "June 19",
+      "obs2027Short": "June 18 (obs.)",
+      "enacted": "June 17, 2021 (Pub. L. 117-17, 135 Stat. 287)",
+      "summary": "Commemorating June 19, 1865, when emancipation was proclaimed in Galveston, Texas",
+      "origin": [
+        "On June 19, 1865—more than two years after President Abraham Lincoln's Emancipation Proclamation took effect on January 1, 1863—Union Major General Gordon Granger arrived in Galveston, Texas, and issued General Order No. 3 announcing that in accordance with the Proclamation, all enslaved people in Texas were free.",
+        "Beginning in 1866, Black communities in Texas held annual commemorations known as \"Juneteenth\" (a blend of \"June\" and \"nineteenth\"), Freedom Day, or Emancipation Day. Texas made Juneteenth an official state holiday in 1980, and by 2021 nearly every U.S. state recognized it in some form.",
+        "In June 2021, Congress passed the Juneteenth National Independence Day Act with bipartisan majorities, and President Joe Biden signed Public Law 117-17 into law on June 17, 2021, establishing the eleventh annual federal holiday under 5 U.S.C. § 6103(a)."
+      ],
+      "milestones": [
+        [
+          "Jan. 1, 1863",
+          "Emancipation Proclamation takes effect."
+        ],
+        [
+          "June 19, 1865",
+          "Maj. Gen. Gordon Granger issues General Order No. 3 in Galveston, Texas."
+        ],
+        [
+          "Dec. 6, 1865",
+          "13th Amendment is ratified, abolishing slavery nationwide."
+        ],
+        [
+          "Jan. 1, 1980",
+          "Texas becomes the first state to make Juneteenth an official state holiday."
+        ],
+        [
+          "June 17, 2021",
+          "President Joe Biden signs Public Law 117-17 creating the federal holiday (135 Stat. 287)."
+        ]
+      ],
+      "con": [
+        [
+          "#/constitution/am13",
+          "13th Amendment — Abolition of slavery"
+        ]
+      ],
+      "src": [
+        [
+          "National Archives – General Order No. 3 (Original Document)",
+          "https://www.archives.gov/news/articles/juneteenth-original-document"
+        ],
+        [
+          "National Park Service – Juneteenth National Independence Day",
+          "https://www.nps.gov/subjects/npscelebrates/juneteenth.htm"
+        ],
+        [
+          "GovInfo – Public Law 117-17 (Full Text)",
+          "https://www.govinfo.gov/content/pkg/PLAW-117publ17/html/PLAW-117publ17.htm"
+        ],
+        [
+          "National Archives – Juneteenth Resources",
+          "https://www.archives.gov/news/topics/juneteenth"
+        ]
+      ]
+    },
+    {
+      "id": "independence-day",
+      "num": 6,
+      "name": "Independence Day",
+      "rule": "July 4",
+      "shortRule": "July 4",
+      "obs2026": "Friday, July 3, 2026 (observed; July 4 falls on Saturday)",
+      "obs2027": "Monday, July 5, 2027 (observed; July 4 falls on Sunday)",
+      "obs2026Short": "July 3 (obs.)",
+      "obs2027Short": "July 5 (obs.)",
+      "enacted": "June 28, 1870 (16 Stat. 168); extended nationwide Jan. 6, 1885 (23 Stat. 516)",
+      "summary": "Celebrating the adoption of the Declaration of Independence on July 4, 1776",
+      "origin": [
+        "On July 2, 1776, the Second Continental Congress voted to declare the thirteen American colonies free and independent states. Two days later, on July 4, 1776, Congress adopted the Declaration of Independence, drafted chiefly by Thomas Jefferson, setting forth the founding principles of the new nation.",
+        "Americans celebrated the first anniversary in July 1777 with bonfires, bells, parades, and public readings of the Declaration, fulfilling John Adams's July 3 prediction that the nation's birth would be solemnized with \"Pomp and Parade, with Shews, Games, Sports, Guns, Bells, Bonfires and Illuminations.\"",
+        "On June 28, 1870, Congress named Independence Day one of the original four federal holidays (16 Stat. 168), and in 1938 made it a paid holiday for federal employees. It remains fixed on July 4."
+      ],
+      "milestones": [
+        [
+          "July 2, 1776",
+          "Second Continental Congress votes in favor of independence."
+        ],
+        [
+          "July 4, 1776",
+          "Congress adopts the Declaration of Independence in Philadelphia."
+        ],
+        [
+          "July 4, 1777",
+          "First annual commemoration held in Philadelphia with fireworks and cannon salutes."
+        ],
+        [
+          "June 28, 1870",
+          "Congress designates July 4 as one of the first federal holidays (16 Stat. 168)."
+        ]
+      ],
+      "con": [
+        [
+          "#/declaration",
+          "The Declaration of Independence (Full text & 56 signers)"
+        ],
+        [
+          "#/constitution",
+          "The U.S. Constitution"
+        ]
+      ],
+      "src": [
+        [
+          "National Archives – Declaration of Independence",
+          "https://www.archives.gov/founding-docs/declaration-transcript"
+        ],
+        [
+          "National Park Service – History of Independence Day",
+          "https://www.nps.gov/subjects/nationalmall4th/history-of-independence-day.htm"
+        ],
+        [
+          "National Archives – Independence Day",
+          "https://www.archives.gov/news/topics/july4"
+        ],
+        [
+          "Statutes at Large – Act of June 28, 1870 (16 Stat. 168)",
+          "https://uscode.house.gov/statviewer.html?volume=16&page=168"
+        ]
+      ]
+    },
+    {
+      "id": "labor-day",
+      "num": 7,
+      "name": "Labor Day",
+      "rule": "First Monday in September",
+      "shortRule": "1st Mon in Sep",
+      "obs2026": "Monday, September 7, 2026",
+      "obs2027": "Monday, September 6, 2027",
+      "obs2026Short": "Sep 7",
+      "obs2027Short": "Sep 6",
+      "enacted": "June 28, 1894 (ch. 118, 28 Stat. 96)",
+      "summary": "Honoring the social and economic contributions of American workers",
+      "origin": [
+        "Labor Day grew out of late nineteenth-century efforts by American workers and labor organizations to establish a dedicated holiday recognizing working men and women. The first Labor Day parade and festival took place in New York City on Tuesday, September 5, 1882, organized by the Central Labor Union—with historical credit debated between carpenter union leader Peter J. McGuire and machinist Matthew Maguire.",
+        "Municipal and state lawmakers moved first: Oregon enacted the first state Labor Day law on February 21, 1887, followed later that year by Colorado, Massachusetts, New Jersey, and New York.",
+        "By 1894, more than 30 states observed Labor Day. On June 28, 1894, Congress passed and President Grover Cleveland signed an act (28 Stat. 96) designating the first Monday in September as a legal federal holiday—the first federal holiday placed permanently on a Monday."
+      ],
+      "milestones": [
+        [
+          "Sept. 5, 1882",
+          "First Labor Day parade and gathering held in New York City."
+        ],
+        [
+          "Feb. 21, 1887",
+          "Oregon becomes the first state to enact a Labor Day holiday."
+        ],
+        [
+          "June 28, 1894",
+          "Congress makes the first Monday in September a legal federal holiday (28 Stat. 96)."
+        ]
+      ],
+      "src": [
+        [
+          "U.S. Department of Labor – History of Labor Day",
+          "https://www.dol.gov/general/LaborDay/history"
+        ],
+        [
+          "National Archives – Labor Day",
+          "https://www.archives.gov/news/topics/labor-day"
+        ],
+        [
+          "Statutes at Large – Act of June 28, 1894 (28 Stat. 96)",
+          "https://uscode.house.gov/statviewer.html?volume=28&page=96"
+        ],
+        [
+          "OPM – Federal Holidays Schedule",
+          "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+        ]
+      ]
+    },
+    {
+      "id": "columbus-day",
+      "num": 8,
+      "name": "Columbus Day",
+      "rule": "Second Monday in October",
+      "shortRule": "2nd Mon in Oct",
+      "obs2026": "Monday, October 12, 2026",
+      "obs2027": "Monday, October 11, 2027",
+      "obs2026Short": "Oct 12",
+      "obs2027Short": "Oct 11",
+      "enacted": "June 28, 1968, effective Jan. 1, 1971 (Pub. L. 90-363, 82 Stat. 250)",
+      "summary": "Commemorating Christopher Columbus's 1492 voyage and Italian-American heritage",
+      "origin": [
+        "Columbus Day marks Christopher Columbus's transatlantic voyage and arrival in the Americas on October 12, 1492, and has long served as a celebration of Italian-American heritage and civic contributions.",
+        "The first recorded commemoration in the United States took place in New York City on October 12, 1792, for the 300th anniversary. On the 400th anniversary in 1892, President Benjamin Harrison issued a national proclamation urging schools and communities to observe the day. Colorado became the first state to establish Columbus Day as an official holiday in 1907.",
+        "Following advocacy by Italian-American civic groups and the Knights of Columbus, Congress passed a joint resolution in 1934 requesting an annual presidential proclamation for October 12, first issued by President Franklin D. Roosevelt. Under the Uniform Monday Holiday Act of June 28, 1968 (taking effect in 1971), Congress made Columbus Day a permanent legal federal holiday on the second Monday in October."
+      ],
+      "milestones": [
+        [
+          "Oct. 12, 1792",
+          "First recorded U.S. celebration marks the 300th anniversary in New York City."
+        ],
+        [
+          "Oct. 1892",
+          "President Benjamin Harrison proclaims a 400th-anniversary national observance."
+        ],
+        [
+          "Apr. 30, 1934",
+          "Congress requests annual Oct. 12 proclamations; FDR issues the first that fall."
+        ],
+        [
+          "June 28, 1968",
+          "Uniform Monday Holiday Act adds Columbus Day as a permanent federal holiday (82 Stat. 250)."
+        ]
+      ],
+      "src": [
+        [
+          "5 U.S.C. § 6103 – Holidays (House.gov)",
+          "https://uscode.house.gov/us/usc/t5/s6103/"
+        ],
+        [
+          "Statutes at Large – Uniform Monday Holiday Act (82 Stat. 250)",
+          "https://uscode.house.gov/statviewer.html?volume=82&page=250"
+        ],
+        [
+          "White House Archives – Columbus Day Proclamation (2017)",
+          "https://trumpwhitehouse.archives.gov/presidential-actions/president-donald-j-trump-proclaims-october-9-2017-columbus-day/"
+        ],
+        [
+          "White House Archives – Columbus Day Proclamation (2024)",
+          "https://bidenwhitehouse.archives.gov/briefing-room/presidential-actions/2024/10/11/a-proclamation-on-columbus-day-2024/"
+        ]
+      ]
+    },
+    {
+      "id": "veterans-day",
+      "num": 9,
+      "name": "Veterans Day",
+      "rule": "November 11",
+      "shortRule": "Nov 11",
+      "obs2026": "Wednesday, November 11, 2026",
+      "obs2027": "Thursday, November 11, 2027",
+      "obs2026Short": "Nov 11",
+      "obs2027Short": "Nov 11",
+      "enacted": "May 13, 1938 (Armistice Day, 52 Stat. 351); renamed June 1, 1954 (68 Stat. 168); Nov. 11 restored 1975 (Pub. L. 94-97)",
+      "summary": "Honoring all living and deceased American military veterans on the 1918 Armistice date",
+      "origin": [
+        "World War I fighting stopped when an armistice between the Allied nations and Germany went into effect on the eleventh hour of the eleventh day of the eleventh month—November 11, 1918. President Woodrow Wilson proclaimed the first Armistice Day commemoration in November 1919, and Congress made November 11 a legal federal holiday in 1938 to honor World War I veterans and world peace.",
+        "After World War II and the Korean War, veterans' organizations urged Congress to broaden the day to honor all Americans who served in uniform. On June 1, 1954, Congress amended the 1938 act to replace \"Armistice\" with \"Veterans,\" and President Dwight D. Eisenhower issued the first Veterans Day proclamation later that year.",
+        "The Uniform Monday Holiday Act of 1968 moved Veterans Day to the fourth Monday in October starting in 1971. Because of the historic tie to November 11, veterans' groups and 46 state legislatures pushed back, and President Gerald Ford signed Public Law 94-97 on September 18, 1975, returning the federal observance permanently to November 11 starting in 1978."
+      ],
+      "milestones": [
+        [
+          "Nov. 11, 1918",
+          "WWI Armistice takes effect at 11:00 a.m."
+        ],
+        [
+          "May 13, 1938",
+          "Congress makes Nov. 11 \"Armistice Day,\" a legal federal holiday (52 Stat. 351)."
+        ],
+        [
+          "June 1, 1954",
+          "Congress renames Armistice Day to Veterans Day to honor veterans of all wars (68 Stat. 168)."
+        ],
+        [
+          "Sept. 18, 1975",
+          "Pub. L. 94-97 restores Veterans Day from October back to Nov. 11, effective 1978 (89 Stat. 479)."
+        ]
+      ],
+      "src": [
+        [
+          "U.S. Department of Veterans Affairs – History of Veterans Day",
+          "https://department.va.gov/veterans-day/history-of-veterans-day/"
+        ],
+        [
+          "National Archives – Veterans Day",
+          "https://www.archives.gov/news/veterans-day"
+        ],
+        [
+          "National Park Service – Veterans Day",
+          "https://www.nps.gov/subjects/npscelebrates/veterans-day.htm"
+        ],
+        [
+          "Statutes at Large – Pub. L. 94-97 restoring Nov. 11 (89 Stat. 479)",
+          "https://uscode.house.gov/statviewer.html?volume=89&page=479"
+        ]
+      ]
+    },
+    {
+      "id": "thanksgiving-day",
+      "num": 10,
+      "name": "Thanksgiving Day",
+      "rule": "Fourth Thursday in November",
+      "shortRule": "4th Thu in Nov",
+      "obs2026": "Thursday, November 26, 2026",
+      "obs2027": "Thursday, November 25, 2027",
+      "obs2026Short": "Nov 26",
+      "obs2027Short": "Nov 25",
+      "enacted": "June 28, 1870 (16 Stat. 168); fixed as 4th Thursday in Nov. on Dec. 26, 1941 (55 Stat. 862)",
+      "summary": "National day of gratitude rooted in colonial harvest feasts and presidential proclamations",
+      "origin": [
+        "Drawing on early American harvest-thanksgiving traditions such as the Plymouth Pilgrims' 1621 feast and Continental Congress days of thanksgiving during the Revolution, the First Congress asked President George Washington to recommend a national day of thanks. On October 3, 1789, Washington proclaimed Thursday, November 26, 1789, as a day of public thanksgiving and prayer under the new Constitution.",
+        "Following decades of advocacy by magazine editor Sarah Josepha Hale, President Abraham Lincoln issued his October 3, 1863 proclamation setting an annual Thanksgiving on the last Thursday in November. Congress included presidentially appointed thanksgiving days in the original June 28, 1870 federal holiday law.",
+        "When November had five Thursdays in 1939, President Franklin D. Roosevelt proclaimed Thanksgiving a week early to extend the holiday retail season, causing states to split between two dates. Congress settled the date permanently on December 26, 1941 (55 Stat. 862), fixing Thanksgiving Day on the fourth Thursday in November."
+      ],
+      "milestones": [
+        [
+          "Oct. 3, 1789",
+          "President George Washington proclaims Thursday, Nov. 26, 1789, as a national day of thanksgiving."
+        ],
+        [
+          "Oct. 3, 1863",
+          "President Abraham Lincoln establishes annual November Thanksgiving proclamations."
+        ],
+        [
+          "June 28, 1870",
+          "Congress includes presidential thanksgiving days in the first federal holiday law (16 Stat. 168)."
+        ],
+        [
+          "Dec. 26, 1941",
+          "Congress fixes Thanksgiving permanently as the fourth Thursday in November (55 Stat. 862)."
+        ]
+      ],
+      "src": [
+        [
+          "National Archives Prologue – Thanksgiving as a Federal Holiday",
+          "https://prologue.blogs.archives.gov/2023/11/20/thanksgiving-as-a-federal-holiday/"
+        ],
+        [
+          "National Archives – Thanksgiving",
+          "https://www.archives.gov/news/topics/thanksgiving"
+        ],
+        [
+          "Statutes at Large – Act of Dec. 26, 1941 (55 Stat. 862)",
+          "https://uscode.house.gov/statviewer.html?volume=55&page=862"
+        ],
+        [
+          "Statutes at Large – Act of June 28, 1870 (16 Stat. 168)",
+          "https://uscode.house.gov/statviewer.html?volume=16&page=168"
+        ]
+      ]
+    },
+    {
+      "id": "christmas-day",
+      "num": 11,
+      "name": "Christmas Day",
+      "rule": "December 25",
+      "shortRule": "Dec 25",
+      "obs2026": "Friday, December 25, 2026",
+      "obs2027": "Friday, December 24, 2027 (observed; Dec. 25 falls on Saturday)",
+      "obs2026Short": "Dec 25",
+      "obs2027Short": "Dec 24 (obs.)",
+      "enacted": "June 28, 1870 (16 Stat. 168); extended nationwide Jan. 6, 1885 (23 Stat. 516)",
+      "summary": "Traditional December 25 observance and one of the original four federal holidays",
+      "origin": [
+        "Celebrating the birth of Jesus Christ on December 25, Christmas grew into a widely observed American civic and family holiday across the nineteenth century as states and territories enacted legal holidays and traditions such as Christmas trees, carols, and gift-giving spread nationwide.",
+        "By 1870, nearly every state and territory observed December 25 as a legal holiday. On June 28, 1870, Congress enacted the nation's first federal holiday statute for workers in the District of Columbia—making Christmas Day one of the original four federal holidays alongside New Year's Day, Independence Day, and Thanksgiving Day—and President Ulysses S. Grant signed it into law.",
+        "Congress extended holiday coverage to per diem federal workers nationwide in 1885, and kept Christmas Day fixed on December 25 when enacting the Uniform Monday Holiday Act of 1968."
+      ],
+      "milestones": [
+        [
+          "By 1870",
+          "Nearly every U.S. state and territory recognizes Dec. 25 as a legal holiday."
+        ],
+        [
+          "June 28, 1870",
+          "Congress designates Christmas Day among the first four federal holidays (16 Stat. 168)."
+        ],
+        [
+          "Jan. 6, 1885",
+          "Holiday benefits extended to per diem federal workers nationwide (23 Stat. 516)."
+        ]
+      ],
+      "src": [
+        [
+          "5 U.S.C. § 6103 – Holidays (House.gov)",
+          "https://uscode.house.gov/us/usc/t5/s6103/"
+        ],
+        [
+          "Statutes at Large – Act of June 28, 1870 (16 Stat. 168)",
+          "https://uscode.house.gov/statviewer.html?volume=16&page=168"
+        ],
+        [
+          "OPM – Federal Holidays Schedule",
+          "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+        ],
+        [
+          "U.S. Senate Historical Office – Christmas Gift Giving in the Senate",
+          "https://www.senate.gov/artandhistory/senate-stories/christmas-gift-giving-in-the-senate.htm"
+        ]
+      ]
+    }
+  ],
+  "inauguration": {
+    "id": "inauguration-day",
+    "num": 12,
+    "name": "Inauguration Day",
+    "aka": "Quadrennial D.C.-area legal public holiday (5 U.S.C. § 6103(c))",
+    "rule": "January 20 every fourth year (or January 21 if Jan. 20 is a Sunday) — D.C. metro area only",
+    "shortRule": "Jan 20 every 4 yrs (D.C.)",
+    "obs2026": "Not observed in 2026 (occurs every 4 years; most recent: Jan. 20, 2025)",
+    "obs2027": "Not observed in 2027 (next observance: Saturday, Jan. 20, 2029)",
+    "obs2026Short": "Not in 2026",
+    "obs2027Short": "Next: Jan 20, 2029",
+    "enacted": "January 11, 1957 (Pub. L. 85-1, 71 Stat. 3); codified in 5 U.S.C. § 6103(c)",
+    "summary": "Every four years for federal and D.C. workers in the Washington, D.C. area",
+    "origin": [
+      "Until 1933, newly elected U.S. Presidents took the oath of office on March 4. The 20th Amendment to the Constitution, ratified January 23, 1933, moved the start of presidential and vice-presidential terms to noon on January 20 to shorten the post-election transition.",
+      "Because presidential inaugural ceremonies bring large crowds, parades, and street closures across the capital region, Congress passed Public Law 85-1 on January 11, 1957—just ahead of President Dwight D. Eisenhower's second inauguration—establishing Inauguration Day as a legal public holiday every four years for federal and D.C. government employees working in the Washington, D.C. area.",
+      "Under 5 U.S.C. § 6103(c), the holiday applies to federal and District employees in Washington, D.C.; Montgomery and Prince George's Counties in Maryland; Arlington and Fairfax Counties in Virginia; and the cities of Alexandria and Falls Church in Virginia. When January 20 falls on a Sunday, the holiday moves to the following day selected for public observance (January 21)."
+    ],
+    "milestones": [
+      [
+        "Jan. 23, 1933",
+        "20th Amendment is ratified, moving Presidential Inauguration Day from March 4 to Jan. 20."
+      ],
+      [
+        "Jan. 20, 1937",
+        "First January 20 inauguration (President Franklin D. Roosevelt's second term)."
+      ],
+      [
+        "Jan. 11, 1957",
+        "Congress enacts Pub. L. 85-1 making Inauguration Day a D.C.-area federal holiday (71 Stat. 3)."
+      ],
+      [
+        "Jan. 20, 2025 / 2029",
+        "Observed Mon, Jan. 20, 2025; next scheduled Sat, Jan. 20, 2029."
+      ]
+    ],
+    "con": [
+      [
+        "#/constitution/am20",
+        "20th Amendment — Presidential terms begin Jan. 20"
+      ],
+      [
+        "#/constitution/art2",
+        "Article II — The President"
+      ]
+    ],
+    "src": [
+      [
+        "5 U.S.C. § 6103(c) – Holidays (House.gov)",
+        "https://uscode.house.gov/us/usc/t5/s6103/"
+      ],
+      [
+        "Statutes at Large – Pub. L. 85-1 (71 Stat. 3)",
+        "https://uscode.house.gov/statviewer.html?volume=71&page=3"
+      ],
+      [
+        "Joint Congressional Committee on Inaugural Ceremonies",
+        "https://www.inaugural.senate.gov/past-inaugural-ceremonies/"
+      ],
+      [
+        "National Archives – Presidential Elections & Inaugurations",
+        "https://www.archives.gov/news/presidential-inaugurations"
+      ]
+    ]
+  }
+}
