@@ -2,7 +2,7 @@
  "jurisdiction": "ND",
  "name": "North Dakota",
  "session": "69th Legislative Assembly (2025-26)",
- "generatedAt": "2026-11-13T01:31:57Z",
+ "generatedAt": "2026-12-28T11:54:00Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nd/bills/",
  "bills": [
@@ -367,6 +367,22 @@
    "sponsor": "Jonathan Sickler",
    "sponsorPid": "e0da9b3a-45c3-4776-b6cc-eebd3d64d785",
    "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2147.html",
+   "chamber": "Senate",
+   "classification": [
+    "introduction"
+   ],
+   "passed": true
+  },
+  {
+   "id": "ND-2025-SB2033",
+   "number": "SB 2033",
+   "title": "AN ACT to create and enact chapter 23-27.2 of the North Dakota Century Code, relating to the distressed ambulance service program; to provide for a legislative management report; and to provide a continuing appropriation.",
+   "status": "Filed with Secretary Of State 05/02",
+   "date": "2025-06-11",
+   "introduced": "2025-01-07",
+   "sponsor": "Legislative Management",
+   "sponsorPid": null,
+   "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2033.html",
    "chamber": "Senate",
    "classification": [
     "introduction"
