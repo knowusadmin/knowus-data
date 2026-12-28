@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-28T07:28:28.371Z",
+ "generatedAt": "2026-12-28T23:04:29.124Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/52247012028",
- "pagesChecked": 858,
- "longestShardSeconds": 393,
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/52403638383",
+ "pagesChecked": 868,
+ "longestShardSeconds": 398,
  "shardsMissing": [],
  "counts": {
-  "high": 4,
-  "medium": 6,
-  "low": 56
+  "high": 6,
+  "medium": 7,
+  "low": 55
  },
  "coverage": {
-  "contact-box links checked": 234,
-  "source links checked": 5912,
+  "contact-box links checked": 258,
+  "source links checked": 5930,
   "pages with AI text checked": 568,
-  "taps tested": 814,
+  "taps tested": 824,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -39,24 +39,23 @@
   "learn/role pages": 16,
   "bills": 24,
   "exec orders": 10,
-  "full profiles scanned": 150,
+  "full profiles scanned": 151,
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 767,
-  "officials data age (hours)": 129,
-  "last good hourly refresh (hours ago)": 4.4,
-  "bills index age (hours)": 4,
+  "officials data age (hours)": 145,
+  "bills index age (hours)": 0,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28723,
-  "links the app already labels \"Website currently down\"": 777,
-  "outbound links checked": 250,
-  "dead links on the running list": 52,
-  "outbound links OK": 179,
-  "outbound links refused bots (401/403/429, not counted as broken)": 13,
-  "cited sources checked": 219266,
+  "outbound links known": 28800,
+  "links the app already labels \"Website currently down\"": 859,
+  "outbound links checked": 252,
+  "dead links on the running list": 57,
+  "outbound links OK": 176,
+  "outbound links refused bots (401/403/429, not counted as broken)": 16,
+  "cited sources checked": 219267,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 7:21 AM",
+ "appStatusLine": "Live data · checked 10:57 PM",
  "issues": [
   {
    "severity": "high",
@@ -70,31 +69,53 @@
   {
    "severity": "high",
    "type": "Dead tap",
-   "route": "#/candidate/gov_az_alice-novoa",
+   "route": "#/candidate/house_nc_2_eugene-douglass",
    "element": "a \"Source ↗\"",
-   "error": "Link is covered by another element: p.small \"Vote count: Arizona Secretary of State (official results portal on app.enhancedvoting.com)\"",
+   "error": "Link is covered by another element: p.small \"Vote count: North Carolina State Board of Elections, Official certified results (certified\"",
    "viewports": [
-    360
+    390
    ],
-   "screenshot": "screenshots/A-360-001-covered.jpg"
+   "screenshot": "screenshots/A-390-003-covered.jpg"
   },
   {
    "severity": "high",
    "type": "Dead tap",
-   "route": "#/candidate/gov_az_risa-lombardo",
+   "route": "#/candidate/house_nc_3_raymond-smith",
    "element": "a \"Source ↗\"",
-   "error": "Link is covered by another element: p.small \"Vote count: Arizona Secretary of State (official results portal on app.enhancedvoting.com)\"",
+   "error": "Link is covered by another element: p.small \"Vote count: North Carolina State Board of Elections, Official certified results (certified\"",
    "viewports": [
-    360
+    390
    ],
-   "screenshot": "screenshots/A-360-002-covered.jpg"
+   "screenshot": "screenshots/A-390-004-covered.jpg"
+  },
+  {
+   "severity": "high",
+   "type": "Dead tap",
+   "route": "#/candidate/senate_nc_michael-dublin",
+   "element": "a \"Source ↗\"",
+   "error": "Link is covered by another element: p.small \"Vote count: North Carolina State Board of Elections, Official certified results (certified\"",
+   "viewports": [
+    390
+   ],
+   "screenshot": "screenshots/A-390-002-covered.jpg"
+  },
+  {
+   "severity": "high",
+   "type": "Dead tap",
+   "route": "#/candidate/senate_nc_shannon-bray",
+   "element": "a \"Source ↗\"",
+   "error": "Link is covered by another element: p.small \"Vote count: North Carolina State Board of Elections, Official certified results (certified\"",
+   "viewports": [
+    390
+   ],
+   "screenshot": "screenshots/A-390-001-covered.jpg"
   },
   {
    "severity": "high",
    "type": "Stale data",
    "route": "#/",
    "element": "officials-meta.json checkedAt 2026-12-22T22:10:03.255Z",
-   "error": "The app's \"Updated\" time is 129 hours old (limit 48)",
+   "error": "The app's \"Updated\" time is 145 hours old (limit 48)",
    "viewports": [],
    "screenshot": null
   },
@@ -136,24 +157,29 @@
   },
   {
    "severity": "medium",
-   "type": "Failed network request",
-   "route": "(start)",
-   "element": "https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/last-check.json",
-   "error": "HTTP 503",
-   "viewports": [
-    360
-   ],
+   "type": "Source link server error",
+   "route": "#/s/IA/local/19089",
+   "element": "http://www.howard-county.com",
+   "error": "HTTP 503 (twice)",
+   "viewports": [],
    "screenshot": null
   },
   {
    "severity": "medium",
-   "type": "Failed network request",
-   "route": "(start)",
-   "element": "https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/officials-meta.json",
-   "error": "HTTP 503",
-   "viewports": [
-    360
-   ],
+   "type": "Source link server error",
+   "route": "#/s/KY/local/21203",
+   "element": "http://rockcastlecountyfiscalcourt.com/wp/?page_id=604",
+   "error": "HTTP 500 (twice)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "medium",
+   "type": "Source link server error",
+   "route": "#/s/MI/local/26111/t11138980",
+   "element": "http://www.homertownship.org",
+   "error": "HTTP 500 (twice)",
+   "viewports": [],
    "screenshot": null
   },
   {
@@ -183,8 +209,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/MI/local/26049/p16620",
-   "element": "http://www.clio.govoffice.com/",
+   "route": "#/s/NY/local/36067",
+   "element": "http://www.ongov.net",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -192,35 +218,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/MN/local/27081/p66046",
-   "element": "http://www.tyler.govoffice.com/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/NJ/local/34027/p48480",
-   "element": "https://mtnlakes.org/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/OK/local/40087/p51150",
-   "element": "https://newcastleok.gov/",
-   "error": "No answer within 20 s (may block automated checks)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Source link unreachable",
-   "route": "#/s/UT/local/49003/p19680",
-   "element": "http://www.townofdeweyville.org/",
+   "route": "#/s/OH/local/39151/t15159850",
+   "element": "http://www.paristwpcom.wpcomstaging.com",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -345,8 +344,26 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/FL/local/12047/p77400",
+   "element": "http://www.whitesprings.org",
+   "error": "No answer within 20 s",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/FL/local/12086/p49450",
    "element": "https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/IA/local/19031/p86070",
+   "element": "https://www.wiltoniowa.gov/city-offices",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -401,6 +418,15 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/MA/local/25015/t01554030",
    "element": "https://www.plainfield-ma.us/select-board",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/MO/local/29029/p71728",
+   "element": "https://www.sunrisebeachmo.gov/board-trustees",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -573,15 +599,6 @@
    "route": "#/s/TN/local/47187/p73900",
    "element": "https://thompsons-station.gov/boards-commissions/board-mayor-alderman",
    "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/TX/local/48157/p48804",
-   "element": "https://www.missouricitytx.gov/m/newsflash/home/detail/1650",
-   "error": "No answer within 20 s",
    "viewports": [],
    "screenshot": null
   },
@@ -781,6 +798,13 @@
    "lastSeen": "2026-12-28"
   },
   {
+   "url": "https://www.wiltoniowa.gov/city-offices",
+   "status": 404,
+   "route": "#/s/IA/local/19031/p86070",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
    "url": "https://www.grangeriowa.org/city-hall",
    "status": 404,
    "route": "#/s/IA/local/19049/p32160",
@@ -792,6 +816,13 @@
    "status": 404,
    "route": "#/s/IA/local/19049/p62355",
    "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-28"
+  },
+  {
+   "url": "http://www.howard-county.com",
+   "status": 503,
+   "route": "#/s/IA/local/19089",
+   "firstSeen": "2026-12-28",
    "lastSeen": "2026-12-28"
   },
   {
@@ -816,6 +847,13 @@
    "lastSeen": "2026-12-28"
   },
   {
+   "url": "http://rockcastlecountyfiscalcourt.com/wp/?page_id=604",
+   "status": 500,
+   "route": "#/s/KY/local/21203",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
    "url": "https://www.plainfield-ma.us/select-board",
    "status": 404,
    "route": "#/s/MA/local/25015/t01554030",
@@ -827,6 +865,20 @@
    "status": 404,
    "route": "#/s/MD/local/24031",
    "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-28"
+  },
+  {
+   "url": "http://www.homertownship.org",
+   "status": 500,
+   "route": "#/s/MI/local/26111/t11138980",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
+   "url": "https://www.sunrisebeachmo.gov/board-trustees",
+   "status": 404,
+   "route": "#/s/MO/local/29029/p71728",
+   "firstSeen": "2026-12-28",
    "lastSeen": "2026-12-28"
   },
   {

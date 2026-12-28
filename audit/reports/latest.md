@@ -1,10 +1,10 @@
-# KnowUS site audit — 2026-12-28 07:28 UTC
+# KnowUS site audit — 2026-12-28 23:04 UTC
 
-**4 high · 6 medium · 56 low** — 858 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/52247012028) (screenshots are in the run's artifacts)
+**6 high · 7 medium · 55 low** — 868 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/52403638383) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
-## High (4)
+## High (6)
 
 ### Banned source cited — 1
 
@@ -12,20 +12,22 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `data/candidates/photos.json` | jktforak.com | 1 citation(s) of jktforak.com, which data/sources-policy.json does not allow | — |  |
 
-### Dead tap — 2
+### Dead tap — 4
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/candidate/gov_az_alice-novoa` | a "Source ↗" | Link is covered by another element: p.small "Vote count: Arizona Secretary of State (official results portal on app.enhancedvoting.com)" | 360 | `screenshots/A-360-001-covered.jpg` |
-| `#/candidate/gov_az_risa-lombardo` | a "Source ↗" | Link is covered by another element: p.small "Vote count: Arizona Secretary of State (official results portal on app.enhancedvoting.com)" | 360 | `screenshots/A-360-002-covered.jpg` |
+| `#/candidate/house_nc_2_eugene-douglass` | a "Source ↗" | Link is covered by another element: p.small "Vote count: North Carolina State Board of Elections, Official certified results (certified" | 390 | `screenshots/A-390-003-covered.jpg` |
+| `#/candidate/house_nc_3_raymond-smith` | a "Source ↗" | Link is covered by another element: p.small "Vote count: North Carolina State Board of Elections, Official certified results (certified" | 390 | `screenshots/A-390-004-covered.jpg` |
+| `#/candidate/senate_nc_michael-dublin` | a "Source ↗" | Link is covered by another element: p.small "Vote count: North Carolina State Board of Elections, Official certified results (certified" | 390 | `screenshots/A-390-002-covered.jpg` |
+| `#/candidate/senate_nc_shannon-bray` | a "Source ↗" | Link is covered by another element: p.small "Vote count: North Carolina State Board of Elections, Official certified results (certified" | 390 | `screenshots/A-390-001-covered.jpg` |
 
 ### Stale data — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/` | officials-meta.json checkedAt 2026-12-22T22:10:03.255Z | The app's "Updated" time is 129 hours old (limit 48) | — |  |
+| `#/` | officials-meta.json checkedAt 2026-12-22T22:10:03.255Z | The app's "Updated" time is 145 hours old (limit 48) | — |  |
 
-## Medium (6)
+## Medium (7)
 
 ### Broken source link — 4
 
@@ -36,14 +38,15 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/MD/local/24031` | https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 | HTTP 404 | — |  |
 | `#/s/MO/local/29189/p64478` | https://www.cityofstjohn.org/government/city-council/ | HTTP 404 | — |  |
 
-### Failed network request — 2
+### Source link server error — 3
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `(start)` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/last-check.json | HTTP 503 | 360 |  |
-| `(start)` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/officials-meta.json | HTTP 503 | 360 |  |
+| `#/s/IA/local/19089` | http://www.howard-county.com | HTTP 503 (twice) | — |  |
+| `#/s/KY/local/21203` | http://rockcastlecountyfiscalcourt.com/wp/?page_id=604 | HTTP 500 (twice) | — |  |
+| `#/s/MI/local/26111/t11138980` | http://www.homertownship.org | HTTP 500 (twice) | — |  |
 
-## Low (56)
+## Low (55)
 
 ### Console error — 1
 
@@ -57,17 +60,14 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
 
-### Source link unreachable — 5
+### Source link unreachable — 2
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/MI/local/26049/p16620` | http://www.clio.govoffice.com/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/MN/local/27081/p66046` | http://www.tyler.govoffice.com/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/NJ/local/34027/p48480` | https://mtnlakes.org/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/OK/local/40087/p51150` | https://newcastleok.gov/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/UT/local/49003/p19680` | http://www.townofdeweyville.org/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/NY/local/36067` | http://www.ongov.net | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/OH/local/39151/t15159850` | http://www.paristwpcom.wpcomstaging.com | No answer within 20 s (may block automated checks) | — |  |
 
-### Website down (app shows "Website currently down") — 49
+### Website down (app shows "Website currently down") — 51
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
@@ -84,22 +84,22 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/CO/local/08005/p24785` | https://www.englewoodco.gov/government/city-council | HTTP 404 | — |  |
 | `#/s/CO/local/08081/p20495` | https://townofdinosaur.colorado.gov/divisions/town-council | HTTP 502 | — |  |
 | `#/s/CO/local/08081/p20495` | https://townofdinosaur.colorado.gov/ | HTTP 502 | — |  |
+| `#/s/FL/local/12047/p77400` | http://www.whitesprings.org | No answer within 20 s | — |  |
 | `#/s/FL/local/12086/p49450` | https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials | HTTP 404 | — |  |
+| `#/s/IA/local/19031/p86070` | https://www.wiltoniowa.gov/city-offices | HTTP 404 | — |  |
 | `#/s/IA/local/19049/p32160` | https://www.grangeriowa.org/city-hall | HTTP 404 | — |  |
 | `#/s/IA/local/19049/p62355` | https://www.perryia.org/mayor--council.html | HTTP 404 | — |  |
 | `#/s/ID/local/16087/p12520` | https://www.cambridge.id.gov/mayor-city-council | HTTP 404 | — |  |
 | `#/s/KS/local/20027/p14200` | https://cityofcliftonkansas.com/city-business | HTTP 404 | — |  |
 | `#/s/KS/local/20103/p38650` | https://www.lansingks.org/m/newsflash/home/detail/100 | HTTP 404 | — |  |
 | `#/s/MA/local/25015/t01554030` | https://www.plainfield-ma.us/select-board | HTTP 404 | — |  |
+| `#/s/MO/local/29029/p71728` | https://www.sunrisebeachmo.gov/board-trustees | HTTP 404 | — |  |
 | `#/s/MO/local/29047/p27190` | https://www.gladstone.mo.us/CityGovernment/ | HTTP 404 | — |  |
 | `#/s/MO/local/29099/p17632` | https://www.crystalcitymo.gov/city-council | HTTP 404 | — |  |
-| `#/s/MT/local/30077/p19825` | https://www.cityofdeerlodgemt.gov/council | HTTP 404 | — |  |
-| `#/s/NJ/local/34003/p72420` | https://www.tenaflynj.gov/m/newsflash/home/detail/791 | HTTP 404 | — |  |
-| `#/s/NJ/local/34025/p66330` | https://www.seagirt-nj.gov/borough-council | HTTP 404 | — |  |
 
-…and 24 more (all in `latest.json`).
+…and 26 more (all in `latest.json`).
 
-## Dead source links on the running list (52)
+## Dead source links on the running list (57)
 
 Every link here answered 404/410 or a server error; each run re-checks them and drops the ones that work again. Full list: `audit/reports/dead-links.json`.
 
@@ -119,13 +119,18 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/CO/local/08081/p20495` → https://townofdinosaur.colorado.gov/divisions/town-council (HTTP 502, since 2026-12-05)
 - `#/s/CO/local/08081/p20495` → https://townofdinosaur.colorado.gov/ (HTTP 502, since 2026-12-23)
 - `#/s/FL/local/12086/p49450` → https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials (HTTP 404, since 2026-11-29)
+- `#/s/IA/local/19031/p86070` → https://www.wiltoniowa.gov/city-offices (HTTP 404, since 2026-12-28)
 - `#/s/IA/local/19049/p32160` → https://www.grangeriowa.org/city-hall (HTTP 404, since 2026-12-22)
 - `#/s/IA/local/19049/p62355` → https://www.perryia.org/mayor--council.html (HTTP 404, since 2026-12-10)
+- `#/s/IA/local/19089` → http://www.howard-county.com (HTTP 503, since 2026-12-28)
 - `#/s/ID/local/16087/p12520` → https://www.cambridge.id.gov/mayor-city-council (HTTP 404, since 2026-12-04)
 - `#/s/KS/local/20027/p14200` → https://cityofcliftonkansas.com/city-business (HTTP 404, since 2026-12-07)
 - `#/s/KS/local/20103/p38650` → https://www.lansingks.org/m/newsflash/home/detail/100 (HTTP 404, since 2026-12-01)
+- `#/s/KY/local/21203` → http://rockcastlecountyfiscalcourt.com/wp/?page_id=604 (HTTP 500, since 2026-12-28)
 - `#/s/MA/local/25015/t01554030` → https://www.plainfield-ma.us/select-board (HTTP 404, since 2026-12-19)
 - `#/s/MD/local/24031` → https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 (HTTP 404, since 2026-12-01)
+- `#/s/MI/local/26111/t11138980` → http://www.homertownship.org (HTTP 500, since 2026-12-28)
+- `#/s/MO/local/29029/p71728` → https://www.sunrisebeachmo.gov/board-trustees (HTTP 404, since 2026-12-28)
 - `#/s/MO/local/29047/p27190` → https://www.gladstone.mo.us/CityGovernment/ (HTTP 404, since 2026-12-27)
 - `#/s/MO/local/29099/p17632` → https://www.crystalcitymo.gov/city-council (HTTP 404, since 2026-12-05)
 - `#/s/MO/local/29189/p64478` → https://www.cityofstjohn.org/government/city-council/ (HTTP 404, since 2026-12-08)
@@ -158,10 +163,10 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 
 ## What was covered
 
-- contact-box links checked: 234
-- source links checked: 5912
+- contact-box links checked: 258
+- source links checked: 5930
 - pages with AI text checked: 568
-- taps tested: 814
+- taps tested: 824
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -186,22 +191,21 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - learn/role pages: 16
 - bills: 24
 - exec orders: 10
-- full profiles scanned: 150
+- full profiles scanned: 151
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 767
-- officials data age (hours): 129
-- last good hourly refresh (hours ago): 4.4
-- bills index age (hours): 4
+- officials data age (hours): 145
+- bills index age (hours): 0
 - dead links dropped (no longer in the app): 0
-- outbound links known: 28723
-- links the app already labels "Website currently down": 777
-- outbound links checked: 250
-- dead links on the running list: 52
-- outbound links OK: 179
-- outbound links refused bots (401/403/429, not counted as broken): 13
-- cited sources checked: 219266
+- outbound links known: 28800
+- links the app already labels "Website currently down": 859
+- outbound links checked: 252
+- dead links on the running list: 57
+- outbound links OK: 176
+- outbound links refused bots (401/403/429, not counted as broken): 16
+- cited sources checked: 219267
 - banned citations: 1
-- app status line: "Live data · checked 7:21 AM"
+- app status line: "Live data · checked 10:57 PM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_

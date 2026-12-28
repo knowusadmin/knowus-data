@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T07:22:57.581Z",
+ "updated": "2026-12-28T22:57:58.518Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 52,
+ "count": 57,
  "links": [
   {
    "url": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -116,6 +116,13 @@
    "lastSeen": "2026-12-28"
   },
   {
+   "url": "https://www.wiltoniowa.gov/city-offices",
+   "status": 404,
+   "route": "#/s/IA/local/19031/p86070",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
    "url": "https://www.grangeriowa.org/city-hall",
    "status": 404,
    "route": "#/s/IA/local/19049/p32160",
@@ -127,6 +134,13 @@
    "status": 404,
    "route": "#/s/IA/local/19049/p62355",
    "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-28"
+  },
+  {
+   "url": "http://www.howard-county.com",
+   "status": 503,
+   "route": "#/s/IA/local/19089",
+   "firstSeen": "2026-12-28",
    "lastSeen": "2026-12-28"
   },
   {
@@ -151,6 +165,13 @@
    "lastSeen": "2026-12-28"
   },
   {
+   "url": "http://rockcastlecountyfiscalcourt.com/wp/?page_id=604",
+   "status": 500,
+   "route": "#/s/KY/local/21203",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
    "url": "https://www.plainfield-ma.us/select-board",
    "status": 404,
    "route": "#/s/MA/local/25015/t01554030",
@@ -162,6 +183,20 @@
    "status": 404,
    "route": "#/s/MD/local/24031",
    "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-28"
+  },
+  {
+   "url": "http://www.homertownship.org",
+   "status": 500,
+   "route": "#/s/MI/local/26111/t11138980",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
+  },
+  {
+   "url": "https://www.sunrisebeachmo.gov/board-trustees",
+   "status": 404,
+   "route": "#/s/MO/local/29029/p71728",
+   "firstSeen": "2026-12-28",
    "lastSeen": "2026-12-28"
   },
   {
