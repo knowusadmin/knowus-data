@@ -1,5 +1,5 @@
 {
- "last": "2026-12-27T17:30:30Z",
+ "last": "2026-12-28T21:41:31Z",
  "runs": [
   {
    "at": "2026-11-11T01:49:35Z",
@@ -1319,109 +1319,147 @@
     "Camden: Sample ballots page: one PDF per municipality",
     "Morris: County Clerk sample ballots: one PDF per municipality"
    ]
+  },
+  {
+   "at": "2026-12-28T21:41:31Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T5",
+   "election": "2027-01-02",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [],
+   "needsPage": [
+    "DE Dept of Elections: sample ballot per election district (RD-ED) HTML pages: its template is for general elections only"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 1,
+   "state": "DE",
+   "upload": "nothing new",
+   "walled": []
+  },
+  {
+   "at": "2026-12-28T21:41:31Z",
+   "bytesNew": 0,
+   "captured": [],
+   "checkpoint": "T14",
+   "election": "2027-01-11",
+   "errors": [],
+   "files": 0,
+   "lookupOnly": [],
+   "needsPage": [
+    "DE Dept of Elections: sample ballot per election district (RD-ED) HTML pages: its template is for general elections only"
+   ],
+   "new": 0,
+   "notPosted": [],
+   "sources": 1,
+   "state": "DE",
+   "upload": "nothing new",
+   "walled": []
   }
  ],
- "today": "2026-12-27",
+ "today": "2026-12-28",
  "upcoming": [
   {
    "date": "2027-01-02",
-   "daysLeft": 6,
+   "daysLeft": 5,
    "name": "Ellendale Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-11",
-   "daysLeft": 15,
+   "daysLeft": 14,
    "name": "Magnolia Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-16",
-   "daysLeft": 20,
+   "daysLeft": 19,
    "name": "Greenwood Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 41,
+   "daysLeft": 40,
    "name": "Frankford Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-20",
-   "daysLeft": 55,
+   "daysLeft": 54,
    "name": "Bethel Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 37,
+   "daysLeft": 36,
    "name": "City of Naples Special Election election (Collier County)",
    "state": "FL"
   },
   {
    "date": "2027-02-16",
-   "daysLeft": 51,
+   "daysLeft": 50,
    "name": "Golden Beach General Election (Miami-Dade)",
    "state": "FL"
   },
   {
    "date": "2027-02-23",
-   "daysLeft": 58,
+   "daysLeft": 57,
    "name": "Consolidated Primary",
    "state": "IL"
   },
   {
    "date": "2027-02-23",
-   "daysLeft": 58,
+   "daysLeft": 57,
    "name": "Chicago Municipal General Election",
    "state": "IL"
   },
   {
    "date": "2027-01-09",
-   "daysLeft": 13,
+   "daysLeft": 12,
    "name": "Special General — State Senate District 14",
    "state": "LA"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 41,
+   "daysLeft": 40,
    "name": "Special Legislative Primary — State Representative District 77",
    "state": "LA"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 44,
+   "daysLeft": 43,
    "name": "February Uniform Election Date",
    "state": "MN"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 37,
+   "daysLeft": 36,
    "name": "February Bond Election Date",
    "state": "MO"
   },
   {
    "date": "2027-01-26",
-   "daysLeft": 30,
+   "daysLeft": 29,
    "name": "Special School Election (January)",
    "state": "NJ"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 44,
+   "daysLeft": 43,
    "name": "Board of Education Primary + Special Elections",
    "state": "OK"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 44,
+   "daysLeft": 43,
    "name": "February Special Election",
    "state": "WA"
   },
   {
    "date": "2027-02-16",
-   "daysLeft": 51,
+   "daysLeft": 50,
    "name": "Spring Primary",
    "state": "WI"
   }
