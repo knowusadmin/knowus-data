@@ -1,10 +1,10 @@
-# KnowUS site audit — 2026-12-29 07:46 UTC
+# KnowUS site audit — 2026-12-29 20:33 UTC
 
-**2 high · 11 medium · 55 low** — 848 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/52474528597) (screenshots are in the run's artifacts)
+**3 high · 6 medium · 55 low** — 862 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/52606847596) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
-## High (2)
+## High (3)
 
 ### Banned source cited — 1
 
@@ -12,13 +12,19 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `data/candidates/photos.json` | jktforak.com | 1 citation(s) of jktforak.com, which data/sources-policy.json does not allow | — |  |
 
+### Hourly refresh failing — 1
+
+| Route | Element | Problem | Width | Screenshot |
+|---|---|---|---|---|
+| `(GitHub Actions)` | refresh.yml | Last successful run was 7 hours ago | — |  |
+
 ### Stale data — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/` | officials-meta.json checkedAt 2026-12-22T22:10:03.255Z | The app's "Updated" time is 153 hours old (limit 48) | — |  |
+| `#/` | officials-meta.json checkedAt 2026-12-22T22:10:03.255Z | The app's "Updated" time is 166 hours old (limit 48) | — |  |
 
-## Medium (11)
+## Medium (6)
 
 ### Broken source link — 4
 
@@ -28,16 +34,6 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/CA/local/06059/p69000` | https://santa-ana.gov/valerie-amezcua/ | HTTP 404 | — |  |
 | `#/s/MD/local/24031` | https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 | HTTP 404 | — |  |
 | `#/s/MO/local/29189/p64478` | https://www.cityofstjohn.org/government/city-council/ | HTTP 404 | — |  |
-
-### Failed network request — 5
-
-| Route | Element | Problem | Width | Screenshot |
-|---|---|---|---|---|
-| `(start)` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/candidates/index.json | HTTP 503 | 360 |  |
-| `(start)` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/last-check.json | HTTP 503 | 360 |  |
-| `#/bill/US-119-HR10931` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/bills/detail/meta.json | HTTP 503 | 360 |  |
-| `#/bills` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/bills/sponsor-ids.json | HTTP 503 | 360 |  |
-| `#/bills` | https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/bills/index.json | HTTP 503 | 360 |  |
 
 ### Source link server error — 2
 
@@ -64,9 +60,9 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/MT/local/30075` | http://www.prco.mt.gov | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/NJ/local/34025/p02110` | https://www.ahnj.com/ahnj/Contact%20Us/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/TX/local/48187/p50796` | http://www.newberlintx.org/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/IL/local/17033/p64707` | http://cityofrobinson.com | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/SC/local/45011/p77965` | http://www.williston-sc.com/ | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/WI/local/55117/p00450` | http://www.adellwi.govoffice2.com | No answer within 20 s (may block automated checks) | — |  |
 
 ### Website down (app shows "Website currently down") — 50
 
@@ -155,18 +151,18 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/TX/local/48485/p22984` → http://www.electratexas.org/ (HTTP 404, since 2026-11-16)
 - `#/s/VA/local/51067/p08584` → https://www.boonesmillva.gov/council-and-staff (HTTP 404, since 2026-12-16)
 - `#/s/WA/local/53011/p79975` → https://www.townofyacolt.com/general/page/town-government (HTTP 404, since 2026-12-25)
-- `#/s/WA/local/53033/p45005` → https://www.mercerisland.gov/citycouncil (HTTP 404, since 2026-12-04)
 - `#/s/WA/local/53033/p45005` → https://www.mercerisland.gov/citycouncil/page/notice-public-hearing-city-council-renewal-interim-regulations-related-related-unit (HTTP 404, since 2026-12-02)
+- `#/s/WA/local/53033/p45005` → https://www.mercerisland.gov/citycouncil (HTTP 404, since 2026-12-04)
 - `#/s/WA/local/53047/p73080` → https://townoftwisp.com/government/town_council/index.php (HTTP 404, since 2026-12-28)
 - `#/s/WA/local/53049/p40070` → https://www.longbeachwa.gov/mayor-council (HTTP 404, since 2026-12-18)
 - `#/s/WV/local/54047/p43780` → https://kimball.wv.gov/local-gov/Pages/Meet-the-Town-Council.aspx (HTTP 404, since 2026-12-13)
 
 ## What was covered
 
-- contact-box links checked: 232
-- source links checked: 5845
-- pages with AI text checked: 558
-- taps tested: 795
+- contact-box links checked: 270
+- source links checked: 5896
+- pages with AI text checked: 568
+- taps tested: 816
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -181,9 +177,9 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 30
+- local officials: 38
 - cities: 14
-- state legislators (from city pages): 26
+- state legislators (from city pages): 28
 - sign-in screen checked: 2
 - constitution pages: 70
 - declaration: 2
@@ -195,18 +191,18 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 767
-- officials data age (hours): 153
-- last good hourly refresh (hours ago): 2.9
-- bills index age (hours): 3
+- officials data age (hours): 166
+- last good hourly refresh (hours ago): 6.7
+- bills index age (hours): 7
 - dead links dropped (no longer in the app): 0
-- outbound links known: 28658
-- links the app already labels "Website currently down": 728
-- outbound links checked: 257
+- outbound links known: 29526
+- links the app already labels "Website currently down": 761
+- outbound links checked: 256
 - dead links on the running list: 56
-- outbound links OK: 181
-- outbound links refused bots (401/403/429, not counted as broken): 17
+- outbound links OK: 173
+- outbound links refused bots (401/403/429, not counted as broken): 24
 - cited sources checked: 219267
 - banned citations: 1
-- app status line: "Live data · checked 7:39 AM"
+- app status line: "Live data · checked 8:26 PM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_
