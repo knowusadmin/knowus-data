@@ -2,7 +2,7 @@
  "jurisdiction": "IN",
  "name": "Indiana",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-23T23:17:12Z",
+ "generatedAt": "2026-12-29T04:44:06Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/in/bills/",
  "bills": [
@@ -120,6 +120,37 @@
    "passed": false
   },
   {
+   "id": "IN-2027-SB83",
+   "number": "SB 83",
+   "title": "Unemployment insurance during a labor dispute.",
+   "status": "First reading: referred to Committee on Pensions and Labor",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Rodney Pol",
+   "sponsorPid": "4058ba4c-30a9-46a7-80a1-1f3de1e44a2f",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/83",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB82",
+   "number": "SB 82",
+   "title": "Tolling transponders.",
+   "status": "Authored by Senator Pol",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Rodney Pol",
+   "sponsorPid": "4058ba4c-30a9-46a7-80a1-1f3de1e44a2f",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/82",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
    "id": "IN-2027-SB81",
    "number": "SB 81",
    "title": "Insulin price cap.",
@@ -131,6 +162,57 @@
    "url": "https://iga.in.gov/legislative/2027/bills/senate/81",
    "chamber": "Senate",
    "classification": [],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB77",
+   "number": "SB 77",
+   "title": "Execution methods.",
+   "status": "First reading: referred to Committee on Corrections and Criminal Law",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Michael Young",
+   "sponsorPid": "01bb6149-aa0f-457f-b759-1338b6c8ae5f",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/77",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB76",
+   "number": "SB 76",
+   "title": "Marion County.",
+   "status": "First reading: referred to Committee on Elections",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Michael Young",
+   "sponsorPid": "01bb6149-aa0f-457f-b759-1338b6c8ae5f",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/76",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB74",
+   "number": "SB 74",
+   "title": "Property tax deduction for persons age 65 and older.",
+   "status": "First reading: referred to Committee on Tax and Fiscal Policy",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "La Keisha Jackson",
+   "sponsorPid": "6c8d86c3-4157-4673-a7d9-524c9d49f859",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/74",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
    "passed": false
   },
   {
@@ -815,6 +897,79 @@
     "reading-1",
     "referral-committee"
    ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB116",
+   "number": "SB 116",
+   "title": "Sales tax on recreational vehicles.",
+   "status": "First reading: referred to Committee on Tax and Fiscal Policy",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Blake Doriot",
+   "sponsorPid": "a1002ff1-ffd8-4d82-8db9-3a8295ca5e06",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/116",
+   "chamber": "Senate",
+   "classification": [
+    "reading-1",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB115",
+   "number": "SB 115",
+   "title": "Short line railroads.",
+   "status": "Authored by Senators Doriot, Crider",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Blake Doriot",
+   "sponsorPid": "a1002ff1-ffd8-4d82-8db9-3a8295ca5e06",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/115",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB113",
+   "number": "SB 113",
+   "title": "Foster care support tax credit.",
+   "status": "Authored by Senator Doriot",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Blake Doriot",
+   "sponsorPid": "a1002ff1-ffd8-4d82-8db9-3a8295ca5e06",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/113",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB112",
+   "number": "SB 112",
+   "title": "Sales tax exemption for menstrual discharge collection devices.",
+   "status": "Authored by Senator Yoder",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Shelli Yoder",
+   "sponsorPid": "872447dd-3b06-421e-af8c-25ea68aa5ae4",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/112",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "IN-2027-SB111",
+   "number": "SB 111",
+   "title": "Cap on charges for paper billing or payment.",
+   "status": "Authored by Senator Maxwell",
+   "date": "2027-01-19",
+   "introduced": "2027-01-19",
+   "sponsor": "Randy Maxwell",
+   "sponsorPid": "acd45b79-7930-459f-8118-70b9574ba481",
+   "url": "https://iga.in.gov/legislative/2027/bills/senate/111",
+   "chamber": "Senate",
+   "classification": [],
    "passed": false
   },
   {
