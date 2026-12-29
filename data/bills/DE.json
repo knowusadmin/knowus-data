@@ -2,10 +2,24 @@
  "jurisdiction": "DE",
  "name": "Delaware",
  "session": "153rd General Assembly (2025-2026)",
- "generatedAt": "2026-12-24T18:58:50Z",
+ "generatedAt": "2026-12-29T21:22:00Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/de/bills/",
  "bills": [
+  {
+   "id": "DE-2027-HB41",
+   "number": "HB 41",
+   "title": "AN ACT TO AMEND TITLE 3 OF THE DELAWARE CODE RELATING TO TRAVELING ANIMAL ACTS.",
+   "status": "Stricken in House",
+   "date": "2026-12-29",
+   "introduced": "2026-12-17",
+   "sponsor": "Eric Morrison",
+   "sponsorPid": "bfab3b33-30ff-45fc-a45f-ae796d43de68",
+   "url": "https://legis.delaware.gov/BillDetail?LegislationId=143707",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
   {
    "id": "DE-2027-HB45",
    "number": "HB 45",
@@ -33,23 +47,6 @@
    "sponsor": "Kerri Evelyn Harris",
    "sponsorPid": "7ae371b6-0fd5-457a-af26-032432dd381b",
    "url": "https://legis.delaware.gov/BillDetail?LegislationId=143710",
-   "chamber": "House",
-   "classification": [
-    "introduction",
-    "referral-committee"
-   ],
-   "passed": false
-  },
-  {
-   "id": "DE-2027-HB41",
-   "number": "HB 41",
-   "title": "AN ACT TO AMEND TITLE 3 OF THE DELAWARE CODE RELATING TO TRAVELING ANIMAL ACTS.",
-   "status": "Introduced and Assigned to Administration Committee in House",
-   "date": "2026-12-17",
-   "introduced": "2026-12-17",
-   "sponsor": "Eric Morrison",
-   "sponsorPid": "bfab3b33-30ff-45fc-a45f-ae796d43de68",
-   "url": "https://legis.delaware.gov/BillDetail?LegislationId=143707",
    "chamber": "House",
    "classification": [
     "introduction",
