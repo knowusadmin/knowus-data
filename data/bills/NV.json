@@ -2,10 +2,59 @@
  "jurisdiction": "NV",
  "name": "Nevada",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-23T10:27:50Z",
+ "generatedAt": "2026-12-30T09:34:08Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/nv/bills/",
  "bills": [
+  {
+   "id": "NV-2027-AB119",
+   "number": "AB 119",
+   "title": "Makes appropriations to the United Way of Northern Nevada and the Sierra for the statewide implementation of Dolly Parton's Imagination Library program. (BDR S-792)",
+   "status": "Prefiled. Referred to Committee on Ways and Means. To printer.",
+   "date": "2026-12-28",
+   "introduced": "2026-12-28",
+   "sponsor": "Gregory Koenig",
+   "sponsorPid": "1c4f97a9-c965-4d0d-b5b6-39b91aee4f49",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bill/13324/Overview",
+   "chamber": "House",
+   "classification": [
+    "introduction",
+    "referral-committee"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR521030",
+   "number": "BDR 52-1030",
+   "title": "Revises provisions relating to consumer protection.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Secretary of State",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR151031",
+   "number": "BDR 15-1031",
+   "title": "Revises provisions relating to the use of artificial intelligence.",
+   "status": "Filed",
+   "date": "2026-12-18",
+   "introduced": "2026-12-18",
+   "sponsor": "Secretary of State",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "NV-2027-SB107",
    "number": "SB 107",
@@ -476,6 +525,22 @@
    "passed": false
   },
   {
+   "id": "NV-2027-BDR27951",
+   "number": "BDR 27-951",
+   "title": "Revises provisions relating to small businesses.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "C. H. Miller",
+   "sponsorPid": null,
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
    "id": "NV-2027-BDR24848",
    "number": "BDR 24-848",
    "title": "Revises provisions relating to campaign finance.",
@@ -484,6 +549,38 @@
    "introduced": "2026-12-10",
    "sponsor": "Considine",
    "sponsorPid": "00175071-948a-4814-b66e-b07b2ec7785d",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR22939",
+   "number": "BDR 22-939",
+   "title": "Revises provisions relating to housing.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Dickman",
+   "sponsorPid": "70e15282-2812-4486-9d7e-06862aa45cc3",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR20919",
+   "number": "BDR 20-919",
+   "title": "Revises provisions relating to affordable housing.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Dávila",
+   "sponsorPid": "ab711af6-6ff7-4965-a7b0-da11fcb883c5",
    "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
    "chamber": null,
    "classification": [
@@ -532,6 +629,22 @@
    "introduced": "2026-12-10",
    "sponsor": "Jordan",
    "sponsorPid": "500c178e-cbc0-4486-bf61-4624a069f456",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+   "chamber": null,
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "NV-2027-BDR10991",
+   "number": "BDR 10-991",
+   "title": "Revises provisions relating to commerce and labor.",
+   "status": "Filed",
+   "date": "2026-12-10",
+   "introduced": "2026-12-10",
+   "sponsor": "Senate Committee on Commerce and Labor",
+   "sponsorPid": null,
    "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
    "chamber": null,
    "classification": [
@@ -4828,118 +4941,6 @@
    "date": "2026-10-08",
    "introduced": "2026-10-08",
    "sponsor": "D'Silva",
-   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
-   "chamber": null,
-   "classification": [
-    "filing"
-   ],
-   "passed": false,
-   "urlGeneric": true
-  },
-  {
-   "id": "NV-2027-BDR40607",
-   "number": "BDR 40-607",
-   "title": "Revises provisions relating to maternal health care.",
-   "status": "Filed",
-   "date": "2026-10-07",
-   "introduced": "2026-10-07",
-   "sponsor": "González",
-   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
-   "chamber": null,
-   "classification": [
-    "filing"
-   ],
-   "passed": false,
-   "urlGeneric": true
-  },
-  {
-   "id": "NV-2027-BDRR602",
-   "number": "BDR R -602",
-   "title": "SJR: Expresses the opposition of the Legislature to federal claims of jurisdiction over the Humboldt River.",
-   "status": "Filed",
-   "date": "2026-09-30",
-   "introduced": "2026-09-30",
-   "sponsor": "Ellison",
-   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
-   "chamber": null,
-   "classification": [
-    "filing"
-   ],
-   "passed": false,
-   "urlGeneric": true
-  },
-  {
-   "id": "NV-2027-BDR53603",
-   "number": "BDR 53-603",
-   "title": "Revises provisions relating to pregnancy.",
-   "status": "Filed",
-   "date": "2026-09-30",
-   "introduced": "2026-09-30",
-   "sponsor": "González",
-   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
-   "chamber": null,
-   "classification": [
-    "filing"
-   ],
-   "passed": false,
-   "urlGeneric": true
-  },
-  {
-   "id": "NV-2027-BDR36601",
-   "number": "BDR 36-601",
-   "title": "Revises provisions relating to recovery from disaster.",
-   "status": "Filed",
-   "date": "2026-09-30",
-   "introduced": "2026-09-30",
-   "sponsor": "Gurr",
-   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
-   "chamber": null,
-   "classification": [
-    "filing"
-   ],
-   "passed": false,
-   "urlGeneric": true
-  },
-  {
-   "id": "NV-2027-BDR3604",
-   "number": "BDR 3-604",
-   "title": "Revises provisions relating to domestic violence.",
-   "status": "Filed",
-   "date": "2026-09-30",
-   "introduced": "2026-09-30",
-   "sponsor": "González",
-   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
-   "chamber": null,
-   "classification": [
-    "filing"
-   ],
-   "passed": false,
-   "urlGeneric": true
-  },
-  {
-   "id": "NV-2027-BDR32606",
-   "number": "BDR 32-606",
-   "title": "Revises provisions relating to taxation.",
-   "status": "Filed",
-   "date": "2026-09-29",
-   "introduced": "2026-09-29",
-   "sponsor": "Assembly Minority Leader",
-   "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
-   "chamber": null,
-   "classification": [
-    "filing"
-   ],
-   "passed": false,
-   "urlGeneric": true
-  },
-  {
-   "id": "NV-2027-BDR18600",
-   "number": "BDR 18-600",
-   "title": "Revises provisions relating to automated license plate readers or other technologies.",
-   "status": "Filed",
-   "date": "2026-09-24",
-   "introduced": "2026-09-24",
-   "sponsor": "La Rue Hatch",
    "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
    "chamber": null,
    "classification": [

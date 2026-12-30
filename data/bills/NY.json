@@ -2,10 +2,24 @@
  "jurisdiction": "NY",
  "name": "New York",
  "session": "2025 Regular Session",
- "generatedAt": "2026-12-23T02:36:18Z",
+ "generatedAt": "2026-12-30T09:34:35Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ny/bills/",
  "bills": [
+  {
+   "id": "NY-2025-A6553",
+   "number": "A 6553",
+   "title": "Relates to comprehensive services to individuals with a persistent pattern of involvement in the New York city criminal justice system",
+   "status": "ENACTING CLAUSE STRICKEN",
+   "date": "2026-12-28",
+   "introduced": "2025-03-06",
+   "sponsor": "Jenifer Rajkumar",
+   "sponsorPid": "029fb490-649e-4dbf-b7fc-6cf46ea433ff",
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A6553?summary=&detail=",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
   {
    "id": "NY-2025-A7633",
    "number": "A 7633",
