@@ -2,10 +2,26 @@
  "jurisdiction": "AR",
  "name": "Arkansas",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-22T16:58:39Z",
+ "generatedAt": "2026-12-30T17:48:21Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/ar/bills/",
  "bills": [
+  {
+   "id": "AR-2027-SB16",
+   "number": "SB 16",
+   "title": "TO AMEND LAW CONCERNING RETIREMENT BENEFITS; AND TO PROHIBIT COLLECTION OF BENEFITS BY MEMBERS, RETIRANTS, OR BENEFICIARIES OF PUBLIC EMPLOYEE RETIREMENT SYSTEMS WHO ARE CONVICTED OF CERTAIN OFFENSES.",
+   "status": "Filed",
+   "date": "2026-12-29",
+   "introduced": "2026-12-29",
+   "sponsor": "M. Johnson",
+   "sponsorPid": "927a87ee-64b3-49b8-8794-9b0857581d1c",
+   "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=SB16&ddBienniumSession=2027%2F2027R",
+   "chamber": "Senate",
+   "classification": [
+    "introduction"
+   ],
+   "passed": false
+  },
   {
    "id": "AR-2027-SB15",
    "number": "SB 15",

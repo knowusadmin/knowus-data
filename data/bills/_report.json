@@ -12,7 +12,7 @@
    "pages_fetched": 1,
    "max_page": 670,
    "requests_used": 1,
-   "generatedAt": "2026-12-29T21:21:15Z"
+   "generatedAt": "2026-12-30T17:48:01Z"
   },
   "AK": {
    "count": 109,
@@ -26,11 +26,11 @@
    "pages_fetched": 1,
    "max_page": 192,
    "requests_used": 1,
-   "generatedAt": "2026-12-29T21:21:22Z"
+   "generatedAt": "2026-12-30T17:48:09Z"
   },
   "AZ": {
-   "count": 184,
-   "newest": "2026-12-28",
+   "count": 188,
+   "newest": "2026-12-29",
    "oldest": "2026-06-19",
    "passed": 69,
    "session": "58th Legislature - First Regular Session",
@@ -40,11 +40,11 @@
    "pages_fetched": 1,
    "max_page": 848,
    "requests_used": 1,
-   "generatedAt": "2026-12-29T21:21:28Z"
+   "generatedAt": "2026-12-30T17:48:14Z"
   },
   "AR": {
-   "count": 172,
-   "newest": "2026-12-21",
+   "count": 173,
+   "newest": "2026-12-29",
    "oldest": "2026-04-29",
    "passed": 33,
    "session": "2027 Regular Session",
@@ -54,7 +54,7 @@
    "pages_fetched": 1,
    "max_page": 449,
    "requests_used": 1,
-   "generatedAt": "2026-12-29T21:21:34Z"
+   "generatedAt": "2026-12-30T17:48:21Z"
   },
   "CA": {
    "count": 276,
@@ -68,7 +68,7 @@
    "pages_fetched": 1,
    "max_page": 4233,
    "requests_used": 1,
-   "generatedAt": "2026-12-29T21:21:41Z"
+   "generatedAt": "2026-12-30T17:48:28Z"
   },
   "CO": {
    "count": 91,
@@ -82,7 +82,7 @@
    "pages_fetched": 1,
    "max_page": 368,
    "requests_used": 1,
-   "generatedAt": "2026-12-29T21:21:48Z"
+   "generatedAt": "2026-12-30T17:48:34Z"
   },
   "CT": {
    "count": 68,
@@ -96,7 +96,7 @@
    "pages_fetched": 1,
    "max_page": 1259,
    "requests_used": 1,
-   "generatedAt": "2026-12-29T21:21:54Z"
+   "generatedAt": "2026-12-30T17:48:40Z"
   },
   "DE": {
    "count": 104,
@@ -111,7 +111,7 @@
    "pages_fetched": 1,
    "max_page": 275,
    "requests_used": 1,
-   "generatedAt": "2026-12-29T21:22:00Z"
+   "generatedAt": "2026-12-30T17:48:47Z"
   },
   "DC": {
    "count": 300,
@@ -654,9 +654,9 @@
    "generatedAt": "2026-12-08T01:45:12Z"
   }
  },
- "generatedAt": "2026-12-30T09:34:54Z",
+ "generatedAt": "2026-12-30T17:48:47Z",
  "requests": {
-  "used_today": 18,
+  "used_today": 27,
   "this_run": 9,
   "daily_limit_assumed": 250,
   "limits_seen": {},
