@@ -2,10 +2,74 @@
  "jurisdiction": "FL",
  "name": "Florida",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-30T01:58:32Z",
+ "generatedAt": "2026-12-30T23:47:05Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/fl/bills/",
  "bills": [
+  {
+   "id": "FL-2027-SB128",
+   "number": "SB 128",
+   "title": "Mobile Opportunity by Interstate Licensure Endorsement Act",
+   "status": "Filed",
+   "date": "2026-12-30",
+   "introduced": "2026-12-30",
+   "sponsor": "Harrell",
+   "sponsorPid": "cd3ba8e7-7c51-444b-bff3-e0c29de30660",
+   "url": "https://flsenate.gov/Session/Bill/2027/128/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB95",
+   "number": "HB 95",
+   "title": "Municipal Candidates",
+   "status": "Filed",
+   "date": "2026-12-30",
+   "introduced": "2026-12-30",
+   "sponsor": "Campbell, Daphne",
+   "sponsorPid": null,
+   "url": "https://flsenate.gov/Session/Bill/2027/95/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB93",
+   "number": "HB 93",
+   "title": "Electric Vehicle and Plug-in Hybrid Electric Vehicle Registration Fees",
+   "status": "Filed",
+   "date": "2026-12-30",
+   "introduced": "2026-12-30",
+   "sponsor": "Kendall",
+   "sponsorPid": "e809e1f7-641f-47c7-8754-964f1ceae10d",
+   "url": "https://flsenate.gov/Session/Bill/2027/93/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB85",
+   "number": "HB 85",
+   "title": "Carrying Weapons and Firearms",
+   "status": "Withdrawn prior to introduction",
+   "date": "2026-12-30",
+   "introduced": "2026-12-28",
+   "sponsor": "Hunschofsky",
+   "sponsorPid": "89d7d4d0-82e7-4535-bb79-3260a7b432b5",
+   "url": "https://flsenate.gov/Session/Bill/2027/85/ByCategory",
+   "chamber": "House",
+   "classification": [
+    "withdrawal"
+   ],
+   "passed": false
+  },
   {
    "id": "FL-2027-SB126",
    "number": "SB 126",
@@ -346,22 +410,6 @@
    "sponsor": "Bush",
    "sponsorPid": "d88849cd-aa61-48e2-a5a1-8f9fcb59f49e",
    "url": "https://flsenate.gov/Session/Bill/2027/87/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "FL-2027-HB85",
-   "number": "HB 85",
-   "title": "Carrying Weapons and Firearms",
-   "status": "Filed",
-   "date": "2026-12-28",
-   "introduced": "2026-12-28",
-   "sponsor": "Hunschofsky",
-   "sponsorPid": "89d7d4d0-82e7-4535-bb79-3260a7b432b5",
-   "url": "https://flsenate.gov/Session/Bill/2027/85/ByCategory",
    "chamber": "House",
    "classification": [
     "filing"
