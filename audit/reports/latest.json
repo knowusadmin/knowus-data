@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-30T07:19:55.034Z",
+ "generatedAt": "2026-12-30T20:00:03.352Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/52700913385",
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/52827693730",
  "pagesChecked": 860,
- "longestShardSeconds": 395,
+ "longestShardSeconds": 399,
  "shardsMissing": [],
  "counts": {
   "high": 2,
-  "medium": 6,
+  "medium": 5,
   "low": 58
  },
  "coverage": {
-  "contact-box links checked": 258,
-  "source links checked": 5904,
-  "pages with AI text checked": 566,
-  "taps tested": 810,
+  "contact-box links checked": 286,
+  "source links checked": 5798,
+  "pages with AI text checked": 560,
+  "taps tested": 802,
   "federal people": 48,
   "past presidents": 6,
   "senators": 200,
@@ -29,9 +29,9 @@
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 36,
+  "local officials": 32,
   "cities": 14,
-  "state legislators (from city pages)": 28,
+  "state legislators (from city pages)": 26,
   "sign-in screen checked": 2,
   "constitution pages": 70,
   "declaration": 2,
@@ -43,20 +43,20 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 767,
-  "officials data age (hours)": 177,
-  "last good hourly refresh (hours ago)": 5.2,
-  "bills index age (hours)": 5,
+  "officials data age (hours)": 190,
+  "last good hourly refresh (hours ago)": 2.1,
+  "bills index age (hours)": 2,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 28784,
-  "links the app already labels \"Website currently down\"": 852,
-  "outbound links checked": 256,
-  "dead links on the running list": 58,
-  "outbound links OK": 175,
-  "outbound links refused bots (401/403/429, not counted as broken)": 21,
+  "outbound links known": 29036,
+  "links the app already labels \"Website currently down\"": 947,
+  "outbound links checked": 258,
+  "dead links on the running list": 57,
+  "outbound links OK": 174,
+  "outbound links refused bots (401/403/429, not counted as broken)": 23,
   "cited sources checked": 219267,
   "banned citations": 1
  },
- "appStatusLine": "Live data · checked 7:13 AM",
+ "appStatusLine": "Live data · checked 7:53 PM",
  "issues": [
   {
    "severity": "high",
@@ -72,7 +72,16 @@
    "type": "Stale data",
    "route": "#/",
    "element": "officials-meta.json checkedAt 2026-12-22T22:10:03.255Z",
-   "error": "The app's \"Updated\" time is 177 hours old (limit 48)",
+   "error": "The app's \"Updated\" time is 190 hours old (limit 48)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "medium",
+   "type": "Broken source link",
+   "route": "#/s/CA/local/06037/p44000",
+   "element": "https://mayor.lacity.gov/news/mayor-bass-signs-executive-directive-help-ensure-major-capital-infrastructure-projects-reach",
+   "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
   },
@@ -113,24 +122,6 @@
    "screenshot": null
   },
   {
-   "severity": "medium",
-   "type": "Source link server error",
-   "route": "#/s/KY/local/21203",
-   "element": "http://rockcastlecountyfiscalcourt.com/wp/?page_id=604",
-   "error": "HTTP 500 (twice)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "medium",
-   "type": "Source link server error",
-   "route": "#/s/MI/local/26111/t11138980",
-   "element": "http://www.homertownship.org",
-   "error": "HTTP 500 (twice)",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
    "severity": "low",
    "type": "Console error",
    "route": "(start)",
@@ -139,17 +130,6 @@
    "viewports": [
     360,
     390
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Console error",
-   "route": "(start)",
-   "element": "",
-   "error": "Framing 'https://www.google.com/' violates the following report-only Content Security Policy directive: \"frame-ancestors 'self'\". The violation has been logged, but no further action has been taken.",
-   "viewports": [
-    360
    ],
    "screenshot": null
   },
@@ -167,20 +147,9 @@
   },
   {
    "severity": "low",
-   "type": "Failed network request",
-   "route": "(start)",
-   "element": "https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d",
-   "error": "net::ERR_BLOCKED_BY_ORB",
-   "viewports": [
-    360
-   ],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/AL/local/01069",
-   "element": "http://www.houstoncounty.org",
+   "route": "#/s/HI/local/15009/p60200",
+   "element": "http://www.paiahawaii.com",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -188,8 +157,17 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/WI/local/55019/p00100",
-   "element": "https://mds.wi.gov/View/Clerks",
+   "route": "#/s/LA/local/22105/p61615",
+   "element": "http://www.ponchatoula.com/",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/PA/local/42099/t09984368",
+   "element": "http://www.wheatfieldtwp.com",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -548,6 +526,15 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/PA/local/42017/t01721760",
+   "element": "http://www.eastrockhilltownship.org",
+   "error": "No answer within 20 s",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/SD/local/46135/p73060",
    "element": "https://www.cityofyankton.org/departments/city-commission/boards-and-committees",
    "error": "HTTP 404",
@@ -742,6 +729,13 @@
    "lastSeen": "2026-12-30"
   },
   {
+   "url": "https://mayor.lacity.gov/news/mayor-bass-signs-executive-directive-help-ensure-major-capital-infrastructure-projects-reach",
+   "status": 404,
+   "route": "#/s/CA/local/06037/p44000",
+   "firstSeen": "2026-12-30",
+   "lastSeen": "2026-12-30"
+  },
+  {
    "url": "https://mayor.lacity.gov/news/mayor-bass-releases-climate-action-plan-los-angeles",
    "status": 404,
    "route": "#/s/CA/local/06037/p44000",
@@ -833,13 +827,6 @@
    "lastSeen": "2026-12-30"
   },
   {
-   "url": "http://rockcastlecountyfiscalcourt.com/wp/?page_id=604",
-   "status": 500,
-   "route": "#/s/KY/local/21203",
-   "firstSeen": "2026-12-28",
-   "lastSeen": "2026-12-30"
-  },
-  {
    "url": "https://www.plainfield-ma.us/select-board",
    "status": 404,
    "route": "#/s/MA/local/25015/t01554030",
@@ -851,13 +838,6 @@
    "status": 404,
    "route": "#/s/MD/local/24031",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-30"
-  },
-  {
-   "url": "http://www.homertownship.org",
-   "status": 500,
-   "route": "#/s/MI/local/26111/t11138980",
-   "firstSeen": "2026-12-28",
    "lastSeen": "2026-12-30"
   },
   {
