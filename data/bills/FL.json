@@ -2,10 +2,292 @@
  "jurisdiction": "FL",
  "name": "Florida",
  "session": "2027 Regular Session",
- "generatedAt": "2026-12-29T04:43:40Z",
+ "generatedAt": "2026-12-30T01:58:32Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/fl/bills/",
  "bills": [
+  {
+   "id": "FL-2027-SB126",
+   "number": "SB 126",
+   "title": "Dense Breast Tissue Screenings",
+   "status": "Filed",
+   "date": "2026-12-29",
+   "introduced": "2026-12-29",
+   "sponsor": "Harrell",
+   "sponsorPid": "cd3ba8e7-7c51-444b-bff3-e0c29de30660",
+   "url": "https://flsenate.gov/Session/Bill/2027/126/ByCategory",
+   "chamber": "Senate",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HJR59",
+   "number": "HJR 59",
+   "title": "Tangible Personal Property Tax Exemption",
+   "status": "Now in Finance & Tax Committee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-14",
+   "sponsor": "Hawkins",
+   "sponsorPid": "d5f868de-cf70-4993-8745-0c97d66f8e05",
+   "url": "https://flsenate.gov/Session/Bill/2027/59/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB73",
+   "number": "HB 73",
+   "title": "Exceptions to Enforcement of Federal Immigration Law",
+   "status": "Now in Criminal Justice Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-17",
+   "sponsor": "Chambliss",
+   "sponsorPid": "313e81ee-19af-4d9d-9186-fbbca7e6d65d",
+   "url": "https://flsenate.gov/Session/Bill/2027/73/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB71",
+   "number": "HB 71",
+   "title": "Officer Employment Training Relating to Autism Spectrum Disorder",
+   "status": "Now in Criminal Justice Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-17",
+   "sponsor": "Alvarez",
+   "sponsorPid": "c3e8a214-183a-4b9c-970c-5332e83eb8e6",
+   "url": "https://flsenate.gov/Session/Bill/2027/71/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB69",
+   "number": "HB 69",
+   "title": "Automated License Plate Recognition Systems on Private Property",
+   "status": "Now in Criminal Justice Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-16",
+   "sponsor": "Boyles",
+   "sponsorPid": "7fa0c00f-c006-401c-88e7-06485e394c34",
+   "url": "https://flsenate.gov/Session/Bill/2027/69/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB65",
+   "number": "HB 65",
+   "title": "Optometry",
+   "status": "Now in Health Professions & Public Health Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-14",
+   "sponsor": "Rizo",
+   "sponsorPid": "b2fce1a8-4ba6-483b-a534-fa48cc43ee7f",
+   "url": "https://flsenate.gov/Session/Bill/2027/65/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB63",
+   "number": "HB 63",
+   "title": "Transportation Facility Designations/Reverend Richard P. Dunn II Boulevard",
+   "status": "Now in Economic Infrastructure Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-14",
+   "sponsor": "Bush",
+   "sponsorPid": "d88849cd-aa61-48e2-a5a1-8f9fcb59f49e",
+   "url": "https://flsenate.gov/Session/Bill/2027/63/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB61",
+   "number": "HB 61",
+   "title": "Tangible Personal Property Taxation",
+   "status": "Now in Finance & Tax Committee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-14",
+   "sponsor": "Hawkins",
+   "sponsorPid": "d5f868de-cf70-4993-8745-0c97d66f8e05",
+   "url": "https://flsenate.gov/Session/Bill/2027/61/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB6003",
+   "number": "HB 6003",
+   "title": "Bump-fire Stocks",
+   "status": "Now in Criminal Justice Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-04",
+   "sponsor": "Hawkins",
+   "sponsorPid": "d5f868de-cf70-4993-8745-0c97d66f8e05",
+   "url": "https://flsenate.gov/Session/Bill/2027/6003/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB6001",
+   "number": "HB 6001",
+   "title": "Recovery of Damages for Medical Negligence Resulting in Death",
+   "status": "Now in Civil Justice & Claims Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-04",
+   "sponsor": "Trabulsy",
+   "sponsorPid": "767d2aef-21ee-4b6d-b64b-ed9350abaa60",
+   "url": "https://flsenate.gov/Session/Bill/2027/6001/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB51",
+   "number": "HB 51",
+   "title": "Local Government Infrastructure Surtax",
+   "status": "Now in Finance & Tax Committee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-09",
+   "sponsor": "Aman",
+   "sponsorPid": "d42cf617-3179-496d-b67b-28690dbb4780",
+   "url": "https://flsenate.gov/Session/Bill/2027/51/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB49",
+   "number": "HB 49",
+   "title": "Booking Officer Duties Related to Minor Children of Arrested Persons",
+   "status": "Now in Criminal Justice Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-07",
+   "sponsor": "Woodson",
+   "sponsorPid": "5eb39c7e-3582-4269-a012-7a88c54623c9",
+   "url": "https://flsenate.gov/Session/Bill/2027/49/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB45",
+   "number": "HB 45",
+   "title": "Social Work Licensure Interstate Compact",
+   "status": "Now in Health Professions & Public Health Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-07",
+   "sponsor": "Hunschofsky",
+   "sponsorPid": "89d7d4d0-82e7-4535-bb79-3260a7b432b5",
+   "url": "https://flsenate.gov/Session/Bill/2027/45/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB43",
+   "number": "HB 43",
+   "title": "Adoption of Comprehensive Plan Amendments",
+   "status": "Now in Municipal, County & Federal Administration Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-04",
+   "sponsor": "Hawkins",
+   "sponsorPid": "d5f868de-cf70-4993-8745-0c97d66f8e05",
+   "url": "https://flsenate.gov/Session/Bill/2027/43/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB41",
+   "number": "HB 41",
+   "title": "Public Waters",
+   "status": "Now in Water Management & Environment Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-04",
+   "sponsor": "Gossett-Seidman",
+   "sponsorPid": "ab654947-84ed-4526-9b00-487642499106",
+   "url": "https://flsenate.gov/Session/Bill/2027/41/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB33",
+   "number": "HB 33",
+   "title": "Suits Against the Government",
+   "status": "Now in Civil Justice & Claims Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-04",
+   "sponsor": "McFarland",
+   "sponsorPid": "741003ec-e46f-4ae8-a3af-ce2a2aba5cd4",
+   "url": "https://flsenate.gov/Session/Bill/2027/33/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB29",
+   "number": "HB 29",
+   "title": "Disability Provisions for Firefighters and Law Enforcement and Correctional Officers",
+   "status": "Now in Insurance & Banking Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-04",
+   "sponsor": "Sapp",
+   "sponsorPid": "09ff6379-dbcc-4aa2-bc70-0b2fa9fd69ec",
+   "url": "https://flsenate.gov/Session/Bill/2027/29/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB19",
+   "number": "HB 19",
+   "title": "Local Government Residential Occupancy Permitting Limits",
+   "status": "Now in Municipal, County & Federal Administration Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-04",
+   "sponsor": "Alvarez",
+   "sponsorPid": "c3e8a214-183a-4b9c-970c-5332e83eb8e6",
+   "url": "https://flsenate.gov/Session/Bill/2027/19/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB15",
+   "number": "HB 15",
+   "title": "Coverage for Orthotics and Prosthetics Services",
+   "status": "Now in Health Care Finance & Facilities Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-04",
+   "sponsor": "Robinson",
+   "sponsorPid": "1d219f7c-140b-48fd-ac39-4683c48dbc87",
+   "url": "https://flsenate.gov/Session/Bill/2027/15/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
+  {
+   "id": "FL-2027-HB13",
+   "number": "HB 13",
+   "title": "Restoration of Voting Rights Database",
+   "status": "Now in Government Operations Subcommittee",
+   "date": "2026-12-29",
+   "introduced": "2026-12-04",
+   "sponsor": "Robinson",
+   "sponsorPid": "1d219f7c-140b-48fd-ac39-4683c48dbc87",
+   "url": "https://flsenate.gov/Session/Bill/2027/13/ByCategory",
+   "chamber": "House",
+   "classification": [],
+   "passed": false
+  },
   {
    "id": "FL-2027-SB120",
    "number": "SB 120",
@@ -247,38 +529,6 @@
    "passed": false
   },
   {
-   "id": "FL-2027-HB73",
-   "number": "HB 73",
-   "title": "Exceptions to Enforcement of Federal Immigration Law",
-   "status": "Filed",
-   "date": "2026-12-17",
-   "introduced": "2026-12-17",
-   "sponsor": "Chambliss",
-   "sponsorPid": "313e81ee-19af-4d9d-9186-fbbca7e6d65d",
-   "url": "https://flsenate.gov/Session/Bill/2027/73/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "FL-2027-HB71",
-   "number": "HB 71",
-   "title": "Officer Employment Training Relating to Autism Spectrum Disorder",
-   "status": "Filed",
-   "date": "2026-12-17",
-   "introduced": "2026-12-17",
-   "sponsor": "Alvarez",
-   "sponsorPid": "c3e8a214-183a-4b9c-970c-5332e83eb8e6",
-   "url": "https://flsenate.gov/Session/Bill/2027/71/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
    "id": "FL-2027-SB108",
    "number": "SB 108",
    "title": "Animal Cremation",
@@ -289,22 +539,6 @@
    "sponsorPid": "cd3ba8e7-7c51-444b-bff3-e0c29de30660",
    "url": "https://flsenate.gov/Session/Bill/2027/108/ByCategory",
    "chamber": "Senate",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "FL-2027-HB69",
-   "number": "HB 69",
-   "title": "Automated License Plate Recognition Systems on Private Property",
-   "status": "Filed",
-   "date": "2026-12-16",
-   "introduced": "2026-12-16",
-   "sponsor": "Boyles",
-   "sponsorPid": "7fa0c00f-c006-401c-88e7-06485e394c34",
-   "url": "https://flsenate.gov/Session/Bill/2027/69/ByCategory",
-   "chamber": "House",
    "classification": [
     "filing"
    ],
@@ -359,22 +593,6 @@
    "passed": false
   },
   {
-   "id": "FL-2027-HJR59",
-   "number": "HJR 59",
-   "title": "Tangible Personal Property Tax Exemption",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "introduced": "2026-12-14",
-   "sponsor": "Hawkins",
-   "sponsorPid": "d5f868de-cf70-4993-8745-0c97d66f8e05",
-   "url": "https://flsenate.gov/Session/Bill/2027/59/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
    "id": "FL-2027-HB6505",
    "number": "HB 6505",
    "title": "Relief/Maury Hernandez/Department of Corrections",
@@ -384,54 +602,6 @@
    "sponsor": "Rizo",
    "sponsorPid": "b2fce1a8-4ba6-483b-a534-fa48cc43ee7f",
    "url": "https://flsenate.gov/Session/Bill/2027/6505/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "FL-2027-HB65",
-   "number": "HB 65",
-   "title": "Optometry",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "introduced": "2026-12-14",
-   "sponsor": "Rizo",
-   "sponsorPid": "b2fce1a8-4ba6-483b-a534-fa48cc43ee7f",
-   "url": "https://flsenate.gov/Session/Bill/2027/65/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "FL-2027-HB63",
-   "number": "HB 63",
-   "title": "Transportation Facility Designations/Reverend Richard P. Dunn II Boulevard",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "introduced": "2026-12-14",
-   "sponsor": "Bush",
-   "sponsorPid": "d88849cd-aa61-48e2-a5a1-8f9fcb59f49e",
-   "url": "https://flsenate.gov/Session/Bill/2027/63/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "FL-2027-HB61",
-   "number": "HB 61",
-   "title": "Tangible Personal Property Taxation",
-   "status": "Filed",
-   "date": "2026-12-14",
-   "introduced": "2026-12-14",
-   "sponsor": "Hawkins",
-   "sponsorPid": "d5f868de-cf70-4993-8745-0c97d66f8e05",
-   "url": "https://flsenate.gov/Session/Bill/2027/61/ByCategory",
    "chamber": "House",
    "classification": [
     "filing"
@@ -656,22 +826,6 @@
    "sponsor": "Dunkley",
    "sponsorPid": "314f9b75-2167-4b73-b7b8-9c7dee31aaee",
    "url": "https://flsenate.gov/Session/Bill/2027/53/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "FL-2027-HB51",
-   "number": "HB 51",
-   "title": "Local Government Infrastructure Surtax",
-   "status": "Filed",
-   "date": "2026-12-09",
-   "introduced": "2026-12-09",
-   "sponsor": "Aman",
-   "sponsorPid": null,
-   "url": "https://flsenate.gov/Session/Bill/2027/51/ByCategory",
    "chamber": "House",
    "classification": [
     "filing"
@@ -967,22 +1121,6 @@
    "passed": false
   },
   {
-   "id": "FL-2027-HB49",
-   "number": "HB 49",
-   "title": "Booking Officer Duties Related to Minor Children of Arrested Persons",
-   "status": "Filed",
-   "date": "2026-12-07",
-   "introduced": "2026-12-07",
-   "sponsor": "Woodson",
-   "sponsorPid": "5eb39c7e-3582-4269-a012-7a88c54623c9",
-   "url": "https://flsenate.gov/Session/Bill/2027/49/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
    "id": "FL-2027-HB47",
    "number": "HB 47",
    "title": "Pub. Rec. and Meetings/Social Work Licensure Interstate Compact",
@@ -992,22 +1130,6 @@
    "sponsor": "Hunschofsky",
    "sponsorPid": "89d7d4d0-82e7-4535-bb79-3260a7b432b5",
    "url": "https://flsenate.gov/Session/Bill/2027/47/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "FL-2027-HB45",
-   "number": "HB 45",
-   "title": "Social Work Licensure Interstate Compact",
-   "status": "Filed",
-   "date": "2026-12-07",
-   "introduced": "2026-12-07",
-   "sponsor": "Hunschofsky",
-   "sponsorPid": "89d7d4d0-82e7-4535-bb79-3260a7b432b5",
-   "url": "https://flsenate.gov/Session/Bill/2027/45/ByCategory",
    "chamber": "House",
    "classification": [
     "filing"
@@ -1047,70 +1169,6 @@
    "passed": false
   },
   {
-   "id": "FL-2027-HB6003",
-   "number": "HB 6003",
-   "title": "Bump-fire Stocks",
-   "status": "Filed",
-   "date": "2026-12-04",
-   "introduced": "2026-12-04",
-   "sponsor": "Hawkins",
-   "sponsorPid": null,
-   "url": "https://flsenate.gov/Session/Bill/2027/6003/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "FL-2027-HB6001",
-   "number": "HB 6001",
-   "title": "Recovery of Damages for Medical Negligence Resulting in Death",
-   "status": "Filed",
-   "date": "2026-12-04",
-   "introduced": "2026-12-04",
-   "sponsor": "Trabulsy",
-   "sponsorPid": "767d2aef-21ee-4b6d-b64b-ed9350abaa60",
-   "url": "https://flsenate.gov/Session/Bill/2027/6001/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "FL-2027-HB43",
-   "number": "HB 43",
-   "title": "Adoption of Comprehensive Plan Amendments",
-   "status": "Filed",
-   "date": "2026-12-04",
-   "introduced": "2026-12-04",
-   "sponsor": "Hawkins",
-   "sponsorPid": null,
-   "url": "https://flsenate.gov/Session/Bill/2027/43/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "FL-2027-HB41",
-   "number": "HB 41",
-   "title": "Public Waters",
-   "status": "Filed",
-   "date": "2026-12-04",
-   "introduced": "2026-12-04",
-   "sponsor": "Gossett-Seidman",
-   "sponsorPid": "ab654947-84ed-4526-9b00-487642499106",
-   "url": "https://flsenate.gov/Session/Bill/2027/41/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
    "id": "FL-2027-HB39",
    "number": "HB 39",
    "title": "Medicaid Eligibility for Medical Assistance and Related Services",
@@ -1143,22 +1201,6 @@
    "passed": false
   },
   {
-   "id": "FL-2027-HB33",
-   "number": "HB 33",
-   "title": "Suits Against the Government",
-   "status": "Filed",
-   "date": "2026-12-04",
-   "introduced": "2026-12-04",
-   "sponsor": "McFarland",
-   "sponsorPid": "741003ec-e46f-4ae8-a3af-ce2a2aba5cd4",
-   "url": "https://flsenate.gov/Session/Bill/2027/33/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
    "id": "FL-2027-HB31",
    "number": "HB 31",
    "title": "Registration of Convicted Felons",
@@ -1168,22 +1210,6 @@
    "sponsor": "Grow",
    "sponsorPid": "b65fb87d-0544-4058-8ad6-9cbd3622a330",
    "url": "https://flsenate.gov/Session/Bill/2027/31/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "FL-2027-HB29",
-   "number": "HB 29",
-   "title": "Disability Provisions for Firefighters and Law Enforcement and Correctional Officers",
-   "status": "Filed",
-   "date": "2026-12-04",
-   "introduced": "2026-12-04",
-   "sponsor": "Sapp",
-   "sponsorPid": "09ff6379-dbcc-4aa2-bc70-0b2fa9fd69ec",
-   "url": "https://flsenate.gov/Session/Bill/2027/29/ByCategory",
    "chamber": "House",
    "classification": [
     "filing"
@@ -1255,22 +1281,6 @@
    "passed": false
   },
   {
-   "id": "FL-2027-HB19",
-   "number": "HB 19",
-   "title": "Local Government Residential Occupancy Permitting Limits",
-   "status": "Filed",
-   "date": "2026-12-04",
-   "introduced": "2026-12-04",
-   "sponsor": "Alvarez",
-   "sponsorPid": null,
-   "url": "https://flsenate.gov/Session/Bill/2027/19/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
    "id": "FL-2027-HB17",
    "number": "HB 17",
    "title": "Electric Motorcycles and Electric Bicycles",
@@ -1280,38 +1290,6 @@
    "sponsor": "Kendall",
    "sponsorPid": "e809e1f7-641f-47c7-8754-964f1ceae10d",
    "url": "https://flsenate.gov/Session/Bill/2027/17/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "FL-2027-HB15",
-   "number": "HB 15",
-   "title": "Coverage for Orthotics and Prosthetics Services",
-   "status": "Filed",
-   "date": "2026-12-04",
-   "introduced": "2026-12-04",
-   "sponsor": "Robinson",
-   "sponsorPid": null,
-   "url": "https://flsenate.gov/Session/Bill/2027/15/ByCategory",
-   "chamber": "House",
-   "classification": [
-    "filing"
-   ],
-   "passed": false
-  },
-  {
-   "id": "FL-2027-HB13",
-   "number": "HB 13",
-   "title": "Restoration of Voting Rights Database",
-   "status": "Filed",
-   "date": "2026-12-04",
-   "introduced": "2026-12-04",
-   "sponsor": "Robinson",
-   "sponsorPid": null,
-   "url": "https://flsenate.gov/Session/Bill/2027/13/ByCategory",
    "chamber": "House",
    "classification": [
     "filing"

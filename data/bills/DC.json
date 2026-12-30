@@ -2,7 +2,7 @@
  "jurisdiction": "DC",
  "name": "District of Columbia",
  "session": "26th Council Period (2025-2026)",
- "generatedAt": "2026-12-29T04:43:33Z",
+ "generatedAt": "2026-12-30T01:58:26Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/dc/bills/",
  "bills": [
@@ -197,6 +197,20 @@
    "passed": true
   },
   {
+   "id": "DC-2025-B260642",
+   "number": "B 26-0642",
+   "title": "Closing of Portions of a Public Alley in Square 571, S.O. 25-01939, Act of 2026",
+   "status": "Act A26-0504 Published in DC Register Vol 73 and Page 015857",
+   "date": "2026-12-25",
+   "introduced": "2026-03-27",
+   "sponsor": "Allen, Charles",
+   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0642",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
    "id": "DC-2025-B260626",
    "number": "B 26-0626",
    "title": "Dr. William Keelan Collins, Sr. Way Designation Act of 2026",
@@ -290,6 +304,20 @@
    "sponsor": "Henderson, Christina",
    "sponsorPid": "43dcb6c4-0eb1-48c7-965b-4979eb747b5b",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0441",
+   "chamber": null,
+   "classification": [],
+   "passed": true
+  },
+  {
+   "id": "DC-2025-B260428",
+   "number": "B 26-0428",
+   "title": "Youth Work Permit and Employment Protection Act of 2025",
+   "status": "Act A26-0512 Published in DC Register Vol 73 and Page 015898",
+   "date": "2026-12-25",
+   "introduced": "2025-10-09",
+   "sponsor": "Bonds, Anita",
+   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0428",
    "chamber": null,
    "classification": [],
    "passed": true
@@ -632,20 +660,6 @@
    "passed": true
   },
   {
-   "id": "DC-2025-B260428",
-   "number": "B 26-0428",
-   "title": "Youth Work Permit and Employment Protection Act of 2025",
-   "status": "Returned from Mayor",
-   "date": "2026-12-18",
-   "introduced": "2025-10-09",
-   "sponsor": "Bonds, Anita",
-   "sponsorPid": "860fa95b-c737-43bd-948d-1dd6dc1b734e",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0428",
-   "chamber": null,
-   "classification": [],
-   "passed": true
-  },
-  {
    "id": "DC-2025-B260361",
    "number": "B 26-0361",
    "title": "Shine Safely Act of 2025",
@@ -752,20 +766,6 @@
    "chamber": null,
    "classification": [],
    "passed": false
-  },
-  {
-   "id": "DC-2025-B260642",
-   "number": "B 26-0642",
-   "title": "Closing of Portions of a Public Alley in Square 571, S.O. 25-01939, Act of 2026",
-   "status": "Returned from Mayor",
-   "date": "2026-12-16",
-   "introduced": "2026-03-27",
-   "sponsor": "Allen, Charles",
-   "sponsorPid": "ab8e39c8-583e-4e9d-b481-0f43c21318ba",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0642",
-   "chamber": null,
-   "classification": [],
-   "passed": true
   },
   {
    "id": "DC-2025-B260480",
