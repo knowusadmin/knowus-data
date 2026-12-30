@@ -1,10 +1,10 @@
-# KnowUS site audit — 2026-12-29 20:33 UTC
+# KnowUS site audit — 2026-12-30 07:19 UTC
 
-**3 high · 6 medium · 55 low** — 862 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/52606847596) (screenshots are in the run's artifacts)
+**2 high · 6 medium · 58 low** — 860 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/52700913385) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
-## High (3)
+## High (2)
 
 ### Banned source cited — 1
 
@@ -12,17 +12,11 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `data/candidates/photos.json` | jktforak.com | 1 citation(s) of jktforak.com, which data/sources-policy.json does not allow | — |  |
 
-### Hourly refresh failing — 1
-
-| Route | Element | Problem | Width | Screenshot |
-|---|---|---|---|---|
-| `(GitHub Actions)` | refresh.yml | Last successful run was 7 hours ago | — |  |
-
 ### Stale data — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/` | officials-meta.json checkedAt 2026-12-22T22:10:03.255Z | The app's "Updated" time is 166 hours old (limit 48) | — |  |
+| `#/` | officials-meta.json checkedAt 2026-12-22T22:10:03.255Z | The app's "Updated" time is 177 hours old (limit 48) | — |  |
 
 ## Medium (6)
 
@@ -42,29 +36,30 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/KY/local/21203` | http://rockcastlecountyfiscalcourt.com/wp/?page_id=604 | HTTP 500 (twice) | — |  |
 | `#/s/MI/local/26111/t11138980` | http://www.homertownship.org | HTTP 500 (twice) | — |  |
 
-## Low (55)
+## Low (58)
 
-### Console error — 1
+### Console error — 2
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `(start)` |  | requestStorageAccess: Permission denied. | 360/390 |  |
+| `(start)` |  | Framing 'https://www.google.com/' violates the following report-only Content Security Policy directive: "frame-ancestors 'self'". The violation has been logged, but no further action has been taken. | 360 |  |
 
-### Failed network request — 1
+### Failed network request — 2
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
+| `(start)` | https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d | net::ERR_BLOCKED_BY_ORB | 360 |  |
 
-### Source link unreachable — 3
+### Source link unreachable — 2
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/IL/local/17033/p64707` | http://cityofrobinson.com | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/SC/local/45011/p77965` | http://www.williston-sc.com/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/WI/local/55117/p00450` | http://www.adellwi.govoffice2.com | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/AL/local/01069` | http://www.houstoncounty.org | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/WI/local/55019/p00100` | https://mds.wi.gov/View/Clerks | No answer within 20 s (may block automated checks) | — |  |
 
-### Website down (app shows "Website currently down") — 50
+### Website down (app shows "Website currently down") — 52
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
@@ -76,11 +71,13 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/p/p334/positions` | https://ag.nv.gov/News/PR/2019/Attorney_General_Ford_Sworn_in_as_Nevada%E2%80%99s_34th_Attorney_General/ | HTTP 404 | — |  |
 | `#/p/S001217/positions` | https://www.rickscott.senate.gov/2024/3/sen-rick-scott-issues-statement-ahead-of-vp-harris-visit-to-parkland | HTTP 404 | — |  |
 | `#/p/W000779/positions` | https://www.wyden.senate.gov/priorities/wyden-coats-tax-plan | HTTP 404 | — |  |
+| `#/s/AK/local/02063/p84510` | https://www.whittieralaska.gov/city-council | HTTP 404 | — |  |
 | `#/s/AL/local/01087/p77304` | https://www.tuskegeealabama.gov/1194/MayorCouncil | HTTP 404 | — |  |
 | `#/s/AR/local/05131/p03640` | https://www.barlingar.gov/board-directors | HTTP 404 | — |  |
 | `#/s/CO/local/08005/p24785` | https://www.englewoodco.gov/government/city-council | HTTP 404 | — |  |
-| `#/s/CO/local/08081/p20495` | https://townofdinosaur.colorado.gov/divisions/town-council | HTTP 502 | — |  |
 | `#/s/CO/local/08081/p20495` | https://townofdinosaur.colorado.gov/ | HTTP 502 | — |  |
+| `#/s/CO/local/08081/p20495` | https://townofdinosaur.colorado.gov/divisions/town-council | HTTP 502 | — |  |
+| `#/s/FL/local/12047/p35375` | https://www.jasperfl.gov/blank-2-1-1-3-2 | HTTP 404 | — |  |
 | `#/s/FL/local/12086/p49450` | https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials | HTTP 404 | — |  |
 | `#/s/IA/local/19031/p86070` | https://www.wiltoniowa.gov/city-offices | HTTP 404 | — |  |
 | `#/s/IA/local/19049/p32160` | https://www.grangeriowa.org/city-hall | HTTP 404 | — |  |
@@ -91,12 +88,10 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/MA/local/25015/t01554030` | https://www.plainfield-ma.us/select-board | HTTP 404 | — |  |
 | `#/s/MO/local/29029/p71728` | https://www.sunrisebeachmo.gov/board-trustees | HTTP 404 | — |  |
 | `#/s/MO/local/29047/p27190` | https://www.gladstone.mo.us/CityGovernment/ | HTTP 404 | — |  |
-| `#/s/MO/local/29099/p17632` | https://www.crystalcitymo.gov/city-council | HTTP 404 | — |  |
-| `#/s/MT/local/30077/p19825` | https://www.cityofdeerlodgemt.gov/council | HTTP 404 | — |  |
 
-…and 25 more (all in `latest.json`).
+…and 27 more (all in `latest.json`).
 
-## Dead source links on the running list (56)
+## Dead source links on the running list (58)
 
 Every link here answered 404/410 or a server error; each run re-checks them and drops the ones that work again. Full list: `audit/reports/dead-links.json`.
 
@@ -108,13 +103,15 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/p/p334/positions` → https://ag.nv.gov/News/PR/2019/Attorney_General_Ford_Sworn_in_as_Nevada%E2%80%99s_34th_Attorney_General/ (HTTP 404, since 2026-12-17)
 - `#/p/S001217/positions` → https://www.rickscott.senate.gov/2024/3/sen-rick-scott-issues-statement-ahead-of-vp-harris-visit-to-parkland (HTTP 404, since 2026-12-25)
 - `#/p/W000779/positions` → https://www.wyden.senate.gov/priorities/wyden-coats-tax-plan (HTTP 404, since 2026-12-17)
+- `#/s/AK/local/02063/p84510` → https://www.whittieralaska.gov/city-council (HTTP 404, since 2026-12-30)
 - `#/s/AL/local/01087/p77304` → https://www.tuskegeealabama.gov/1194/MayorCouncil (HTTP 404, since 2026-12-19)
 - `#/s/AR/local/05131/p03640` → https://www.barlingar.gov/board-directors (HTTP 404, since 2026-12-21)
 - `#/s/CA/local/06037/p44000` → https://mayor.lacity.gov/news/mayor-bass-releases-climate-action-plan-los-angeles (HTTP 404, since 2026-12-28)
 - `#/s/CA/local/06059/p69000` → https://santa-ana.gov/valerie-amezcua/ (HTTP 404, since 2026-12-23)
 - `#/s/CO/local/08005/p24785` → https://www.englewoodco.gov/government/city-council (HTTP 404, since 2026-12-02)
-- `#/s/CO/local/08081/p20495` → https://townofdinosaur.colorado.gov/divisions/town-council (HTTP 502, since 2026-12-05)
 - `#/s/CO/local/08081/p20495` → https://townofdinosaur.colorado.gov/ (HTTP 502, since 2026-12-23)
+- `#/s/CO/local/08081/p20495` → https://townofdinosaur.colorado.gov/divisions/town-council (HTTP 502, since 2026-12-05)
+- `#/s/FL/local/12047/p35375` → https://www.jasperfl.gov/blank-2-1-1-3-2 (HTTP 404, since 2026-12-30)
 - `#/s/FL/local/12086/p49450` → https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials (HTTP 404, since 2026-11-29)
 - `#/s/IA/local/19031/p86070` → https://www.wiltoniowa.gov/city-offices (HTTP 404, since 2026-12-28)
 - `#/s/IA/local/19049/p32160` → https://www.grangeriowa.org/city-hall (HTTP 404, since 2026-12-22)
@@ -159,10 +156,10 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 
 ## What was covered
 
-- contact-box links checked: 270
-- source links checked: 5896
-- pages with AI text checked: 568
-- taps tested: 816
+- contact-box links checked: 258
+- source links checked: 5904
+- pages with AI text checked: 566
+- taps tested: 810
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -177,7 +174,7 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 38
+- local officials: 36
 - cities: 14
 - state legislators (from city pages): 28
 - sign-in screen checked: 2
@@ -191,18 +188,18 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 767
-- officials data age (hours): 166
-- last good hourly refresh (hours ago): 6.7
-- bills index age (hours): 7
+- officials data age (hours): 177
+- last good hourly refresh (hours ago): 5.2
+- bills index age (hours): 5
 - dead links dropped (no longer in the app): 0
-- outbound links known: 29526
-- links the app already labels "Website currently down": 761
+- outbound links known: 28784
+- links the app already labels "Website currently down": 852
 - outbound links checked: 256
-- dead links on the running list: 56
-- outbound links OK: 173
-- outbound links refused bots (401/403/429, not counted as broken): 24
+- dead links on the running list: 58
+- outbound links OK: 175
+- outbound links refused bots (401/403/429, not counted as broken): 21
 - cited sources checked: 219267
 - banned citations: 1
-- app status line: "Live data · checked 8:26 PM"
+- app status line: "Live data · checked 7:13 AM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_
