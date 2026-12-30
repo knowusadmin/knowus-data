@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-30T00:07:20Z",
+ "builtAt": "2026-12-30T17:30:11Z",
  "site": "https://knowus.sites.tab.bot",
  "senate": {
   "AL": {
@@ -9,7 +9,18 @@
    },
    "src": {
     "url": "https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305",
-    "fetchedAt": "2026-12-30T00:07:20Z"
+    "fetchedAt": "2026-12-30T17:30:11Z"
+   }
+  },
+  "KS": {
+   "votes": {
+    "Adam Hamilton": 561143,
+    "Roger Marshall": 505558,
+    "David C Graham": 33195
+   },
+   "src": {
+    "url": "https://ent.sos.ks.gov/kssos_ent.html",
+    "fetchedAt": "2026-12-30T17:30:11Z"
    }
   },
   "TX": {
@@ -24,7 +35,7 @@
    },
    "src": {
     "url": "https://electionresults.sos.state.tx.us/results.html",
-    "fetchedAt": "2026-12-30T00:07:20Z"
+    "fetchedAt": "2026-12-30T17:30:11Z"
    }
   }
  },
@@ -36,7 +47,17 @@
    },
    "src": {
     "url": "https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305",
-    "fetchedAt": "2026-12-30T00:07:20Z"
+    "fetchedAt": "2026-12-30T17:30:11Z"
+   }
+  },
+  "KS": {
+   "votes": {
+    "Cindy Holscher": 551243,
+    "Ty Masterson": 543599
+   },
+   "src": {
+    "url": "https://ent.sos.ks.gov/kssos_ent.html",
+    "fetchedAt": "2026-12-30T17:30:11Z"
    }
   },
   "TX": {
@@ -51,10 +72,57 @@
    },
    "src": {
     "url": "https://electionresults.sos.state.tx.us/results.html",
-    "fetchedAt": "2026-12-30T00:07:20Z"
+    "fetchedAt": "2026-12-30T17:30:11Z"
    }
   }
  },
- "house": {},
+ "house": {
+  "KS": {
+   "1": {
+    "votes": {
+     "Tracey Mann": 150544,
+     "Lauren Reinhold": 95911,
+     "Steven Jacob": 6863
+    },
+    "src": {
+     "url": "https://ent.sos.ks.gov/kssos_ent.html",
+     "fetchedAt": "2026-12-30T17:30:11Z"
+    }
+   },
+   "2": {
+    "votes": {
+     "Derek Schmidt": 125843,
+     "Don Coover": 110677,
+     "John Hauer": 9201
+    },
+    "src": {
+     "url": "https://ent.sos.ks.gov/kssos_ent.html",
+     "fetchedAt": "2026-12-30T17:30:11Z"
+    }
+   },
+   "3": {
+    "votes": {
+     "Sharice L. Davids": 201050,
+     "Eric Jenkins": 129537,
+     "Steven A Hohe": 6922
+    },
+    "src": {
+     "url": "https://ent.sos.ks.gov/kssos_ent.html",
+     "fetchedAt": "2026-12-30T17:30:11Z"
+    }
+   },
+   "4": {
+    "votes": {
+     "Ron Estes": 139155,
+     "Katy Tyndell": 114568,
+     "Drew Cranmer": 6187
+    },
+    "src": {
+     "url": "https://ent.sos.ks.gov/kssos_ent.html",
+     "fetchedAt": "2026-12-30T17:30:11Z"
+    }
+   }
+  }
+ },
  "note": "only races where every candidate with 100+ votes was read exactly once on the official page"
 }
