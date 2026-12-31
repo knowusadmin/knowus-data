@@ -2,10 +2,74 @@
  "jurisdiction": "AZ",
  "name": "Arizona",
  "session": "58th Legislature - First Regular Session",
- "generatedAt": "2026-12-30T17:48:14Z",
+ "generatedAt": "2026-12-31T15:28:59Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/az/bills/",
  "bills": [
+  {
+   "id": "AZ-2027-HB2046",
+   "number": "HB 2046",
+   "title": "health education; abortion providers; prohibitions",
+   "status": "Prefiled.",
+   "date": "2026-12-30",
+   "introduced": "2026-12-30",
+   "sponsor": "Lisa Fink",
+   "sponsorPid": null,
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85919?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2045",
+   "number": "HB 2045",
+   "title": "letter grade classifications; performance; schools",
+   "status": "Prefiled.",
+   "date": "2026-12-30",
+   "introduced": "2026-12-30",
+   "sponsor": "Lisa Fink",
+   "sponsorPid": null,
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85918?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2044",
+   "number": "HB 2044",
+   "title": "public schools; assessments; pilot program",
+   "status": "Prefiled.",
+   "date": "2026-12-30",
+   "introduced": "2026-12-30",
+   "sponsor": "Lisa Fink",
+   "sponsorPid": null,
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85917?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
+  {
+   "id": "AZ-2027-HB2043",
+   "number": "HB 2043",
+   "title": "solar radiation management; prohibition; enforcement",
+   "status": "Prefiled.",
+   "date": "2026-12-30",
+   "introduced": "2026-12-30",
+   "sponsor": "Lisa Fink",
+   "sponsorPid": null,
+   "url": "https://apps.azleg.gov/BillStatus/BillOverview/85916?SessionId=131",
+   "chamber": "House",
+   "classification": [
+    "filing"
+   ],
+   "passed": false
+  },
   {
    "id": "AZ-2027-SB1078",
    "number": "SB 1078",

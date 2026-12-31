@@ -2,7 +2,7 @@
  "jurisdiction": "AL",
  "name": "Alabama",
  "session": "2026 Regular Session",
- "generatedAt": "2026-12-22T16:58:19Z",
+ "generatedAt": "2026-12-31T15:28:47Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/al/bills/",
  "bills": [
@@ -109,7 +109,9 @@
    "sponsorPid": "48d9f4e1-ec8b-4353-9207-a70db34449a9",
    "url": "https://alaleg.gov/legislation/HJR279-2026RS",
    "chamber": "House",
-   "classification": [],
+   "classification": [
+    "executive-veto"
+   ],
    "passed": false
   },
   {
@@ -123,7 +125,9 @@
    "sponsorPid": "a2413268-fe7d-4a14-839c-14e9723da23a",
    "url": "https://alaleg.gov/legislation/HJR242-2026RS",
    "chamber": "House",
-   "classification": [],
+   "classification": [
+    "executive-veto"
+   ],
    "passed": false
   },
   {
@@ -551,7 +555,7 @@
    "introduced": "2026-04-02",
    "sponsor": "Ben Robbins",
    "sponsorPid": "7da5c799-bd67-458a-b3b1-a0cdda8f474e",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/HJR326-2026RS",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -583,7 +587,7 @@
    "introduced": "2025-12-02",
    "sponsor": "Chad Robertson",
    "sponsorPid": "60ec1e11-da78-43be-90e5-5d850bf3edc7",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/HB75-2026RS",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -661,9 +665,9 @@
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2025-11-13",
-   "sponsor": "Tillman",
+   "sponsor": "Ontario Tillman",
    "sponsorPid": "a86c6f40-304e-49fd-a312-3aa30660fcdf",
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "url": "https://alaleg.gov/legislation/HB60-2026RS",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -839,7 +843,7 @@
    "introduced": "2026-02-05",
    "sponsor": "Kelvin Lawrence",
    "sponsorPid": "0e1643ee-370a-499d-80df-96116d63c216",
-   "url": "https://alaleg.gov/legislation?session=current",
+   "url": "https://alaleg.gov/legislation/HB393-2026RS",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -885,9 +889,9 @@
    "status": "Enacted",
    "date": "2026-04-17",
    "introduced": "2026-01-29",
-   "sponsor": "Starnes",
+   "sponsor": "Jerry Starnes",
    "sponsorPid": "8394a967-dcf1-4901-a8d5-9ca120da382e",
-   "url": "https://alison.legislature.state.al.us/bill-search",
+   "url": "https://alaleg.gov/legislation/HB341-2026RS",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -904,6 +908,22 @@
    "sponsor": "Curtis Travis",
    "sponsorPid": "583c130d-a97a-48c9-9a18-03e94aa93930",
    "url": "https://alaleg.gov/legislation/HB317-2026RS",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "AL-2026-HB311",
+   "number": "HB 311",
+   "title": "Retirement benefits; participation of qualifying sheriffs in supernumerary program and Employees' Retirement System based on separate years of service authorized",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2026-01-22",
+   "sponsor": "Kerry (Bubba) Underwood",
+   "sponsorPid": "3828d8e6-1f22-4cb1-be51-b3d3a0c36b98",
+   "url": "https://alaleg.gov/legislation/HB311-2026RS",
    "chamber": "House",
    "classification": [
     "became-law"
@@ -968,6 +988,22 @@
    "sponsor": "Chris Pringle",
    "sponsorPid": "f4133b43-f822-4d95-b1e0-a0a524de56f6",
    "url": "https://alaleg.gov/legislation?session=current",
+   "chamber": "House",
+   "classification": [
+    "became-law"
+   ],
+   "passed": true
+  },
+  {
+   "id": "AL-2026-HB178",
+   "number": "HB 178",
+   "title": "Public K-12 education; process for the consolidation of city school systems provided",
+   "status": "Enacted",
+   "date": "2026-04-17",
+   "introduced": "2026-01-13",
+   "sponsor": "Danny Garrett",
+   "sponsorPid": "4aab5f96-d36a-4274-9591-9922a353c10b",
+   "url": "https://alaleg.gov/legislation/HB178-2026RS",
    "chamber": "House",
    "classification": [
     "became-law"
