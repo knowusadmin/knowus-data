@@ -181,6 +181,7 @@ await test('Bottom sheet: drag down on the handle closes it, tapping the backgro
   must(/^#\/election\/senate/.test(await page.evaluate(() => location.hash)), 'back left the Senate map: ' + await page.evaluate(() => location.hash));
 });
 // 2) Sign-in form (#/ gate and #/account)
+await newPage();
 await test('Sign-in form on #/account', async () => {
   await page.goto(SITE + '#/account', { waitUntil: 'domcontentloaded', timeout: 45000 }); await page.waitForTimeout(3500);
   const scope = (await page.$('#gate #aemail')) ? '#gate' : '#app';
@@ -1568,9 +1569,15 @@ await test('State bill sponsors: random state bills -> legislator page (name, ph
     const meta = await (await fetch('data/bills/state-sponsors/meta.json')).json().catch(() => null);
     const sts = ['CA', 'TX', 'NY', 'FL', 'PA', 'IL', 'OH', 'WY', 'MA', 'WA', 'GA', 'MI'];
     const out = []; let n = 0, linked = 0;
+    const REM = 'https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/bills/';
+    const newer = async (locU, remU, key) => {
+      const [l, r] = await Promise.all([fetch(locU).then(x => x.ok ? x.json() : null).catch(() => null), fetch(remU + '?t=' + Date.now()).then(x => x.ok ? x.json() : null).catch(() => null)]);
+      if (r && r[key] && (!l || String(r.generatedAt || '') >= String(l.generatedAt || ''))) return r;
+      return l;
+    };
     for (const st of sts) {
-      const m = await (await fetch('data/bills/state-sponsors/' + st + '.json')).json().catch(() => null); if (!m) continue;
-      const l = await (await fetch('data/bills/' + st + '.json')).json();
+      const m = await newer('data/bills/state-sponsors/' + st + '.json', REM + 'state-sponsors/' + st + '.json', 'bills'); if (!m) continue;
+      const l = await newer('data/bills/' + st + '.json', REM + st + '.json', 'bills'); if (!l) continue;
       const have = l.bills.filter(b => b.sponsor); n += have.length;
       const ok = have.filter(b => m.bills[b.id] && m.bills[b.id].s && m.people[m.bills[b.id].s]); linked += ok.length;
       if (ok.length) { const b = ok[Math.floor(Math.random() * ok.length)]; const e = m.bills[b.id]; out.push({ id: b.id, st, u: e.s, ok: [e.s, e.f].concat(Object.values(e.p || {}), Object.values(e.c || {})).filter(Boolean) }); }

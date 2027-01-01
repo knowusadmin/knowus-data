@@ -6,11 +6,11 @@ on:
       release_tag:
         description: 'GitHub Release tag containing knowus-site-live.zip'
         required: true
-        default: 'site-v94'
+        default: 'site-v95'
       expected_sha256:
         description: 'Optional expected SHA-256 of knowus-site-live.zip'
         required: false
-        default: 'c1dbf572e5c9b3133a75697a26b00969a20bdc09b3a5ba4740cabcf61155ca62'
+        default: '63c376e37f15c6991e25aa86bf6ded848ee4ae69f844fd750e114820fc290b0d'
 
 permissions:
   contents: read
@@ -29,7 +29,7 @@ jobs:
       - name: Download verified site bundle from Release
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ inputs.release_tag || 'site-v94' }}
+          TAG: ${{ inputs.release_tag || 'site-v95' }}
           EXPECTED_SHA: ${{ inputs.expected_sha256 }}
         run: |
           set -euo pipefail

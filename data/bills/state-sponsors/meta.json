@@ -1,16 +1,17 @@
 {
- "generatedAt": "2026-11-12T08:38:00Z",
- "source": "https://data.openstates.org/postgres/monthly/2026-11-public.pgdump",
- "dumpDate": "Sun, 01 Nov 2026 01:37:31 GMT",
+ "generatedAt": "2027-01-01T12:49:46Z",
+ "source": "https://data.openstates.org/postgres/monthly/2027-01-public.pgdump",
+ "dumpDate": "Fri, 01 Jan 2027 01:56:52 GMT",
  "counts": {
-  "sponsor_no_person (committee or unresolved)": 702,
-  "sponsor_linked": 3974,
-  "no_sponsorship_rows": 330,
-  "list_bills_with_sponsor": 4980,
-  "list_bills_not_in_dump (newer than Sun, 01 Nov 2026 01:37:31 GMT)": 450,
-  "card_name_differs_from_detail_sponsor (card not linked)": 69
+  "sponsor_no_person (committee or unresolved)": 1234,
+  "sponsor_linked": 6464,
+  "no_sponsorship_rows": 446,
+  "card_sponsor_not_first_primary": 3,
+  "list_bills_with_sponsor": 7769,
+  "list_bills_not_in_dump (newer than Fri, 01 Jan 2027 01:56:52 GMT)": 67,
+  "card_name_differs_from_detail_sponsor (card not linked)": 74
  },
- "people": 5192,
+ "people": 5592,
  "states": [
   "AK",
   "AL",
@@ -37,6 +38,7 @@
   "MN",
   "MO",
   "MS",
+  "MT",
   "NC",
   "ND",
   "NE",
