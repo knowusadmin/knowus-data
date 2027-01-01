@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T07:38:23.087Z",
+ "updated": "2027-01-01T12:34:38.052Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 59,
+ "count": 60,
  "links": [
   {
    "url": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -232,6 +232,13 @@
    "status": 404,
    "route": "#/s/MT/local/30077/p19825",
    "firstSeen": "2026-12-24",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "url": "https://syracusene.com/city-council-members/",
+   "status": 404,
+   "route": "#/s/NE/local/31131/p48235",
+   "firstSeen": "2027-01-01",
    "lastSeen": "2027-01-01"
   },
   {
