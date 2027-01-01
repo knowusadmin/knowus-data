@@ -1,5 +1,5 @@
 {
- "last": "2026-12-31T19:00:39Z",
+ "last": "2027-01-01T19:02:19Z",
  "runs": [
   {
    "at": "2026-11-11T01:49:35Z",
@@ -1378,137 +1378,179 @@
    "walled": []
   }
  ],
- "today": "2026-12-31",
+ "today": "2027-01-01",
  "upcoming": [
   {
+   "date": "2027-03-02",
+   "daysLeft": 60,
+   "name": "Established election date (odd-year March)",
+   "state": "CA"
+  },
+  {
+   "date": "2027-03-02",
+   "daysLeft": 60,
+   "name": "Cerritos General Municipal Election",
+   "state": "CA"
+  },
+  {
    "date": "2027-01-02",
-   "daysLeft": 2,
+   "daysLeft": 1,
    "name": "Ellendale Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-11",
-   "daysLeft": 11,
+   "daysLeft": 10,
    "name": "Magnolia Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-01-16",
-   "daysLeft": 16,
+   "daysLeft": 15,
    "name": "Greenwood Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 37,
+   "daysLeft": 36,
    "name": "Frankford Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-20",
-   "daysLeft": 51,
+   "daysLeft": 50,
    "name": "Bethel Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-27",
-   "daysLeft": 58,
+   "daysLeft": 57,
    "name": "Camden Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-27",
-   "daysLeft": 58,
+   "daysLeft": 57,
    "name": "Wyoming Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-03-01",
-   "daysLeft": 60,
+   "daysLeft": 59,
    "name": "Middletown Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-03-01",
-   "daysLeft": 60,
+   "daysLeft": 59,
    "name": "Felton Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-03-01",
-   "daysLeft": 60,
+   "daysLeft": 59,
    "name": "Leipsic Municipal Election",
    "state": "DE"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 33,
+   "daysLeft": 32,
    "name": "City of Naples Special Election election (Collier County)",
    "state": "FL"
   },
   {
    "date": "2027-02-16",
-   "daysLeft": 47,
+   "daysLeft": 46,
    "name": "Golden Beach General Election (Miami-Dade)",
    "state": "FL"
   },
   {
+   "date": "2027-03-02",
+   "daysLeft": 60,
+   "name": "Hialeah Gardens General Election (Miami-Dade)",
+   "state": "FL"
+  },
+  {
+   "date": "2027-03-02",
+   "daysLeft": 60,
+   "name": "City of Tampa Municipal Election",
+   "state": "FL"
+  },
+  {
    "date": "2027-02-23",
-   "daysLeft": 54,
+   "daysLeft": 53,
    "name": "Consolidated Primary",
    "state": "IL"
   },
   {
    "date": "2027-02-23",
-   "daysLeft": 54,
+   "daysLeft": 53,
    "name": "Chicago Municipal General Election",
    "state": "IL"
   },
   {
    "date": "2027-01-09",
-   "daysLeft": 9,
+   "daysLeft": 8,
    "name": "Special General — State Senate District 14",
    "state": "LA"
   },
   {
    "date": "2027-02-06",
-   "daysLeft": 37,
+   "daysLeft": 36,
    "name": "Special Legislative Primary — State Representative District 77",
    "state": "LA"
   },
   {
+   "date": "2027-03-02",
+   "daysLeft": 60,
+   "name": "Annual Town Election — Wellesley",
+   "state": "MA"
+  },
+  {
    "date": "2027-02-09",
-   "daysLeft": 40,
+   "daysLeft": 39,
    "name": "February Uniform Election Date",
    "state": "MN"
   },
   {
    "date": "2027-02-02",
-   "daysLeft": 33,
+   "daysLeft": 32,
    "name": "February Bond Election Date",
    "state": "MO"
   },
   {
+   "date": "2027-03-02",
+   "daysLeft": 60,
+   "name": "Charter City/County Election Date (March)",
+   "state": "MO"
+  },
+  {
    "date": "2027-01-26",
-   "daysLeft": 26,
+   "daysLeft": 25,
    "name": "Special School Election (January)",
    "state": "NJ"
   },
   {
    "date": "2027-02-09",
-   "daysLeft": 40,
+   "daysLeft": 39,
    "name": "Board of Education Primary + Special Elections",
    "state": "OK"
   },
   {
+   "date": "2027-03-02",
+   "daysLeft": 60,
+   "name": "Town Meeting Day (Australian-ballot voting)",
+   "state": "VT"
+  },
+  {
    "date": "2027-02-09",
-   "daysLeft": 40,
+   "daysLeft": 39,
    "name": "February Special Election",
    "state": "WA"
   },
   {
    "date": "2027-02-16",
-   "daysLeft": 47,
+   "daysLeft": 46,
    "name": "Spring Primary",
    "state": "WI"
   }
