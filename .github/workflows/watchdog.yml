@@ -55,9 +55,12 @@ jobs:
           if git diff --cached --quiet; then echo "no count changes"; exit 0; fi
           MSG="watchdog: refreshed official counts $(date -u +%Y-%m-%dT%H:%MZ)"
           git commit -q -m "$MSG"
-          # Never replay a stale generated election tree over a concurrent push.
-          # A non-fast-forward push fails visibly; the next run reads fresh main.
-          git push -q origin HEAD:main
+          for i in 1 2 3; do
+            git push -q origin HEAD:main && exit 0
+            git fetch -q origin main
+            git rebase -q origin/main || { git rebase --abort; exit 0; }
+          done
+          exit 1
       - uses: actions/upload-artifact@v4
         if: always()
         with:

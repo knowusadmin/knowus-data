@@ -182,10 +182,11 @@ await test('Bottom sheet: drag down on the handle closes it, tapping the backgro
 });
 // 2) Sign-in form (#/ gate and #/account)
 await test('Sign-in form on #/account', async () => {
-  await go('#/account', 3500);
-  must(await page.$('#aemail') && await page.$('#apw'), 'no email/password fields');
-  await page.fill('#aemail', 'test@example.com'); await page.fill('#apw', 'x');
-  const btns = await page.$$eval('#app button, #app input[type=submit]', b => b.map(x => x.textContent.trim()).filter(Boolean));
+  await page.goto(SITE + '#/account', { waitUntil: 'domcontentloaded', timeout: 45000 }); await page.waitForTimeout(3500);
+  const scope = (await page.$('#gate #aemail')) ? '#gate' : '#app';
+  must(await page.$(scope + ' #aemail') && await page.$(scope + ' #apw'), 'no email/password fields');
+  await page.fill(scope + ' #aemail', 'test@example.com'); await page.fill(scope + ' #apw', 'x');
+  const btns = await page.$$eval(scope + ' button, ' + scope + ' input[type=submit]', b => b.map(x => x.textContent.trim()).filter(Boolean));
   must(btns.some(t => /sign in/i.test(t)), 'no Sign in button: ' + JSON.stringify(btns.slice(0, 8)));
   must(btns.some(t => /google/i.test(t)), 'no Google sign-in button');
 });
@@ -337,9 +338,10 @@ await test('No Democratic or banned sources on Trump\'s pages and a sample of ot
 await test('Delete account flow up to "type DELETE" (cancelled)', async () => {
   const E = process.env.KNOWUS_TEST_EMAIL, P = process.env.KNOWUS_TEST_PASSWORD;
   if (!E || !P) return 'skipped: set KNOWUS_TEST_EMAIL and KNOWUS_TEST_PASSWORD repo secrets (a test account) to run it';
-  await newPage(); await go('#/account', 3500);
-  await page.fill('#aemail', E); await page.fill('#apw', P);
-  await page.click('#app button:has-text("Sign in")'); await page.waitForSelector('#delacct', { timeout: 30000 });
+  await newPage(); await page.goto(SITE + '#/account', { waitUntil: 'domcontentloaded', timeout: 45000 }); await page.waitForTimeout(3500);
+  const scope = (await page.$('#gate #aemail')) ? '#gate' : '#app';
+  await page.fill(scope + ' #aemail', E); await page.fill(scope + ' #apw', P);
+  await page.click(scope + ' button:has-text("Sign in")'); await page.waitForSelector('#delacct', { timeout: 30000 });
   await page.click('#delacct'); await page.waitForSelector('#delconfirm', { timeout: 10000 });
   must(await page.$eval('#delyes', b => b.disabled), 'delete button is on before typing DELETE');
   await page.fill('#delconfirm', 'delete'); await page.waitForTimeout(200);
@@ -1194,13 +1196,15 @@ await test('v48: the Election tab reads the watchdog\'s refreshed official count
 
 await newPage();
 await test('AI summary box under the official summary on bills and executive orders (repo data/ai-summaries)', async () => {
-  const src = await page.evaluate(async (s) => { const g = u => fetch(s + u + '?t=' + Date.now()).then(x => x.ok ? x.text() : '').catch(() => ''); return { a: await g('account.js'), e: await g('eo.js') }; }, SITE);
+  const getT = async u => { try { const r = await ctx.request.get(u); return r.ok() ? await r.text() : ''; } catch { return ''; } };
+  const getJ = async u => { try { const r = await ctx.request.get(u); return r.ok() ? await r.json() : null; } catch { return null; } };
+  const src = { a: await getT(SITE + 'account.js?t=' + Date.now()), e: await getT(SITE + 'eo.js?t=' + Date.now()) };
   if (!/ai-summaries/.test(src.a) || !/ai-summaries/.test(src.e)) return 'skipped: this build predates the AI summary files';
   const base = 'https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/ai-summaries/';
-  const repo = await page.evaluate(async (b) => { const g = u => fetch(b + u + '?t=' + Date.now()).then(x => x.ok ? x.json() : null).catch(() => null); return { us: await g('US.json'), eo: await g('EO.json') }; }, base);
+  const repo = { us: await getJ(base + 'US.json?t=' + Date.now()), eo: await getJ(base + 'EO.json?t=' + Date.now()) };
   must(repo.us && repo.eo, 'the AI summary files did not load from the repo');
   // H.R. 8313 is the bill in Shmuel's screenshot (Nov 10) that had no AI box; it must be in the app's bill list too
-  const lists = await page.evaluate(async (s) => { const g = u => fetch(u).then(x => x.ok ? x.json() : null).catch(() => null); return [await g(s + 'data/bills/US.json'), await g('https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/bills/US.json?t=' + Date.now())]; }, SITE);
+  const lists = [await getJ(SITE + 'data/bills/US.json'), await getJ('https://raw.githubusercontent.com/knowusadmin/knowus-data/main/data/bills/US.json?t=' + Date.now())];
   const inList = new Set(lists.flatMap(l => ((l && l.bills) || []).map(b => b.id)));
   const bid = repo.us.items['US-119-HR8313'] && inList.has('US-119-HR8313') ? 'US-119-HR8313' : Object.keys(repo.us.items).find(k => inList.has(k)),
     eo = Object.keys(repo.eo.items).sort((a, b) => b - a)[0];
@@ -1221,7 +1225,7 @@ await test('AI summary box under the official summary on bills and executive ord
 
 await newPage();
 await test('v55: people search matches the names people use (Bernie Sanders, Chuck Schumer, sanders bernard)', async () => {
-  const src = await page.evaluate(async (s) => fetch(s + 'app.js?t=' + Date.now()).then(x => x.text()).catch(() => ''), SITE);
+  const src = await (async () => { try { const r = await ctx.request.get(SITE + 'app.js?t=' + Date.now()); return r.ok() ? await r.text() : ''; } catch { return ''; } })();
   if (!/nameToks/.test(src)) return 'skipped: this build predates the v55 name search';
   const out = [];
   for (const [q, id] of [['Bernie Sanders', 'S000033'], ['Chuck Schumer', 'S000148'], ['sanders bernard', 'S000033'], ['Sanders', 'S000033']]) {
@@ -1241,7 +1245,7 @@ await test('v55: people search matches the names people use (Bernie Sanders, Chu
 // (loadProfile / setPref / saveProfile) that real accounts use. "Another device" = a reload with the app's own copies wiped.
 await test('Support / Against: thumbs on bill + EO pages, Tracked sub-tabs, saved to the account (survives reload / new device), switching moves it', async () => {
   await newPage();
-  const src0 = await page.evaluate(async (s) => fetch(s + 'stance.js?t=' + Date.now()).then(x => x.ok ? x.text() : '').catch(() => ''), SITE);
+  const src0 = await (async () => { try { const r = await ctx.request.get(SITE + 'stance.js?t=' + Date.now()); return r.ok() ? await r.text() : ''; } catch { return ''; } })();
   if (!/KUS_STANCE/.test(src0)) return 'skipped: this build predates v56 Support / Against';
   const signIn = async (wipeLocal) => {
     await page.waitForFunction(() => window.KUS_ACC && window.KUS_STANCE && KUS_ACC.trackedSnapshot && KUS_ACC.trackedSnapshot() !== null, null, { timeout: 30000 });
@@ -1320,7 +1324,7 @@ await test('Support / Against: thumbs on bill + EO pages, Tracked sub-tabs, save
 // same saved state as the detail page; tapping a thumb never opens the bill; signed out shows the sign-in note; nothing overflows at 360/390px.
 await test('v59: 👍/👎 on every bill and order card — saves without opening the bill, shares state with the page and the Support/Against tabs, fits at 360px', async () => {
   await newPage();
-  const src0 = await page.evaluate(async (s) => fetch(s + 'stance.js?t=' + Date.now()).then(x => x.ok ? x.text() : '').catch(() => ''), SITE);
+  const src0 = await (async () => { try { const r = await ctx.request.get(SITE + 'stance.js?t=' + Date.now()); return r.ok() ? await r.text() : ''; } catch { return ''; } })();
   if (!/KUS_STANCE/.test(src0)) return 'skipped: no stance.js';
   const signIn = async (wipeLocal) => {
     await page.waitForFunction(() => window.KUS_ACC && window.KUS_STANCE && KUS_ACC.trackedSnapshot && KUS_ACC.trackedSnapshot() !== null, null, { timeout: 30000 });

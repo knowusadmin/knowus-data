@@ -120,6 +120,19 @@ def states(D, st, force=False, dump=None):
     url = dump or FS.latest_dump_url(); rep["dump"] = url
     if not force and st.get("statesDump") == url:
         rep["skipped"] = "no newer Open States export since the last check"; return rep
+    # Also rebuild Open States state detail chunks when a new monthly dump arrives so newly-added state bills get details/summaries
+    import subprocess as _sp
+    os_only = sorted(j for j in D.meta.get("jurisdictions", {}) if j not in ("US", "WA", "VA", "MA", "SD", "IL"))
+    if os_only:
+        snap_dir = os.path.dirname(D.d)
+        r_bulk = _sp.run([sys.executable, os.path.join(HERE, "fetch_state_bulk_details.py"), D.d, snap_dir, "--only=" + ",".join(os_only), "--dump=" + url], capture_output=True, text=True, timeout=600)
+        if r_bulk.returncode == 0:
+            D.meta = json.load(open(os.path.join(D.d, "meta.json")))
+            D.chunks.clear(); D.dirty.clear()
+            st["statesDump"] = url; st["statesDumpModified"] = r_bulk.stdout.splitlines()[0] if r_bulk.stdout else None
+            rep["rebuiltJurisdictions"] = len(os_only)
+            return rep
+        rep["bulkRebuildError"] = (r_bulk.stderr or r_bulk.stdout)[-300:]
     Dm = FS.Dump(url)
     jid = {}
     for j in Dm.rows("opencivicdata_jurisdiction", sel=["id", "name"]):

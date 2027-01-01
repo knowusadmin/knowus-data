@@ -88,7 +88,7 @@ def walk(o, where, own=(), who=(), path=(), name=None):
                     if len(bad_urls[d]) < 5: bad_urls[d].append({'url': v, 'where': where, 'path': '/'.join(map(str, path + (k,)))[:160], 'why': g})
             else:
                 kid_own = own2 + (['http://' + h for h in OWN[k]] if isinstance(o, dict) and k in OWN else [])
-                walk(v, where, kid_own, who2 + ([k] if k in OWN else []), path + (k,), nm)
+                walk(v, where, kid_own, who2 + ([k, 'cand:' + k] if k in OWN else []), path + (k,), nm)
     elif isinstance(o, list):
         for v in o: walk(v, where, own, who, path, name)
 def get(u):

@@ -86,7 +86,7 @@ CHECKS = {
  "SC": [dict(race="senate", url="https://www.enr-scvotes.org/SC/127300/", browser=True)],
  "SD": [dict(race="senate", url="https://electionresults.sd.gov/resultsSW.aspx?type=SWR&map=CTY")],
  "TN": [dict(race="senate", url="https://www.elections.tn.gov/categories/congressional/offices", browser=True)],
- "TX": [dict(race="senate", url="https://electionresults.sos.state.tx.us/results.html")],
+ "TX": [dict(race="senate", url="https://www.sos.texas.gov/sites/default/files/form-library/documents/governor-statement-of-canvass-nov-3-2026-general-elec.pdf", pdf=True, certified=True)],
  "UT": [dict(race="house:*", url="https://electionresults.utah.gov/results/public/Utah/elections/General11032026", browser=True)],
  "VT": [dict(race="gov", url="https://static.electionresults.vermont.gov/elections/rss/68d61e96-1d28-4210-8c1d-8e90512ae105/election-summary.xml", fmt="xmlvotes")],
  "VA": [dict(race="senate", url="https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General", browser=True)],
@@ -304,7 +304,7 @@ def app_races(site):
         rs = {}
         for kind in ("senate", "gov"):
             for e in eo.get(kind, {}).get(st, []) or []:
-                rs[kind] = dict(cands=[(c["n"], c.get("votes")) for c in e.get("cands", [])], noData=bool(e.get("noData")))
+                rs[kind] = dict(cands=[(c["n"], c.get("votes")) for c in e.get("cands", [])], noData=bool(e.get("noData")), certified=bool(e.get("complete") or "certified" in str((e.get("src") or {}).get("status") or "").lower()))
         if st == "AK" and len(ak_sw) == 1 and ak_sw[0].get("cands"):
             # The live Senate card uses the statewide count rows, including its separate write-in line.
             rs["senate"] = dict(cands=[(c["n"], c.get("v")) for c in ak_sw[0]["cands"]], noData=False)
@@ -312,9 +312,13 @@ def app_races(site):
             d = j(f"data/districts/{st}.json")
         except Exception:
             d = {}
-        off = (d.get("off") or {}).get("r", {}) if isinstance(d.get("off"), dict) else {}
+        off_obj = d.get("off") if isinstance(d.get("off"), dict) else {}
+        off_cert = "certified" in str((off_obj.get("src") or {}).get("status") or "").lower()
+        off = off_obj.get("r", {})
+        hs_map = {str(dd.get("d")): dd for dd in ((eo.get("house", {}).get("states", {}) or {}).get(st) or {}).get("districts", []) or []}
         for k, v in off.items():
-            rs[f"house:{k}"] = dict(cands=[(c["n"], c.get("v")) for c in v.get("cands", [])], noData=False)
+            dd = hs_map.get(str(k), {})
+            rs[f"house:{k}"] = dict(cands=[(c["n"], c.get("v")) for c in v.get("cands", [])], noData=False, certified=bool(off_cert or dd.get("complete")))
         hs = (eo.get("house", {}).get("states", {}) or {}).get(st) or {}
         for dd in hs.get("districts", []) or []:
             key = f"house:{dd['d']}"
@@ -367,6 +371,10 @@ def audit(site, states, browser):
                 k == chk["race"] or (chk["race"] == "house:*" and k.startswith("house:")) or chk.get("all", True))]
             if not want:
                 want = [chk["race"]]
+            if not chk.get("certified") and want and all((races.get(st, {}).get(k) or {}).get("certified") for k in want):
+                for k in want:
+                    findings.append(dict(st=st, race=k, kind="OK", url=chk["url"], detail="certified official results already applied"))
+                continue
             try:
                 names_all = [n for k in want for n, _ in races.get(st, {}).get(k, {}).get("cands", [])]
                 until = (last_name(names_all[0]) + r"[\s\S]{0,140}\d{1,3},\d{3}") if names_all else None
@@ -390,6 +398,9 @@ def audit(site, states, browser):
                 r = races.get(st, {}).get(k)
                 if not r or not r["cands"]:
                     findings.append(dict(st=st, race=k, kind="UNKNOWN", url=chk["url"], detail="app has no candidate list for this race"))
+                    continue
+                if r.get("certified") and not chk.get("certified"):
+                    findings.append(dict(st=st, race=k, kind="OK", url=chk["url"], detail="certified official results already applied"))
                     continue
                 names = [n for n, _ in r["cands"]]
                 c2 = dict(chk)

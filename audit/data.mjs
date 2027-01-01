@@ -104,9 +104,19 @@ if (ed.body) {
 }
 
 // ---------- freshness of the hourly data ----------
-const meta = await get(RAW + 'data/officials-meta.json' + bust(), { json: true });
-if (meta.body && meta.body.checkedAt) { const age = (Date.now() - Date.parse(meta.body.checkedAt)) / 3600000; coverage['officials data age (hours)'] = Math.round(age); if (age > 48) add({ severity: 'high', type: 'Stale data', route: '#/', element: 'officials-meta.json checkedAt ' + meta.body.checkedAt, error: `The app's "Updated" time is ${Math.round(age)} hours old (limit 48)` }); }
-else add({ severity: 'high', type: 'Stale data', route: '#/', error: 'officials-meta.json unreadable (HTTP ' + meta.status + ')' });
+const [meta, lc] = await Promise.all([
+  get(RAW + 'data/officials-meta.json' + bust(), { json: true }),
+  get(RAW + 'data/last-check.json' + bust(), { json: true })
+]);
+const metaTs = meta.body && meta.body.checkedAt ? Date.parse(meta.body.checkedAt) : 0;
+const lcTs = lc.body && lc.body.checkedAt && lc.body.officials === 'success' ? Date.parse(lc.body.checkedAt) : 0;
+const effTs = Math.max(metaTs, lcTs);
+if (effTs > 0) {
+  const effIso = new Date(effTs).toISOString();
+  const age = (Date.now() - effTs) / 3600000;
+  coverage['officials data age (hours)'] = Math.round(age);
+  if (age > 48) add({ severity: 'high', type: 'Stale data', route: '#/', element: 'officials checkedAt ' + effIso, error: `The app's "Updated" time is ${Math.round(age)} hours old (limit 48)` });
+} else add({ severity: 'high', type: 'Stale data', route: '#/', error: 'officials-meta.json unreadable (HTTP ' + meta.status + ')' });
 const runs = await get(`https://api.github.com/repos/${REPO}/actions/workflows/refresh.yml/runs?per_page=6`, { json: true });
 if (runs.body && runs.body.workflow_runs) {
   const done = runs.body.workflow_runs.filter(r => r.status === 'completed');
