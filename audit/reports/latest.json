@@ -1,35 +1,37 @@
 {
- "generatedAt": "2027-01-01T12:40:14.142Z",
+ "generatedAt": "2027-01-01T20:49:41.347Z",
  "site": "https://knowus.sites.tab.bot/",
- "run": "https://github.com/knowusadmin/knowus-data/actions/runs/53138946916",
- "pagesChecked": 864,
- "longestShardSeconds": 394,
- "shardsMissing": [],
+ "run": "https://github.com/knowusadmin/knowus-data/actions/runs/53194991978",
+ "pagesChecked": 687,
+ "longestShardSeconds": 405,
+ "shardsMissing": [
+  "A-390"
+ ],
  "counts": {
   "high": 0,
-  "medium": 6,
-  "low": 63
+  "medium": 5,
+  "low": 65
  },
  "coverage": {
-  "contact-box links checked": 244,
-  "source links checked": 5962,
-  "pages with AI text checked": 570,
-  "taps tested": 822,
-  "federal people": 48,
-  "past presidents": 6,
-  "senators": 200,
-  "positions pages": 32,
-  "state pages": 18,
-  "election views": 8,
-  "election sheets": 16,
-  "candidate rows": 22,
-  "candidate profiles": 44,
-  "in-app links spot-checked": 240,
+  "contact-box links checked": 145,
+  "source links checked": 4452,
+  "pages with AI text checked": 434,
+  "taps tested": 626,
+  "federal people": 24,
+  "past presidents": 3,
+  "senators": 100,
+  "positions pages": 20,
+  "state pages": 9,
+  "election views": 4,
+  "election sheets": 8,
+  "candidate rows": 11,
+  "candidate profiles": 22,
+  "in-app links spot-checked": 200,
   "house members": 120,
   "governors": 100,
   "local states": 14,
   "counties": 14,
-  "local officials": 40,
+  "local officials": 42,
   "cities": 14,
   "state legislators (from city pages)": 28,
   "sign-in screen checked": 2,
@@ -43,26 +45,26 @@
   "local states scanned": 50,
   "local AI profiles scanned": 322,
   "vote totals checked": 767,
-  "officials data age (hours)": 1,
-  "last good hourly refresh (hours ago)": 1.1,
-  "bills index age (hours)": 1,
+  "officials data age (hours)": 0,
+  "last good hourly refresh (hours ago)": 0.4,
+  "bills index age (hours)": 0,
   "dead links dropped (no longer in the app)": 0,
-  "outbound links known": 29013,
-  "links the app already labels \"Website currently down\"": 745,
-  "outbound links checked": 259,
-  "dead links on the running list": 60,
-  "outbound links OK": 174,
-  "outbound links refused bots (401/403/429, not counted as broken)": 18,
+  "outbound links known": 28663,
+  "links the app already labels \"Website currently down\"": 948,
+  "outbound links checked": 260,
+  "dead links on the running list": 61,
+  "outbound links OK": 170,
+  "outbound links refused bots (401/403/429, not counted as broken)": 22,
   "cited sources checked": 219266,
   "banned citations": 0
  },
- "appStatusLine": "Live data · checked 12:33 PM",
+ "appStatusLine": "Live data · checked 8:27 PM",
  "issues": [
   {
    "severity": "medium",
    "type": "Broken source link",
    "route": "#/s/CA/local/06037/p44000",
-   "element": "https://mayor.lacity.gov/news/mayor-bass-signs-executive-directive-help-ensure-major-capital-infrastructure-projects-reach",
+   "element": "https://mayor.lacity.gov/news/mayor-bass-releases-climate-action-plan-los-angeles",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -71,7 +73,7 @@
    "severity": "medium",
    "type": "Broken source link",
    "route": "#/s/CA/local/06037/p44000",
-   "element": "https://mayor.lacity.gov/news/mayor-bass-releases-climate-action-plan-los-angeles",
+   "element": "https://mayor.lacity.gov/news/mayor-bass-signs-executive-directive-help-ensure-major-capital-infrastructure-projects-reach",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -104,15 +106,6 @@
    "screenshot": null
   },
   {
-   "severity": "medium",
-   "type": "Broken source link",
-   "route": "#/s/NE/local/31131/p48235",
-   "element": "https://syracusene.com/city-council-members/",
-   "error": "HTTP 404",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
    "severity": "low",
    "type": "Console error",
    "route": "(start)",
@@ -139,8 +132,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/KY/local/21111/p36865",
-   "element": "https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=193",
+   "route": "#/s/CA/local/06037/p62644",
+   "element": "https://rhe.city",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -148,8 +141,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/KY/local/21111/p48648",
-   "element": "https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=253",
+   "route": "#/s/KY/local/21019/p13420",
+   "element": "https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=72",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -157,8 +150,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/KY/local/21111/p66504",
-   "element": "https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=358",
+   "route": "#/s/KY/local/21029/p70086",
+   "element": "https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=378",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -166,8 +159,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/KY/local/21141/p67512",
-   "element": "https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=361",
+   "route": "#/s/KY/local/21111/p36102",
+   "element": "https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=278",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -175,8 +168,8 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/KY/local/21197/p73164",
-   "element": "https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=402",
+   "route": "#/s/KY/local/21133/p27846",
+   "element": "https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=138",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -184,8 +177,17 @@
   {
    "severity": "low",
    "type": "Source link unreachable",
-   "route": "#/s/TX/local/48141/p75668",
-   "element": "http://www.vintontx.govoffice2.com",
+   "route": "#/s/KY/local/21141/p00298",
+   "element": "https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=1",
+   "error": "No answer within 20 s (may block automated checks)",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Source link unreachable",
+   "route": "#/s/WI/local/55087/p72725",
+   "element": "http://www.seymour.govoffice.com/",
    "error": "No answer within 20 s (may block automated checks)",
    "viewports": [],
    "screenshot": null
@@ -328,15 +330,6 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
-   "route": "#/s/FL/local/12047/p77400",
-   "element": "http://www.whitesprings.org",
-   "error": "No answer within 20 s",
-   "viewports": [],
-   "screenshot": null
-  },
-  {
-   "severity": "low",
-   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/FL/local/12086/p49450",
    "element": "https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials",
    "error": "HTTP 404",
@@ -427,6 +420,15 @@
   {
    "severity": "low",
    "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/MO/local/29043/p61238",
+   "element": "https://www.republicmo.com/m/directory",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/MO/local/29047/p27190",
    "element": "https://www.gladstone.mo.us/CityGovernment/",
    "error": "HTTP 404",
@@ -447,6 +449,15 @@
    "type": "Website down (app shows \"Website currently down\")",
    "route": "#/s/MT/local/30077/p19825",
    "element": "https://www.cityofdeerlodgemt.gov/council",
+   "error": "HTTP 404",
+   "viewports": [],
+   "screenshot": null
+  },
+  {
+   "severity": "low",
+   "type": "Website down (app shows \"Website currently down\")",
+   "route": "#/s/NE/local/31131/p48235",
+   "element": "https://syracusene.com/city-council-members/",
    "error": "HTTP 404",
    "viewports": [],
    "screenshot": null
@@ -765,17 +776,17 @@
    "lastSeen": "2027-01-01"
   },
   {
-   "url": "https://mayor.lacity.gov/news/mayor-bass-signs-executive-directive-help-ensure-major-capital-infrastructure-projects-reach",
-   "status": 404,
-   "route": "#/s/CA/local/06037/p44000",
-   "firstSeen": "2026-12-30",
-   "lastSeen": "2027-01-01"
-  },
-  {
    "url": "https://mayor.lacity.gov/news/mayor-bass-releases-climate-action-plan-los-angeles",
    "status": 404,
    "route": "#/s/CA/local/06037/p44000",
    "firstSeen": "2026-12-28",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "url": "https://mayor.lacity.gov/news/mayor-bass-signs-executive-directive-help-ensure-major-capital-infrastructure-projects-reach",
+   "status": 404,
+   "route": "#/s/CA/local/06037/p44000",
+   "firstSeen": "2026-12-30",
    "lastSeen": "2027-01-01"
   },
   {
@@ -888,6 +899,13 @@
    "status": 404,
    "route": "#/s/MO/local/29029/p71728",
    "firstSeen": "2026-12-28",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "url": "https://www.republicmo.com/m/directory",
+   "status": 404,
+   "route": "#/s/MO/local/29043/p61238",
+   "firstSeen": "2027-01-01",
    "lastSeen": "2027-01-01"
   },
   {

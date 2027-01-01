@@ -1,23 +1,24 @@
-# KnowUS site audit — 2027-01-01 12:40 UTC
+# KnowUS site audit — 2027-01-01 20:49 UTC
 
-**0 high · 6 medium · 63 low** — 864 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/53138946916) (screenshots are in the run's artifacts)
+**0 high · 5 medium · 65 low** — 687 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/53194991978) (screenshots are in the run's artifacts)
+
+> ⚠️ Parts of the audit did not report: A-390 — see the run log.
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
-## Medium (6)
+## Medium (5)
 
-### Broken source link — 6
+### Broken source link — 5
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/CA/local/06037/p44000` | https://mayor.lacity.gov/news/mayor-bass-signs-executive-directive-help-ensure-major-capital-infrastructure-projects-reach | HTTP 404 | — |  |
 | `#/s/CA/local/06037/p44000` | https://mayor.lacity.gov/news/mayor-bass-releases-climate-action-plan-los-angeles | HTTP 404 | — |  |
+| `#/s/CA/local/06037/p44000` | https://mayor.lacity.gov/news/mayor-bass-signs-executive-directive-help-ensure-major-capital-infrastructure-projects-reach | HTTP 404 | — |  |
 | `#/s/CA/local/06059/p69000` | https://santa-ana.gov/valerie-amezcua/ | HTTP 404 | — |  |
 | `#/s/MD/local/24031` | https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 | HTTP 404 | — |  |
 | `#/s/MO/local/29189/p64478` | https://www.cityofstjohn.org/government/city-council/ | HTTP 404 | — |  |
-| `#/s/NE/local/31131/p48235` | https://syracusene.com/city-council-members/ | HTTP 404 | — |  |
 
-## Low (63)
+## Low (65)
 
 ### Console error — 1
 
@@ -31,18 +32,19 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
 
-### Source link unreachable — 6
+### Source link unreachable — 7
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/KY/local/21111/p36865` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=193 | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/KY/local/21111/p48648` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=253 | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/KY/local/21111/p66504` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=358 | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/KY/local/21141/p67512` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=361 | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/KY/local/21197/p73164` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=402 | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/TX/local/48141/p75668` | http://www.vintontx.govoffice2.com | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/CA/local/06037/p62644` | https://rhe.city | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/KY/local/21019/p13420` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=72 | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/KY/local/21029/p70086` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=378 | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/KY/local/21111/p36102` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=278 | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/KY/local/21133/p27846` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=138 | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/KY/local/21141/p00298` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=1 | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/WI/local/55087/p72725` | http://www.seymour.govoffice.com/ | No answer within 20 s (may block automated checks) | — |  |
 
-### Website down (app shows "Website currently down") — 55
+### Website down (app shows "Website currently down") — 56
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
@@ -61,7 +63,6 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/CO/local/08081/p20495` | https://townofdinosaur.colorado.gov/ | HTTP 502 | — |  |
 | `#/s/CO/local/08081/p20495` | https://townofdinosaur.colorado.gov/divisions/town-council | HTTP 502 | — |  |
 | `#/s/FL/local/12047/p35375` | https://www.jasperfl.gov/blank-2-1-1-3-2 | HTTP 404 | — |  |
-| `#/s/FL/local/12047/p77400` | http://www.whitesprings.org | No answer within 20 s | — |  |
 | `#/s/FL/local/12086/p49450` | https://www.northmiamifl.gov/1401/North-Miami-Elected-Officials | HTTP 404 | — |  |
 | `#/s/IA/local/19031/p86070` | https://www.wiltoniowa.gov/city-offices | HTTP 404 | — |  |
 | `#/s/IA/local/19049/p32160` | https://www.grangeriowa.org/city-hall | HTTP 404 | — |  |
@@ -71,10 +72,11 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/KS/local/20027/p14200` | https://cityofcliftonkansas.com/city-business | HTTP 404 | — |  |
 | `#/s/KS/local/20103/p38650` | https://www.lansingks.org/m/newsflash/home/detail/100 | HTTP 404 | — |  |
 | `#/s/MA/local/25015/t01554030` | https://www.plainfield-ma.us/select-board | HTTP 404 | — |  |
+| `#/s/MO/local/29029/p71728` | https://www.sunrisebeachmo.gov/board-trustees | HTTP 404 | — |  |
 
-…and 30 more (all in `latest.json`).
+…and 31 more (all in `latest.json`).
 
-## Dead source links on the running list (60)
+## Dead source links on the running list (61)
 
 Every link here answered 404/410 or a server error; each run re-checks them and drops the ones that work again. Full list: `audit/reports/dead-links.json`.
 
@@ -89,8 +91,8 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/AK/local/02063/p84510` → https://www.whittieralaska.gov/city-council (HTTP 404, since 2026-12-30)
 - `#/s/AL/local/01087/p77304` → https://www.tuskegeealabama.gov/1194/MayorCouncil (HTTP 404, since 2026-12-19)
 - `#/s/AR/local/05131/p03640` → https://www.barlingar.gov/board-directors (HTTP 404, since 2026-12-21)
-- `#/s/CA/local/06037/p44000` → https://mayor.lacity.gov/news/mayor-bass-signs-executive-directive-help-ensure-major-capital-infrastructure-projects-reach (HTTP 404, since 2026-12-30)
 - `#/s/CA/local/06037/p44000` → https://mayor.lacity.gov/news/mayor-bass-releases-climate-action-plan-los-angeles (HTTP 404, since 2026-12-28)
+- `#/s/CA/local/06037/p44000` → https://mayor.lacity.gov/news/mayor-bass-signs-executive-directive-help-ensure-major-capital-infrastructure-projects-reach (HTTP 404, since 2026-12-30)
 - `#/s/CA/local/06059/p69000` → https://santa-ana.gov/valerie-amezcua/ (HTTP 404, since 2026-12-23)
 - `#/s/CO/local/08005/p24785` → https://www.englewoodco.gov/government/city-council (HTTP 404, since 2026-12-02)
 - `#/s/CO/local/08081/p20495` → https://townofdinosaur.colorado.gov/ (HTTP 502, since 2026-12-23)
@@ -107,6 +109,7 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/MA/local/25015/t01554030` → https://www.plainfield-ma.us/select-board (HTTP 404, since 2026-12-19)
 - `#/s/MD/local/24031` → https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 (HTTP 404, since 2026-12-01)
 - `#/s/MO/local/29029/p71728` → https://www.sunrisebeachmo.gov/board-trustees (HTTP 404, since 2026-12-28)
+- `#/s/MO/local/29043/p61238` → https://www.republicmo.com/m/directory (HTTP 404, since 2027-01-01)
 - `#/s/MO/local/29047/p27190` → https://www.gladstone.mo.us/CityGovernment/ (HTTP 404, since 2026-12-27)
 - `#/s/MO/local/29099/p17632` → https://www.crystalcitymo.gov/city-council (HTTP 404, since 2026-12-05)
 - `#/s/MO/local/29189/p64478` → https://www.cityofstjohn.org/government/city-council/ (HTTP 404, since 2026-12-08)
@@ -141,25 +144,25 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 
 ## What was covered
 
-- contact-box links checked: 244
-- source links checked: 5962
-- pages with AI text checked: 570
-- taps tested: 822
-- federal people: 48
-- past presidents: 6
-- senators: 200
-- positions pages: 32
-- state pages: 18
-- election views: 8
-- election sheets: 16
-- candidate rows: 22
-- candidate profiles: 44
-- in-app links spot-checked: 240
+- contact-box links checked: 145
+- source links checked: 4452
+- pages with AI text checked: 434
+- taps tested: 626
+- federal people: 24
+- past presidents: 3
+- senators: 100
+- positions pages: 20
+- state pages: 9
+- election views: 4
+- election sheets: 8
+- candidate rows: 11
+- candidate profiles: 22
+- in-app links spot-checked: 200
 - house members: 120
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 40
+- local officials: 42
 - cities: 14
 - state legislators (from city pages): 28
 - sign-in screen checked: 2
@@ -173,18 +176,18 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 767
-- officials data age (hours): 1
-- last good hourly refresh (hours ago): 1.1
-- bills index age (hours): 1
+- officials data age (hours): 0
+- last good hourly refresh (hours ago): 0.4
+- bills index age (hours): 0
 - dead links dropped (no longer in the app): 0
-- outbound links known: 29013
-- links the app already labels "Website currently down": 745
-- outbound links checked: 259
-- dead links on the running list: 60
-- outbound links OK: 174
-- outbound links refused bots (401/403/429, not counted as broken): 18
+- outbound links known: 28663
+- links the app already labels "Website currently down": 948
+- outbound links checked: 260
+- dead links on the running list: 61
+- outbound links OK: 170
+- outbound links refused bots (401/403/429, not counted as broken): 22
 - cited sources checked: 219266
 - banned citations: 0
-- app status line: "Live data · checked 12:33 PM"
+- app status line: "Live data · checked 8:27 PM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_

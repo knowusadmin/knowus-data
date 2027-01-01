@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T12:34:38.052Z",
+ "updated": "2027-01-01T20:28:51.874Z",
  "note": "Source and website links that answered 404/410 or a server error (5xx). Re-checked every audit run; a link drops off when it answers again.",
- "count": 60,
+ "count": 61,
  "links": [
   {
    "url": "https://citizensclimatelobby.org/rep-jack-bergman-congressman-climate-conscious-youth/",
@@ -81,17 +81,17 @@
    "lastSeen": "2027-01-01"
   },
   {
-   "url": "https://mayor.lacity.gov/news/mayor-bass-signs-executive-directive-help-ensure-major-capital-infrastructure-projects-reach",
-   "status": 404,
-   "route": "#/s/CA/local/06037/p44000",
-   "firstSeen": "2026-12-30",
-   "lastSeen": "2027-01-01"
-  },
-  {
    "url": "https://mayor.lacity.gov/news/mayor-bass-releases-climate-action-plan-los-angeles",
    "status": 404,
    "route": "#/s/CA/local/06037/p44000",
    "firstSeen": "2026-12-28",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "url": "https://mayor.lacity.gov/news/mayor-bass-signs-executive-directive-help-ensure-major-capital-infrastructure-projects-reach",
+   "status": 404,
+   "route": "#/s/CA/local/06037/p44000",
+   "firstSeen": "2026-12-30",
    "lastSeen": "2027-01-01"
   },
   {
@@ -204,6 +204,13 @@
    "status": 404,
    "route": "#/s/MO/local/29029/p71728",
    "firstSeen": "2026-12-28",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "url": "https://www.republicmo.com/m/directory",
+   "status": 404,
+   "route": "#/s/MO/local/29043/p61238",
+   "firstSeen": "2027-01-01",
    "lastSeen": "2027-01-01"
   },
   {
