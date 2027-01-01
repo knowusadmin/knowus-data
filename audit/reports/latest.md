@@ -1,6 +1,6 @@
-# KnowUS site audit — 2026-12-31 20:18 UTC
+# KnowUS site audit — 2027-01-01 07:44 UTC
 
-**2 high · 5 medium · 66 low** — 852 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/53031065722) (screenshots are in the run's artifacts)
+**2 high · 5 medium · 62 low** — 860 page visits at 390 px and 360 px phone widths · [this run](https://github.com/knowusadmin/knowus-data/actions/runs/53107820142) (screenshots are in the run's artifacts)
 
 Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fact, banned wording, sideways scroll). **medium** = looks wrong or a source link is broken. **low** = worth a look (third-party hiccups, console noise).
 
@@ -16,7 +16,7 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/` | officials-meta.json checkedAt 2026-12-22T22:10:03.255Z | The app's "Updated" time is 214 hours old (limit 48) | — |  |
+| `#/` | officials-meta.json checkedAt 2026-12-22T22:10:03.255Z | The app's "Updated" time is 225 hours old (limit 48) | — |  |
 
 ## Medium (5)
 
@@ -30,37 +30,32 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/MD/local/24031` | https://www2.montgomerycountymd.gov/mcgportalapps/Press_Detail.aspx?Item_ID=48397 | HTTP 404 | — |  |
 | `#/s/MO/local/29189/p64478` | https://www.cityofstjohn.org/government/city-council/ | HTTP 404 | — |  |
 
-## Low (66)
+## Low (62)
 
-### Console error — 2
+### Console error — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `(start)` |  | requestStorageAccess: Permission denied. | 360/390 |  |
-| `(start)` |  | Framing 'https://www.google.com/' violates the following report-only Content Security Policy directive: "frame-ancestors 'self'". The violation has been logged, but no further action has been taken. | 390 |  |
 
-### Failed network request — 2
+### Failed network request — 1
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
 | `(start)` | https://content-firebaseappcheck.googleapis.com/v1/projects/knowus-6b767/apps/1:250914929257:web:51f258f30e98de6bff40f8:exchangeRecaptchaEnt | HTTP 403 | 360/390 |  |
-| `(start)` | https://csp.withgoogle.com/csp/frame-ancestors/38fac9d5b82543fc4729580d18ff2d3d | net::ERR_BLOCKED_BY_ORB | 390 |  |
 
-### Source link unreachable — 9
+### Source link unreachable — 6
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
-| `#/s/AL/local/01071/p60720` | https://townofpisgah.com/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/AR/local/05041/p01990` | https://arkansascityusa.com/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/AR/local/05049` | https://fultoncountyar.gov/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/IA/local/19081` | http://www.hancockcountyia.org | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/KY/local/21083/p83856` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=455 | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/KY/local/21097/p05968` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=28 | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/MT/local/30093` | http://www.bsb.mt.gov | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/NY/local/36101/t10124647` | https://erwinny.gov/ | No answer within 20 s (may block automated checks) | — |  |
-| `#/s/PA/local/42073/p80880` | http://wampumboro.com | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/KY/local/21033/p29080` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=151 | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/KY/local/21117/p43606` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=228 | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/KY/local/21149/p67638` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=363 | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/KY/local/21167/p11044` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=54 | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/KY/local/21219/p24400` | https://kydlgweb.ky.gov/Cities/16_CityView.cfm?City_ID=123 | No answer within 20 s (may block automated checks) | — |  |
+| `#/s/MS/local/28019/p00300` | https://www.townofackerman.com/ | No answer within 20 s (may block automated checks) | — |  |
 
-### Website down (app shows "Website currently down") — 53
+### Website down (app shows "Website currently down") — 54
 
 | Route | Element | Problem | Width | Screenshot |
 |---|---|---|---|---|
@@ -90,9 +85,9 @@ Severity: **high** = a user hits a broken thing (dead tap, error, wrong/stale fa
 | `#/s/MA/local/25015/t01554030` | https://www.plainfield-ma.us/select-board | HTTP 404 | — |  |
 | `#/s/MO/local/29029/p71728` | https://www.sunrisebeachmo.gov/board-trustees | HTTP 404 | — |  |
 
-…and 28 more (all in `latest.json`).
+…and 29 more (all in `latest.json`).
 
-## Dead source links on the running list (58)
+## Dead source links on the running list (59)
 
 Every link here answered 404/410 or a server error; each run re-checks them and drops the ones that work again. Full list: `audit/reports/dead-links.json`.
 
@@ -137,10 +132,11 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - `#/s/NY/local/36101/t10160653` → https://www.townofrathbone.com/officials/ (HTTP 404, since 2026-12-14)
 - `#/s/NY/local/36103/p02044` → https://www.amityville.gov/m/newsflash/home/detail/323 (HTTP 404, since 2026-11-29)
 - `#/s/NY/local/36117/p49891` → https://www.villageofnewarkny.gov/mayor-village-board (HTTP 404, since 2026-12-24)
-- `#/s/NY/local/36119/p55530` → https://www.villageofossiningny.gov/environmental-advisory-council (HTTP 404, since 2026-12-07)
 - `#/s/NY/local/36119/p55530` → https://www.villageofossiningny.gov/board-trustees/pages/mayor-rika-levin (HTTP 404, since 2026-12-20)
+- `#/s/NY/local/36119/p55530` → https://www.villageofossiningny.gov/environmental-advisory-council (HTTP 404, since 2026-12-07)
 - `#/s/OH/local/39093/p40544` → http://www.camdentwp.us/about-kipton-village (HTTP 404, since 2026-11-23)
 - `#/s/OH/local/39107/p69540` → http://www.vil.saint-henry.oh.us (HTTP 404, since 2026-11-21)
+- `#/s/SC/local/45027/p44350` → https://www.cityofmanning.org/city-council (HTTP 404, since 2027-01-01)
 - `#/s/SD/local/46135/p73060` → https://www.cityofyankton.org/departments/city-commission/boards-and-committees (HTTP 404, since 2026-12-04)
 - `#/s/TN/local/47043/p09880` → http://townofburnstn.net/admin.html (HTTP 404, since 2026-11-21)
 - `#/s/TN/local/47185/p70180` → https://www.spartatn.gov/board-mayor-aldermen (HTTP 404, since 2026-12-02)
@@ -157,10 +153,10 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 
 ## What was covered
 
-- contact-box links checked: 184
-- source links checked: 5704
-- pages with AI text checked: 552
-- taps tested: 794
+- contact-box links checked: 250
+- source links checked: 5908
+- pages with AI text checked: 566
+- taps tested: 810
 - federal people: 48
 - past presidents: 6
 - senators: 200
@@ -175,9 +171,9 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - governors: 100
 - local states: 14
 - counties: 14
-- local officials: 26
+- local officials: 36
 - cities: 14
-- state legislators (from city pages): 26
+- state legislators (from city pages): 28
 - sign-in screen checked: 2
 - constitution pages: 70
 - declaration: 2
@@ -189,17 +185,18 @@ Every link here answered 404/410 or a server error; each run re-checks them and 
 - local states scanned: 50
 - local AI profiles scanned: 322
 - vote totals checked: 767
-- officials data age (hours): 214
+- officials data age (hours): 225
+- last good hourly refresh (hours ago): 4.7
 - bills index age (hours): 5
 - dead links dropped (no longer in the app): 0
-- outbound links known: 28972
-- links the app already labels "Website currently down": 1045
-- outbound links checked: 256
-- dead links on the running list: 58
-- outbound links OK: 165
+- outbound links known: 29068
+- links the app already labels "Website currently down": 745
+- outbound links checked: 258
+- dead links on the running list: 59
+- outbound links OK: 170
 - outbound links refused bots (401/403/429, not counted as broken): 23
 - cited sources checked: 219267
 - banned citations: 1
-- app status line: "Live data · checked 8:11 PM"
+- app status line: "Live data · checked 7:37 AM"
 
 _Live site: https://knowus.sites.tab.bot/ · generated by `.github/workflows/site-audit.yml`_
