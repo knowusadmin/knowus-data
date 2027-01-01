@@ -2,10 +2,24 @@
  "jurisdiction": "ME",
  "name": "Maine",
  "session": "133rd Legislature (2027-2028)",
- "generatedAt": "2026-12-17T02:34:16Z",
+ "generatedAt": "2027-01-01T02:53:33Z",
  "source": "Open States (Plural)",
  "sourceUrl": "https://open.pluralpolicy.com/me/bills/",
  "bills": [
+  {
+   "id": "ME-2026-LD1",
+   "number": "LD 1",
+   "title": "An Act To Provide Emergency Heating Relief",
+   "status": "Work Session Held - TABLED",
+   "date": "2026-12-31",
+   "introduced": "2026-12-02",
+   "sponsor": "Matthea DAUGHTRY",
+   "sponsorPid": "863a9ef0-5916-40d6-9929-7a7b498af0ec",
+   "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280105931",
+   "chamber": "Senate",
+   "classification": [],
+   "passed": false
+  },
   {
    "id": "ME-2026-SP9",
    "number": "SP 9",
@@ -114,20 +128,6 @@
    "sponsor": "Matthea DAUGHTRY",
    "sponsorPid": "863a9ef0-5916-40d6-9929-7a7b498af0ec",
    "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280105912",
-   "chamber": "Senate",
-   "classification": [],
-   "passed": false
-  },
-  {
-   "id": "ME-2026-LD1",
-   "number": "LD 1",
-   "title": "An Act To Provide Emergency Heating Relief",
-   "status": "In concurrence. ORDERED SENT FORTHWITH.",
-   "date": "2026-12-02",
-   "introduced": "2026-12-02",
-   "sponsor": "Matthea DAUGHTRY",
-   "sponsorPid": "863a9ef0-5916-40d6-9929-7a7b498af0ec",
-   "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280105931",
    "chamber": "Senate",
    "classification": [],
    "passed": false
